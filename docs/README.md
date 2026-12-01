@@ -39,6 +39,7 @@ were referenced by nothing at all, two of them written that same week.
 - [Brief 19 — A recorded spelling answers the search](design/mockups/briefs/19-recorded-search-term.md)
 - [Brief 20 — The answer card in Claude and ChatGPT, and the install page](design/mockups/briefs/20-agent-answer-card.md)
 - [Brief 21 — Comments per passage, the block footer](design/mockups/briefs/21-block-comments.md)
+- [Brief 22 — One page per subject](design/mockups/briefs/22-one-page-per-subject.md)
 - [Name-page mockup briefs — one per type of name](design/mockups/briefs/README.md)
 - [Claude Design prompt, step 1 — shared rules and brief 1](design/mockups/briefs/claude-design-prompt-01.md)
 - [Claude Design prompt, step 2 — brief 2, the people fiche](design/mockups/briefs/claude-design-prompt-02.md)
@@ -101,6 +102,7 @@ were referenced by nothing at all, two of them written that same week.
 
 - [Audience audit — 2026-10-08](audience/audit-2026-10-08.md)
 - [Audience audit — 2026-10-13](audience/audit-2026-10-13.md)
+- [Audience audit — 2026-12-01](audience/audit-2026-12-01.md)
 - [Reader demand journal — 2026-10-12](audience/demand/2026-10-12.md)
 - [Reader demand journal — 2026-10-13](audience/demand/2026-10-13.md)
 - [Reader demand journal — 2026-10-14](audience/demand/2026-10-14.md)
@@ -145,6 +147,8 @@ were referenced by nothing at all, two of them written that same week.
 - [Reader demand journal — 2026-11-28](audience/demand/2026-11-28.md)
 - [Reader demand journal — 2026-11-29](audience/demand/2026-11-29.md)
 - [Reader demand journal — 2026-11-30](audience/demand/2026-11-30.md)
+- [Reader demand journal — 2026-12-01](audience/demand/2026-12-01.md)
+- [Page value audit — 2026-12-01](audience/pages-value-audit-2026-12-01.md)
 
 ## Runbooks — procedures, and records of ones already run
 
@@ -192,6 +196,8 @@ were referenced by nothing at all, two of them written that same week.
 - [Search-result feed — finishing phases 11 and 12](plans/search-result-feed-completion.md)
 - [Search-result feed — correction and implementation sequencing plan](plans/search-result-feed-correction-plan.md)
 - [Search-result feed: implementation plan](plans/search-result-feed.md)
+- [Give each people subject one reading page, at its fiche address, built like the result page](plans/ticket-draft-one-page-per-subject-2026-12-01.md)
+- [Remove the discoveries, dossiers, games, compare, appellations and wallpaper pages, with redirects](plans/ticket-draft-remove-side-sections-2026-12-01.md)
 
 ## Elsewhere
 

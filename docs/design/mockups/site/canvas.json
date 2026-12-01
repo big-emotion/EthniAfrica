@@ -1184,6 +1184,30 @@
       "h": 2963,
       "expand": "fill",
       "title": "Proposition B · Mon compte, /fr/compte · 430"
+    },
+    "one-page-fulbe-430.dc.html": {
+      "x": 0,
+      "y": 184920,
+      "w": 430,
+      "h": 5600,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 430 (brief 22)"
+    },
+    "one-page-fulbe-768.dc.html": {
+      "x": 510,
+      "y": 184920,
+      "w": 768,
+      "h": 4400,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 768 (brief 22)"
+    },
+    "one-page-fulbe-1440.dc.html": {
+      "x": 1358,
+      "y": 184920,
+      "w": 1440,
+      "h": 3900,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 1440 (brief 22)"
     }
   },
   "order": [
@@ -1331,7 +1355,10 @@
     "comments-empty-430.dc.html",
     "comments-sent-430.dc.html",
     "comments-corrected-430.dc.html",
-    "account-430.dc.html"
+    "account-430.dc.html",
+    "one-page-fulbe-430.dc.html",
+    "one-page-fulbe-768.dc.html",
+    "one-page-fulbe-1440.dc.html"
   ],
   "notes": {
     "g0": {
@@ -1410,6 +1437,13 @@
       "text": "Groupe 7 · Commentaires par passage (brief 21)",
       "kind": "title1",
       "maxW": 4318
+    },
+    "t-one-page": {
+      "kind": "title1",
+      "x": 0,
+      "y": 184620,
+      "text": "Une page par sujet",
+      "maxW": 2798
     }
   },
   "designSystems": []
