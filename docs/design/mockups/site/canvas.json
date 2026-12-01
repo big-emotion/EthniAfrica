@@ -1184,6 +1184,30 @@
       "h": 2963,
       "expand": "fill",
       "title": "Proposition B · Mon compte, /fr/compte · 430"
+    },
+    "search-mande-essentials-430.dc.html": {
+      "x": 1840,
+      "y": 61520,
+      "w": 430,
+      "h": 3800,
+      "expand": "fill",
+      "title": "Résultat « mandé » · l’essentiel · 430 px — brief 20"
+    },
+    "search-mande-essentials-768.dc.html": {
+      "x": 2350,
+      "y": 61520,
+      "w": 768,
+      "h": 3200,
+      "expand": "fill",
+      "title": "Résultat « mandé » · l’essentiel · 768 px — brief 20"
+    },
+    "search-mande-essentials-1440.dc.html": {
+      "x": 3198,
+      "y": 61520,
+      "w": 1440,
+      "h": 2800,
+      "expand": "fill",
+      "title": "Résultat « mandé » · l’essentiel · 1440 px — brief 20"
     }
   },
   "order": [
@@ -1331,7 +1355,10 @@
     "comments-empty-430.dc.html",
     "comments-sent-430.dc.html",
     "comments-corrected-430.dc.html",
-    "account-430.dc.html"
+    "account-430.dc.html",
+    "search-mande-essentials-430.dc.html",
+    "search-mande-essentials-768.dc.html",
+    "search-mande-essentials-1440.dc.html"
   ],
   "notes": {
     "g0": {
