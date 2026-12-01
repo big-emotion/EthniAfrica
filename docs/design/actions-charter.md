@@ -120,6 +120,24 @@ on each would outweigh the content: the footer of a passage, the actions under
 a comment, the head of a sheet. The one action a block is for keeps its
 container: « Commenter » beside the count is a bordered button.
 
+### The block reaction bar — approved exceptions
+
+Brief 22 (reactions per block, approved by the operator on 2026-12-01) ends each
+block of a result page or fiche with three buttons, « Je confirme », « Je conteste »
+and « Discuter », and lists readers' versions with « Je connais aussi » and
+« Signaler ». The operator approved them knowing they break two rules here, so
+they are recorded as exceptions rather than left as silent differences:
+
+- **Glyphs.** ✓, ≠ and a speech bubble lead the three block buttons; + leads
+  « Je connais aussi »; « Signaler » under a version is a flag alone, with an
+  accessible name. Reason: the bar repeats on every block, and on a 430 px screen
+  the three buttons are narrow columns that the glyph lets a reader tell apart at
+  a glance. These five glyphs are licensed for these controls only; §8 still
+  holds everywhere else.
+- **Radius.** From 768 px the three block buttons are pills
+  (`--afh-radius-full`); under 768 px they take the 14 px button radius. Every
+  other button keeps §6.
+
 ---
 
 ## 5. Form D — the chip
@@ -225,5 +243,6 @@ promises what the destination delivers — that is content design, and it is a
 separate question from shape. Two links may be perfectly consistent in form and
 still both be badly written.
 
-**Icons other than the arrow.** Nothing here licenses a second glyph. A form
+**Icons other than the arrow.** Nothing here licenses a second glyph, beyond the
+block reaction bar of §4. A form
 that needs one needs a reason first, and then a row in the table in §1.
