@@ -196,8 +196,6 @@ were referenced by nothing at all, two of them written that same week.
 - [Search-result feed — finishing phases 11 and 12](plans/search-result-feed-completion.md)
 - [Search-result feed — correction and implementation sequencing plan](plans/search-result-feed-correction-plan.md)
 - [Search-result feed: implementation plan](plans/search-result-feed.md)
-- [Give each people subject one reading page, at its fiche address, built like the result page](plans/ticket-draft-one-page-per-subject-2026-12-01.md)
-- [Remove the discoveries, dossiers, games, compare, appellations and wallpaper pages, with redirects](plans/ticket-draft-remove-side-sections-2026-12-01.md)
 
 ## Elsewhere
 

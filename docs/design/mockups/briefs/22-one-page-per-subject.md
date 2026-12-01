@@ -5,7 +5,8 @@ and [`../../mockup-first-workflow.md`](../../mockup-first-workflow.md) first.
 Written 2026-12-01. Status: **boards approved by the operator in chat on
 2026-12-01 and recorded (see « Approved boards »).** The proposal canvas is
 <https://claude.ai/artifact/CSLb2s36NWBZEjJRvaYjbJ>. The public site canvas is
-not synchronized yet.
+not synchronized yet. Implementation: ETNI-2206 (people page);
+removal of the side sections: ETNI-2205.
 
 ## Decisions the operator took on 2026-12-01
 
@@ -44,7 +45,7 @@ From top to bottom:
 
 1. The header, with the axis « Parcourir » only. « Articles », « Jouer » and
    « Découvertes » are removed, as in the deletion ticket
-   ([`../../../plans/ticket-draft-remove-side-sections-2026-12-01.md`](../../../plans/ticket-draft-remove-side-sections-2026-12-01.md)).
+   (ETNI-2205).
 2. The search field, empty, with the usual placeholder.
 3. The breadcrumb Accueil › Peuples › Fulɓe.
 4. The name block of the result page: label, title (the self-name),
