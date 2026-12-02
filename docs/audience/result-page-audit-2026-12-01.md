@@ -6,7 +6,7 @@ KISS)? Companion to the 30-day audience audit and the page-value audit run the
 same day.
 
 **Outcome:** the operator approved the simplification on 2026-12-01; it is
-[brief 22](../design/mockups/briefs/22-result-page-essentials.md).
+[brief 24](../design/mockups/briefs/24-result-page-essentials.md).
 
 **Period:** 2026-09-02 → 2026-12-01 (Plausible `period=custom`, 90 days).
 **Consented sessions only**: every figure is a floor, not the audience. At

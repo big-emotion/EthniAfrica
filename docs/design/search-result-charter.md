@@ -257,7 +257,7 @@ automatic origin and carries its own sources; the sources of the page are one
 line (`answer-sources`), never a badge after each sentence.
 
 **Several subjects, one name.** Amended by the operator on 2026-12-01
-([brief 22](mockups/briefs/22-result-page-essentials.md)): the first subject the
+([brief 24](mockups/briefs/24-result-page-essentials.md)): the first subject the
 search puts forward answers with its whole story; every other subject is listed
 under « Le nom X désigne aussi », with its kind, as a link to its own address,
 where its whole story is told. Measured over 90 days, readers stop at 65–69 % of
@@ -309,7 +309,7 @@ defect the art-director review found on the rendered « congo » page on
 - **A second subject is parted from the first by a rule** (`data-subject-divider`:
   a top border and the section gap above and below). A family name that arrives
   with its own title, eyebrow and bars reads as a second page stacked under the
-  first unless the page says where one ends. Superseded on 2026-12-01 (brief 22): a second
+  first unless the page says where one ends. Superseded on 2026-12-01 (brief 24): a second
   subject is now a link under « Le nom X désigne aussi », not a second story
   on the same page.
 - **The page has one solid primary action, and several fiches are not it.** One

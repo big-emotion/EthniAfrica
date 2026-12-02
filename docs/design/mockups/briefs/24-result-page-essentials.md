@@ -1,4 +1,4 @@
-# Brief 22 — The result page keeps only what readers use
+# Brief 24 — The result page keeps only what readers use
 
 Read [`README.md`](README.md), [`15-result-page-shorter.md`](15-result-page-shorter.md)
 and [`../../mockup-first-workflow.md`](../../mockup-first-workflow.md) first.
@@ -48,8 +48,7 @@ the next audit can confirm or reverse this.
    operator chose this over the search-result charter's rule that every
    subject keeps its blocks visible; the charter is amended in the same change
    (« Several subjects, one name »).
-5. **Removed**: the video card under the timeline (the shorts stay reachable
-   through « Voir aussi · Shorts »), the closing band (« Ce que nous ne savons
+5. **Removed**: the video card under the timeline, the closing band (« Ce que nous ne savons
    pas encore », the « Nous pensons… » statement, the thesis placeholder, the
    « Signaler / Proposer » box) and « Poursuivre avec un autre nom ».
 6. **One fiche button and one quiet contribution link** end the answer: the
@@ -79,6 +78,23 @@ fiches only today) and events on the sources fold and on each « désigne
 aussi » link, added to the closed union in `src/lib/analytics/trackEvent.ts`,
 test first.
 
+## Aligned with brief 23 on 2026-12-02
+
+[Brief 23](23-one-page-per-subject.md) keeps a result page only for a name
+that several subjects share; a name with a single subject hands over to the
+subject's own page. On 2026-12-02 the operator decided that:
+
+- **Only the boards of shared names are changed here** (`search-mande-essentials`, `search-bassa`,
+  `search-congo`). The boards of single-subject names (`search-peul`,
+  `search-peul-night`, `search-state-competing`, `search-state-long-traore`,
+  `search-state-nodate`, `search-state-thin`,
+  `search-state-peul-fulbe-open`) stay as recorded: those pages become the
+  single page of brief 23, which follows decisions 1 to 6 above.
+- **The shorts are removed from the site** with the discoveries (ETNI-2205);
+  they no longer stand in for the video card. « Récits » and « Jeux » go with
+  them, so the « Voir aussi » row of the boards loses those entries when
+  ETNI-2205 lands. What remains of that row is decided with ETNI-2214.
+
 ## Approved boards
 
 Drawn on a separate canvas (« EthniAfrica — page de résultat simplifiée »),
@@ -86,10 +102,8 @@ approved 2026-12-01, recorded in [`../site/`](../site/README.md):
 
 - new `search-mande-essentials-430`, `-768`, `-1440`, the approved drawing,
   without the reaction buttons;
-- `search-peul`, `search-peul-night`, `search-bassa`, `search-congo`,
-  `search-state-competing`, `search-state-long-traore`,
-  `search-state-nodate`, `search-state-thin`, `search-state-peul-fulbe-open`
-  at 430, 768 and 1440, changed to the same rules;
+- `search-bassa` and `search-congo` at 430, 768 and 1440, changed to the
+  same rules;
 - `ea-live.css`, record layer: `.ea-sources-fold`, `.ea-also-list`,
   `.ea-also-link`, `.ea-propose-link`.
 
