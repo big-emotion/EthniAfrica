@@ -1,4 +1,4 @@
-# Brief 22 — One page per subject
+# Brief 23 — One page per subject
 
 Read [`README.md`](README.md), [`15-result-page-shorter.md`](15-result-page-shorter.md)
 and [`../../mockup-first-workflow.md`](../../mockup-first-workflow.md) first.
@@ -24,6 +24,28 @@ removal of the side sections: ETNI-2205.
 4. **The rest of the corpus is folded, not deleted.** Where the people live,
    history, culture and society, related peoples and every recorded name sit
    under « Plus sur ce peuple », closed by default.
+
+## Aligned with brief 24 on 2026-12-02
+
+The boards above were drawn the same day as
+brief 24 (`24-result-page-essentials.md`, pull request #2135), which reduces the result page to
+what readers use. On 2026-12-02 the operator decided that the single page
+follows brief 24, since it takes the result page's structure:
+
+- **The video goes** from under the timeline. The shorts are removed from the
+  site with the discoveries (ETNI-2205); the videos live on the networks only.
+- **The sources fold** behind « + Les sources du nom X · N sources », closed by
+  default, as brief 24 decision 3.
+- **The silences close the timeline** on its end line, as brief 24 decision 2.
+  « Ce que nous ne savons pas encore », the correction band and « Poursuivre
+  avec un autre nom » go (brief 24 decision 5).
+
+Where the `one-page-fulbe` boards and these points disagree, these points win.
+The boards are redrawn to them, on a new proposal canvas, and approved before
+ETNI-2206 is implemented.
+
+Brief 24 also keeps a result page only for names that several subjects share:
+a name with a single subject hands over to this page (decision 2 above).
 
 ## Why
 
