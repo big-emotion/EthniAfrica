@@ -5612,7 +5612,56 @@ textarea.cm-input { min-height: 116px; resize: vertical; }
 .ac-foot .cm-btn { align-self: flex-start; }
 .ac-danger { color: var(--afh-text); }
 
-/* Brief 20, the result page essentials (approved 2026-12-01): the sources fold
+
+/* Brief 22 — reactions per block (approved 2026-12-01): the three-button bar inside each block,
+   the thread with the reader's words first, the anonymous form, the published state. */
+.pr-debate { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px; border: 1.5px dashed var(--accent); border-radius: var(--afh-radius-full); background: var(--accent-tint); color: var(--accent-ink); font: inherit; font-size: 0.9375rem; font-weight: 700; text-decoration: none; cursor: pointer; }
+.pr-debate-sm { min-height: 0; padding: 1px 10px; font-size: 0.8125rem; }
+/* Reaction bar: lives INSIDE the block it targets, so the target is never ambiguous. */
+.pr-react { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--afh-border); }
+.pr-rb { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 14px; border: 1.5px solid var(--afh-text); border-radius: var(--afh-radius-full); background: var(--afh-surface); color: var(--afh-text); font: inherit; font-size: 0.9375rem; font-weight: 700; line-height: 1; cursor: pointer; }
+.pr-rb svg { width: 18px; height: 18px; flex: none; }
+.pr-rb b { font-family: "JetBrains Mono", monospace; font-size: 0.8125rem; font-weight: 600; }
+.pr-rb[aria-pressed="true"] { background: var(--afh-text); color: var(--afh-surface); }
+.pr-rb-talk { margin-left: auto; border-color: var(--accent); background: var(--accent-tint); color: var(--accent-ink); }
+/* Under 768 px the three buttons never fit one row: three equal columns, icon over label, so none drops to a line of its own. */
+@media (max-width: 767px) {
+  .pr-react { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .pr-rb { flex-direction: column; justify-content: center; gap: 2px; min-height: 56px; padding: 6px 4px; border-radius: var(--afh-radius-lg); font-size: 0.8125rem; text-align: center; line-height: 1.2; }
+  .pr-rb-talk { margin-left: 0; }
+}
+/* The site's `.cm-chip span` rule pads every span in a chip; the source mark nested inside must stay a 10 px diamond. */
+.cm-chip .ea-voice-mark { min-height: 0; padding: 0; border: 0; border-radius: 2px; margin-right: 8px; }
+.pr-tile-flag { display: flex; justify-content: flex-end; margin-bottom: 6px; }
+.pr-sel { outline: 3px solid var(--accent); outline-offset: 3px; }
+/* Thread v3: the reader's words lead; metadata is one small line, details on demand. */
+.pr-v { display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid var(--afh-border); }
+.pr-v-body { margin: 0; font-size: 1.0625rem; line-height: 1.55; color: var(--afh-text); }
+.pr-v-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0; font-size: 0.8125rem; line-height: 1.4; color: var(--afh-text-soft); }
+.pr-v-meta .ea-voice-mark { flex: none; }
+.pr-v-meta details { display: inline; }
+.pr-v-meta summary { display: inline; cursor: pointer; color: var(--accent-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.pr-v-details { margin: 4px 0 0; padding: 8px 10px; background: var(--afh-bg-warm); font-size: 0.8125rem; line-height: 1.5; color: var(--afh-text); }
+.pr-v-in { font-weight: 700; color: var(--afh-text); }
+.pr-v-actions { display: flex; align-items: center; gap: 4px; margin-left: -10px; }
+.pr-act { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px; border: 0; background: none; color: var(--afh-text-soft); font: inherit; font-size: 0.875rem; font-weight: 600; cursor: pointer; }
+.pr-act svg { width: 18px; height: 18px; }
+.pr-act b { color: var(--afh-text); }
+.pr-act-flag { margin-left: auto; }
+.pr-replies { display: flex; flex-direction: column; gap: 10px; margin: 2px 0 0 4px; padding-left: 14px; border-left: 2px solid var(--afh-border); }
+.pr-r-body { margin: 0; font-size: 0.9375rem; line-height: 1.5; }
+.pr-pager { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 16px; border-top: 1px solid var(--afh-border); }
+.pr-pager ol { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.pr-page { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border-radius: var(--afh-radius-full); color: var(--afh-text); font-weight: 700; text-decoration: none; }
+.pr-page[aria-current="page"] { background: var(--afh-text); color: var(--afh-surface); }
+.pr-note { margin: 0; font-size: 0.75rem; color: var(--afh-text-soft); font-style: italic; }
+.pr-debate svg { width: 18px; height: 18px; flex: none; }
+.pr-toast { display: flex; gap: 10px; align-items: flex-start; padding: 14px 16px; border: 1px solid var(--afh-text); border-radius: var(--afh-radius-md, 12px); background: var(--afh-bg-warm); }
+.pr-toast svg { width: 20px; height: 20px; flex: none; margin-top: 2px; }
+.pr-toast p { margin: 0; line-height: 1.5; }
+.pr-mine { padding: 14px 16px; margin: 0 -16px; background: var(--accent-tint); }
+
+/* Brief 24, the result page essentials (approved 2026-12-01): the sources fold
    behind one line, the other subjects of the name as links, one quiet
    contribution link under the fiche button. */
 .ea-sources-fold { margin-top: var(--afh-space-md); }
