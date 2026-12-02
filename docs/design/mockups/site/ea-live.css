@@ -5660,3 +5660,13 @@ textarea.cm-input { min-height: 116px; resize: vertical; }
 .pr-toast svg { width: 20px; height: 20px; flex: none; margin-top: 2px; }
 .pr-toast p { margin: 0; line-height: 1.5; }
 .pr-mine { padding: 14px 16px; margin: 0 -16px; background: var(--accent-tint); }
+
+/* Brief 24, the result page essentials (approved 2026-12-01): the sources fold
+   behind one line, the other subjects of the name as links, one quiet
+   contribution link under the fiche button. */
+.ea-sources-fold { margin-top: var(--afh-space-md); }
+.ea-sources-fold .ea-src-list { margin-top: var(--afh-space-sm); }
+.ea-also-list { display: flex; flex-direction: column; gap: 0; margin: var(--afh-space-xs) 0 0; padding: 0; list-style: none; }
+.ea-also-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.ea-also-link .ea-also-kind { font-weight: 400; color: var(--afh-text-soft); text-decoration: none; }
+.ea-propose-link { display: inline-flex; align-items: center; justify-self: start; min-height: 44px; color: var(--accent-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
