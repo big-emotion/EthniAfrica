@@ -1,6 +1,6 @@
 # Site mockups — the reference for every visible change
 
-One hundred and seventy-five boards: a design-system board, the pages recorded at 430, 768 and
+One hundred and seventy-eight boards: a design-system board, the pages recorded at 430, 768 and
 1440 px from release v5.2.0 (production, captured on 2026-10-14), and the
 approved changes listed under "Changes since the record". They are the reference every change a reader can see
 answers to, whoever makes it: the team, an agency, a contractor or an agent.
@@ -48,6 +48,7 @@ two is wrong, and the fix is decided, not improvised.
 |                   | Page de recherche (sans requête)             | `search-entry`       |
 |                   | État : « tchikaya », un nom qui s’écrit presque de la même façon | `search-state-typo` |
 |                   | État : fiches trouvées via un nom lié (« bukasa ») | `search-state-related` |
+|                   | Résultat « mandé », l'essentiel (brief 24)   | `search-mande-essentials` |
 | 2 · Peoples       | `PPL_FULA`                                   | `people-fula`        |
 |                   | `PPL_BASSA`                                  | `people-bassa`       |
 |                   | `PPL_ALABA`                                  | `people-thin-alaba`  |
@@ -119,6 +120,7 @@ are recorded whole, folded as the site folds them.
 | 2026-11-18 | [Brief 21, comments per passage, the block footer](../briefs/21-block-comments.md), proposal B **approved by the operator on 2026-11-18** (ETNI-2203, REQ-212): « N commentaires · Commenter » closes each passage, the thread opens from the bottom and as a right panel from 1024 px; the page-end « Signaler une erreur » and « Proposer une source » open the same form; the participation sentence after the first answer; text-only buttons added to the [actions charter](../../actions-charter.md) §4 | group 7 (new): `search-state-comments-peul` and `search-state-comments-unknown` at 430, 768 and 1440 px; `search-state-comments-panel-1440`; `comments-sheet-430`, `comments-empty-430`, `comments-sent-430`, `comments-corrected-430`, `account-430` |
 | 2026-12-01 | [Brief 22, reactions per block](../briefs/22-block-reactions.md), **approved by the operator on 2026-12-01**: « Je confirme · Je conteste · Discuter » inside each block; the thread puts the reader's words first, with the source-type marks of the result page; writing needs no account and is published at once; supersedes part of brief 21; glyph and radius exceptions added to the [actions charter](../../actions-charter.md) §4. Drawn on a separate proposal canvas; the site canvas is not synchronised | group 8 (new): `search-state-reactions-mande`, `reactions-thread`, `reactions-form`, `reactions-published` and `family-state-mande-reactions` at 430, 768 and 1440 px |
 | 2026-12-01 | [Brief 23, one page per subject](../briefs/23-one-page-per-subject.md), approved by the operator in chat on 2026-12-01; Claude site canvas not synchronized (proposal canvas <https://claude.ai/artifact/CSLb2s36NWBZEjJRvaYjbJ>) | `one-page-fulbe` (new, group « Une page par sujet ») |
+| 2026-12-01 | [Brief 24, the result page keeps only what readers use](../briefs/24-result-page-essentials.md), approved by the operator on 2026-12-01 after the [result page audit](../../../audience/result-page-audit-2026-12-01.md) | new `search-mande-essentials` at 430/768/1440 (drawn on a separate canvas, recorded without the reaction buttons of brief 21); `search-bassa` and `search-congo` (the first subject's story, the silences on the end line, the sources folded, « Le nom X désigne aussi » as links, one fiche button and « Proposer une source »; no video card, closing band or « Poursuivre »); `ea-live.css` record layer |
 
 The boards of a changed page no longer record v5.2.0: they are the approved
 target, and the code is behind them until the implementation lands.
