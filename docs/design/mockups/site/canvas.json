@@ -1184,6 +1184,135 @@
       "h": 2963,
       "expand": "fill",
       "title": "Proposition B · Mon compte, /fr/compte · 430"
+    },
+    "search-state-reactions-mande-430.dc.html": {
+      "h": 5000,
+      "title": "Brief 22 · 1 · Page « mandé » : trois boutons dans chaque bloc (430)",
+      "w": 430,
+      "x": 29800,
+      "y": 0
+    },
+    "reactions-thread-430.dc.html": {
+      "h": 2100,
+      "title": "Brief 22 · 2 · « Discuter » sur le bloc 1867 : le fil, nom au-dessus (430)",
+      "w": 430,
+      "x": 30310,
+      "y": 0
+    },
+    "reactions-form-430.dc.html": {
+      "h": 2000,
+      "title": "Brief 22 · 3 · « Je conteste » ou « Ajouter ma version » sur le bloc 1867, sans compte (430)",
+      "w": 430,
+      "x": 30820,
+      "y": 0
+    },
+    "reactions-published-430.dc.html": {
+      "h": 1500,
+      "title": "Brief 22 · 4 · Juste après la publication (430)",
+      "w": 430,
+      "x": 31330,
+      "y": 0
+    },
+    "family-state-mande-reactions-430.dc.html": {
+      "h": 1400,
+      "title": "Brief 22 · 5 · Les mêmes boutons sur un bloc de la fiche Mandé (430)",
+      "w": 430,
+      "x": 31840,
+      "y": 0
+    },
+    "search-state-reactions-mande-768.dc.html": {
+      "h": 4400,
+      "title": "Brief 22 · 1 · Page « mandé » (768)",
+      "w": 768,
+      "x": 29800,
+      "y": 5420
+    },
+    "reactions-thread-768.dc.html": {
+      "h": 900,
+      "title": "Brief 22 · 2 · Le fil du bloc 1867 (768)",
+      "w": 768,
+      "x": 30648,
+      "y": 5420
+    },
+    "reactions-form-768.dc.html": {
+      "h": 900,
+      "title": "Brief 22 · 3 · Ajouter sa version (768)",
+      "w": 768,
+      "x": 31496,
+      "y": 5420
+    },
+    "reactions-published-768.dc.html": {
+      "h": 900,
+      "title": "Brief 22 · 4 · Juste après la publication (768)",
+      "w": 768,
+      "x": 32344,
+      "y": 5420
+    },
+    "family-state-mande-reactions-768.dc.html": {
+      "h": 1300,
+      "title": "Brief 22 · 5 · La fiche Mandé (768)",
+      "w": 768,
+      "x": 33192,
+      "y": 5420
+    },
+    "search-state-reactions-mande-1440.dc.html": {
+      "h": 3600,
+      "title": "Brief 22 · 1 · Page « mandé » (1440)",
+      "w": 1440,
+      "x": 29800,
+      "y": 10240
+    },
+    "reactions-thread-1440.dc.html": {
+      "h": 900,
+      "title": "Brief 22 · 2 · Le fil du bloc 1867 (1440)",
+      "w": 1440,
+      "x": 31320,
+      "y": 10240
+    },
+    "reactions-form-1440.dc.html": {
+      "h": 900,
+      "title": "Brief 22 · 3 · Ajouter sa version (1440)",
+      "w": 1440,
+      "x": 32840,
+      "y": 10240
+    },
+    "reactions-published-1440.dc.html": {
+      "h": 900,
+      "title": "Brief 22 · 4 · Juste après la publication (1440)",
+      "w": 1440,
+      "x": 34360,
+      "y": 10240
+    },
+    "family-state-mande-reactions-1440.dc.html": {
+      "h": 1200,
+      "title": "Brief 22 · 5 · La fiche Mandé (1440)",
+      "w": 1440,
+      "x": 35880,
+      "y": 10240
+    },
+    "one-page-fulbe-430.dc.html": {
+      "x": 0,
+      "y": 184920,
+      "w": 430,
+      "h": 5600,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 430 (brief 23)"
+    },
+    "one-page-fulbe-768.dc.html": {
+      "x": 510,
+      "y": 184920,
+      "w": 768,
+      "h": 4400,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 768 (brief 23)"
+    },
+    "one-page-fulbe-1440.dc.html": {
+      "x": 1358,
+      "y": 184920,
+      "w": 1440,
+      "h": 3900,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 1440 (brief 23)"
     }
   },
   "order": [
@@ -1331,7 +1460,25 @@
     "comments-empty-430.dc.html",
     "comments-sent-430.dc.html",
     "comments-corrected-430.dc.html",
-    "account-430.dc.html"
+    "account-430.dc.html",
+    "search-state-reactions-mande-430.dc.html",
+    "reactions-thread-430.dc.html",
+    "reactions-form-430.dc.html",
+    "reactions-published-430.dc.html",
+    "family-state-mande-reactions-430.dc.html",
+    "search-state-reactions-mande-768.dc.html",
+    "reactions-thread-768.dc.html",
+    "reactions-form-768.dc.html",
+    "reactions-published-768.dc.html",
+    "family-state-mande-reactions-768.dc.html",
+    "search-state-reactions-mande-1440.dc.html",
+    "reactions-thread-1440.dc.html",
+    "reactions-form-1440.dc.html",
+    "reactions-published-1440.dc.html",
+    "family-state-mande-reactions-1440.dc.html",
+    "one-page-fulbe-430.dc.html",
+    "one-page-fulbe-768.dc.html",
+    "one-page-fulbe-1440.dc.html"
   ],
   "notes": {
     "g0": {
@@ -1410,6 +1557,34 @@
       "text": "Groupe 7 · Commentaires par passage (brief 21)",
       "kind": "title1",
       "maxW": 4318
+    },
+    "g9-t1": {
+      "kind": "title1",
+      "maxW": 2470,
+      "text": "Groupe 8 · Réagir bloc par bloc (brief 22)",
+      "x": 29800,
+      "y": -300
+    },
+    "g9-t1440": {
+      "kind": "title1",
+      "maxW": 7520,
+      "text": "Les mêmes maquettes à 1440 px",
+      "x": 29800,
+      "y": 9940
+    },
+    "g9-t768": {
+      "kind": "title1",
+      "maxW": 4160,
+      "text": "Les mêmes maquettes à 768 px",
+      "x": 29800,
+      "y": 5120
+    },
+    "t-one-page": {
+      "kind": "title1",
+      "x": 0,
+      "y": 184620,
+      "text": "Groupe 9 · Une page par sujet (brief 23)",
+      "maxW": 2798
     }
   },
   "designSystems": []
