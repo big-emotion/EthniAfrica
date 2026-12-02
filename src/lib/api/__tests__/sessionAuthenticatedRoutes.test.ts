@@ -79,6 +79,9 @@ import { POST as createAssertionReference } from "@/app/api/v2/reference-library
 import { POST as createWorkingAsset } from "@/app/api/v2/reference-library/assets/route";
 import { PATCH as transitionFlag } from "@/app/api/v2/flags/[id]/route";
 import { POST as recordSourceTierRuling } from "@/app/api/v2/admin/source-tier-rulings/route";
+import { POST as replyAsModeration } from "@/app/api/v2/admin/comments/[id]/replies/route";
+import { PUT as setCommentVisibility } from "@/app/api/v2/admin/comments/[id]/visibility/route";
+import { PUT as setReplyVisibility } from "@/app/api/v2/admin/replies/[id]/visibility/route";
 
 /**
  * The middleware skips API-key validation on these routes, so the only thing
@@ -94,6 +97,8 @@ interface GuardCase {
 }
 
 const params = <T>(value: T) => ({ params: Promise.resolve(value) });
+
+const COMMENT_ID = "aaaaaaaa-0000-4000-8000-000000000001";
 
 const guardCases: GuardCase[] = [
   { method: "GET", pathname: "/api/v2/keys", send: (r) => listKeys(r) },
@@ -132,6 +137,21 @@ const guardCases: GuardCase[] = [
     method: "POST",
     pathname: "/api/v2/admin/source-tier-rulings",
     send: (r) => recordSourceTierRuling(r),
+  },
+  {
+    method: "POST",
+    pathname: `/api/v2/admin/comments/${COMMENT_ID}/replies`,
+    send: (r) => replyAsModeration(r, params({ id: COMMENT_ID })),
+  },
+  {
+    method: "PUT",
+    pathname: `/api/v2/admin/comments/${COMMENT_ID}/visibility`,
+    send: (r) => setCommentVisibility(r, params({ id: COMMENT_ID })),
+  },
+  {
+    method: "PUT",
+    pathname: `/api/v2/admin/replies/${COMMENT_ID}/visibility`,
+    send: (r) => setReplyVisibility(r, params({ id: COMMENT_ID })),
   },
 ];
 
@@ -248,4 +268,20 @@ describe("session-authenticated API routes", () => {
   ])("keeps API-key validation on %s %s", (method, pathname) => {
     expect(isSessionAuthenticatedApiRoute(pathname, method)).toBe(false);
   });
+
+  // A reader's session travels as the site's cookies, not as a bearer
+  // (lib/comments/readerSession.ts), so the comment routes need no exemption
+  // here — and must not get one, since every entry is held to the moderator
+  // allowlist.
+  // @req REQ-212
+  it.each([
+    ["GET", "/api/v2/comments"],
+    ["POST", "/api/v2/comments/9c81ca0d-ae45-4f08-8f53-2ac0a9673abd/replies"],
+    ["POST", "/api/v2/comments/9c81ca0d-ae45-4f08-8f53-2ac0a9673abd/report"],
+  ])(
+    "leaves the reader route %s %s to the keyless path",
+    (method, pathname) => {
+      expect(isSessionAuthenticatedApiRoute(pathname, method)).toBe(false);
+    }
+  );
 });
