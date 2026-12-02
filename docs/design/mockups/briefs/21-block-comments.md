@@ -3,6 +3,10 @@
 Status: **approved by the operator on 2026-11-18** for ETNI-2203 (REQ-212). The
 boards below are the reference for the result-page comments story of ETNI-2197.
 
+**Superseded in part on 2026-12-01 by [brief 22](22-block-reactions.md)**: the
+footer, the e-mail confirmation before publishing, the account as a step and the
+« no new glyph » arbitration. Brief 22 lists what still holds.
+
 ## Decision
 
 Readers can comment on, correct or add to each passage of the search result page.
