@@ -256,9 +256,18 @@ declares no sourced speakers (a language, almost always a family), there is no
 automatic origin and carries its own sources; the sources of the page are one
 line (`answer-sources`), never a badge after each sentence.
 
-**Several subjects, one name.** The searched term stays the single `h1`; each
-subject then answers with its own six blocks (an `h2` for its own name) and its
-own fiche button. No subject is promoted over another. Two cases are told
+**Several subjects, one name.** Amended by the operator on 2026-12-01
+([brief 24](mockups/briefs/24-result-page-essentials.md)): the first subject the
+search puts forward answers with its whole story; every other subject is listed
+under « Le nom X désigne aussi », with its kind, as a link to its own address,
+where its whole story is told. Measured over 90 days, readers stop at 65–69 % of
+the page and the repeated threads below the first were opened twice
+([audit](../audience/result-page-audit-2026-12-01.md)). Listing is not crowning:
+each subject keeps its full page, one tap away. The rules below describe the
+page before that amendment and still govern the first subject's blocks.
+Before it, the searched term stayed the single `h1`; each
+subject then answered with its own six blocks (an `h2` for its own name) and its
+own fiche button. No subject was promoted over another. Two cases are told
 differently (`src/lib/search/answerSubjectPlan.ts`), and each is a refusal of a
 failure measured on the real page on 2026-10-07:
 
@@ -300,9 +309,9 @@ defect the art-director review found on the rendered « congo » page on
 - **A second subject is parted from the first by a rule** (`data-subject-divider`:
   a top border and the section gap above and below). A family name that arrives
   with its own title, eyebrow and bars reads as a second page stacked under the
-  first unless the page says where one ends. It stays visible — folding it
-  behind a control would hide a subject, and no subject is promoted or hidden
-  (§3) — and it is parted, not demoted.
+  first unless the page says where one ends. Superseded on 2026-12-01 (brief 24): a second
+  subject is now a link under « Le nom X désigne aussi », not a second story
+  on the same page.
 - **The page has one solid primary action, and several fiches are not it.** One
   fiche is the solid ocre button. Two or more are equal ways on, so none is the
   solid one: they are quiet outlined buttons in the one mobile-first column,
