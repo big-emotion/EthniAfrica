@@ -41,6 +41,7 @@ were referenced by nothing at all, two of them written that same week.
 - [Brief 21 — Comments per passage, the block footer](design/mockups/briefs/21-block-comments.md)
 - [Brief 22 — Reactions per block, the reader's versions](design/mockups/briefs/22-block-reactions.md)
 - [Brief 23 — One page per subject](design/mockups/briefs/23-one-page-per-subject.md)
+- [Brief 24 — The result page keeps only what readers use](design/mockups/briefs/24-result-page-essentials.md)
 - [Name-page mockup briefs — one per type of name](design/mockups/briefs/README.md)
 - [Name-page mockup briefs — one per type of name](design/mockups/briefs/README.md)
 - [Name-page mockup briefs — one per type of name](design/mockups/briefs/README.md)
@@ -156,6 +157,7 @@ were referenced by nothing at all, two of them written that same week.
 - [Reader demand journal — 2026-12-01](audience/demand/2026-12-01.md)
 - [Reader demand journal — 2026-12-02](audience/demand/2026-12-02.md)
 - [Page value audit — 2026-12-01](audience/pages-value-audit-2026-12-01.md)
+- [Result page audit — 2026-12-01](audience/result-page-audit-2026-12-01.md)
 
 ## Runbooks — procedures, and records of ones already run
 
