@@ -1289,6 +1289,30 @@
       "w": 1440,
       "x": 35880,
       "y": 10240
+    },
+    "one-page-fulbe-430.dc.html": {
+      "x": 0,
+      "y": 184920,
+      "w": 430,
+      "h": 5600,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 430 (brief 23)"
+    },
+    "one-page-fulbe-768.dc.html": {
+      "x": 510,
+      "y": 184920,
+      "w": 768,
+      "h": 4400,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 768 (brief 23)"
+    },
+    "one-page-fulbe-1440.dc.html": {
+      "x": 1358,
+      "y": 184920,
+      "w": 1440,
+      "h": 3900,
+      "expand": "fill",
+      "title": "Page unique · Fulɓe · 1440 (brief 23)"
     }
   },
   "order": [
@@ -1451,7 +1475,10 @@
     "reactions-thread-1440.dc.html",
     "reactions-form-1440.dc.html",
     "reactions-published-1440.dc.html",
-    "family-state-mande-reactions-1440.dc.html"
+    "family-state-mande-reactions-1440.dc.html",
+    "one-page-fulbe-430.dc.html",
+    "one-page-fulbe-768.dc.html",
+    "one-page-fulbe-1440.dc.html"
   ],
   "notes": {
     "g0": {
@@ -1551,6 +1578,13 @@
       "text": "Les mêmes maquettes à 768 px",
       "x": 29800,
       "y": 5120
+    },
+    "t-one-page": {
+      "kind": "title1",
+      "x": 0,
+      "y": 184620,
+      "text": "Groupe 9 · Une page par sujet (brief 23)",
+      "maxW": 2798
     }
   },
   "designSystems": []
