@@ -152,6 +152,7 @@ were referenced by nothing at all, two of them written that same week.
 - [Reader demand journal — 2026-11-22](audience/demand/2026-11-22.md)
 - [Reader demand journal — 2026-11-23](audience/demand/2026-11-23.md)
 - [Reader demand journal — 2026-11-24](audience/demand/2026-11-24.md)
+- [Reader demand journal — 2026-11-25](audience/demand/2026-11-25.md)
 - [Reader demand journal — 2026-11-26](audience/demand/2026-11-26.md)
 - [Reader demand journal — 2026-11-28](audience/demand/2026-11-28.md)
 - [Reader demand journal — 2026-11-29](audience/demand/2026-11-29.md)
