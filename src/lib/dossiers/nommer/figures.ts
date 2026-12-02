@@ -123,7 +123,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 2703 -> 2745 on 2026-10-19: ETNI-2135 split packed exonym entries into
     // one entry per name, preserving the names and their existing glosses. 2743 -> 2733 on 2026-11-03: eight people fiches kept only the exonyms their sources give, and moved spellings of the same name to spellingAliases.
     // 2733 -> 2609 on 2026-11-08: the consolidated premium peoples batches 02 to 08 did the same on their fifty-six fiches.
-    value: 2609,
+    // 2609 -> 2612 on 2026-12-02: the consolidated premium peoples batches of November recorded three exonyms their sources give.
+    value: 2612,
     method:
       "somme de content.appellations.exonyms.length sur les fiches de peuple",
     countedOn: COUNTED_ON,
@@ -521,7 +522,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 627 -> 631 the same day: PAT_IRAKOZE (the Rwandan statistics of 2025), PAT_EKUIKUI and PAT_KALANDULA (Dulley 2021) and PAT_MAVOUNGOU (the Journal officiel of Congo, 2024) now cite sources of their own; all four cited only the candidate queue before.
     // 631 -> 632 on 2026-10-18: PAT_LADO now cites a source of its own (Seligman 1932: two Bari named Lado alone on p. 270, a chief « Laro Lado » on p. 268), on which it is filed as a personal name; it cited only the candidate queue before.
     // 632 -> 633 on 2026-10-18: PAT_SANOU now records the Sanoh spelling from the provisional Burkina Faso patronym project; its source remains unverified.
-    value: 633,
+    // 633 -> 659 on 2026-12-02: the consolidated premium surnames batches of November gave twenty-six candidate-only fiches a source of their own.
+    value: 659,
     method:
       "fiches dataset/source/afrik/patronymes/PAT_*.json portant un nameSystem et " +
       "au moins une source autre que la file d'attente des candidats — les fiches " +
@@ -542,7 +544,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 173 -> 174 on 2026-10-15: PAT_KWABENA, a non-hereditary day name, added.
     // 174 -> 172 on 2026-10-18: the Aden fiche, folded into PAT_ADAM, and the Ngarlejy fiche, withdrawn, were both typed non-hereditary.
     // 172 -> 173 the same day: PAT_IRAKOZE, typed non-hereditary, now cites a source of its own.
-    value: 173,
+    // 173 -> 175 on 2026-12-02: two of the twenty-six surnames sourced by the November premium batches are typed non-hereditary.
+    value: 175,
     method:
       "fiches de nom recherchées dont transmissionMode vaut non_hereditary, au " +
       "même périmètre que le compte ci-dessus",
