@@ -116,7 +116,7 @@ vi.mock("remark-gfm", () => ({ default: () => undefined }));
 const ROUTES_ROOT = resolve(__dirname, "..");
 
 /** Routes outside the contract: authenticated, or a one-shot token page. */
-const OUTSIDE = [/^admin(\/|$)/, /^signalements\/verifier$/];
+const OUTSIDE = [/^admin(\/|$)/, /^compte(\/|$)/, /^signalements\/verifier$/];
 
 /**
  * Routes withdrawn with the dossiers freeze.
@@ -163,6 +163,7 @@ const FIXTURES: Record<string, RouteFixture> = {
   about: { expectation: { surface: "about" } },
   "notre-demarche": { expectation: { surface: "approach" } },
   accessibilite: { expectation: { surface: "accessibility" } },
+  assistant: { expectation: { surface: "assistant" } },
   "atlas/appellations": { expectation: { surface: "names" } },
   "atlas/familles": { expectation: { surface: "families" } },
   "atlas/familles/[slug]": {
