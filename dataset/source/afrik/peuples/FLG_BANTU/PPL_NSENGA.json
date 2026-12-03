@@ -152,6 +152,7 @@
         "periodLabel": "Écrit dès 1799 sous une forme proche ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2hq1zx",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "axh1m4q",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "azbkm2o",
             "period": {
               "from": 1630,
               "to": 1670,
@@ -225,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a405ogd",
             "period": {
               "from": 1500,
               "to": 1800,

@@ -41,6 +41,7 @@
         "periodLabel": "Écrit dès 1877 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2jhepm",
             "period": {
               "from": null,
               "to": null,
@@ -62,6 +63,7 @@
             ]
           },
           {
+            "accountId": "a4whkih",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -85,6 +87,7 @@
             ]
           },
           {
+            "accountId": "ar25x5g",
             "period": {
               "from": 1953,
               "to": 1953,
@@ -105,6 +108,7 @@
             ]
           },
           {
+            "accountId": "a7wnnyw",
             "period": {
               "from": 1940,
               "to": 1940,
@@ -125,6 +129,7 @@
             ]
           },
           {
+            "accountId": "ap5nqyk",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -147,6 +152,7 @@
             ]
           },
           {
+            "accountId": "aurbp4g",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -181,6 +187,7 @@
         "periodLabel": "1877",
         "accounts": [
           {
+            "accountId": "ad01g5k",
             "period": {
               "from": 1877,
               "to": 1877,

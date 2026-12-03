@@ -118,6 +118,7 @@
         "periodLabel": "Écrit dès 1911 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "am43oiq",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "a5g3tmp",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -174,6 +176,7 @@
         "periodLabel": "Écrit dès 1858 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0ajak2",
             "period": {
               "from": 1849,
               "to": 1858,
@@ -208,6 +211,7 @@
         "periodLabel": "Écrit dès 1911",
         "accounts": [
           {
+            "accountId": "a3xg5ht",
             "period": {
               "from": 1911,
               "to": 1911,

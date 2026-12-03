@@ -139,6 +139,7 @@
         "periodLabel": "Écrit dès 1854",
         "accounts": [
           {
+            "accountId": "a06bru6",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "alwfpbb",
             "period": {
               "from": null,
               "to": 1854,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aa6pv27",
             "period": {
               "from": null,
               "to": null,
@@ -203,6 +206,7 @@
             ]
           },
           {
+            "accountId": "a5bk4wt",
             "period": {
               "from": 1880,
               "to": 1935,

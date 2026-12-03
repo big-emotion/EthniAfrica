@@ -16,6 +16,7 @@
         "periodLabel": "Depuis 1971",
         "accounts": [
           {
+            "accountId": "auhxiw6",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "awu7z8g",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -60,6 +62,7 @@
             ]
           },
           {
+            "accountId": "a28hzzf",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -81,6 +84,7 @@
             ]
           },
           {
+            "accountId": "a0s0lsj",
             "period": {
               "from": 1971,
               "to": 1973,
@@ -110,6 +114,7 @@
             ]
           },
           {
+            "accountId": "azdug1j",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -143,6 +148,7 @@
         "periodLabel": "De 1940 aux années 1970",
         "accounts": [
           {
+            "accountId": "aaasw6i",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -165,6 +171,7 @@
             ]
           },
           {
+            "accountId": "anxrgh9",
             "period": {
               "from": 1971,
               "to": 1973,
@@ -186,6 +193,7 @@
             ]
           },
           {
+            "accountId": "a4qzqmc",
             "period": {
               "from": 1940,
               "to": 1940,
@@ -228,6 +236,7 @@
         "shortLine": "Un autre nom proposé pour la même branche, d'après deux de ses langues, l'ari et le banna.",
         "accounts": [
           {
+            "accountId": "aixtnqa",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -249,6 +258,7 @@
             ]
           },
           {
+            "accountId": "au075lx",
             "period": {
               "from": null,
               "to": null,

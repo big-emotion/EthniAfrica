@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 1932 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0uobva",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "ab77jgm",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aoiwzte",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -182,6 +185,7 @@
             ]
           },
           {
+            "accountId": "axdlzta",
             "period": {
               "from": null,
               "to": null,

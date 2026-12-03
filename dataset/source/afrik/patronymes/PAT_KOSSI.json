@@ -110,6 +110,7 @@
         "periodLabel": "Forme proche écrite dès 1907 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a745ok9",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a3uyx24",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "ab41p2d",
             "period": {
               "from": null,
               "to": null,

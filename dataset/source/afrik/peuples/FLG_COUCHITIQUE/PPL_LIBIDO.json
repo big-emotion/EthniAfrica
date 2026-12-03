@@ -125,6 +125,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a23y6bx",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "a0xbeef",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -180,6 +182,7 @@
         "periodLabel": "Écrit Marako dès 1890 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag254hn",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -202,6 +205,7 @@
             ]
           },
           {
+            "accountId": "alub13q",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -224,6 +228,7 @@
             ]
           },
           {
+            "accountId": "az8hdzr",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -246,6 +251,7 @@
             ]
           },
           {
+            "accountId": "ag32irj",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -268,6 +274,7 @@
             ]
           },
           {
+            "accountId": "anir2oo",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -290,6 +297,7 @@
             ]
           },
           {
+            "accountId": "abk5p3n",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -324,6 +332,7 @@
         "periodLabel": "Écrit Tuftè dès 1886",
         "accounts": [
           {
+            "accountId": "a8fev1p",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -346,6 +355,7 @@
             ]
           },
           {
+            "accountId": "a58d4d7",
             "period": {
               "from": 1886,
               "to": 1886,

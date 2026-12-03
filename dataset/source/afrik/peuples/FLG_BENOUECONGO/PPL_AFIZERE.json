@@ -130,6 +130,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agbw2tn",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
         "periodLabel": "Écrit depuis 1914 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao94oua",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -184,6 +186,7 @@
             ]
           },
           {
+            "accountId": "aacjltb",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -216,6 +219,7 @@
         "periodLabel": "Non daté",
         "accounts": [
           {
+            "accountId": "avz12mt",
             "period": {
               "from": null,
               "to": null,

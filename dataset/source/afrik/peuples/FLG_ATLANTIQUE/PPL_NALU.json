@@ -152,6 +152,7 @@
         "periodLabel": "Une forme proche vers 1506 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a48rs19",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "aknjmbp",
             "period": {
               "from": 1685,
               "to": 1685,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "a543233",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -218,6 +221,7 @@
             ]
           },
           {
+            "accountId": "abq0ebi",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -264,6 +268,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "axl1avg",
             "period": {
               "from": 1879,
               "to": 1879,

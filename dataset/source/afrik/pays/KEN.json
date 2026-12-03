@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1849 ; nom de l'État depuis 1963",
         "accounts": [
           {
+            "accountId": "a73bv7w",
             "period": {
               "from": 1963,
               "to": null,
@@ -41,6 +42,7 @@
             ]
           },
           {
+            "accountId": "a6j6ks1",
             "period": {
               "from": 1964,
               "to": null,
@@ -73,6 +75,7 @@
             ]
           },
           {
+            "accountId": "aykre0t",
             "period": {
               "from": null,
               "to": null,
@@ -94,6 +97,7 @@
             ]
           },
           {
+            "accountId": "aimw8fd",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -125,6 +129,7 @@
             ]
           },
           {
+            "accountId": "atb0wbr",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -147,6 +152,7 @@
             ]
           },
           {
+            "accountId": "a3z0c4h",
             "period": {
               "from": 1849,
               "to": 1850,
@@ -180,6 +186,7 @@
             ]
           },
           {
+            "accountId": "aiag594",
             "period": {
               "from": null,
               "to": 1849,
@@ -202,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a4rrxw9",
             "period": {
               "from": null,
               "to": null,
@@ -242,6 +250,7 @@
             ]
           },
           {
+            "accountId": "adp8uil",
             "period": {
               "from": 1849,
               "to": 1860,
@@ -264,6 +273,7 @@
             ]
           },
           {
+            "accountId": "altme5o",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -286,6 +296,7 @@
             ]
           },
           {
+            "accountId": "au4p3tk",
             "period": {
               "from": null,
               "to": null,
@@ -316,6 +327,7 @@
         "periodLabel": "1920-1963",
         "accounts": [
           {
+            "accountId": "aja5m4k",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -339,6 +351,7 @@
             ]
           },
           {
+            "accountId": "a9stzp2",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -377,6 +390,7 @@
         "periodLabel": "1895-1920",
         "accounts": [
           {
+            "accountId": "ajluqh7",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -408,6 +422,7 @@
             ]
           },
           {
+            "accountId": "ar9kzpk",
             "period": {
               "from": null,
               "to": 1920,

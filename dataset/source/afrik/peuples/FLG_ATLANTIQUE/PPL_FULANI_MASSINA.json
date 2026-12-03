@@ -161,6 +161,7 @@
         "periodLabel": "Écrit depuis 1655 environ ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7kva05",
             "period": {
               "from": null,
               "to": null,
@@ -182,6 +183,7 @@
             ]
           },
           {
+            "accountId": "ar7tmil",
             "period": {
               "from": 1655,
               "to": 1655,
@@ -205,6 +207,7 @@
             ]
           },
           {
+            "accountId": "axzbw3m",
             "period": {
               "from": 1655,
               "to": 1655,
@@ -238,6 +241,7 @@
         "periodLabel": "Écrit depuis 1828 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abaiq0p",
             "period": {
               "from": 1868,
               "to": 1868,
@@ -260,6 +264,7 @@
             ]
           },
           {
+            "accountId": "a2t0vtb",
             "period": {
               "from": 1828,
               "to": 1828,

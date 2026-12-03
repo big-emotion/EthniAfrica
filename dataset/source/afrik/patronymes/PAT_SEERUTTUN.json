@@ -111,6 +111,7 @@
         "periodLabel": "Écrit dès 1857 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5trq96",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "aceices",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "azxnjzh",
             "period": {
               "from": 1857,
               "to": 1857,

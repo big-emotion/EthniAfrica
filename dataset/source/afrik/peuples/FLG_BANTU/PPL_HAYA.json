@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès 1863 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aq3jdwt",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "am9aade",
             "period": {
               "from": null,
               "to": null,
@@ -68,6 +70,7 @@
             ]
           },
           {
+            "accountId": "a2q3ryg",
             "period": {
               "from": 1861,
               "to": 1863,
@@ -89,6 +92,7 @@
             ]
           },
           {
+            "accountId": "aqrjjte",
             "period": {
               "from": 1861,
               "to": 1863,
@@ -122,6 +126,7 @@
         "shortLine": "Un autre nom de la langue haya ; son origine n'est pas expliquée.",
         "accounts": [
           {
+            "accountId": "av3ohjd",
             "period": {
               "from": null,
               "to": null,

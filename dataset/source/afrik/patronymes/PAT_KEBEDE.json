@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1962 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1z48w6",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "af1hq80",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "ajyn4ya",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -203,6 +206,7 @@
             ]
           },
           {
+            "accountId": "an596yx",
             "period": {
               "from": null,
               "to": null,

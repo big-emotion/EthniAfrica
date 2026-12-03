@@ -112,6 +112,7 @@
         "periodLabel": "Écrit dès 1971 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "antsosf",
             "period": {
               "from": null,
               "to": null,
@@ -144,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a0hdpqh",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -165,6 +167,7 @@
             ]
           },
           {
+            "accountId": "ae7egn2",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -186,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a34tc56",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -207,6 +211,7 @@
             ]
           },
           {
+            "accountId": "aan1cdl",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -236,6 +241,7 @@
             ]
           },
           {
+            "accountId": "aiiiclf",
             "period": {
               "from": null,
               "to": null,

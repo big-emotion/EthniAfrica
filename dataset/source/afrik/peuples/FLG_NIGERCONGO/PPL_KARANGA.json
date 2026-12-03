@@ -142,6 +142,7 @@
         "periodLabel": "Écrit dès 1609, sous une forme proche",
         "accounts": [
           {
+            "accountId": "avsjrr0",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "aino33n",
             "period": {
               "from": 1500,
               "to": 1550,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "apluqxv",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -225,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a5ihdgh",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -247,6 +251,7 @@
             ]
           },
           {
+            "accountId": "a78gogg",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -269,6 +274,7 @@
             ]
           },
           {
+            "accountId": "ax0rhr7",
             "period": {
               "from": 1920,
               "to": 1949,

@@ -141,6 +141,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awvb4nq",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "ayzr2k7",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -193,6 +195,7 @@
         "periodLabel": "Écrit en 1854 ; repris en 1925",
         "accounts": [
           {
+            "accountId": "a5l7kga",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "avt8c65",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -246,6 +250,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "an3nyio",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -269,6 +274,7 @@
             ]
           },
           {
+            "accountId": "a0i6fdj",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -291,6 +297,7 @@
             ]
           },
           {
+            "accountId": "a9du2yu",
             "period": {
               "from": 1931,
               "to": 1931,

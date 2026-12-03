@@ -88,6 +88,7 @@
         "periodLabel": "Depuis 1912 au moins",
         "accounts": [
           {
+            "accountId": "a8ezrro",
             "period": {
               "from": null,
               "to": null,
@@ -109,6 +110,7 @@
             ]
           },
           {
+            "accountId": "aw06kei",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -140,6 +142,7 @@
             ]
           },
           {
+            "accountId": "alkfbln",
             "period": {
               "from": null,
               "to": 1912,
@@ -161,6 +164,7 @@
             ]
           },
           {
+            "accountId": "at9lp07",
             "period": {
               "from": null,
               "to": null,

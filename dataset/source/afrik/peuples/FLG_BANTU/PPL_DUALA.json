@@ -156,6 +156,7 @@
         "periodLabel": "Forme proche écrite en 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aizjkbv",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -178,6 +179,7 @@
             ]
           },
           {
+            "accountId": "a0yd094",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -200,6 +202,7 @@
             ]
           },
           {
+            "accountId": "al0zsqp",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -223,6 +226,7 @@
             ]
           },
           {
+            "accountId": "abuzl76",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -256,6 +260,7 @@
         "periodLabel": "Nom de la ville depuis 1901",
         "accounts": [
           {
+            "accountId": "a2wu8li",
             "period": {
               "from": 1901,
               "to": 1901,

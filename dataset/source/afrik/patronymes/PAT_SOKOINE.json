@@ -130,6 +130,7 @@
         "periodLabel": "Attesté dès 1965 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "am3vo7h",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a835x8e",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "at9yl1l",
             "period": {
               "from": 1965,
               "to": 1965,

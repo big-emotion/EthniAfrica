@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "afd8s19",
             "period": {
               "from": null,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "a4ttfqx",
             "period": {
               "from": null,
               "to": null,
@@ -72,6 +74,7 @@
         "periodLabel": "Écrit dès 1609",
         "accounts": [
           {
+            "accountId": "a1hkrly",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -95,6 +98,7 @@
             ]
           },
           {
+            "accountId": "an5hnd1",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -127,6 +131,7 @@
         "periodLabel": "Écrit en anglais dès la fin du XIXe siècle",
         "accounts": [
           {
+            "accountId": "apgxb63",
             "period": {
               "from": 1889,
               "to": 1897,

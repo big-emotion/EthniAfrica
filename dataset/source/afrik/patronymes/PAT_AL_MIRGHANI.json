@@ -124,6 +124,7 @@
         "periodLabel": "Écrit dès 1749-1750 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "amz4frm",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -147,6 +148,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a231h53",
             "period": {
               "from": 1817,
               "to": 1853,
@@ -168,6 +170,7 @@
             ]
           },
           {
+            "accountId": "a2m4ei6",
             "period": {
               "from": 1792,
               "to": 1793,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "agnfspm",
             "period": {
               "from": 1749,
               "to": 1750,
@@ -233,6 +237,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a6rmdw0",
             "period": {
               "from": 1988,
               "to": 1988,

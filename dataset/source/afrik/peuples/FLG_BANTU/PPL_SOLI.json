@@ -140,6 +140,7 @@
         "periodLabel": "Écrit depuis 1931 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0csdql",
             "period": {
               "from": null,
               "to": null,
@@ -161,6 +162,7 @@
             ]
           },
           {
+            "accountId": "a6d8nrb",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "a02k14q",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "adbjcga",
             "period": {
               "from": 1500,
               "to": 1500,

@@ -106,6 +106,7 @@
         "periodLabel": "Écrit dès 1848 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "absmpve",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "a3sdwro",
             "period": {
               "from": null,
               "to": null,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a4uum6r",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "aol0u9i",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -203,6 +207,7 @@
             ]
           },
           {
+            "accountId": "au7ceur",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -225,6 +230,7 @@
             ]
           },
           {
+            "accountId": "a6g3son",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -248,6 +254,7 @@
             ]
           },
           {
+            "accountId": "azhymsm",
             "period": {
               "from": null,
               "to": null,
@@ -278,6 +285,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aeo98oi",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -310,6 +318,7 @@
         "periodLabel": "Écrit en 1848 et 1856",
         "accounts": [
           {
+            "accountId": "atlkr55",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -333,6 +342,7 @@
             ]
           },
           {
+            "accountId": "a0r9xp0",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -355,6 +365,7 @@
             ]
           },
           {
+            "accountId": "awrp1tx",
             "period": {
               "from": 1856,
               "to": 1856,

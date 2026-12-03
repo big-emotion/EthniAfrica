@@ -114,6 +114,7 @@
         "periodLabel": "Écrit depuis 1819 sous une forme proche ; employé aujourd'hui",
         "accounts": [
           {
+            "accountId": "aho4y57",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "appg2g7",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "ay7kjo6",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -179,6 +182,7 @@
             ]
           },
           {
+            "accountId": "ahzt3b1",
             "period": {
               "from": null,
               "to": null,
@@ -200,6 +204,7 @@
             ]
           },
           {
+            "accountId": "aodqnd3",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -223,6 +228,7 @@
             ]
           },
           {
+            "accountId": "angesrq",
             "period": {
               "from": null,
               "to": null,
@@ -255,6 +261,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2n0sif",
             "period": {
               "from": 1819,
               "to": 1819,

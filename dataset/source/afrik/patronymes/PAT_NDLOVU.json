@@ -147,6 +147,7 @@
         "periodLabel": "Écrit depuis 1905",
         "accounts": [
           {
+            "accountId": "aql6n82",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -169,6 +170,7 @@
             ]
           },
           {
+            "accountId": "aiy30a2",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -198,6 +200,7 @@
             ]
           },
           {
+            "accountId": "a07q1r4",
             "period": {
               "from": null,
               "to": null,
@@ -219,6 +222,7 @@
             ]
           },
           {
+            "accountId": "alecli1",
             "period": {
               "from": null,
               "to": null,
@@ -240,6 +244,7 @@
             ]
           },
           {
+            "accountId": "abuwzc0",
             "period": {
               "from": null,
               "to": null,
@@ -262,6 +267,7 @@
             ]
           },
           {
+            "accountId": "a85wkvo",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -285,6 +291,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "arhjcqt",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -307,6 +314,7 @@
             ]
           },
           {
+            "accountId": "axcbece",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -329,6 +337,7 @@
             ]
           },
           {
+            "accountId": "awu49cz",
             "period": {
               "from": null,
               "to": null,
@@ -349,6 +358,7 @@
             ]
           },
           {
+            "accountId": "aqrqdkk",
             "period": {
               "from": null,
               "to": null,
@@ -369,6 +379,7 @@
             ]
           },
           {
+            "accountId": "a33u5gu",
             "period": {
               "from": null,
               "to": null,
@@ -389,6 +400,7 @@
             ]
           },
           {
+            "accountId": "an66765",
             "period": {
               "from": null,
               "to": null,
@@ -430,6 +442,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a0v50p6",
             "period": {
               "from": 1905,
               "to": 1905,

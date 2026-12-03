@@ -95,6 +95,7 @@
         "periodLabel": "Écrit dès 1956 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "al1q5e8",
             "period": {
               "from": null,
               "to": null,
@@ -116,6 +117,7 @@
             ]
           },
           {
+            "accountId": "akedyxh",
             "period": {
               "from": 1956,
               "to": 1956,

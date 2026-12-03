@@ -128,6 +128,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1889 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab0gkxr",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "atqjhca",
             "period": {
               "from": null,
               "to": null,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "atskkae",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -208,6 +211,7 @@
             ]
           },
           {
+            "accountId": "arsslgr",
             "period": {
               "from": null,
               "to": null,

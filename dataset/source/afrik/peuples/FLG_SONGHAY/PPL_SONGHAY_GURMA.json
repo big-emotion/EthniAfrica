@@ -138,6 +138,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1lnzlc",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -172,6 +173,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahxqz8k",
             "period": {
               "from": null,
               "to": null,
@@ -205,6 +207,7 @@
         "periodLabel": "Écrit dès le XVIIe siècle",
         "accounts": [
           {
+            "accountId": "amscium",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -226,6 +229,7 @@
             ]
           },
           {
+            "accountId": "a3t7kv7",
             "period": {
               "from": null,
               "to": 1655,
@@ -249,6 +253,7 @@
             ]
           },
           {
+            "accountId": "azi3jbi",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -282,6 +287,7 @@
         "periodLabel": "Nom employé dans nos fiches",
         "accounts": [
           {
+            "accountId": "a82u0ut",
             "period": {
               "from": null,
               "to": null,
@@ -303,6 +309,7 @@
             ]
           },
           {
+            "accountId": "ay5ro5n",
             "period": {
               "from": null,
               "to": 1655,

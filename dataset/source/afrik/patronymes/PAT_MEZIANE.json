@@ -123,6 +123,7 @@
         "periodLabel": "Forme proche Ameziane dès 1889 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqd3ufi",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -145,6 +146,7 @@
             ]
           },
           {
+            "accountId": "aimn75q",
             "period": {
               "from": 2020,
               "to": 2021,
@@ -167,6 +169,7 @@
             ]
           },
           {
+            "accountId": "a2fvazi",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +191,7 @@
             ]
           },
           {
+            "accountId": "asig83k",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "atcb439",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -243,6 +248,7 @@
             ]
           },
           {
+            "accountId": "avp4sv1",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -265,6 +271,7 @@
             ]
           },
           {
+            "accountId": "abskrye",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -288,6 +295,7 @@
             ]
           },
           {
+            "accountId": "awc46gk",
             "period": {
               "from": null,
               "to": null,
@@ -330,6 +338,7 @@
         "periodLabel": "Écrit dès 1889 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "apjgjs2",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -362,6 +371,7 @@
             ]
           },
           {
+            "accountId": "a65gi5s",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -397,6 +407,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aa89gwy",
             "period": {
               "from": 2020,
               "to": 2021,

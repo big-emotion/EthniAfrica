@@ -176,6 +176,7 @@
         "periodLabel": "Écrit depuis 1932 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqjmykh",
             "period": {
               "from": null,
               "to": null,
@@ -197,6 +198,7 @@
             ]
           },
           {
+            "accountId": "ahk10op",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -231,6 +233,7 @@
         "periodLabel": "Écrit depuis 1849 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aue1d0r",
             "period": {
               "from": null,
               "to": null,
@@ -252,6 +255,7 @@
             ]
           },
           {
+            "accountId": "a4t5ja4",
             "period": {
               "from": null,
               "to": 1855,
@@ -274,6 +278,7 @@
             ]
           },
           {
+            "accountId": "ahzkwpo",
             "period": {
               "from": 1840,
               "to": 1849,
@@ -297,6 +302,7 @@
             ]
           },
           {
+            "accountId": "amy6b4v",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -330,6 +336,7 @@
         "periodLabel": "Usage décrit en 1956",
         "accounts": [
           {
+            "accountId": "atec218",
             "period": {
               "from": null,
               "to": 1956,

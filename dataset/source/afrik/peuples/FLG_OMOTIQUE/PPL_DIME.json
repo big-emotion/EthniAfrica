@@ -170,6 +170,7 @@
         "periodLabel": "Écrit dès 1899 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "auywgw1",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +192,7 @@
             ]
           },
           {
+            "accountId": "asxp1nj",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -236,6 +238,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ae011ln",
             "period": {
               "from": null,
               "to": null,

@@ -139,6 +139,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "afg8d8n",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a2kxelz",
             "period": {
               "from": null,
               "to": null,
@@ -192,6 +194,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a16engx",
             "period": {
               "from": null,
               "to": null,
@@ -213,6 +216,7 @@
             ]
           },
           {
+            "accountId": "asyk4by",
             "period": {
               "from": 1850,
               "to": 1850,

@@ -212,6 +212,7 @@
         "periodLabel": "Écrit depuis 1965 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajlpx1z",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -235,6 +236,7 @@
             ]
           },
           {
+            "accountId": "afjzzb3",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +258,7 @@
             ]
           },
           {
+            "accountId": "aikqn5b",
             "period": {
               "from": 2023,
               "to": 2025,
@@ -295,6 +298,7 @@
             ]
           },
           {
+            "accountId": "affs451",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -317,6 +321,7 @@
             ]
           },
           {
+            "accountId": "a7d266z",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -338,6 +343,7 @@
             ]
           },
           {
+            "accountId": "ajfrxli",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -361,6 +367,7 @@
             ]
           },
           {
+            "accountId": "azga82q",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -383,6 +390,7 @@
             ]
           },
           {
+            "accountId": "aep36qx",
             "period": {
               "from": null,
               "to": null,
@@ -416,6 +424,7 @@
         "periodLabel": "1937, corrigé en 1968",
         "accounts": [
           {
+            "accountId": "aoqdl1n",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -443,6 +452,7 @@
             ]
           },
           {
+            "accountId": "adxc2vv",
             "period": {
               "from": 1937,
               "to": 1937,

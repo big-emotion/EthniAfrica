@@ -126,6 +126,7 @@
         "periodLabel": "Écrit dès 1728 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7z1yzg",
             "period": {
               "from": null,
               "to": null,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "a53c3ks",
             "period": {
               "from": null,
               "to": null,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "aipkght",
             "period": {
               "from": 1728,
               "to": 1728,
@@ -202,6 +205,7 @@
             ]
           },
           {
+            "accountId": "aj6ppk3",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +236,7 @@
             ]
           },
           {
+            "accountId": "atoqpff",
             "period": {
               "from": null,
               "to": null,
@@ -263,6 +268,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajk8s4e",
             "period": {
               "from": null,
               "to": null,

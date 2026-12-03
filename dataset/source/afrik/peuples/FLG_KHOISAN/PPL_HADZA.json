@@ -131,6 +131,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1931 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a15yuvx",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -153,6 +154,7 @@
             ]
           },
           {
+            "accountId": "ap5j182",
             "period": {
               "from": 1930,
               "to": 1931,
@@ -185,6 +187,7 @@
         "periodLabel": "Écrit depuis 1894 ; ancien",
         "accounts": [
           {
+            "accountId": "a6la3xe",
             "period": {
               "from": 1930,
               "to": 1931,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a5vemz0",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -240,6 +244,7 @@
         "periodLabel": "Écrit depuis 1912 ; ancien",
         "accounts": [
           {
+            "accountId": "a0rs7qk",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -272,6 +277,7 @@
         "periodLabel": "Écrit en 1894",
         "accounts": [
           {
+            "accountId": "aegaz2c",
             "period": {
               "from": 1891,
               "to": 1894,

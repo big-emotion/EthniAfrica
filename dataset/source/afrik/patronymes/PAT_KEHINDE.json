@@ -126,6 +126,7 @@
         "periodLabel": "Une forme proche dès 1910 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "absfaqv",
             "period": {
               "from": null,
               "to": null,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "assdzuh",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "at3xjox",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -201,6 +204,7 @@
             ]
           },
           {
+            "accountId": "aubm9fu",
             "period": {
               "from": null,
               "to": null,
@@ -230,6 +234,7 @@
             ]
           },
           {
+            "accountId": "a43hc2b",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -253,6 +258,7 @@
             ]
           },
           {
+            "accountId": "a45pgpn",
             "period": {
               "from": null,
               "to": null,
@@ -293,6 +299,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ac2wz0w",
             "period": {
               "from": null,
               "to": null,

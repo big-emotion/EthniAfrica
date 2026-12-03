@@ -133,6 +133,7 @@
         "shortLine": "Un autre nom donné pour ce peuple, proche de Rimi, l'un des noms de sa langue.",
         "accounts": [
           {
+            "accountId": "al9j3m5",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
         "periodLabel": "Écrit depuis 1898",
         "accounts": [
           {
+            "accountId": "au9lowl",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -198,6 +200,7 @@
             ]
           },
           {
+            "accountId": "arqg8vq",
             "period": {
               "from": null,
               "to": null,
@@ -229,6 +232,7 @@
         "shortLine": "Le nom du peuple et de sa langue dans les livres d'histoire et les catalogues de langues.",
         "accounts": [
           {
+            "accountId": "arwj8l2",
             "period": {
               "from": null,
               "to": null,
@@ -249,6 +253,7 @@
             ]
           },
           {
+            "accountId": "aqngl79",
             "period": {
               "from": 1870,
               "to": 1884,
@@ -281,6 +286,7 @@
         "periodLabel": "Écrit depuis 1898",
         "accounts": [
           {
+            "accountId": "a7gfr7x",
             "period": {
               "from": 1898,
               "to": 1898,

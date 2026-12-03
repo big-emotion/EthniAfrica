@@ -121,6 +121,7 @@
         "periodLabel": "Écrit dès 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2nnnfb",
             "period": {
               "from": null,
               "to": null,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "anyrbu3",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -173,6 +175,7 @@
             ]
           },
           {
+            "accountId": "afbbodn",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "ai1pcyi",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -234,6 +238,7 @@
         "periodLabel": "En usage chez les linguistes aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa9box8",
             "period": {
               "from": 2025,
               "to": 2025,

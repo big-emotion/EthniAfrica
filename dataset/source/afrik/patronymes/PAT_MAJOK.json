@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1932 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "afxzobs",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "aura2vp",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -151,6 +153,7 @@
             ]
           },
           {
+            "accountId": "ag2482i",
             "period": {
               "from": 1976,
               "to": 1988,
@@ -184,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a8auggq",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -207,6 +211,7 @@
             ]
           },
           {
+            "accountId": "a2olnnq",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -230,6 +235,7 @@
             ]
           },
           {
+            "accountId": "aoam8id",
             "period": {
               "from": null,
               "to": null,
@@ -272,6 +278,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2agv1q",
             "period": {
               "from": 1976,
               "to": 1976,

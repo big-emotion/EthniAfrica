@@ -143,6 +143,7 @@
         "periodLabel": "Écrit depuis 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aycfob3",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "au5sbjz",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "awn7z7r",
             "period": {
               "from": 1896,
               "to": 1898,
@@ -210,6 +213,7 @@
             ]
           },
           {
+            "accountId": "arq9oil",
             "period": {
               "from": 1930,
               "to": 1959,
@@ -243,6 +247,7 @@
         "periodLabel": "Écrit depuis 1860 ; en usage aujourd'hui pour un sous-groupe",
         "accounts": [
           {
+            "accountId": "ayvpocx",
             "period": {
               "from": 1857,
               "to": 1860,
@@ -266,6 +271,7 @@
             ]
           },
           {
+            "accountId": "a1lx4ao",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -288,6 +294,7 @@
             ]
           },
           {
+            "accountId": "a32ueee",
             "period": {
               "from": null,
               "to": null,
@@ -321,6 +328,7 @@
         "periodLabel": "XIXe siècle et XXe siècle",
         "accounts": [
           {
+            "accountId": "aap3phv",
             "period": {
               "from": null,
               "to": 1890,
@@ -343,6 +351,7 @@
             ]
           },
           {
+            "accountId": "a35i18c",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -366,6 +375,7 @@
             ]
           },
           {
+            "accountId": "aetffgo",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -399,6 +409,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ae1120p",
             "period": {
               "from": null,
               "to": null,
@@ -421,6 +432,7 @@
             ]
           },
           {
+            "accountId": "ays7cfv",
             "period": {
               "from": 2014,
               "to": 2014,

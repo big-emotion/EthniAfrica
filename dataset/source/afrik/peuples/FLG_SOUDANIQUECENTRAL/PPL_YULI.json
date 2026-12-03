@@ -136,6 +136,7 @@
         "periodLabel": "Écrit depuis 1940 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axljkmu",
             "period": {
               "from": null,
               "to": null,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "akzjbjy",
             "period": {
               "from": 1948,
               "to": 1948,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "ay6s55r",
             "period": {
               "from": 1940,
               "to": 1940,

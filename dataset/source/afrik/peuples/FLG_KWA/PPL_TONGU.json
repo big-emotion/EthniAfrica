@@ -121,6 +121,7 @@
         "periodLabel": "Écrit depuis 1906",
         "accounts": [
           {
+            "accountId": "akuds2r",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -160,6 +161,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aw784a0",
             "period": {
               "from": null,
               "to": null,

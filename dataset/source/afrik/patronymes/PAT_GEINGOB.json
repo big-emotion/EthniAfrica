@@ -140,6 +140,7 @@
         "periodLabel": "Écrit dès 1967 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atverdq",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "a5pqqmr",
             "period": {
               "from": 1967,
               "to": 1967,
@@ -184,6 +186,7 @@
             ]
           },
           {
+            "accountId": "avusgai",
             "period": {
               "from": null,
               "to": null,
@@ -205,6 +208,7 @@
             ]
           },
           {
+            "accountId": "alhnm1s",
             "period": {
               "from": null,
               "to": null,
@@ -226,6 +230,7 @@
             ]
           },
           {
+            "accountId": "apx930h",
             "period": {
               "from": null,
               "to": null,
@@ -267,6 +272,7 @@
         "periodLabel": "Écrit dès 2024 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a125p8n",
             "period": {
               "from": null,
               "to": null,
@@ -289,6 +295,7 @@
             ]
           },
           {
+            "accountId": "aq1u1z8",
             "period": {
               "from": 2024,
               "to": 2024,

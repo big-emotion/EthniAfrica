@@ -133,6 +133,7 @@
         "periodLabel": "Écrit depuis 1913 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amcd8cx",
             "period": {
               "from": null,
               "to": null,
@@ -155,6 +156,7 @@
             ]
           },
           {
+            "accountId": "avaen0j",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -189,6 +191,7 @@
         "periodLabel": "Trace indirecte depuis 1678 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8m8gz1",
             "period": {
               "from": 1678,
               "to": 1678,
@@ -211,6 +214,7 @@
             "birth": true
           },
           {
+            "accountId": "aip5c83",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -233,6 +237,7 @@
             ]
           },
           {
+            "accountId": "a58rv89",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -266,6 +271,7 @@
         "periodLabel": "Trace indirecte depuis 1598",
         "accounts": [
           {
+            "accountId": "a2nt5lr",
             "period": {
               "from": null,
               "to": null,
@@ -287,6 +293,7 @@
             ]
           },
           {
+            "accountId": "aepjbrn",
             "period": {
               "from": 1598,
               "to": 1598,
@@ -321,6 +328,7 @@
         "periodLabel": "Trace indirecte depuis la fin du XVIe siècle",
         "accounts": [
           {
+            "accountId": "awlavup",
             "period": {
               "from": 1586,
               "to": 1587,

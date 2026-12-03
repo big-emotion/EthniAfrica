@@ -36,6 +36,7 @@
         "periodLabel": "Depuis l'époque coloniale",
         "accounts": [
           {
+            "accountId": "an5l1ay",
             "period": {
               "from": null,
               "to": null,
@@ -57,6 +58,7 @@
             ]
           },
           {
+            "accountId": "ak2r8x0",
             "period": {
               "from": null,
               "to": null,
@@ -78,6 +80,7 @@
             ]
           },
           {
+            "accountId": "asn8eqc",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -111,6 +114,7 @@
         "periodLabel": "Écrit dès 1912 sous la forme Chituba",
         "accounts": [
           {
+            "accountId": "amdrgc4",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +136,7 @@
             "hypothesisGroup": "origine du nom kituba"
           },
           {
+            "accountId": "a35l8v5",
             "period": {
               "from": 1891,
               "to": 1898,
@@ -154,6 +159,7 @@
             ]
           },
           {
+            "accountId": "ak68pjr",
             "period": {
               "from": 1966,
               "to": 1966,
@@ -185,6 +191,7 @@
             ]
           },
           {
+            "accountId": "aawvsj2",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -207,6 +214,7 @@
             ]
           },
           {
+            "accountId": "aayqxu6",
             "period": {
               "from": 2015,
               "to": null,
@@ -240,6 +248,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a32fgoq",
             "period": {
               "from": null,
               "to": null,
@@ -262,6 +271,7 @@
             ]
           },
           {
+            "accountId": "agpndns",
             "period": {
               "from": null,
               "to": 2013,
@@ -305,6 +315,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "a54lhha",
             "period": {
               "from": null,
               "to": null,
@@ -336,6 +347,7 @@
             ]
           },
           {
+            "accountId": "agwqtnz",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -358,6 +370,7 @@
             ]
           },
           {
+            "accountId": "azlenjf",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -391,6 +404,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a8lsd8u",
             "period": {
               "from": null,
               "to": null,
@@ -434,6 +448,7 @@
         "periodLabel": "Écrit dès 1984",
         "accounts": [
           {
+            "accountId": "a959ofb",
             "period": {
               "from": null,
               "to": null,
@@ -455,6 +470,7 @@
             ]
           },
           {
+            "accountId": "arqo28m",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -477,6 +493,7 @@
             ]
           },
           {
+            "accountId": "azj9s89",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -510,6 +527,7 @@
         "periodLabel": "Écrit dès 1905",
         "accounts": [
           {
+            "accountId": "a3fes5p",
             "period": {
               "from": 1905,
               "to": 1905,

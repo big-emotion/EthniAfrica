@@ -85,6 +85,7 @@
         "periodLabel": "Écrit dès 1950",
         "accounts": [
           {
+            "accountId": "a4j80br",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -107,6 +108,7 @@
             ]
           },
           {
+            "accountId": "ask2biv",
             "period": {
               "from": 1950,
               "to": 1950,

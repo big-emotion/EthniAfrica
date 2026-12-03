@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1902 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aalaj3i",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "a15cx9q",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "a6d6q8p",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +191,7 @@
             ]
           },
           {
+            "accountId": "aua09wc",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +214,7 @@
             "carrier": "Les chefs de clan et officiants baganda réunis pour Roscoe par Sir Apolo Kagwa, katikkiro du Buganda"
           },
           {
+            "accountId": "a9guxqo",
             "period": {
               "from": null,
               "to": null,
@@ -240,6 +245,7 @@
             ]
           },
           {
+            "accountId": "a97h1mg",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +267,7 @@
             ]
           },
           {
+            "accountId": "a7jmo67",
             "period": {
               "from": null,
               "to": null,
@@ -282,6 +289,7 @@
             ]
           },
           {
+            "accountId": "aahwcu7",
             "period": {
               "from": null,
               "to": null,
@@ -313,6 +321,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a3mrs1s",
             "period": {
               "from": null,
               "to": null,

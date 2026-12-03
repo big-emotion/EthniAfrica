@@ -124,6 +124,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6y9dgk",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +157,7 @@
         "periodLabel": "Écrit depuis 1888 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arrq1op",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "a57eiry",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "aokj1b6",
             "period": {
               "from": 1888,
               "to": 1894,

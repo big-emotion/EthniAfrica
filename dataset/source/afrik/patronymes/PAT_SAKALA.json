@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1965 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azugs0w",
             "period": {
               "from": null,
               "to": null,
@@ -113,6 +114,7 @@
             ]
           },
           {
+            "accountId": "aml64j2",
             "period": {
               "from": 1958,
               "to": 1965,

@@ -109,6 +109,7 @@
         "periodLabel": "Forme proche écrite en 1913",
         "accounts": [
           {
+            "accountId": "asg368f",
             "period": {
               "from": null,
               "to": null,
@@ -130,6 +131,7 @@
             ]
           },
           {
+            "accountId": "a5tzekm",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "amah4rf",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "azt598f",
             "period": {
               "from": null,
               "to": null,

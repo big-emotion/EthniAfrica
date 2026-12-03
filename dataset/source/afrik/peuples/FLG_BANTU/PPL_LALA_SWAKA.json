@@ -107,6 +107,7 @@
         "periodLabel": "Écrit depuis 1931",
         "accounts": [
           {
+            "accountId": "algzqtr",
             "period": {
               "from": 1931,
               "to": 1931,

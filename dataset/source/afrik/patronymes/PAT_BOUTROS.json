@@ -110,6 +110,7 @@
         "periodLabel": "Écrit Botros dès 1819 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "am2ufaw",
             "period": {
               "from": 1985,
               "to": 2022,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "aozutka",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -181,6 +183,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "avrm6l7",
             "period": {
               "from": 2022,
               "to": 2022,

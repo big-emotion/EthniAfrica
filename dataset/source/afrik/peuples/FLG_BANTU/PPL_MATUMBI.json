@@ -119,6 +119,7 @@
         "periodLabel": "Écrit Matumbiberge dès 1909 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ah7y77o",
             "period": {
               "from": null,
               "to": null,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "ak7plrp",
             "period": {
               "from": 1905,
               "to": 1907,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "ag1062a",
             "period": {
               "from": 1909,
               "to": 1909,

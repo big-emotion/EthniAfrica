@@ -138,6 +138,7 @@
         "periodLabel": "Écrit depuis 1905 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agw24an",
             "period": {
               "from": null,
               "to": null,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a6zvvtw",
             "period": {
               "from": 1822,
               "to": 1824,
@@ -181,6 +183,7 @@
             "before": true
           },
           {
+            "accountId": "avphbdr",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -204,6 +207,7 @@
             ]
           },
           {
+            "accountId": "a9547qn",
             "period": {
               "from": null,
               "to": null,
@@ -234,6 +238,7 @@
             ]
           },
           {
+            "accountId": "aybhebw",
             "period": {
               "from": 1929,
               "to": 1948,
@@ -265,6 +270,7 @@
             ]
           },
           {
+            "accountId": "ac63xwr",
             "period": {
               "from": null,
               "to": null,
@@ -285,6 +291,7 @@
             ]
           },
           {
+            "accountId": "a5gv6tc",
             "period": {
               "from": 1961,
               "to": 1961,
@@ -307,6 +314,7 @@
             ]
           },
           {
+            "accountId": "abzq69w",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -329,6 +337,7 @@
             ]
           },
           {
+            "accountId": "assfe4s",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -351,6 +360,7 @@
             ]
           },
           {
+            "accountId": "a7w7cx9",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -373,6 +383,7 @@
             ]
           },
           {
+            "accountId": "atrd8o8",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -395,6 +406,7 @@
             ]
           },
           {
+            "accountId": "a02msba",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -428,6 +440,7 @@
         "periodLabel": "Écrit depuis 1935 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "am6vv41",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -451,6 +464,7 @@
             ]
           },
           {
+            "accountId": "a4l9ebr",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -473,6 +487,7 @@
             ]
           },
           {
+            "accountId": "acd97lg",
             "period": {
               "from": null,
               "to": null,
@@ -505,6 +520,7 @@
         "periodLabel": "Écrit depuis 1930 ; en usage chez les chercheurs au XXe siècle",
         "accounts": [
           {
+            "accountId": "a08lzic",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -528,6 +544,7 @@
             ]
           },
           {
+            "accountId": "a9juc6x",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -549,6 +566,7 @@
             ]
           },
           {
+            "accountId": "aalqgvc",
             "period": {
               "from": 1937,
               "to": 1937,
@@ -571,6 +589,7 @@
             ]
           },
           {
+            "accountId": "amzaw71",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -603,6 +622,7 @@
         "periodLabel": "Cité en 1935",
         "accounts": [
           {
+            "accountId": "a3op13r",
             "period": {
               "from": 1935,
               "to": 1935,

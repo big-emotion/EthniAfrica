@@ -97,6 +97,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "apohat5",
             "period": {
               "from": null,
               "to": null,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "agcxt4z",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -140,6 +142,7 @@
             ]
           },
           {
+            "accountId": "a66xg2e",
             "period": {
               "from": null,
               "to": null,

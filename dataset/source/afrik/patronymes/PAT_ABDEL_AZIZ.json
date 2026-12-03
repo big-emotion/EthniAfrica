@@ -109,6 +109,7 @@
         "periodLabel": "Écrit Abd-el-Aziz dès 1719 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "asbpugv",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "au2e069",
             "period": {
               "from": 1719,
               "to": 1719,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "ar7mtjn",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -205,6 +208,7 @@
             ]
           },
           {
+            "accountId": "all6qox",
             "period": {
               "from": null,
               "to": null,

@@ -128,6 +128,7 @@
         "periodLabel": "Écrit Wawende en 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3puyvk",
             "period": {
               "from": null,
               "to": null,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a20ho92",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "adlxwxn",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -203,6 +206,7 @@
             ]
           },
           {
+            "accountId": "a59cnhj",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -226,6 +230,7 @@
             ]
           },
           {
+            "accountId": "a7yfu6x",
             "period": {
               "from": 1860,
               "to": 1860,

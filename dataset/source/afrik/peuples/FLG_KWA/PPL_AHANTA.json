@@ -96,6 +96,7 @@
         "periodLabel": "Écrit depuis 1819 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a19ferf",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "axg2e6e",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -147,6 +149,7 @@
             ]
           },
           {
+            "accountId": "az1ch4x",
             "period": {
               "from": null,
               "to": null,
@@ -179,6 +182,7 @@
         "periodLabel": "Écrit en 1668",
         "accounts": [
           {
+            "accountId": "axnawj6",
             "period": {
               "from": 1668,
               "to": 1668,

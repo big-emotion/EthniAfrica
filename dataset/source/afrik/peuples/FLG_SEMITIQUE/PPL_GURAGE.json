@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès le XIVe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ap3kx71",
             "period": {
               "from": null,
               "to": null,
@@ -37,6 +38,7 @@
             ]
           },
           {
+            "accountId": "anmwoi3",
             "period": {
               "from": 1800,
               "to": 1880,
@@ -58,6 +60,7 @@
             ]
           },
           {
+            "accountId": "ajagsa1",
             "period": {
               "from": 1813,
               "to": 1847,
@@ -79,6 +82,7 @@
             ]
           },
           {
+            "accountId": "a7jh12h",
             "period": {
               "from": 1314,
               "to": 1344,
@@ -110,6 +114,7 @@
             ]
           },
           {
+            "accountId": "a2v5npr",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -131,6 +136,7 @@
             ]
           },
           {
+            "accountId": "azg7hqd",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -152,6 +158,7 @@
             ]
           },
           {
+            "accountId": "anmy75k",
             "period": {
               "from": 1994,
               "to": 1994,

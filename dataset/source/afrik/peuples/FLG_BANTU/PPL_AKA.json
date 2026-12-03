@@ -18,6 +18,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2274w2",
             "period": {
               "from": null,
               "to": null,
@@ -58,6 +59,7 @@
             ]
           },
           {
+            "accountId": "ag1uu7j",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -87,6 +89,7 @@
             ]
           },
           {
+            "accountId": "a5adr84",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -116,6 +119,7 @@
             ]
           },
           {
+            "accountId": "a4nwubq",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -145,6 +149,7 @@
             ]
           },
           {
+            "accountId": "a5roccp",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +182,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj37bgn",
             "period": {
               "from": null,
               "to": null,
@@ -219,6 +225,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2r9dxf",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +268,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a129sks",
             "period": {
               "from": null,
               "to": null,
@@ -302,6 +310,7 @@
             ]
           },
           {
+            "accountId": "ayo79w3",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -342,6 +351,7 @@
         "periodLabel": "Écrit depuis 1979",
         "accounts": [
           {
+            "accountId": "ake7qas",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -371,6 +381,7 @@
             ]
           },
           {
+            "accountId": "aj2wplk",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -400,6 +411,7 @@
             ]
           },
           {
+            "accountId": "aq70cfp",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -441,6 +453,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajl6fiz",
             "period": {
               "from": null,
               "to": null,
@@ -483,6 +496,7 @@
         "periodLabel": "Écrit depuis 1978",
         "accounts": [
           {
+            "accountId": "ar6wp2q",
             "period": {
               "from": null,
               "to": null,
@@ -505,6 +519,7 @@
             ]
           },
           {
+            "accountId": "asembld",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -545,6 +560,7 @@
         "periodLabel": "En usage, contesté, aujourd'hui",
         "accounts": [
           {
+            "accountId": "aclwrp4",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -577,6 +593,7 @@
             ]
           },
           {
+            "accountId": "alazcc1",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -599,6 +616,7 @@
             ]
           },
           {
+            "accountId": "a0e2wi7",
             "period": {
               "from": 2007,
               "to": 2008,
@@ -621,6 +639,7 @@
             ]
           },
           {
+            "accountId": "apqtnou",
             "period": {
               "from": 2003,
               "to": 2008,
@@ -642,6 +661,7 @@
             ]
           },
           {
+            "accountId": "avx2z7o",
             "period": {
               "from": null,
               "to": null,
@@ -663,6 +683,7 @@
             ]
           },
           {
+            "accountId": "ajg51dy",
             "period": {
               "from": 1870,
               "to": 1874,
@@ -696,6 +717,7 @@
             ]
           },
           {
+            "accountId": "ao2up9l",
             "period": {
               "from": null,
               "to": null,
@@ -717,6 +739,7 @@
             ]
           },
           {
+            "accountId": "awjrbzt",
             "period": {
               "from": null,
               "to": null,
@@ -749,6 +772,7 @@
             ]
           },
           {
+            "accountId": "awyf367",
             "period": {
               "from": 1694,
               "to": 1694,
@@ -782,6 +806,7 @@
         "periodLabel": "Écrit en 1694",
         "accounts": [
           {
+            "accountId": "af22vel",
             "period": {
               "from": 1694,
               "to": 1694,
@@ -819,6 +844,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "al7p74j",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -852,6 +878,7 @@
         "periodLabel": "Écrit en 2011",
         "accounts": [
           {
+            "accountId": "a29wyn8",
             "period": {
               "from": 2011,
               "to": 2011,

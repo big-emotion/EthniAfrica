@@ -105,6 +105,7 @@
         "periodLabel": "Écrit depuis 1629 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "an2ne31",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "amz49jj",
             "period": {
               "from": 1713,
               "to": 1726,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "ax19ewz",
             "period": {
               "from": 1705,
               "to": 1705,
@@ -170,6 +173,7 @@
             ]
           },
           {
+            "accountId": "a8nwkvj",
             "period": {
               "from": 1686,
               "to": 1690,
@@ -191,6 +195,7 @@
             ]
           },
           {
+            "accountId": "atzrs0v",
             "period": {
               "from": 1629,
               "to": 1629,
@@ -214,6 +219,7 @@
             ]
           },
           {
+            "accountId": "aj3216y",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -248,6 +254,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aq35ac5",
             "period": {
               "from": 1881,
               "to": 1881,

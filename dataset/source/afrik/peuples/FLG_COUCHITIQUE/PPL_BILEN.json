@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amtp0t3",
             "period": {
               "from": 1883,
               "to": 1883,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "a4q57i4",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "a8qa1c4",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -94,6 +97,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "a11sj6l",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -115,6 +119,7 @@
             ]
           },
           {
+            "accountId": "ag60552",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -138,6 +143,7 @@
             ]
           },
           {
+            "accountId": "a29vbbp",
             "period": {
               "from": 1859,
               "to": 1859,

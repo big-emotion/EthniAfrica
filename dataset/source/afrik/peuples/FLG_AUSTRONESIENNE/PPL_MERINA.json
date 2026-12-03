@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aspticy",
             "period": {
               "from": null,
               "to": null,
@@ -48,6 +49,7 @@
             ]
           },
           {
+            "accountId": "ad3suvs",
             "period": {
               "from": null,
               "to": null,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "a93a8ra",
             "period": {
               "from": null,
               "to": 1600,
@@ -104,6 +107,7 @@
             ]
           },
           {
+            "accountId": "ar1qlrn",
             "period": {
               "from": null,
               "to": null,
@@ -134,6 +138,7 @@
             ]
           },
           {
+            "accountId": "awborai",
             "period": {
               "from": null,
               "to": 1600,
@@ -179,6 +184,7 @@
         "periodLabel": "Usage décrit par les dictionnaires",
         "accounts": [
           {
+            "accountId": "arm8b4l",
             "period": {
               "from": null,
               "to": null,
@@ -208,6 +214,7 @@
             ]
           },
           {
+            "accountId": "ayobhxj",
             "period": {
               "from": null,
               "to": 1600,
@@ -253,6 +260,7 @@
         "periodLabel": "Usage colonial et ancien",
         "accounts": [
           {
+            "accountId": "abszkvh",
             "period": {
               "from": null,
               "to": null,
@@ -283,6 +291,7 @@
             ]
           },
           {
+            "accountId": "abb4qkv",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -305,6 +314,7 @@
             ]
           },
           {
+            "accountId": "aftcrzs",
             "period": {
               "from": null,
               "to": null,
@@ -335,6 +345,7 @@
         "periodLabel": "Écrit dès 1759",
         "accounts": [
           {
+            "accountId": "a68ukvp",
             "period": {
               "from": null,
               "to": null,
@@ -355,6 +366,7 @@
             ]
           },
           {
+            "accountId": "ab8sqao",
             "period": {
               "from": 1759,
               "to": 1759,
@@ -378,6 +390,7 @@
             ]
           },
           {
+            "accountId": "a5tv08y",
             "period": {
               "from": 1768,
               "to": 1768,

@@ -91,6 +91,7 @@
         "periodLabel": "Écrit dès 1974",
         "accounts": [
           {
+            "accountId": "armnfaq",
             "period": {
               "from": null,
               "to": null,
@@ -112,6 +113,7 @@
             ]
           },
           {
+            "accountId": "aid6knl",
             "period": {
               "from": 1974,
               "to": 1974,

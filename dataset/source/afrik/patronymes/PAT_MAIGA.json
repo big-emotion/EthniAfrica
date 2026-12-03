@@ -152,6 +152,7 @@
         "periodLabel": "Écrit dès 1907 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ah9re7w",
             "period": {
               "from": null,
               "to": null,
@@ -173,6 +174,7 @@
             ]
           },
           {
+            "accountId": "ayvu6ma",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -202,6 +204,7 @@
             ]
           },
           {
+            "accountId": "akhchr5",
             "period": {
               "from": null,
               "to": null,
@@ -230,6 +233,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "avorz5o",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -252,6 +256,7 @@
             ]
           },
           {
+            "accountId": "at414j4",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -284,6 +289,7 @@
         "periodLabel": "Écrit dès 1993",
         "accounts": [
           {
+            "accountId": "aev54bk",
             "period": {
               "from": 1982,
               "to": 1993,
@@ -313,6 +319,7 @@
             ]
           },
           {
+            "accountId": "a8xgif9",
             "period": {
               "from": 1982,
               "to": 1984,
@@ -335,6 +342,7 @@
             ]
           },
           {
+            "accountId": "ads5ti9",
             "period": {
               "from": 1982,
               "to": 1984,
@@ -356,6 +364,7 @@
             ]
           },
           {
+            "accountId": "ab5z5sx",
             "period": {
               "from": 1982,
               "to": 1984,

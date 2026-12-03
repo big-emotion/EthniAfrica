@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1991 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "abe193j",
             "period": {
               "from": null,
               "to": null,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "alpcpzd",
             "period": {
               "from": 1991,
               "to": 1991,

@@ -32,6 +32,7 @@
         "periodLabel": "Attesté dans la poésie du XIXe siècle",
         "accounts": [
           {
+            "accountId": "ag1kmts",
             "period": {
               "from": null,
               "to": null,
@@ -63,6 +64,7 @@
             ]
           },
           {
+            "accountId": "a1rbb66",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -85,6 +87,7 @@
             ]
           },
           {
+            "accountId": "a2xjcgz",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -113,6 +116,7 @@
             ]
           },
           {
+            "accountId": "awx2hvi",
             "period": {
               "from": 1801,
               "to": 1900,
@@ -145,6 +149,7 @@
         "periodLabel": "Écrit dès le XIVe siècle ; nom de langue dès 1873",
         "accounts": [
           {
+            "accountId": "ahs0ab3",
             "period": {
               "from": null,
               "to": null,
@@ -166,6 +171,7 @@
             ]
           },
           {
+            "accountId": "axepbdu",
             "period": {
               "from": null,
               "to": 1906,
@@ -187,6 +193,7 @@
             ]
           },
           {
+            "accountId": "a9olgwp",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -209,6 +216,7 @@
             ]
           },
           {
+            "accountId": "aa0s4ep",
             "period": {
               "from": 1301,
               "to": 1400,
@@ -242,6 +250,7 @@
         "periodLabel": "Écrit dès le Xe siècle ; nom de langue au XIXe siècle",
         "accounts": [
           {
+            "accountId": "am941pq",
             "period": {
               "from": null,
               "to": null,
@@ -274,6 +283,7 @@
             "era": "modern"
           },
           {
+            "accountId": "a8nii9q",
             "period": {
               "from": null,
               "to": null,
@@ -296,6 +306,7 @@
             ]
           },
           {
+            "accountId": "aj3x4h3",
             "period": {
               "from": null,
               "to": null,
@@ -318,6 +329,7 @@
             ]
           },
           {
+            "accountId": "a3wdwhw",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -340,6 +352,7 @@
             ]
           },
           {
+            "accountId": "aredlmr",
             "period": {
               "from": 1847,
               "to": 1847,
@@ -362,6 +375,7 @@
             ]
           },
           {
+            "accountId": "ahx5t0q",
             "period": {
               "from": 988,
               "to": 988,
@@ -391,6 +405,7 @@
             ]
           },
           {
+            "accountId": "al4o9od",
             "period": {
               "from": null,
               "to": 1978,

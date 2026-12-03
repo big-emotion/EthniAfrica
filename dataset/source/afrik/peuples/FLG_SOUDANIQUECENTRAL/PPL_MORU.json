@@ -143,6 +143,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1862 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7r544d",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "amjx0r2",
             "period": {
               "from": 1881,
               "to": 1888,
@@ -189,6 +191,7 @@
             ]
           },
           {
+            "accountId": "a05iabc",
             "period": {
               "from": 1862,
               "to": 1869,
@@ -223,6 +226,7 @@
         "periodLabel": "Employé au XIXe siècle",
         "accounts": [
           {
+            "accountId": "akarkj1",
             "period": {
               "from": 1881,
               "to": 1882,
@@ -244,6 +248,7 @@
             ]
           },
           {
+            "accountId": "agab8d4",
             "period": {
               "from": 1862,
               "to": 1869,

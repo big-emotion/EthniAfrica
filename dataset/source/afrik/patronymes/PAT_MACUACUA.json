@@ -144,6 +144,7 @@
         "periodLabel": "Écrit dès 1894 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "awpenco",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a8zy757",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -197,6 +199,7 @@
             ]
           },
           {
+            "accountId": "ak7327c",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -242,6 +245,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "akyzqse",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -271,6 +275,7 @@
             ]
           },
           {
+            "accountId": "akpdsh9",
             "period": {
               "from": 1912,
               "to": 1912,

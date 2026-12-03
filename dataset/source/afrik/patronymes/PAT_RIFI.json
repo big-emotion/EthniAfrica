@@ -106,6 +106,7 @@
         "periodLabel": "Attesté dès 1741 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ar6ljt1",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "a9exd21",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ahhrwpt",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -171,6 +174,7 @@
             ]
           },
           {
+            "accountId": "ak773cc",
             "period": {
               "from": 1214,
               "to": 1286,
@@ -193,6 +197,7 @@
             ]
           },
           {
+            "accountId": "aacxbce",
             "period": {
               "from": 1741,
               "to": 1741,
@@ -216,6 +221,7 @@
             ]
           },
           {
+            "accountId": "akfw6si",
             "period": {
               "from": null,
               "to": null,
@@ -237,6 +243,7 @@
             ]
           },
           {
+            "accountId": "alj36eh",
             "period": {
               "from": null,
               "to": null,

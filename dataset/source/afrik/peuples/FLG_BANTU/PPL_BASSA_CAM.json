@@ -206,6 +206,7 @@
         "periodLabel": "Écrit Basa dès 1906 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aouixsm",
             "period": {
               "from": null,
               "to": null,
@@ -237,6 +238,7 @@
             ]
           },
           {
+            "accountId": "af6nu94",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -258,6 +260,7 @@
             ]
           },
           {
+            "accountId": "agk0ovw",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -279,6 +282,7 @@
             ]
           },
           {
+            "accountId": "a81drsz",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -300,6 +304,7 @@
             ]
           },
           {
+            "accountId": "ac04t6q",
             "period": {
               "from": 1902,
               "to": 1905,
@@ -323,6 +328,7 @@
             ]
           },
           {
+            "accountId": "af29dqs",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -345,6 +351,7 @@
             ]
           },
           {
+            "accountId": "af5e44g",
             "period": {
               "from": 2013,
               "to": 2016,
@@ -375,6 +382,7 @@
             ]
           },
           {
+            "accountId": "arel7ic",
             "period": {
               "from": null,
               "to": null,
@@ -417,6 +425,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2kblj0",
             "period": {
               "from": null,
               "to": null,
@@ -447,6 +456,7 @@
             ]
           },
           {
+            "accountId": "a1roi2u",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -469,6 +479,7 @@
             ]
           },
           {
+            "accountId": "ae1ucc2",
             "period": {
               "from": null,
               "to": 1912,

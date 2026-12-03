@@ -179,6 +179,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6i1a04",
             "period": {
               "from": null,
               "to": null,
@@ -213,6 +214,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a9z2yqx",
             "period": {
               "from": null,
               "to": null,
@@ -245,6 +247,7 @@
         "periodLabel": "Inscrit dans la norme ISO depuis 2017",
         "accounts": [
           {
+            "accountId": "ae0q2ae",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -277,6 +280,7 @@
         "periodLabel": "Écrit dès 1921-1922",
         "accounts": [
           {
+            "accountId": "ap10tqz",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -299,6 +303,7 @@
             ]
           },
           {
+            "accountId": "arixytk",
             "period": {
               "from": 1921,
               "to": 1922,
@@ -334,6 +339,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1907",
         "accounts": [
           {
+            "accountId": "ag1rq0z",
             "period": {
               "from": 1966,
               "to": 1966,
@@ -354,6 +360,7 @@
             ]
           },
           {
+            "accountId": "azvpdn5",
             "period": {
               "from": 1907,
               "to": 1907,

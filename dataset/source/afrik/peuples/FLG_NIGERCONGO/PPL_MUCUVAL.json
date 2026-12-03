@@ -125,6 +125,7 @@
         "periodLabel": "Écrit dès 1960 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aji5rx3",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -146,6 +147,7 @@
             ]
           },
           {
+            "accountId": "awq66qz",
             "period": {
               "from": null,
               "to": null,
@@ -167,6 +169,7 @@
             ]
           },
           {
+            "accountId": "a5qctxx",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -187,6 +190,7 @@
             ]
           },
           {
+            "accountId": "a87eixa",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -209,6 +213,7 @@
             ]
           },
           {
+            "accountId": "a678v8p",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -243,6 +248,7 @@
         "periodLabel": "Époque coloniale ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agmpgow",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -264,6 +270,7 @@
             ]
           },
           {
+            "accountId": "a6andq8",
             "period": {
               "from": 2022,
               "to": 2022,

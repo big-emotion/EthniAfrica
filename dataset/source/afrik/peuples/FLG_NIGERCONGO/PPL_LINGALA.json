@@ -193,6 +193,7 @@
         "periodLabel": "Depuis les années 1990",
         "accounts": [
           {
+            "accountId": "aq0yndv",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -215,6 +216,7 @@
             ]
           },
           {
+            "accountId": "aog534t",
             "period": {
               "from": 1990,
               "to": null,
@@ -236,6 +238,7 @@
             ]
           },
           {
+            "accountId": "ao5iv8f",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +271,7 @@
         "periodLabel": "Depuis 1902",
         "accounts": [
           {
+            "accountId": "a4m5kxn",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -290,6 +294,7 @@
             ]
           },
           {
+            "accountId": "as0t025",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -312,6 +317,7 @@
             ]
           },
           {
+            "accountId": "afbz90z",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -334,6 +340,7 @@
             ]
           },
           {
+            "accountId": "a0bordv",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -367,6 +374,7 @@
         "periodLabel": "Écrit depuis 1877",
         "accounts": [
           {
+            "accountId": "a5m19td",
             "period": {
               "from": null,
               "to": null,
@@ -389,6 +397,7 @@
             ]
           },
           {
+            "accountId": "axf8ky1",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -411,6 +420,7 @@
             ]
           },
           {
+            "accountId": "alks8wl",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -433,6 +443,7 @@
             ]
           },
           {
+            "accountId": "aa0c14i",
             "period": {
               "from": 2013,
               "to": 2013,

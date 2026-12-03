@@ -275,6 +275,7 @@
         "periodLabel": "Écrit dès le XVIIe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3q0i4l",
             "period": {
               "from": null,
               "to": null,
@@ -297,6 +298,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aplxgbk",
             "period": {
               "from": null,
               "to": null,
@@ -319,6 +321,7 @@
             ]
           },
           {
+            "accountId": "azjh700",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -352,6 +355,7 @@
             ]
           },
           {
+            "accountId": "a4uc8ib",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -384,6 +388,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a0m1yjg",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -406,6 +411,7 @@
             ]
           },
           {
+            "accountId": "argnj7u",
             "period": {
               "from": 1352,
               "to": 1354,
@@ -427,6 +433,7 @@
             ]
           },
           {
+            "accountId": "ajm5lsm",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -449,6 +456,7 @@
             ]
           },
           {
+            "accountId": "acaswm9",
             "period": {
               "from": null,
               "to": null,
@@ -470,6 +478,7 @@
             ]
           },
           {
+            "accountId": "auy4dkz",
             "period": {
               "from": null,
               "to": null,
@@ -490,6 +499,7 @@
             ]
           },
           {
+            "accountId": "a5wp69z",
             "period": {
               "from": null,
               "to": null,
@@ -510,6 +520,7 @@
             ]
           },
           {
+            "accountId": "apvzxj2",
             "period": {
               "from": null,
               "to": null,
@@ -530,6 +541,7 @@
             ]
           },
           {
+            "accountId": "a80678j",
             "period": {
               "from": null,
               "to": null,
@@ -551,6 +563,7 @@
             ]
           },
           {
+            "accountId": "acj15ri",
             "period": {
               "from": null,
               "to": null,
@@ -581,6 +594,7 @@
             ]
           },
           {
+            "accountId": "ab80yk7",
             "period": {
               "from": null,
               "to": null,
@@ -612,6 +626,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "adoolma",
             "period": {
               "from": null,
               "to": null,
@@ -663,6 +678,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "akw84ek",
             "period": {
               "from": null,
               "to": null,
@@ -683,6 +699,7 @@
             ]
           },
           {
+            "accountId": "abckil6",
             "period": {
               "from": 1915,
               "to": 1915,
@@ -718,6 +735,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "awgwspc",
             "period": {
               "from": null,
               "to": null,
@@ -738,6 +756,7 @@
             ]
           },
           {
+            "accountId": "a24cwia",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -761,6 +780,7 @@
             ]
           },
           {
+            "accountId": "aked3mu",
             "period": {
               "from": null,
               "to": null,

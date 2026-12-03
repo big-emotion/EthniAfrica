@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "auh2ik8",
             "period": {
               "from": null,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "a6ljacm",
             "period": {
               "from": null,
               "to": null,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "axr0b48",
             "period": {
               "from": null,
               "to": null,
@@ -83,6 +86,7 @@
             ]
           },
           {
+            "accountId": "asi8j00",
             "period": {
               "from": null,
               "to": null,
@@ -114,6 +118,7 @@
         "periodLabel": "Écrit en français dès 1725",
         "accounts": [
           {
+            "accountId": "afdji1x",
             "period": {
               "from": null,
               "to": null,
@@ -146,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ax1sm02",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +182,7 @@
             ]
           },
           {
+            "accountId": "axy90wq",
             "period": {
               "from": null,
               "to": null,
@@ -197,6 +204,7 @@
             ]
           },
           {
+            "accountId": "a47otuc",
             "period": {
               "from": 1301,
               "to": 1400,
@@ -219,6 +227,7 @@
             ]
           },
           {
+            "accountId": "am38gnr",
             "period": {
               "from": 1725,
               "to": 1725,
@@ -241,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a413dxp",
             "period": {
               "from": null,
               "to": null,
@@ -284,6 +294,7 @@
         "periodLabel": "Écrit dès le Xe siècle",
         "accounts": [
           {
+            "accountId": "a7kizpj",
             "period": {
               "from": null,
               "to": null,
@@ -305,6 +316,7 @@
             ]
           },
           {
+            "accountId": "a8yru0b",
             "period": {
               "from": null,
               "to": null,
@@ -327,6 +339,7 @@
             ]
           },
           {
+            "accountId": "ajsg5a9",
             "period": {
               "from": 825,
               "to": 843,
@@ -349,6 +362,7 @@
             ]
           },
           {
+            "accountId": "a78e7c1",
             "period": {
               "from": 988,
               "to": 988,
@@ -371,6 +385,7 @@
             ]
           },
           {
+            "accountId": "ab7umwm",
             "period": {
               "from": null,
               "to": 1406,
@@ -402,6 +417,7 @@
             ]
           },
           {
+            "accountId": "anetebn",
             "period": {
               "from": 1623,
               "to": 1623,
@@ -423,6 +439,7 @@
             ]
           },
           {
+            "accountId": "a7vfxox",
             "period": {
               "from": null,
               "to": null,
@@ -454,6 +471,7 @@
             ]
           },
           {
+            "accountId": "az9382g",
             "period": {
               "from": null,
               "to": null,
@@ -486,6 +504,7 @@
         "periodLabel": "Écrit dès 1858",
         "accounts": [
           {
+            "accountId": "ahemhi0",
             "period": {
               "from": null,
               "to": null,
@@ -508,6 +527,7 @@
             ]
           },
           {
+            "accountId": "am5c2x9",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -530,6 +550,7 @@
             ]
           },
           {
+            "accountId": "aj4kmqr",
             "period": {
               "from": 1864,
               "to": 1864,

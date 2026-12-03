@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1839 ; nom de l'État depuis 1962",
         "accounts": [
           {
+            "accountId": "acacs18",
             "period": {
               "from": 1962,
               "to": null,
@@ -50,6 +51,7 @@
             ]
           },
           {
+            "accountId": "an9t7eh",
             "period": {
               "from": null,
               "to": null,
@@ -72,6 +74,7 @@
             ]
           },
           {
+            "accountId": "ar9yc5v",
             "period": {
               "from": 1839,
               "to": 1839,
@@ -114,6 +117,7 @@
         "periodLabel": "Écrit dès le XIe siècle ; nom de l'État en arabe",
         "accounts": [
           {
+            "accountId": "axyqt02",
             "period": {
               "from": null,
               "to": null,
@@ -146,6 +150,7 @@
             ]
           },
           {
+            "accountId": "afsdfze",
             "period": {
               "from": 1067,
               "to": 1068,
@@ -169,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a5ncni3",
             "period": {
               "from": null,
               "to": null,
@@ -211,6 +217,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a9npdk7",
             "period": {
               "from": null,
               "to": null,
@@ -243,6 +250,7 @@
         "periodLabel": "De 1834 à 1839",
         "accounts": [
           {
+            "accountId": "a749se2",
             "period": {
               "from": 1834,
               "to": 1834,
@@ -266,6 +274,7 @@
             ]
           },
           {
+            "accountId": "azejwqo",
             "period": {
               "from": 1839,
               "to": 1839,
@@ -296,6 +305,7 @@
         "periodLabel": "Du XVIe siècle à 1830",
         "accounts": [
           {
+            "accountId": "ati6s6d",
             "period": {
               "from": 1519,
               "to": 1830,
@@ -327,6 +337,7 @@
             ]
           },
           {
+            "accountId": "a7v5oa9",
             "period": {
               "from": 1834,
               "to": 1839,

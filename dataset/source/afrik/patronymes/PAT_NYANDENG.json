@@ -109,6 +109,7 @@
         "periodLabel": "Forme proche écrite dès 1972 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9u3h62",
             "period": {
               "from": null,
               "to": null,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "aiut7al",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "aqr10bk",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -184,6 +187,7 @@
             ]
           },
           {
+            "accountId": "agfq979",
             "period": {
               "from": null,
               "to": null,

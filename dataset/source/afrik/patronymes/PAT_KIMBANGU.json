@@ -95,6 +95,7 @@
         "periodLabel": "Écrit dès 1961 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azfobtq",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -116,6 +117,7 @@
             ]
           },
           {
+            "accountId": "ak8s3e7",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "ah23t1n",
             "period": {
               "from": 1961,
               "to": 1961,
@@ -160,6 +163,7 @@
             ]
           },
           {
+            "accountId": "abx7jw9",
             "period": {
               "from": null,
               "to": null,

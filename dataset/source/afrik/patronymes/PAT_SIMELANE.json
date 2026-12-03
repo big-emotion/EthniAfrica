@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1929 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5qjcid",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "adcnv1a",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -140,6 +142,7 @@
             ]
           },
           {
+            "accountId": "alzbwum",
             "period": {
               "from": null,
               "to": null,

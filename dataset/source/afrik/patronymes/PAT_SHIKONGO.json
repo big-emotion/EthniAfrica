@@ -89,6 +89,7 @@
         "periodLabel": "Porté dès 1858 ; nom de famille aujourd'hui",
         "accounts": [
           {
+            "accountId": "acm9o39",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "aea72y8",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "aiflvk2",
             "period": {
               "from": 1950,
               "to": null,
@@ -154,6 +157,7 @@
             ]
           },
           {
+            "accountId": "a1q7s62",
             "period": {
               "from": 1883,
               "to": 1883,
@@ -175,6 +179,7 @@
             ]
           },
           {
+            "accountId": "a8d9125",
             "period": {
               "from": 1858,
               "to": 1874,
@@ -208,6 +213,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ad6mbd4",
             "period": {
               "from": null,
               "to": null,

@@ -131,6 +131,7 @@
         "periodLabel": "Écrit dès 1948 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "apfr60s",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -153,6 +154,7 @@
             ]
           },
           {
+            "accountId": "a6ax2ea",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a29renn",
             "period": {
               "from": 1948,
               "to": 1948,
@@ -197,6 +200,7 @@
             ]
           },
           {
+            "accountId": "ajhiuqc",
             "period": {
               "from": 1713,
               "to": 1717,
@@ -219,6 +223,7 @@
             ]
           },
           {
+            "accountId": "aqy3evo",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -241,6 +246,7 @@
             ]
           },
           {
+            "accountId": "aj5gxgf",
             "period": {
               "from": 2001,
               "to": 2001,

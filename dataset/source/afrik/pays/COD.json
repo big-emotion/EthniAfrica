@@ -19,6 +19,7 @@
         "periodLabel": "De 1964 à 1971, puis depuis 1997",
         "accounts": [
           {
+            "accountId": "agxztw9",
             "period": {
               "from": 2006,
               "to": null,
@@ -61,6 +62,7 @@
             ]
           },
           {
+            "accountId": "a12xo88",
             "period": {
               "from": null,
               "to": null,
@@ -93,6 +95,7 @@
             ]
           },
           {
+            "accountId": "acz0yxk",
             "period": {
               "from": 1997,
               "to": 1997,
@@ -129,6 +132,7 @@
             ]
           },
           {
+            "accountId": "amdzw9e",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -163,6 +167,7 @@
         "periodLabel": "Nom du pays du 27 octobre 1971 à 1997",
         "accounts": [
           {
+            "accountId": "aoh79fw",
             "period": {
               "from": 1971,
               "to": 1997,
@@ -204,6 +209,7 @@
             ]
           },
           {
+            "accountId": "arkamog",
             "period": {
               "from": 1974,
               "to": 1974,
@@ -226,6 +232,7 @@
             ]
           },
           {
+            "accountId": "a35gd7a",
             "period": {
               "from": 1886,
               "to": 1886,
@@ -247,6 +254,7 @@
             ]
           },
           {
+            "accountId": "a08i2gl",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -280,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a2f2x7n",
             "period": {
               "from": 1886,
               "to": 1886,
@@ -302,6 +311,7 @@
             ]
           },
           {
+            "accountId": "as07w7x",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -351,6 +361,7 @@
             ]
           },
           {
+            "accountId": "aavl0er",
             "period": {
               "from": 1967,
               "to": 1967,
@@ -371,6 +382,7 @@
             ]
           },
           {
+            "accountId": "avmfpk4",
             "period": {
               "from": 1529,
               "to": 1529,
@@ -393,6 +405,7 @@
             ]
           },
           {
+            "accountId": "aw1qkh8",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -434,6 +447,7 @@
             ]
           },
           {
+            "accountId": "a761xfv",
             "period": {
               "from": 1572,
               "to": 1818,
@@ -474,6 +488,7 @@
             ]
           },
           {
+            "accountId": "axghkal",
             "period": {
               "from": null,
               "to": null,
@@ -504,6 +519,7 @@
         "periodLabel": "De 1960 à 1964",
         "accounts": [
           {
+            "accountId": "aq10u0l",
             "period": {
               "from": 1960,
               "to": 1964,
@@ -544,6 +560,7 @@
         "periodLabel": "De 1908 à 1960",
         "accounts": [
           {
+            "accountId": "aglovcw",
             "period": {
               "from": 1908,
               "to": 1960,
@@ -584,6 +601,7 @@
             ]
           },
           {
+            "accountId": "a3v0v4i",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -617,6 +635,7 @@
         "periodLabel": "De 1885 à 1908",
         "accounts": [
           {
+            "accountId": "amc0syw",
             "period": {
               "from": 1885,
               "to": 1908,

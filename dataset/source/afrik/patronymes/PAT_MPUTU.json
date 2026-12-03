@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1887 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ath1tbi",
             "period": {
               "from": null,
               "to": null,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "agalzb9",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -144,6 +146,7 @@
             ]
           },
           {
+            "accountId": "alxk3dl",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -166,6 +169,7 @@
             ]
           },
           {
+            "accountId": "ab1vhra",
             "period": {
               "from": 1887,
               "to": 1887,

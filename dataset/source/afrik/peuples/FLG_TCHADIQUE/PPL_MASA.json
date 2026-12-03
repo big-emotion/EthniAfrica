@@ -154,6 +154,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abfjeui",
             "period": {
               "from": null,
               "to": null,
@@ -186,6 +187,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a517f9n",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -219,6 +221,7 @@
         "periodLabel": "Écrit en 1930",
         "accounts": [
           {
+            "accountId": "asjawfm",
             "period": {
               "from": 1930,
               "to": 1930,

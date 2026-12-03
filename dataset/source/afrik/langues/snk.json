@@ -48,6 +48,7 @@
         "periodLabel": "Écrit dès 1615 environ ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anke8bh",
             "period": {
               "from": 2001,
               "to": null,
@@ -70,6 +71,7 @@
             ]
           },
           {
+            "accountId": "a7e6o98",
             "period": {
               "from": null,
               "to": null,
@@ -91,6 +93,7 @@
             ]
           },
           {
+            "accountId": "ann56zy",
             "period": {
               "from": 1615,
               "to": 1615,
@@ -113,6 +116,7 @@
             ]
           },
           {
+            "accountId": "ar4a36y",
             "period": {
               "from": 1991,
               "to": null,
@@ -135,6 +139,7 @@
             ]
           },
           {
+            "accountId": "ag8ao2v",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -169,6 +174,7 @@
         "periodLabel": "Écrit dès la fin du XVIIIe siècle",
         "accounts": [
           {
+            "accountId": "a1hrsgz",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +197,7 @@
             "era": "modern"
           },
           {
+            "accountId": "adnq0en",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -211,6 +218,7 @@
             ]
           },
           {
+            "accountId": "ahnqj4o",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -238,6 +246,7 @@
             ]
           },
           {
+            "accountId": "a0cnwp7",
             "period": {
               "from": 1795,
               "to": 1797,
@@ -260,6 +269,7 @@
             ]
           },
           {
+            "accountId": "ahubqpy",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -282,6 +292,7 @@
             ]
           },
           {
+            "accountId": "ap7zgvi",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -316,6 +327,7 @@
         "periodLabel": "Écrit dès 1929 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0eq8sr",
             "period": {
               "from": null,
               "to": null,
@@ -338,6 +350,7 @@
             "era": "modern"
           },
           {
+            "accountId": "amrxmx8",
             "period": {
               "from": 1929,
               "to": 1929,

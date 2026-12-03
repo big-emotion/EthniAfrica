@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès le XIIIe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ak9rgs3",
             "period": {
               "from": 2013,
               "to": 2017,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "atrrh9s",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ah3oqsp",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -171,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a2owdpg",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -193,6 +197,7 @@
             ]
           },
           {
+            "accountId": "a2nb0ro",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -215,6 +220,7 @@
             ]
           },
           {
+            "accountId": "amn2g1s",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -237,6 +243,7 @@
             ]
           },
           {
+            "accountId": "ayl887p",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -258,6 +265,7 @@
             ]
           },
           {
+            "accountId": "apsxo72",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -279,6 +287,7 @@
             ]
           },
           {
+            "accountId": "as2a3y7",
             "period": {
               "from": 1240,
               "to": 1260,
@@ -302,6 +311,7 @@
             ]
           },
           {
+            "accountId": "agb7yx2",
             "period": {
               "from": null,
               "to": null,

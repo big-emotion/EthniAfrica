@@ -29,6 +29,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a80ulky",
             "period": {
               "from": null,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "a56n5xo",
             "period": {
               "from": null,
               "to": null,
@@ -85,6 +87,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a429td8",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -118,6 +121,7 @@
         "periodLabel": "Depuis le XIXe siècle",
         "accounts": [
           {
+            "accountId": "atjz5hr",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -141,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a2vyldl",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -175,6 +180,7 @@
         "periodLabel": "Depuis la fin du XVIe siècle",
         "accounts": [
           {
+            "accountId": "aaxoatn",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -197,6 +203,7 @@
             ]
           },
           {
+            "accountId": "ahwnfwq",
             "period": {
               "from": 1795,
               "to": 1799,
@@ -219,6 +226,7 @@
             ]
           },
           {
+            "accountId": "aml1z6h",
             "period": {
               "from": 1592,
               "to": 1596,
@@ -241,6 +249,7 @@
             ]
           },
           {
+            "accountId": "a6vr156",
             "period": {
               "from": 1625,
               "to": 1625,
@@ -263,6 +272,7 @@
             ]
           },
           {
+            "accountId": "adnz1r6",
             "period": {
               "from": 1795,
               "to": 1799,
@@ -285,6 +295,7 @@
             ]
           },
           {
+            "accountId": "aglpgtb",
             "period": {
               "from": 1854,
               "to": 1854,

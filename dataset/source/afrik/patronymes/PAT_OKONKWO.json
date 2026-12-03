@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1923 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "abeggur",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ampu8b1",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "acft4tt",
             "period": {
               "from": 1980,
               "to": 2019,
@@ -217,6 +220,7 @@
             ]
           },
           {
+            "accountId": "aelucei",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "a4ky29p",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -261,6 +266,7 @@
             ]
           },
           {
+            "accountId": "a0iao2s",
             "period": {
               "from": null,
               "to": null,

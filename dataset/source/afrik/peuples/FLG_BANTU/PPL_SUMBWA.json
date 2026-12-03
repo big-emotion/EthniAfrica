@@ -16,6 +16,7 @@
         "periodLabel": "Écrit Usumbwa en 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a614lw6",
             "period": {
               "from": null,
               "to": null,
@@ -37,6 +38,7 @@
             ]
           },
           {
+            "accountId": "aehs2ve",
             "period": {
               "from": 1857,
               "to": 1860,
@@ -66,6 +68,7 @@
             ]
           },
           {
+            "accountId": "aqnufkq",
             "period": {
               "from": 1800,
               "to": 1800,
@@ -88,6 +91,7 @@
             ]
           },
           {
+            "accountId": "aeqlxqs",
             "period": {
               "from": 1870,
               "to": 1880,

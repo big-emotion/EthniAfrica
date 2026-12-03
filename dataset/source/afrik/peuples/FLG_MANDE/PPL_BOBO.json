@@ -138,6 +138,7 @@
         "periodLabel": "Cité dès 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "auljvl4",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "agkohyf",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "avjwvmb",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -214,6 +217,7 @@
         "periodLabel": "Cité dès 1892",
         "accounts": [
           {
+            "accountId": "auc1dld",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -236,6 +240,7 @@
             ]
           },
           {
+            "accountId": "abmvf69",
             "period": {
               "from": 1892,
               "to": 1892,

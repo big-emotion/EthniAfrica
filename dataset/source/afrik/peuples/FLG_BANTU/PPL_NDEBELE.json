@@ -201,6 +201,7 @@
         "periodLabel": "Usage contemporain, auto-désignation",
         "accounts": [
           {
+            "accountId": "ak2lvpe",
             "period": {
               "from": null,
               "to": null,
@@ -222,6 +223,7 @@
             ]
           },
           {
+            "accountId": "accg01h",
             "period": {
               "from": 1822,
               "to": 1824,
@@ -254,6 +256,7 @@
         "periodLabel": "Diffusé depuis les années 1820, encore en usage aujourd'hui hors du peuple",
         "accounts": [
           {
+            "accountId": "a1pqr60",
             "period": {
               "from": null,
               "to": null,
@@ -274,6 +277,7 @@
             ]
           },
           {
+            "accountId": "amjye7m",
             "period": {
               "from": null,
               "to": null,
@@ -300,6 +304,7 @@
             ]
           },
           {
+            "accountId": "ak7wdgc",
             "period": {
               "from": null,
               "to": null,
@@ -320,6 +325,7 @@
             ]
           },
           {
+            "accountId": "a5igxm3",
             "period": {
               "from": 1829,
               "to": 1829,
@@ -349,6 +355,7 @@
             ]
           },
           {
+            "accountId": "ak4ew43",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -388,6 +395,7 @@
         "periodLabel": "XIXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a022jbv",
             "period": {
               "from": 1868,
               "to": 1868,

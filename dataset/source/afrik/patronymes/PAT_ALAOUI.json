@@ -158,6 +158,7 @@
         "periodLabel": "Écrit sous une forme proche au XIXe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5gcscp",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -179,6 +180,7 @@
             ]
           },
           {
+            "accountId": "azs0p53",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -209,6 +211,7 @@
             ]
           },
           {
+            "accountId": "aave1j6",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -230,6 +233,7 @@
             ]
           },
           {
+            "accountId": "a7r9v86",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -252,6 +256,7 @@
             ]
           },
           {
+            "accountId": "a1rywgj",
             "period": {
               "from": null,
               "to": null,
@@ -275,6 +280,7 @@
             ]
           },
           {
+            "accountId": "a5ki1qr",
             "period": {
               "from": null,
               "to": null,
@@ -308,6 +314,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a9fnijd",
             "period": {
               "from": 1908,
               "to": 1908,

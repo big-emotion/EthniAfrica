@@ -145,6 +145,7 @@
         "periodLabel": "Écrit dès 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aykyjav",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -167,6 +168,7 @@
             ]
           },
           {
+            "accountId": "aj85nzy",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -189,6 +191,7 @@
             ]
           },
           {
+            "accountId": "ac9v676",
             "period": {
               "from": 1967,
               "to": 1967,
@@ -211,6 +214,7 @@
             ]
           },
           {
+            "accountId": "au5hl2g",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -233,6 +237,7 @@
             ]
           },
           {
+            "accountId": "amf1rmo",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -267,6 +272,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a66asbv",
             "period": {
               "from": 1976,
               "to": 1976,

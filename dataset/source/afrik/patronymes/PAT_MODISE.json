@@ -93,6 +93,7 @@
         "periodLabel": "Relevé en 2019",
         "accounts": [
           {
+            "accountId": "afq5pdp",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -117,6 +118,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "acxf2mp",
             "period": {
               "from": 2019,
               "to": 2019,

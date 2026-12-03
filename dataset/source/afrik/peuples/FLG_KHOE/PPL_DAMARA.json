@@ -149,6 +149,7 @@
         "periodLabel": "Décrit dès 1923",
         "accounts": [
           {
+            "accountId": "a2pq479",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -183,6 +184,7 @@
         "periodLabel": "Écrit dès 1838 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adqczth",
             "period": {
               "from": null,
               "to": null,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a5ysdfi",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -224,6 +227,7 @@
             ]
           },
           {
+            "accountId": "ajdbage",
             "period": {
               "from": 1838,
               "to": 1838,
@@ -247,6 +251,7 @@
             ]
           },
           {
+            "accountId": "ahn4akk",
             "period": {
               "from": null,
               "to": null,
@@ -266,6 +271,7 @@
             ]
           },
           {
+            "accountId": "aaj86qu",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -287,6 +293,7 @@
             ]
           },
           {
+            "accountId": "aymnu28",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -321,6 +328,7 @@
         "periodLabel": "Écrit dès 1838 sous la forme Hill Damaras",
         "accounts": [
           {
+            "accountId": "a6kgia3",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -342,6 +350,7 @@
             ]
           },
           {
+            "accountId": "abo6ri0",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -362,6 +371,7 @@
             ]
           },
           {
+            "accountId": "ael1s2m",
             "period": {
               "from": 1838,
               "to": 1838,
@@ -384,6 +394,7 @@
             ]
           },
           {
+            "accountId": "a7t9ju3",
             "period": {
               "from": null,
               "to": null,
@@ -403,6 +414,7 @@
             ]
           },
           {
+            "accountId": "a7gbqiy",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -445,6 +457,7 @@
         "periodLabel": "Rapporté en 1923",
         "accounts": [
           {
+            "accountId": "aik18iv",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -477,6 +490,7 @@
         "periodLabel": "Rapporté en 1923",
         "accounts": [
           {
+            "accountId": "am4yf53",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -498,6 +512,7 @@
             ]
           },
           {
+            "accountId": "a0cmkdy",
             "period": {
               "from": 1923,
               "to": 1923,

@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 1902 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "amvmzng",
             "period": {
               "from": null,
               "to": null,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "ajn5yxb",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -168,6 +170,7 @@
             ]
           },
           {
+            "accountId": "a5kjago",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -190,6 +193,7 @@
             ]
           },
           {
+            "accountId": "ayc92zj",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -212,6 +216,7 @@
             ]
           },
           {
+            "accountId": "aqfq5ye",
             "period": {
               "from": null,
               "to": null,
@@ -247,6 +252,7 @@
             "carrier": "Les chefs de clan et officiants baganda réunis pour Roscoe par Sir Apolo Kagwa, katikkiro du Buganda"
           },
           {
+            "accountId": "ahxdx17",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -270,6 +276,7 @@
             ]
           },
           {
+            "accountId": "ak5yzn1",
             "period": {
               "from": null,
               "to": null,
@@ -300,6 +307,7 @@
             ]
           },
           {
+            "accountId": "a7ntqcx",
             "period": {
               "from": null,
               "to": null,
@@ -321,6 +329,7 @@
             ]
           },
           {
+            "accountId": "a35sajh",
             "period": {
               "from": null,
               "to": null,
@@ -342,6 +351,7 @@
             ]
           },
           {
+            "accountId": "at81b7i",
             "period": {
               "from": null,
               "to": null,
@@ -363,6 +373,7 @@
             ]
           },
           {
+            "accountId": "anihm0y",
             "period": {
               "from": null,
               "to": null,

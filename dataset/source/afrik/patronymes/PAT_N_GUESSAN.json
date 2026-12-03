@@ -110,6 +110,7 @@
         "periodLabel": "Écrit dès 1900 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac4rhhj",
             "period": {
               "from": null,
               "to": null,
@@ -133,6 +134,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "amraall",
             "period": {
               "from": 2001,
               "to": 2005,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "apjdtxr",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -183,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a20xhs9",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -217,6 +221,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ahb22mk",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -238,6 +243,7 @@
             ]
           },
           {
+            "accountId": "at97sy9",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -265,6 +271,7 @@
             ]
           },
           {
+            "accountId": "a7uw545",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -306,6 +313,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "attak3i",
             "period": {
               "from": 2005,
               "to": 2005,

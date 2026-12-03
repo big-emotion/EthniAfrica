@@ -111,6 +111,7 @@
         "periodLabel": "Écrit dès 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amymjz8",
             "period": {
               "from": 1955,
               "to": 1955,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "ay47h9f",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "a871m04",
             "period": {
               "from": 1881,
               "to": 1881,

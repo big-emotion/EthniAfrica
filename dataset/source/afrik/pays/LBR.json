@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès décembre 1822 ; nom de l'État depuis 1847",
         "accounts": [
           {
+            "accountId": "abe7iab",
             "period": {
               "from": 1847,
               "to": null,
@@ -50,6 +51,7 @@
             ]
           },
           {
+            "accountId": "alw82vv",
             "period": {
               "from": null,
               "to": null,
@@ -82,6 +84,7 @@
             ]
           },
           {
+            "accountId": "arblkoc",
             "period": {
               "from": 1824,
               "to": 1824,
@@ -112,6 +115,7 @@
             ]
           },
           {
+            "accountId": "a6ybnv4",
             "period": {
               "from": 1823,
               "to": 1823,
@@ -134,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a0bl152",
             "period": {
               "from": 1822,
               "to": 1822,
@@ -157,6 +162,7 @@
             ]
           },
           {
+            "accountId": "ag1repi",
             "period": {
               "from": 1822,
               "to": 1822,
@@ -189,6 +195,7 @@
             ]
           },
           {
+            "accountId": "ax3iqoz",
             "period": {
               "from": null,
               "to": 1822,
@@ -211,6 +218,7 @@
             ]
           },
           {
+            "accountId": "afgrhof",
             "period": {
               "from": 1824,
               "to": 1824,
@@ -233,6 +241,7 @@
             ]
           },
           {
+            "accountId": "az0czmz",
             "period": {
               "from": 1822,
               "to": 1822,

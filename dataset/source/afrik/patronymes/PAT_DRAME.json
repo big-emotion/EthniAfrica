@@ -128,6 +128,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "axkkl0p",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "acwp36c",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "aszbffx",
             "period": {
               "from": 1100,
               "to": 1599,
@@ -201,6 +204,7 @@
             ]
           },
           {
+            "accountId": "aw6afxd",
             "period": {
               "from": null,
               "to": null,
@@ -221,6 +225,7 @@
             ]
           },
           {
+            "accountId": "ajwrrl8",
             "period": {
               "from": null,
               "to": null,
@@ -242,6 +247,7 @@
             "collection": "not-stated"
           },
           {
+            "accountId": "anmjz22",
             "period": {
               "from": null,
               "to": null,
@@ -263,6 +269,7 @@
             ]
           },
           {
+            "accountId": "aech40m",
             "period": {
               "from": null,
               "to": null,

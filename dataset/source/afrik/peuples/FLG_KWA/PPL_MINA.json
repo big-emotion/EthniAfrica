@@ -142,6 +142,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arby3ms",
             "period": {
               "from": 2000,
               "to": 2005,
@@ -164,6 +165,7 @@
             ]
           },
           {
+            "accountId": "aie4l9p",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "agey8ap",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -208,6 +211,7 @@
             ]
           },
           {
+            "accountId": "a2mtc06",
             "period": {
               "from": 1680,
               "to": 1749,
@@ -242,6 +246,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a0vghj0",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -275,6 +280,7 @@
         "periodLabel": "En usage depuis le XVIIe siècle",
         "accounts": [
           {
+            "accountId": "atyg82q",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -297,6 +303,7 @@
             ]
           },
           {
+            "accountId": "ayljvft",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -319,6 +326,7 @@
             ]
           },
           {
+            "accountId": "a0vaahr",
             "period": {
               "from": 1914,
               "to": 1960,
@@ -340,6 +348,7 @@
             ]
           },
           {
+            "accountId": "aydv0ye",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -361,6 +370,7 @@
             ]
           },
           {
+            "accountId": "adybjev",
             "period": {
               "from": 1728,
               "to": 1728,
@@ -383,6 +393,7 @@
             ]
           },
           {
+            "accountId": "aufwun0",
             "period": {
               "from": 1687,
               "to": 1687,
@@ -405,6 +416,7 @@
             ]
           },
           {
+            "accountId": "anceak4",
             "period": {
               "from": 1650,
               "to": 1659,
@@ -426,6 +438,7 @@
             ]
           },
           {
+            "accountId": "a9gnb46",
             "period": {
               "from": 1471,
               "to": 1482,
@@ -459,6 +472,7 @@
         "periodLabel": "Du XVIIe au XIXe siècle",
         "accounts": [
           {
+            "accountId": "akyz8e3",
             "period": {
               "from": 1680,
               "to": null,
@@ -479,6 +493,7 @@
             ]
           },
           {
+            "accountId": "aehk22n",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -512,6 +527,7 @@
         "periodLabel": "Des années 1680 aux années 1740",
         "accounts": [
           {
+            "accountId": "au9sh10",
             "period": {
               "from": 1687,
               "to": 1749,

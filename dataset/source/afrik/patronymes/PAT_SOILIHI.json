@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1999 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajzdr7d",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "aw9uv2v",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "ahhm5g3",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -162,6 +165,7 @@
             ]
           },
           {
+            "accountId": "a294sor",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -184,6 +188,7 @@
             ]
           },
           {
+            "accountId": "ayak7mj",
             "period": {
               "from": null,
               "to": null,
@@ -205,6 +210,7 @@
             ]
           },
           {
+            "accountId": "ank8xmd",
             "period": {
               "from": null,
               "to": null,
@@ -238,6 +244,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "avchxq5",
             "period": {
               "from": 1999,
               "to": 1999,

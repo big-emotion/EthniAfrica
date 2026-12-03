@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 2021 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2d6abj",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "a071mje",
             "period": {
               "from": 2021,
               "to": 2021,

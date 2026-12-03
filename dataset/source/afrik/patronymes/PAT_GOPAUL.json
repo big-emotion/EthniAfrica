@@ -107,6 +107,7 @@
         "periodLabel": "Écrit dès 1858 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5zv6vh",
             "period": {
               "from": null,
               "to": null,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "a43c2ry",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "asanlk6",
             "period": {
               "from": 1858,
               "to": 1858,

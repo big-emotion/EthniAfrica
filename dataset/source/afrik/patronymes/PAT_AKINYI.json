@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 2022 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag2val4",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "aq916es",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "a5u2n2n",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -174,6 +177,7 @@
             ]
           },
           {
+            "accountId": "acq6i95",
             "period": {
               "from": null,
               "to": null,

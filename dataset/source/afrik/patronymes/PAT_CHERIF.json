@@ -180,6 +180,7 @@
         "periodLabel": "Titre écrit dès 1855 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0o3ov0",
             "period": {
               "from": null,
               "to": null,
@@ -212,6 +213,7 @@
             ]
           },
           {
+            "accountId": "a5seluu",
             "period": {
               "from": 2015,
               "to": 2021,
@@ -244,6 +246,7 @@
             ]
           },
           {
+            "accountId": "a79ucp5",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -266,6 +269,7 @@
             ]
           },
           {
+            "accountId": "a2qxy0q",
             "period": {
               "from": null,
               "to": null,
@@ -286,6 +290,7 @@
             ]
           },
           {
+            "accountId": "arei36k",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -318,6 +323,7 @@
             ]
           },
           {
+            "accountId": "a0kk1af",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -341,6 +347,7 @@
             ]
           },
           {
+            "accountId": "a59n9wr",
             "period": {
               "from": null,
               "to": null,
@@ -373,6 +380,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aha36dl",
             "period": {
               "from": 1864,
               "to": 1864,

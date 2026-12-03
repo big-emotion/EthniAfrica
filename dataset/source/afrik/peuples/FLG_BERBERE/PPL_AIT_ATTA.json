@@ -136,6 +136,7 @@
         "periodLabel": "Écrit depuis 1571 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aeoscm2",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "avzcd9r",
             "period": {
               "from": 1571,
               "to": 1571,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "axrp7o0",
             "period": {
               "from": 1984,
               "to": 1984,

@@ -110,6 +110,7 @@
         "periodLabel": "Écrit Rashaida en 1922",
         "accounts": [
           {
+            "accountId": "a1x8twa",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "agjntju",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "azgqjri",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -176,6 +179,7 @@
             ]
           },
           {
+            "accountId": "awfaybi",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -198,6 +202,7 @@
             ]
           },
           {
+            "accountId": "a6qyqmb",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -230,6 +235,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "awdgnz0",
             "period": {
               "from": 1922,
               "to": 1922,

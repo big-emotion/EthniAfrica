@@ -161,6 +161,7 @@
         "periodLabel": "XXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akjlyb6",
             "period": {
               "from": 1937,
               "to": 1946,
@@ -196,6 +197,7 @@
             ]
           },
           {
+            "accountId": "acjnz5v",
             "period": {
               "from": null,
               "to": null,
@@ -228,6 +230,7 @@
         "periodLabel": "XXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a50foyg",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -266,6 +269,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "ajj88w1",
             "period": {
               "from": 1959,
               "to": 1959,

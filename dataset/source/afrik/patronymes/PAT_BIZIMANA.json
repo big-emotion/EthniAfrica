@@ -99,6 +99,7 @@
         "periodLabel": "Écrit dès 2005 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adri5d1",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -121,6 +122,7 @@
             ]
           },
           {
+            "accountId": "a84xi1w",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a9cywzw",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -166,6 +169,7 @@
             ]
           },
           {
+            "accountId": "agb6ngu",
             "period": {
               "from": null,
               "to": null,

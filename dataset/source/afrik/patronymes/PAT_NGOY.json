@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1913 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6cg5f1",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -116,6 +117,7 @@
             ]
           },
           {
+            "accountId": "aho3fp3",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -138,6 +140,7 @@
             ]
           },
           {
+            "accountId": "a374nec",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -160,6 +163,7 @@
             ]
           },
           {
+            "accountId": "aatpllw",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -182,6 +186,7 @@
             ]
           },
           {
+            "accountId": "ahlmhnf",
             "period": {
               "from": 1913,
               "to": 1913,

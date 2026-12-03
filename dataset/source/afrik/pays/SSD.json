@@ -19,6 +19,7 @@
         "periodLabel": "Nom de l'État depuis le 9 juillet 2011",
         "accounts": [
           {
+            "accountId": "acmhggk",
             "period": {
               "from": 2011,
               "to": null,
@@ -40,6 +41,7 @@
             ]
           },
           {
+            "accountId": "az29ci2",
             "period": {
               "from": null,
               "to": null,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "alri2ti",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -91,6 +94,7 @@
             ]
           },
           {
+            "accountId": "aocvusd",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -111,6 +115,7 @@
             ]
           },
           {
+            "accountId": "a1695ut",
             "period": {
               "from": 1821,
               "to": 1880,
@@ -143,6 +148,7 @@
         "periodLabel": "Jusqu'au 9 juillet 2011",
         "accounts": [
           {
+            "accountId": "agytoy1",
             "period": {
               "from": 2005,
               "to": 2011,

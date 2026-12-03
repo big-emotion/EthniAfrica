@@ -265,6 +265,7 @@
         "periodLabel": "Écrit depuis 1914 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a81g73c",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -287,6 +288,7 @@
             ]
           },
           {
+            "accountId": "amto1d6",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -309,6 +311,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "amz1b4w",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -337,6 +340,7 @@
             ]
           },
           {
+            "accountId": "ajt893l",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -359,6 +363,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "ae8236g",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -399,6 +404,7 @@
         "periodLabel": "Écrit en 2013",
         "accounts": [
           {
+            "accountId": "a1g2vru",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -431,6 +437,7 @@
         "periodLabel": "Écrit depuis 1922 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4vssss",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -452,6 +459,7 @@
             ]
           },
           {
+            "accountId": "auzqbqa",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -474,6 +482,7 @@
             ]
           },
           {
+            "accountId": "agrumxv",
             "period": {
               "from": 1962,
               "to": 1964,
@@ -497,6 +506,7 @@
             ]
           },
           {
+            "accountId": "at76fac",
             "period": {
               "from": 1961,
               "to": 1961,
@@ -518,6 +528,7 @@
             ]
           },
           {
+            "accountId": "a5t077g",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -552,6 +563,7 @@
         "periodLabel": "Noté en 1854 ; en usage au Liberia",
         "accounts": [
           {
+            "accountId": "a992q6s",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -574,6 +586,7 @@
             ]
           },
           {
+            "accountId": "afrfaxz",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -595,6 +608,7 @@
             ]
           },
           {
+            "accountId": "amm976a",
             "period": {
               "from": null,
               "to": null,
@@ -616,6 +630,7 @@
             ]
           },
           {
+            "accountId": "ajd4hyt",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -637,6 +652,7 @@
             ]
           },
           {
+            "accountId": "aly7xrg",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -665,6 +681,7 @@
             ]
           },
           {
+            "accountId": "annf53r",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -719,6 +736,7 @@
         "periodLabel": "Écrit de 1900 aux années 1920",
         "accounts": [
           {
+            "accountId": "arumsv1",
             "period": {
               "from": 1920,
               "to": 1924,
@@ -750,6 +768,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "adyfr8c",
             "period": {
               "from": 1904,
               "to": 1914,
@@ -782,6 +801,7 @@
             ]
           },
           {
+            "accountId": "axwyu41",
             "period": {
               "from": 1897,
               "to": 1900,

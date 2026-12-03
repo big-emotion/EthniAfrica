@@ -161,6 +161,7 @@
         "periodLabel": "Connu des Européens avant 1841 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a296kt1",
             "period": {
               "from": null,
               "to": null,
@@ -182,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aztlq58",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "adm8i2g",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -225,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a0xcmkk",
             "period": {
               "from": 1841,
               "to": 1841,
@@ -248,6 +252,7 @@
             ]
           },
           {
+            "accountId": "axo43hv",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -280,6 +285,7 @@
             ]
           },
           {
+            "accountId": "agc656a",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -302,6 +308,7 @@
             ]
           },
           {
+            "accountId": "aw028xz",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -335,6 +342,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "ajp2z6j",
             "period": {
               "from": 1841,
               "to": 1841,
@@ -358,6 +366,7 @@
             ]
           },
           {
+            "accountId": "ajs3jps",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -380,6 +389,7 @@
             ]
           },
           {
+            "accountId": "a10nbcj",
             "period": {
               "from": 1908,
               "to": 1908,

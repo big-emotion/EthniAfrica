@@ -116,6 +116,7 @@
         "periodLabel": "Écrit dès 1912 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2pndm1",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "avsut77",
             "period": {
               "from": 1912,
               "to": 1912,

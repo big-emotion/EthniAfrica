@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1951 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aw24kve",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a957rq5",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -138,6 +140,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "ab86pes",
             "period": {
               "from": 1951,
               "to": 1951,

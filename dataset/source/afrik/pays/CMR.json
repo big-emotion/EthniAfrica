@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le début du XVIe siècle ; nom de l'État depuis 1960",
         "accounts": [
           {
+            "accountId": "as28ajq",
             "period": {
               "from": 1984,
               "to": null,
@@ -41,6 +42,7 @@
             ]
           },
           {
+            "accountId": "asxbiy6",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -71,6 +73,7 @@
             ]
           },
           {
+            "accountId": "aq99qgi",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -103,6 +106,7 @@
             ]
           },
           {
+            "accountId": "akvdknh",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -136,6 +140,7 @@
             ]
           },
           {
+            "accountId": "auqv64m",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +181,7 @@
         "periodLabel": "1972-1984",
         "accounts": [
           {
+            "accountId": "a6fdi7d",
             "period": {
               "from": 1972,
               "to": 1984,
@@ -227,6 +233,7 @@
         "periodLabel": "1961-1972",
         "accounts": [
           {
+            "accountId": "ar7cbtn",
             "period": {
               "from": 1961,
               "to": 1972,
@@ -268,6 +275,7 @@
         "periodLabel": "Époque coloniale allemande, à partir de 1884",
         "accounts": [
           {
+            "accountId": "agon7z2",
             "period": {
               "from": 1884,
               "to": null,

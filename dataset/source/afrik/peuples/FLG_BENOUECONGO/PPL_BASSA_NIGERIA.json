@@ -124,6 +124,7 @@
         "periodLabel": "Écrit depuis 1919 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "af1duw7",
             "period": {
               "from": 1840,
               "to": 1850,
@@ -146,6 +147,7 @@
             ]
           },
           {
+            "accountId": "ao2t8br",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -175,6 +177,7 @@
             ]
           },
           {
+            "accountId": "a7gki3d",
             "period": {
               "from": null,
               "to": null,
@@ -196,6 +199,7 @@
             ]
           },
           {
+            "accountId": "a3h8orh",
             "period": {
               "from": null,
               "to": null,
@@ -228,6 +232,7 @@
         "periodLabel": "Écrit en 1919",
         "accounts": [
           {
+            "accountId": "axn5kcw",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -262,6 +267,7 @@
         "periodLabel": "Écrit en 1919",
         "accounts": [
           {
+            "accountId": "awxvizn",
             "period": {
               "from": 1919,
               "to": 1919,

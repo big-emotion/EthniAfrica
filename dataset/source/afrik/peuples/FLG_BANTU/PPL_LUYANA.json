@@ -117,6 +117,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amd4sda",
             "period": {
               "from": null,
               "to": null,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a1q35lp",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "amzz41s",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "adf2bkw",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -202,6 +206,7 @@
             ]
           },
           {
+            "accountId": "au64ezx",
             "period": {
               "from": 1903,
               "to": 1903,

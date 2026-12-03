@@ -93,6 +93,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa6m2l6",
             "period": {
               "from": 2019,
               "to": 2020,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a1supx0",
             "period": {
               "from": null,
               "to": null,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a86udbk",
             "period": {
               "from": null,
               "to": null,

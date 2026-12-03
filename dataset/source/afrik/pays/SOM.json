@@ -19,6 +19,7 @@
         "periodLabel": "Nom de l'État depuis 1960 ; Sōmāli écrit dès le XVe siècle",
         "accounts": [
           {
+            "accountId": "aiwenwd",
             "period": {
               "from": null,
               "to": null,
@@ -52,6 +53,7 @@
             ]
           },
           {
+            "accountId": "aqbegnk",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -102,6 +104,7 @@
             ]
           },
           {
+            "accountId": "arede2j",
             "period": {
               "from": null,
               "to": null,
@@ -134,6 +137,7 @@
             ]
           },
           {
+            "accountId": "a80akfd",
             "period": {
               "from": 1413,
               "to": 1430,
@@ -176,6 +180,7 @@
             ]
           },
           {
+            "accountId": "a6nmtzc",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -198,6 +203,7 @@
             ]
           },
           {
+            "accountId": "ai0dju2",
             "period": {
               "from": 601,
               "to": 1100,
@@ -220,6 +226,7 @@
             ]
           },
           {
+            "accountId": "a1vtig7",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +268,7 @@
             ]
           },
           {
+            "accountId": "asutnav",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -283,6 +291,7 @@
             ]
           },
           {
+            "accountId": "amirgeu",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -305,6 +314,7 @@
             ]
           },
           {
+            "accountId": "ajzf0pr",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -337,6 +347,7 @@
         "periodLabel": "Depuis 1960",
         "accounts": [
           {
+            "accountId": "azffpce",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -377,6 +388,7 @@
         "periodLabel": "Protectorat de 1887 à 1960",
         "accounts": [
           {
+            "accountId": "a32ljm5",
             "period": {
               "from": 1887,
               "to": 1960,
@@ -419,6 +431,7 @@
             ]
           },
           {
+            "accountId": "a7fswwi",
             "period": {
               "from": 1991,
               "to": null,
@@ -449,6 +462,7 @@
             ]
           },
           {
+            "accountId": "a7s41r9",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -482,6 +496,7 @@
         "periodLabel": "De 1888 à 1960",
         "accounts": [
           {
+            "accountId": "a9wt4yo",
             "period": {
               "from": 1888,
               "to": 1960,
@@ -513,6 +528,7 @@
             ]
           },
           {
+            "accountId": "a8rtjqc",
             "period": {
               "from": 1950,
               "to": 1950,

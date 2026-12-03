@@ -152,6 +152,7 @@
         "periodLabel": "Une forme proche est écrite dès 1857",
         "accounts": [
           {
+            "accountId": "a8bod4b",
             "period": {
               "from": null,
               "to": null,
@@ -173,6 +174,7 @@
             ]
           },
           {
+            "accountId": "ap9eyub",
             "period": {
               "from": 1849,
               "to": 1857,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "aivryej",
             "period": {
               "from": 1500,
               "to": 1700,
@@ -228,6 +231,7 @@
             ]
           },
           {
+            "accountId": "axsuy6s",
             "period": {
               "from": 1800,
               "to": 1899,
@@ -259,6 +263,7 @@
         "periodLabel": "Écrit dès 1857",
         "accounts": [
           {
+            "accountId": "agnkmvp",
             "period": {
               "from": 1890,
               "to": 1890,

@@ -123,6 +123,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a83op60",
             "period": {
               "from": 1996,
               "to": 2025,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "apvfno6",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -194,6 +196,7 @@
             ]
           },
           {
+            "accountId": "arkind1",
             "period": {
               "from": null,
               "to": null,

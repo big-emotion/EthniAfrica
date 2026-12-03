@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "at5pgp8",
             "period": {
               "from": null,
               "to": null,
@@ -48,6 +49,7 @@
             ]
           },
           {
+            "accountId": "a2udmsp",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -68,6 +70,7 @@
             ]
           },
           {
+            "accountId": "a4t7x48",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -110,6 +113,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4vp4fu",
             "period": {
               "from": null,
               "to": null,
@@ -150,6 +154,7 @@
             ]
           },
           {
+            "accountId": "a50rfpi",
             "period": {
               "from": 1945,
               "to": 1949,

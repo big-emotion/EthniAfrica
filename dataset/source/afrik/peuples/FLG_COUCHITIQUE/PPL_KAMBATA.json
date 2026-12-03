@@ -158,6 +158,7 @@
         "periodLabel": "Associé au XVe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqqciq7",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +181,7 @@
             ]
           },
           {
+            "accountId": "a5kwnzz",
             "period": {
               "from": 1941,
               "to": null,
@@ -201,6 +203,7 @@
             ]
           },
           {
+            "accountId": "a3mipg3",
             "period": {
               "from": 1414,
               "to": 1429,
@@ -223,6 +226,7 @@
             ]
           },
           {
+            "accountId": "av7rvm3",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -259,6 +263,7 @@
         "periodLabel": "Occupation italienne, 1936-1941",
         "accounts": [
           {
+            "accountId": "apzudze",
             "period": {
               "from": 1936,
               "to": 1941,

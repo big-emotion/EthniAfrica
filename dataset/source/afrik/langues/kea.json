@@ -39,6 +39,7 @@
         "periodLabel": "Nom de langue dès 1880",
         "accounts": [
           {
+            "accountId": "a2749hd",
             "period": {
               "from": null,
               "to": null,
@@ -61,6 +62,7 @@
             ]
           },
           {
+            "accountId": "aux1zzp",
             "period": {
               "from": 1885,
               "to": 1888,
@@ -82,6 +84,7 @@
             ]
           },
           {
+            "accountId": "apvpx2d",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -125,6 +128,7 @@
             ]
           },
           {
+            "accountId": "aj2ru16",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -147,6 +151,7 @@
             ]
           },
           {
+            "accountId": "afmwyar",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +185,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a2tp144",
             "period": {
               "from": null,
               "to": null,
@@ -202,6 +208,7 @@
             ]
           },
           {
+            "accountId": "a9ubt4x",
             "period": {
               "from": null,
               "to": null,
@@ -235,6 +242,7 @@
         "periodLabel": "Écrit dès 1982",
         "accounts": [
           {
+            "accountId": "a5oh04o",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -278,6 +286,7 @@
         "periodLabel": "Dans les lois depuis 1998",
         "accounts": [
           {
+            "accountId": "a3y9tim",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -300,6 +309,7 @@
             ]
           },
           {
+            "accountId": "aj8klo6",
             "period": {
               "from": 2010,
               "to": null,
@@ -322,6 +332,7 @@
             ]
           },
           {
+            "accountId": "afn77zo",
             "period": {
               "from": 1998,
               "to": 1998,

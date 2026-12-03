@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a67gsjy",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "alnywk7",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -171,6 +173,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a9xuhos",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -216,6 +219,7 @@
         "periodLabel": "Écrit dès 1900 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2sid9o",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "a0h8dr3",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "aytuvcz",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -282,6 +288,7 @@
             ]
           },
           {
+            "accountId": "acthqlt",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -304,6 +311,7 @@
             ]
           },
           {
+            "accountId": "akl111n",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -326,6 +334,7 @@
             ]
           },
           {
+            "accountId": "amqp2k7",
             "period": {
               "from": 1900,
               "to": 1900,

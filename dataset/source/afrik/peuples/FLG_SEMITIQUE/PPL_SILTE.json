@@ -168,6 +168,7 @@
         "periodLabel": "Nom d'une nationalité reconnue depuis 2001",
         "accounts": [
           {
+            "accountId": "aczf574",
             "period": {
               "from": null,
               "to": null,
@@ -190,6 +191,7 @@
             ]
           },
           {
+            "accountId": "atpmyud",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -212,6 +214,7 @@
             ]
           },
           {
+            "accountId": "aam7n8x",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -243,6 +246,7 @@
         "shortLine": "Le mot traditionnel pour les cinq groupes musulmans qui parlent le silte.",
         "accounts": [
           {
+            "accountId": "akugvti",
             "period": {
               "from": null,
               "to": null,
@@ -275,6 +279,7 @@
         "shortLine": "Le nom du groupe plus large auquel les Silte ont été rattachés jusqu'en 2001.",
         "accounts": [
           {
+            "accountId": "awa7glc",
             "period": {
               "from": 1955,
               "to": 1955,
@@ -306,6 +311,7 @@
         "shortLine": "Le nom que donnent des historiens et des linguistes à leur langue et à ceux qui la parlent.",
         "accounts": [
           {
+            "accountId": "ah838zz",
             "period": {
               "from": null,
               "to": null,

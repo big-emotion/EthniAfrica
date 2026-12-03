@@ -91,6 +91,7 @@
         "periodLabel": "Écrit dès 1864",
         "accounts": [
           {
+            "accountId": "a8dsyyi",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "ax4qpgk",
             "period": {
               "from": 1864,
               "to": 1864,

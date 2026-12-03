@@ -140,6 +140,7 @@
         "periodLabel": "Écrit depuis 1960 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av41t4p",
             "period": {
               "from": 1959,
               "to": 1960,
@@ -180,6 +181,7 @@
         "periodLabel": "Écrit depuis 1877 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac1ltpo",
             "period": {
               "from": 1877,
               "to": 1880,
@@ -219,6 +221,7 @@
         "periodLabel": "Écrit depuis 1877 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "af7inrt",
             "period": {
               "from": 1877,
               "to": 1880,
@@ -241,6 +244,7 @@
             ]
           },
           {
+            "accountId": "as36fpr",
             "period": {
               "from": 1880,
               "to": 1880,

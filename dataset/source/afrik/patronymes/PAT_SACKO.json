@@ -119,6 +119,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj7q2zi",
             "period": {
               "from": null,
               "to": null,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "a41qh8z",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +164,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a1mvk4e",
             "period": {
               "from": null,
               "to": null,
@@ -182,6 +185,7 @@
             ]
           },
           {
+            "accountId": "akc3xt3",
             "period": {
               "from": null,
               "to": null,

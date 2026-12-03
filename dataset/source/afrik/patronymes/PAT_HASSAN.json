@@ -181,6 +181,7 @@
         "periodLabel": "Écrit dès le XIVe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4wrfz0",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -202,6 +203,7 @@
             ]
           },
           {
+            "accountId": "al367mw",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -224,6 +226,7 @@
             ]
           },
           {
+            "accountId": "aej5qz8",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -257,6 +260,7 @@
             ]
           },
           {
+            "accountId": "a06rdsi",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -278,6 +282,7 @@
             ]
           },
           {
+            "accountId": "ak8gdhy",
             "period": {
               "from": null,
               "to": null,
@@ -327,6 +332,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aaw4cr2",
             "period": {
               "from": null,
               "to": null,

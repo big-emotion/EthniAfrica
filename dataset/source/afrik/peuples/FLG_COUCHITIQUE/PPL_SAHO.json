@@ -18,6 +18,7 @@
         "periodLabel": "Écrit Shiho dès 1791 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aan6p87",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -40,6 +41,7 @@
             ]
           },
           {
+            "accountId": "a1vfl4z",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -62,6 +64,7 @@
             ]
           },
           {
+            "accountId": "acktvc2",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -84,6 +87,7 @@
             ]
           },
           {
+            "accountId": "ag2iluw",
             "period": {
               "from": 1875,
               "to": 1880,
@@ -113,6 +117,7 @@
             ]
           },
           {
+            "accountId": "akh5u9i",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -135,6 +140,7 @@
             ]
           },
           {
+            "accountId": "a2655r3",
             "period": {
               "from": 1791,
               "to": 1791,
@@ -169,6 +175,7 @@
         "periodLabel": "Attesté en 1890",
         "accounts": [
           {
+            "accountId": "aohtdsi",
             "period": {
               "from": 1890,
               "to": 1890,

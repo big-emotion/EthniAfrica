@@ -89,6 +89,7 @@
         "periodLabel": "Écrit Essun dès 1913 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1f0syv",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "awy8wf1",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "amzl2ld",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "agm1k1o",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -197,6 +201,7 @@
             ]
           },
           {
+            "accountId": "ajo3re7",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -226,6 +231,7 @@
             ]
           },
           {
+            "accountId": "a2j2fkl",
             "period": {
               "from": null,
               "to": null,

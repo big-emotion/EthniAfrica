@@ -19,6 +19,7 @@
         "periodLabel": "Forme proche attestée au XIIIe siècle avant notre ère ; nom de l'État depuis 1951",
         "accounts": [
           {
+            "accountId": "ausmukd",
             "period": {
               "from": 2017,
               "to": null,
@@ -52,6 +53,7 @@
             ]
           },
           {
+            "accountId": "aboqvs3",
             "period": {
               "from": 1951,
               "to": null,
@@ -82,6 +84,7 @@
             ]
           },
           {
+            "accountId": "axepx8p",
             "period": {
               "from": null,
               "to": null,
@@ -104,6 +107,7 @@
             ]
           },
           {
+            "accountId": "alnl2ih",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -125,6 +129,7 @@
             ]
           },
           {
+            "accountId": "abjutvr",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -148,6 +153,7 @@
             ]
           },
           {
+            "accountId": "ay167nd",
             "period": {
               "from": -1317,
               "to": -1227,
@@ -181,6 +187,7 @@
             ]
           },
           {
+            "accountId": "ap8oz9o",
             "period": {
               "from": -3000,
               "to": -2300,
@@ -203,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a00boan",
             "period": {
               "from": null,
               "to": null,
@@ -254,6 +262,7 @@
         "periodLabel": "De 1951 à 1963",
         "accounts": [
           {
+            "accountId": "anp01gy",
             "period": {
               "from": 1951,
               "to": 1963,
@@ -305,6 +314,7 @@
         "periodLabel": "De 1963 à 1969",
         "accounts": [
           {
+            "accountId": "a6p8wkw",
             "period": {
               "from": 1963,
               "to": 1969,
@@ -346,6 +356,7 @@
         "periodLabel": "De 1969 à 1977",
         "accounts": [
           {
+            "accountId": "acupv5u",
             "period": {
               "from": 1969,
               "to": 1977,
@@ -380,6 +391,7 @@
         "periodLabel": "De 1977 à 2011",
         "accounts": [
           {
+            "accountId": "ap6qj53",
             "period": {
               "from": 1977,
               "to": 2011,

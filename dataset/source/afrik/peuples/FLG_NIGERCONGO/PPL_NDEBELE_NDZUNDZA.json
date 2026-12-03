@@ -141,6 +141,7 @@
         "periodLabel": "Écrit depuis 1952 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ad94m7o",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "a0bqp0u",
             "period": {
               "from": 1883,
               "to": 1883,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "a9exleg",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "as4uqny",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -238,6 +242,7 @@
         "periodLabel": "De 1876 aux années 1980",
         "accounts": [
           {
+            "accountId": "acjk12t",
             "period": {
               "from": 1876,
               "to": 1876,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "aph62oh",
             "period": {
               "from": 1876,
               "to": 1876,
@@ -282,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a00y1e0",
             "period": {
               "from": 1983,
               "to": 1983,

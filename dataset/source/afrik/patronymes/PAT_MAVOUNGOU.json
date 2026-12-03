@@ -97,6 +97,7 @@
         "periodLabel": "Écrit Mavungu dès 1898 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a74z6h7",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "a42aqtx",
             "period": {
               "from": null,
               "to": 1907,
@@ -141,6 +143,7 @@
             ]
           },
           {
+            "accountId": "adefycm",
             "period": {
               "from": null,
               "to": 1907,
@@ -162,6 +165,7 @@
             ]
           },
           {
+            "accountId": "ad8k3uu",
             "period": {
               "from": 1898,
               "to": 1898,

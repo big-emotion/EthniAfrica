@@ -32,6 +32,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ay7xyq7",
             "period": {
               "from": null,
               "to": null,
@@ -74,6 +75,7 @@
         "periodLabel": "Écrit dès 1849",
         "accounts": [
           {
+            "accountId": "an2bnje",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -96,6 +98,7 @@
             ]
           },
           {
+            "accountId": "a4oh4z0",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -117,6 +120,7 @@
             ]
           },
           {
+            "accountId": "arzx9oc",
             "period": {
               "from": 1866,
               "to": 1866,
@@ -139,6 +143,7 @@
             ]
           },
           {
+            "accountId": "awwb91s",
             "period": {
               "from": 1840,
               "to": 1849,
@@ -162,6 +167,7 @@
             ]
           },
           {
+            "accountId": "apfu5k2",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -184,6 +190,7 @@
             ]
           },
           {
+            "accountId": "a0ik4f5",
             "period": {
               "from": null,
               "to": null,

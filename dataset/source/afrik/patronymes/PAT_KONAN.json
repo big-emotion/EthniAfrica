@@ -148,6 +148,7 @@
         "periodLabel": "Écrit dès 2005 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0gi23y",
             "period": {
               "from": null,
               "to": null,
@@ -170,6 +171,7 @@
             ]
           },
           {
+            "accountId": "axnbupt",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -192,6 +194,7 @@
             ]
           },
           {
+            "accountId": "al23ijx",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "ayc2alu",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -246,6 +250,7 @@
             ]
           },
           {
+            "accountId": "ac9x4cd",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -269,6 +274,7 @@
             ]
           },
           {
+            "accountId": "aaqkbu4",
             "period": {
               "from": null,
               "to": null,

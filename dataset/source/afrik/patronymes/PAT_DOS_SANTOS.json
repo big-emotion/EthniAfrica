@@ -109,6 +109,7 @@
         "periodLabel": "Écrit au Portugal dès 1792 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1x51k9",
             "period": {
               "from": null,
               "to": null,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "abvjmlm",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ap5ool4",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "aqip54h",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -189,6 +193,7 @@
             ]
           },
           {
+            "accountId": "axm56dy",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -210,6 +215,7 @@
             ]
           },
           {
+            "accountId": "aiedzti",
             "period": {
               "from": 1792,
               "to": 1792,
@@ -244,6 +250,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ahlmrsb",
             "period": {
               "from": null,
               "to": null,

@@ -85,6 +85,7 @@
         "periodLabel": "Écrit dès 1910 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "awdfn69",
             "period": {
               "from": 1977,
               "to": 1977,
@@ -107,6 +108,7 @@
             ]
           },
           {
+            "accountId": "al12716",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -129,6 +131,7 @@
             ]
           },
           {
+            "accountId": "ahf46pj",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -152,6 +155,7 @@
             ]
           },
           {
+            "accountId": "aqmn22b",
             "period": {
               "from": 1684,
               "to": 1706,
@@ -174,6 +178,7 @@
             ]
           },
           {
+            "accountId": "advw709",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -196,6 +201,7 @@
             ]
           },
           {
+            "accountId": "aizelgu",
             "period": {
               "from": 1936,
               "to": 1977,
@@ -228,6 +234,7 @@
             ]
           },
           {
+            "accountId": "a6964am",
             "period": {
               "from": null,
               "to": null,

@@ -137,6 +137,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4ryrf8",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
         "shortLine": "Un nom venu de l'extérieur, courant au Ghana ; son origine est discutée.",
         "accounts": [
           {
+            "accountId": "acmiue4",
             "period": {
               "from": null,
               "to": null,
@@ -189,6 +191,7 @@
             ]
           },
           {
+            "accountId": "ahnxuq1",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -220,6 +223,7 @@
         "shortLine": "Un nom donné de l'extérieur, en moore, à plusieurs peuples voisins des Mossi.",
         "accounts": [
           {
+            "accountId": "adu5pe6",
             "period": {
               "from": null,
               "to": null,
@@ -242,6 +246,7 @@
             ]
           },
           {
+            "accountId": "alonz2d",
             "period": {
               "from": null,
               "to": null,
@@ -263,6 +268,7 @@
             ]
           },
           {
+            "accountId": "a4hh62d",
             "period": {
               "from": null,
               "to": null,

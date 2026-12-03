@@ -25,6 +25,7 @@
         "periodLabel": "Depuis le VIIIe siècle",
         "accounts": [
           {
+            "accountId": "aqp41vl",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -47,6 +48,7 @@
             ]
           },
           {
+            "accountId": "aro1vkg",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "a74yo0w",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -93,6 +96,7 @@
             ]
           },
           {
+            "accountId": "anft6z6",
             "period": {
               "from": 1788,
               "to": 1799,
@@ -114,6 +118,7 @@
             ]
           },
           {
+            "accountId": "axf21mn",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -136,6 +141,7 @@
             ]
           },
           {
+            "accountId": "at8rn24",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -159,6 +165,7 @@
             ]
           },
           {
+            "accountId": "a8zj0sn",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -182,6 +189,7 @@
             ]
           },
           {
+            "accountId": "ae2oc92",
             "period": {
               "from": 750,
               "to": 800,
@@ -203,6 +211,7 @@
             ]
           },
           {
+            "accountId": "a0fmgda",
             "period": {
               "from": 301,
               "to": 700,
@@ -235,6 +244,7 @@
         "periodLabel": "Écrit dès le XVIe siècle",
         "accounts": [
           {
+            "accountId": "aiy6weg",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -257,6 +267,7 @@
             ]
           },
           {
+            "accountId": "as11xr2",
             "period": {
               "from": 1945,
               "to": 1950,
@@ -279,6 +290,7 @@
             ]
           },
           {
+            "accountId": "a5jgjo9",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -301,6 +313,7 @@
             ]
           },
           {
+            "accountId": "ap6jaxq",
             "period": {
               "from": null,
               "to": null,
@@ -323,6 +336,7 @@
             ]
           },
           {
+            "accountId": "a36857i",
             "period": {
               "from": null,
               "to": null,
@@ -345,6 +359,7 @@
             ]
           },
           {
+            "accountId": "aww7yqo",
             "period": {
               "from": null,
               "to": null,
@@ -367,6 +382,7 @@
             ]
           },
           {
+            "accountId": "a5grcgu",
             "period": {
               "from": null,
               "to": null,
@@ -389,6 +405,7 @@
             ]
           },
           {
+            "accountId": "asozd4d",
             "period": {
               "from": 1501,
               "to": 1600,
@@ -412,6 +429,7 @@
             ]
           },
           {
+            "accountId": "alxyb5q",
             "period": {
               "from": -500,
               "to": 550,
@@ -444,6 +462,7 @@
         "periodLabel": "Fin du XIXe et début du XXe siècle",
         "accounts": [
           {
+            "accountId": "abq3n2y",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -465,6 +484,7 @@
             ]
           },
           {
+            "accountId": "aw2i5jx",
             "period": {
               "from": 1880,
               "to": 1880,

@@ -123,6 +123,7 @@
         "periodLabel": "Écrit dès 1921 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "auae24x",
             "period": {
               "from": 1921,
               "to": 1921,

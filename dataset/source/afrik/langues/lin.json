@@ -38,6 +38,7 @@
         "periodLabel": "Depuis 1902",
         "accounts": [
           {
+            "accountId": "aigdnib",
             "period": {
               "from": 2006,
               "to": null,
@@ -59,6 +60,7 @@
             ]
           },
           {
+            "accountId": "a62ue6d",
             "period": {
               "from": 2015,
               "to": null,
@@ -81,6 +83,7 @@
             ]
           },
           {
+            "accountId": "a1qx31l",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -109,6 +112,7 @@
             ]
           },
           {
+            "accountId": "adtit8x",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -131,6 +135,7 @@
             ]
           },
           {
+            "accountId": "aniggru",
             "period": {
               "from": 1901,
               "to": 1902,
@@ -173,6 +178,7 @@
             ]
           },
           {
+            "accountId": "ad9ds17",
             "period": {
               "from": null,
               "to": 1901,
@@ -194,6 +200,7 @@
             ]
           },
           {
+            "accountId": "apf0kov",
             "period": {
               "from": null,
               "to": null,
@@ -215,6 +222,7 @@
             ]
           },
           {
+            "accountId": "a2uefs0",
             "period": {
               "from": null,
               "to": null,
@@ -236,6 +244,7 @@
             ]
           },
           {
+            "accountId": "agqgmjn",
             "period": {
               "from": null,
               "to": 1882,
@@ -258,6 +267,7 @@
             ]
           },
           {
+            "accountId": "ah7e29s",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -280,6 +290,7 @@
             ]
           },
           {
+            "accountId": "auxji6n",
             "period": {
               "from": 1884,
               "to": 1901,
@@ -312,6 +323,7 @@
             ]
           },
           {
+            "accountId": "adfo4r2",
             "period": {
               "from": 1886,
               "to": 1888,
@@ -345,6 +357,7 @@
         "periodLabel": "Depuis 1884-1885",
         "accounts": [
           {
+            "accountId": "anf6qvb",
             "period": {
               "from": null,
               "to": null,
@@ -377,6 +390,7 @@
             ]
           },
           {
+            "accountId": "a4outjv",
             "period": {
               "from": 1884,
               "to": 1885,
@@ -409,6 +423,7 @@
             ]
           },
           {
+            "accountId": "a0e6y4o",
             "period": {
               "from": null,
               "to": 1884,
@@ -431,6 +446,7 @@
             ]
           },
           {
+            "accountId": "abvhk2f",
             "period": {
               "from": null,
               "to": 1884,
@@ -473,6 +489,7 @@
             ]
           },
           {
+            "accountId": "ayqnz9m",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -506,6 +523,7 @@
         "periodLabel": "Vers 1882 et aujourd'hui",
         "accounts": [
           {
+            "accountId": "acv7epa",
             "period": {
               "from": null,
               "to": null,
@@ -528,6 +546,7 @@
             ]
           },
           {
+            "accountId": "azxub79",
             "period": {
               "from": null,
               "to": null,
@@ -549,6 +568,7 @@
             ]
           },
           {
+            "accountId": "am5w6kl",
             "period": {
               "from": 1882,
               "to": 1882,

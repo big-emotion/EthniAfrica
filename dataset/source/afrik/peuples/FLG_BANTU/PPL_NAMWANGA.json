@@ -206,6 +206,7 @@
         "periodLabel": "Écrit depuis 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anakag7",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -228,6 +229,7 @@
             ]
           },
           {
+            "accountId": "axod21e",
             "period": {
               "from": 1896,
               "to": 1897,
@@ -262,6 +264,7 @@
         "periodLabel": "Noté depuis 1879 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atxtcsz",
             "period": {
               "from": 1890,
               "to": 1891,
@@ -284,6 +287,7 @@
             ]
           },
           {
+            "accountId": "ayfz655",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -306,6 +310,7 @@
             ]
           },
           {
+            "accountId": "awv7b31",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -340,6 +345,7 @@
         "periodLabel": "Écrit depuis 1899 ; en usage en Zambie",
         "accounts": [
           {
+            "accountId": "anfi550",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -362,6 +368,7 @@
             ]
           },
           {
+            "accountId": "a6pkmp6",
             "period": {
               "from": 1899,
               "to": 1900,
@@ -390,6 +397,7 @@
             ]
           },
           {
+            "accountId": "axt7hsf",
             "period": {
               "from": 1898,
               "to": 1899,

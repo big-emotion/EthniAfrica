@@ -101,6 +101,7 @@
         "periodLabel": "Écrit à Mahé dès 1820",
         "accounts": [
           {
+            "accountId": "agkx1h4",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -121,6 +122,7 @@
             ]
           },
           {
+            "accountId": "avs13th",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -141,6 +143,7 @@
             ]
           },
           {
+            "accountId": "ac97yd6",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -161,6 +164,7 @@
             ]
           },
           {
+            "accountId": "avkzf5j",
             "period": {
               "from": 1820,
               "to": 1820,
@@ -182,6 +186,7 @@
             ]
           },
           {
+            "accountId": "aoboddw",
             "period": {
               "from": null,
               "to": null,

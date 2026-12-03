@@ -18,6 +18,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a1pm66e",
             "period": {
               "from": null,
               "to": null,
@@ -40,6 +41,7 @@
             ]
           },
           {
+            "accountId": "avbn27r",
             "period": {
               "from": null,
               "to": null,
@@ -74,6 +76,7 @@
         "periodLabel": "Écrit dès 1848",
         "accounts": [
           {
+            "accountId": "av7ndgd",
             "period": {
               "from": null,
               "to": null,
@@ -106,6 +109,7 @@
             ]
           },
           {
+            "accountId": "a4jjyqo",
             "period": {
               "from": null,
               "to": null,
@@ -128,6 +132,7 @@
             ]
           },
           {
+            "accountId": "asxpajt",
             "period": {
               "from": null,
               "to": null,
@@ -150,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ayr7ntp",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -173,6 +179,7 @@
             ]
           },
           {
+            "accountId": "a7hm11w",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -196,6 +203,7 @@
             ]
           },
           {
+            "accountId": "afvo0e4",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -217,6 +225,7 @@
             ]
           },
           {
+            "accountId": "anixcvl",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -239,6 +248,7 @@
             ]
           },
           {
+            "accountId": "a9fv13t",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -280,6 +290,7 @@
         "periodLabel": "Écrit dès 1506",
         "accounts": [
           {
+            "accountId": "aqucau2",
             "period": {
               "from": null,
               "to": null,
@@ -302,6 +313,7 @@
             ]
           },
           {
+            "accountId": "ay52n81",
             "period": {
               "from": null,
               "to": null,
@@ -324,6 +336,7 @@
             ]
           },
           {
+            "accountId": "a8koe11",
             "period": {
               "from": null,
               "to": null,
@@ -346,6 +359,7 @@
             ]
           },
           {
+            "accountId": "anrcr4w",
             "period": {
               "from": 1506,
               "to": 1510,
@@ -369,6 +383,7 @@
             ]
           },
           {
+            "accountId": "abw3if5",
             "period": {
               "from": 1592,
               "to": 1596,
@@ -391,6 +406,7 @@
             ]
           },
           {
+            "accountId": "atj5zxv",
             "period": {
               "from": 1849,
               "to": 1849,

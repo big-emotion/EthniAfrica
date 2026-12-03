@@ -134,6 +134,7 @@
         "periodLabel": "Cité dès le Xe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab444xl",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "ahpwp5n",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "anlwr25",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "alipey2",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -222,6 +226,7 @@
             ]
           },
           {
+            "accountId": "as7ubol",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a511t55",
             "period": {
               "from": 1068,
               "to": 1068,
@@ -276,6 +282,7 @@
             ]
           },
           {
+            "accountId": "auqondu",
             "period": {
               "from": 900,
               "to": 999,
@@ -298,6 +305,7 @@
             ]
           },
           {
+            "accountId": "a72u153",
             "period": {
               "from": null,
               "to": null,
@@ -331,6 +339,7 @@
         "periodLabel": "Rapporté en 1998",
         "accounts": [
           {
+            "accountId": "a98amdw",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -364,6 +373,7 @@
         "periodLabel": "Employé depuis le XVe siècle",
         "accounts": [
           {
+            "accountId": "a7odosl",
             "period": {
               "from": 1400,
               "to": 1499,

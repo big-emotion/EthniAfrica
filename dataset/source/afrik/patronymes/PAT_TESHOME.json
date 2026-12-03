@@ -97,6 +97,7 @@
         "periodLabel": "Écrit Tesciomè dès 1914 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7fpn9x",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "akhl8ec",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "a8g3cqc",
             "period": {
               "from": 1914,
               "to": 1914,

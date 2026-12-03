@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1985",
         "accounts": [
           {
+            "accountId": "amvupnf",
             "period": {
               "from": null,
               "to": null,
@@ -130,6 +131,7 @@
             ]
           },
           {
+            "accountId": "a58liam",
             "period": {
               "from": 1985,
               "to": 1985,

@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès 1827 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axzd1n0",
             "period": {
               "from": 2014,
               "to": 2015,
@@ -49,6 +50,7 @@
             ]
           },
           {
+            "accountId": "aknxuon",
             "period": {
               "from": 1945,
               "to": 1954,
@@ -71,6 +73,7 @@
             ]
           },
           {
+            "accountId": "aqyuzdi",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -92,6 +95,7 @@
             ]
           },
           {
+            "accountId": "acyqosj",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -112,6 +116,7 @@
             ]
           },
           {
+            "accountId": "aihujdt",
             "period": {
               "from": 1827,
               "to": 1827,
@@ -135,6 +140,7 @@
             ]
           },
           {
+            "accountId": "a1na1b8",
             "period": {
               "from": 1700,
               "to": 1799,
@@ -157,6 +163,7 @@
             ]
           },
           {
+            "accountId": "aut1pg7",
             "period": {
               "from": null,
               "to": null,
@@ -178,6 +185,7 @@
             ]
           },
           {
+            "accountId": "ahhcs2i",
             "period": {
               "from": null,
               "to": null,
@@ -198,6 +206,7 @@
             ]
           },
           {
+            "accountId": "acjf8uq",
             "period": {
               "from": null,
               "to": null,

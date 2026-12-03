@@ -135,6 +135,7 @@
         "periodLabel": "Écrit dès 1902 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abzpof6",
             "period": {
               "from": 1995,
               "to": null,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "ahnesiv",
             "period": {
               "from": null,
               "to": null,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "ap4t8lo",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -230,6 +233,7 @@
         "periodLabel": "Écrit dès 1893 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arrw4x2",
             "period": {
               "from": 1820,
               "to": 1840,
@@ -252,6 +256,7 @@
             ]
           },
           {
+            "accountId": "aba7sef",
             "period": {
               "from": 1891,
               "to": 1893,

@@ -137,6 +137,7 @@
         "periodLabel": "Écrit dès 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awzbkmd",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "acotuz8",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "aufmn2k",
             "period": {
               "from": 1845,
               "to": 1845,
@@ -201,6 +204,7 @@
             ]
           },
           {
+            "accountId": "a6fk6dv",
             "period": {
               "from": 1854,
               "to": 1854,

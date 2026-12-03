@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 1908 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqfued0",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "aenzvsz",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "anl9imt",
             "period": {
               "from": 1908,
               "to": 1908,

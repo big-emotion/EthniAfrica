@@ -104,6 +104,7 @@
         "periodLabel": "Écrit depuis 1922 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adjkczc",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "agc7x2k",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "aoh9tf8",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -171,6 +174,7 @@
             ]
           },
           {
+            "accountId": "axwjsni",
             "period": {
               "from": null,
               "to": null,

@@ -141,6 +141,7 @@
         "periodLabel": "Écrit depuis 1987 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ar5omei",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "a71n345",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -196,6 +198,7 @@
         "periodLabel": "Écrit depuis 1995 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ay5dyqg",
             "period": {
               "from": null,
               "to": null,
@@ -218,6 +221,7 @@
             ]
           },
           {
+            "accountId": "aw2nq0t",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -239,6 +243,7 @@
             ]
           },
           {
+            "accountId": "a751dms",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -266,6 +271,7 @@
             ]
           },
           {
+            "accountId": "a7rz5rh",
             "period": {
               "from": null,
               "to": null,
@@ -298,6 +304,7 @@
         "periodLabel": "Rapporté en 2013",
         "accounts": [
           {
+            "accountId": "aud1n9u",
             "period": {
               "from": 2013,
               "to": 2013,

@@ -98,6 +98,7 @@
         "periodLabel": "Porté au Niumi avant l'époque coloniale ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a16n2vw",
             "period": {
               "from": null,
               "to": null,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "abpunq8",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "a93c58f",
             "period": {
               "from": null,
               "to": null,
@@ -179,6 +182,7 @@
             ]
           },
           {
+            "accountId": "a4df54b",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -211,6 +215,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "atu2l4u",
             "period": {
               "from": null,
               "to": null,

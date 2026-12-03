@@ -32,6 +32,7 @@
         "periodLabel": "Écrit dès 1925 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agpwivk",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -54,6 +55,7 @@
             ]
           },
           {
+            "accountId": "ao5gj1o",
             "period": {
               "from": null,
               "to": null,
@@ -86,6 +88,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "akswayi",
             "period": {
               "from": 1895,
               "to": 1907,
@@ -107,6 +110,7 @@
             ]
           },
           {
+            "accountId": "ac0wl4b",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -135,6 +139,7 @@
             ]
           },
           {
+            "accountId": "a920bia",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -163,6 +168,7 @@
             ]
           },
           {
+            "accountId": "a4cb5aw",
             "period": {
               "from": 1922,
               "to": 1922,

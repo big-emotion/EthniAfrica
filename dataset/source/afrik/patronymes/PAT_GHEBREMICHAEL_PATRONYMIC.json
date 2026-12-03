@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1809 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adrpv15",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "ajgfam0",
             "period": {
               "from": null,
               "to": null,
@@ -144,6 +146,7 @@
             ]
           },
           {
+            "accountId": "ag5wyjb",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -165,6 +168,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aocg42p",
             "period": {
               "from": 1809,
               "to": 1809,
@@ -198,6 +202,7 @@
             ]
           },
           {
+            "accountId": "azekoyd",
             "period": {
               "from": null,
               "to": null,

@@ -124,6 +124,7 @@
         "periodLabel": "Écrit dès 1382 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3h3ytp",
             "period": {
               "from": 2014,
               "to": 2022,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "a6al19m",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "an799b0",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -198,6 +201,7 @@
             ]
           },
           {
+            "accountId": "act03dk",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -230,6 +234,7 @@
             ]
           },
           {
+            "accountId": "a8nkgg5",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -262,6 +267,7 @@
             ]
           },
           {
+            "accountId": "ailie1p",
             "period": {
               "from": 1382,
               "to": 1382,
@@ -297,6 +303,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ax4nnjl",
             "period": {
               "from": 2000,
               "to": 2000,

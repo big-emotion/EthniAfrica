@@ -110,6 +110,7 @@
         "periodLabel": "Écrit Ojulo en 2021",
         "accounts": [
           {
+            "accountId": "awzr6xs",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "arg9h3r",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a8aepni",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +194,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a98cqag",
             "period": {
               "from": 2021,
               "to": 2021,

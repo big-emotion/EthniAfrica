@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1911",
         "accounts": [
           {
+            "accountId": "acfkwd4",
             "period": {
               "from": null,
               "to": null,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "alutlrz",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a5zhrtc",
             "period": {
               "from": 1911,
               "to": 1911,

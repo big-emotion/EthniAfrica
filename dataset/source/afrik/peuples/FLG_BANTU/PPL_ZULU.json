@@ -202,6 +202,7 @@
         "periodLabel": "Écrit dès 1829",
         "accounts": [
           {
+            "accountId": "a2eq2ej",
             "period": {
               "from": null,
               "to": null,
@@ -223,6 +224,7 @@
             ]
           },
           {
+            "accountId": "ad63fhp",
             "period": {
               "from": 1836,
               "to": 1842,
@@ -245,6 +247,7 @@
             ]
           },
           {
+            "accountId": "an9amfo",
             "period": {
               "from": 1829,
               "to": 1829,
@@ -268,6 +271,7 @@
             ]
           },
           {
+            "accountId": "aem4wcl",
             "period": {
               "from": null,
               "to": null,
@@ -308,6 +312,7 @@
             ]
           },
           {
+            "accountId": "a4ilcj5",
             "period": {
               "from": 1829,
               "to": 1842,
@@ -350,6 +355,7 @@
         "periodLabel": "Écrit dès 1824",
         "accounts": [
           {
+            "accountId": "ahaydvg",
             "period": {
               "from": 1816,
               "to": 1828,
@@ -372,6 +378,7 @@
             ]
           },
           {
+            "accountId": "a2fac7j",
             "period": {
               "from": 1827,
               "to": 1827,
@@ -394,6 +401,7 @@
             ]
           },
           {
+            "accountId": "avoqh34",
             "period": {
               "from": 1824,
               "to": 1850,
@@ -417,6 +425,7 @@
             ]
           },
           {
+            "accountId": "ag4vl0f",
             "period": {
               "from": 1670,
               "to": 1670,
@@ -450,6 +459,7 @@
         "periodLabel": "Écrit dès 1842",
         "accounts": [
           {
+            "accountId": "a17vucr",
             "period": {
               "from": 1836,
               "to": 1842,
@@ -484,6 +494,7 @@
         "periodLabel": "Noté en 1836",
         "accounts": [
           {
+            "accountId": "alfkpu5",
             "period": {
               "from": 1836,
               "to": 1842,

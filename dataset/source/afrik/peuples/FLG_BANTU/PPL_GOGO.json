@@ -133,6 +133,7 @@
         "periodLabel": "Écrit depuis 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awtu9ys",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "azxybuh",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "a3nmab5",
             "period": {
               "from": null,
               "to": null,
@@ -197,6 +200,7 @@
             ]
           },
           {
+            "accountId": "afqhcaa",
             "period": {
               "from": 1845,
               "to": 1880,

@@ -123,6 +123,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aw7iulj",
             "period": {
               "from": null,
               "to": null,
@@ -144,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a2dm19x",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "acjd11d",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -184,6 +187,7 @@
             ]
           },
           {
+            "accountId": "aod16py",
             "period": {
               "from": null,
               "to": null,
@@ -216,6 +220,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "atcgvuq",
             "period": {
               "from": null,
               "to": null,

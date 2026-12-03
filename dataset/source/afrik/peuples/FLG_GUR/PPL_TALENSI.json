@@ -141,6 +141,7 @@
         "periodLabel": "Écrit depuis 1920 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agezudq",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "akvjwea",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "afrg0ri",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -216,6 +219,7 @@
         "periodLabel": "Employé par l'administration britannique depuis le début du XXe siècle",
         "accounts": [
           {
+            "accountId": "av0bi89",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -237,6 +241,7 @@
             ]
           },
           {
+            "accountId": "abb0rrs",
             "period": {
               "from": 1920,
               "to": 1920,

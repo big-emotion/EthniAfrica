@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1890 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "axg3uj1",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "auhdnif",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -131,6 +133,7 @@
             ]
           },
           {
+            "accountId": "abu7avu",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -154,6 +157,7 @@
             ]
           },
           {
+            "accountId": "ankzfdb",
             "period": {
               "from": null,
               "to": null,

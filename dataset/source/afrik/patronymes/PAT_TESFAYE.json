@@ -156,6 +156,7 @@
         "periodLabel": "Écrit dès 1853 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "awgmcuv",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -187,6 +188,7 @@
             ]
           },
           {
+            "accountId": "a7tez3r",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -227,6 +229,7 @@
             ]
           },
           {
+            "accountId": "a8jcwcb",
             "period": {
               "from": 1853,
               "to": 1853,
@@ -250,6 +253,7 @@
             ]
           },
           {
+            "accountId": "anny0ko",
             "period": {
               "from": null,
               "to": null,
@@ -281,6 +285,7 @@
         "periodLabel": "Écrit Tesfai dès 1859 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "akxs8gk",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -302,6 +307,7 @@
             ]
           },
           {
+            "accountId": "axleg4i",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -352,6 +358,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ahjuyny",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -373,6 +380,7 @@
             ]
           },
           {
+            "accountId": "anshbas",
             "period": {
               "from": 1859,
               "to": 1859,
