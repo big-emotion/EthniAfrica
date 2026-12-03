@@ -4249,6 +4249,66 @@ export function checkNameHistoryBlocks(datasetRoot: string): ValidationResult {
   return { ok: errors.length === 0, errors, warnings };
 }
 
+/**
+ * REQ-220 — every account of every fiche carries its own `accountId`, unique
+ * within the fiche across all its names: a reader's discussion is keyed on
+ * it, so an account without one cannot be discussed and two sharing one
+ * would share a thread. The format is held by the shared schema
+ * (checkNameHistoryBlocks); this check reads the raw block so a fiche the
+ * schema refuses for another reason is still checked here.
+ */
+// @req REQ-220
+export function checkAccountIds(datasetRoot: string): ValidationResult {
+  const errors: string[] = [];
+
+  for (const directory of NAME_HISTORY_FICHE_DIRECTORIES) {
+    for (const fullPath of collectJsonFiles(
+      path.join(datasetRoot, directory)
+    )) {
+      const fiche = readFiche(fullPath);
+      const names = (
+        fiche?.nameHistory as
+          | {
+              names?: Array<{
+                nameText?: unknown;
+                accounts?: Array<{
+                  accountId?: unknown;
+                  period?: { label?: unknown };
+                }>;
+              }>;
+            }
+          | undefined
+      )?.names;
+      if (!Array.isArray(names)) continue;
+
+      const file = path.relative(datasetRoot, fullPath);
+      const holders = new Map<string, string>();
+      for (const name of names) {
+        (Array.isArray(name?.accounts) ? name.accounts : []).forEach(
+          (account, index) => {
+            const label = `"${String(name.nameText)}" account #${index} (${String(account?.period?.label)})`;
+            const id = account?.accountId;
+            if (typeof id !== "string" || !id) {
+              errors.push(`REQ-220: ${file}: ${label} has no accountId`);
+              return;
+            }
+            const holder = holders.get(id);
+            if (holder) {
+              errors.push(
+                `REQ-220: ${file}: ${label} reuses accountId "${id}", already held by ${holder}`
+              );
+              return;
+            }
+            holders.set(id, `"${String(name.nameText)}" account #${index}`);
+          }
+        );
+      }
+    }
+  }
+
+  return { ok: errors.length === 0, errors, warnings: [] };
+}
+
 /** REQ-178 — name fields hold one appellation atom, not packed notes or lists. */
 export function checkSingleNameAppellations(
   datasetRoot: string
@@ -5887,6 +5947,12 @@ async function main() {
   newChecks.push({
     name: "REQ-196 nameHistory block",
     result: checkNameHistoryBlocks(datasetRoot),
+  });
+
+  console.log("REQ-220 - A stable accountId on every nameHistory account...");
+  newChecks.push({
+    name: "REQ-220 nameHistory account ids",
+    result: checkAccountIds(datasetRoot),
   });
 
   console.log("REQ-178 - One-name appellation fields...");
