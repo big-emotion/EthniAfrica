@@ -1,7 +1,10 @@
 import { logger } from "@/lib/api/logger";
 import { isConfirmedAllowlistedUser } from "@/lib/auth/adminAllowlist";
 import { createAdminClient } from "@/lib/supabase/admin";
-import { PUBLIC_FLAG_SELECT } from "@/lib/flags/publicFlagColumns";
+import {
+  PUBLIC_FLAG_SELECT,
+  publishedFlagsOnly,
+} from "@/lib/flags/publicFlagColumns";
 
 export type FlagKind =
   | "inaccurate"
@@ -26,6 +29,16 @@ export interface FlagCreateInput {
   counter_source_citation?: string;
   proposed_rewrite?: string;
   contribution_payload?: Record<string, unknown>;
+  /** `{subject}:{id}:{section}` of a block comment (ARCH-032). */
+  block_key?: string;
+  /** The pseudonym shown on a comment; absent reads as « Un lecteur ». */
+  display_name?: string;
+  knowledge_basis?: string;
+  /**
+   * Set only for a reader already signed in. Absent, the flag stays private
+   * until its author confirms an address (`publishPendingFlagsForEmail`).
+   */
+  published_at?: string;
 }
 
 export interface CreatedFlag {
@@ -83,7 +96,7 @@ export interface FlagListResult {
   next_cursor: string | null;
 }
 
-interface FlagRow {
+export interface FlagRow {
   id: string;
   public_slug: string;
   entity_type: string | null;
@@ -194,6 +207,10 @@ export async function createFlag(
       contributor_id: contributorId,
       status: "open",
       human_verified: true,
+      block_key: input.block_key ?? null,
+      knowledge_basis: input.knowledge_basis ?? null,
+      contributor_display_name_snapshot: input.display_name ?? null,
+      published_at: input.published_at ?? null,
     })
     .select("id, public_slug, status, created_at")
     .single();
@@ -241,9 +258,9 @@ export async function listFlags(
   filters: FlagListFilters
 ): Promise<FlagListResult> {
   const supabase = createAdminClient();
-  let query = supabase
-    .from("flags")
-    .select(PUBLIC_FLAG_COLUMNS)
+  let query = publishedFlagsOnly(
+    supabase.from("flags").select(PUBLIC_FLAG_COLUMNS)
+  )
     .order("created_at", { ascending: false })
     .order("id", { ascending: false })
     .limit(filters.limit + 1);
@@ -292,8 +309,20 @@ export async function listFlags(
 export async function getFlagByIdOrSlug(
   identifier: string
 ): Promise<PublicFlag | null> {
+  return findFlag(identifier, { publishedOnly: true });
+}
+
+/**
+ * `publishedOnly: false` is for the moderator paths: a comment waiting for
+ * its author's address is invisible to the public but must still be decided.
+ */
+async function findFlag(
+  identifier: string,
+  { publishedOnly }: { publishedOnly: boolean }
+): Promise<PublicFlag | null> {
   const supabase = createAdminClient();
   let query = supabase.from("flags").select(PUBLIC_FLAG_COLUMNS);
+  if (publishedOnly) query = publishedFlagsOnly(query);
   query = UUID_PATTERN.test(identifier)
     ? query.eq("id", identifier)
     : query.eq("public_slug", identifier);
@@ -308,7 +337,8 @@ export async function getFlagByIdOrSlug(
   return data ? mapFlagRow(data) : null;
 }
 
-function mapFlagRow(row: FlagRow): PublicFlag {
+// @req REQ-214
+export function mapFlagRow(row: FlagRow): PublicFlag {
   return {
     id: row.id,
     public_slug: row.public_slug,
@@ -346,9 +376,9 @@ function mapFlagRow(row: FlagRow): PublicFlag {
  *
  * It used to read `contributor_profiles.moderator_role`, hedged across two
  * columns (`.or(id.eq…, user_id.eq…)`) because the sign-in wrote one and every
- * reader queried the other. That whole model is gone with the public accounts:
- * authorization is the address, and the address is on the allowlist or it is
- * not.
+ * reader queried the other. That whole model is gone: authorization is the
+ * address, and the address is on the allowlist or it is not. A reader account
+ * (REQ-213) is a valid session and nothing more.
  */
 // @req REQ-042
 export async function getModeratorByAccessToken(
@@ -390,7 +420,7 @@ export async function transitionFlag(
 > {
   const supabase = createAdminClient();
 
-  const current = await getFlagByIdOrSlug(identifier);
+  const current = await findFlag(identifier, { publishedOnly: false });
   if (!current) return { ok: false, reason: "not_found" };
 
   const { data, error } = await supabase

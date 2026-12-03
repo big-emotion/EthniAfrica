@@ -46,8 +46,16 @@ const DEFAULT_DATASET_ROOT = "dataset/source/afrik";
  * 1001 -> 991 the same day: ten untyped citations left with PPL_MUCUBAL,
  * folded into PPL_MUCUVAL, and two people fiches withdrawn after wave 24;
  * the one carried to the Cabo Verde fiche carries a source_kind.
+ * 991 -> 990 on 2026-11-03: premium families batch 05 removed the untyped
+ * Müller 1876 citation of FLG_SEMITIQUE, whose publisher was wrong.
+ * 990 -> 988 on 2026-11-03: the premium pass on five family fiches typed two
+ * citations of the Mandé fiche (Creissels 2019, Khachaturyan 2020).
+ * 988 -> 956 on 2026-11-08: the consolidated premium countries, families and
+ * peoples batches typed or dropped the citations of the fiches they rewrote.
+ * 956 -> 954 on 2026-12-02: the consolidated premium peoples and surnames
+ * batches of November did the same.
  */
-export const UNTYPED_SOURCE_RATCHET = 991;
+export const UNTYPED_SOURCE_RATCHET = 954;
 
 export interface UntypedSource {
   file: string;

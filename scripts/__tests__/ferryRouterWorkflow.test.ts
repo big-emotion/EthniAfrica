@@ -13,7 +13,7 @@ describe("Ferry router workflow", () => {
   it("pushes agent changes with a GitHub App token", () => {
     expect(workflow).toContain("id: ferry-token");
     expect(workflow).toContain(
-      "uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0"
+      "uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0"
     );
     expect(workflow).toContain("app-id: ${{ secrets.FERRY_APP_ID }}");
     expect(workflow).toContain("private-key: ${{ secrets.FERRY_PRIVATE_KEY }}");
