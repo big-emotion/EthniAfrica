@@ -10,6 +10,37 @@ the `1.x` tags predate the changelog and were never accompanied by release notes
 
 ## [Unreleased]
 
+## [5.13.0] - 2026-12-03
+
+### Added
+
+- Block comments on the search result page: a reader can comment on a block,
+  reply and report a comment through the API; comments, replies and reports
+  are stored on `flags` (migration 117, #2107, #2108, #2111).
+- Reader account, opened by the link that confirms a first comment, with
+  account erasure (migration 118, #2110).
+- Moderation inbox grouped by fiche and block (#2109).
+- Public agent: read-only MCP server at `/api/v2/mcp`, a proposal tool that
+  opens one GitHub issue per name, its install page, and the scripts and prompt
+  of the daily proposals routine (#2009, #2056, #2079, #2060).
+- Family name Bagayoko: the status of its origin is documented (#2091).
+
+### Changed
+
+- Premium editorial pass on the AFRIK corpus: 372 fiches revised across
+  peoples (174), family names (90), countries (48), languages (35) and
+  language families (25), with their sources, name histories and
+  classification statuses (#2007, #2013, #2014, #2015, #2017, #2021, #2027,
+  #2030, #2084, #2138, #2141).
+- `PPL_LUBA` is classified `colonial-legacy` (the Belgian Luba-Katanga /
+  Luba-Kasaï split); the « Nommer » dossier figures follow the corpus (#2141).
+
+### Security
+
+- Dependency updates, including `next` 16.5.0, `dompurify` 3.5.1,
+  `cross-spawn` 7.1.2, `follow-redirects` 1.16.3 and `fast-uri` 3.1.9 (#1991,
+  #1992, #2036, #2102, #2122, #2140).
+
 ## [5.12.1] - 2026-11-23
 
 ### Security
@@ -2101,7 +2132,8 @@ the public API, the data model, and the frontend were all replaced.
 - Duplicate migration prefixes (`008_`, `015_`) resolved.
 - Endonym now takes primacy over exonym in the country page names row.
 
-[Unreleased]: https://github.com/big-emotion/ethniafrica/compare/v5.12.1...HEAD
+[Unreleased]: https://github.com/big-emotion/ethniafrica/compare/v5.13.0...HEAD
+[5.13.0]: https://github.com/big-emotion/ethniafrica/compare/v5.12.1...v5.13.0
 [5.12.1]: https://github.com/big-emotion/ethniafrica/compare/v5.12.0...v5.12.1
 [5.12.0]: https://github.com/big-emotion/ethniafrica/compare/v5.11.0...v5.12.0
 [5.11.0]: https://github.com/big-emotion/ethniafrica/compare/v5.10.0...v5.11.0
