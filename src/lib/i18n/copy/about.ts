@@ -83,7 +83,7 @@ export const aboutCopy: Record<Language, AboutCopy> = {
       title: "Ce que vous pouvez explorer",
       paragraphs: [
         "Vous pouvez chercher un nom, retrouver ses différentes formes, situer les populations et les langues concernées, puis consulter les sources pour aller plus loin.",
-        "Les articles développent une question. Les vidéos proposent un premier éclairage. La rubrique Parcourir permet de poursuivre la recherche à votre rythme.",
+        "Nos vidéos, publiées sur nos réseaux sociaux, proposent un premier éclairage. La rubrique Parcourir permet de poursuivre la recherche à votre rythme.",
       ],
       accessModes: [
         {
