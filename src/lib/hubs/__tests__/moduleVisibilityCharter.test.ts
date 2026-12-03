@@ -5,8 +5,8 @@
  * This is written down as a test because the failure it guards against is
  * invisible: the quiz shipped complete — route, page, 11 879 questions — and
  * hung from `NEXT_PUBLIC_FEATURE_QUIZ`. Unset, the page answered `notFound()`
- * and the hub dropped the entry, so recette served a Jouer panel with three
- * games and no quiz, and nothing anywhere was red. A module a reader cannot
+ * and the hub dropped the entry, so recette served a panel with no quiz, and
+ * nothing anywhere was red. A module a reader cannot
  * reach is not a module; it is unmerged work.
  */
 import { readdirSync, readFileSync, statSync } from "node:fs";
@@ -22,8 +22,6 @@ import {
 } from "@/lib/hubs/moduleRegistry";
 import { getModuleHref } from "@/lib/hubs/moduleHref";
 import { isModuleOffered } from "@/lib/hubs/moduleOffer";
-import { getAxisForPage, getAxisHubRoute } from "@/lib/hubs/axisRoutes";
-import { getSiteTree } from "@/lib/siteTree";
 
 const SOURCE_ROOT = join(process.cwd(), "src");
 
@@ -58,9 +56,7 @@ describe("module visibility charter", () => {
   // @req REQ-114
   it("gives every declared module a link", () => {
     for (const definition of MODULE_DEFINITIONS) {
-      const href = definition.gameSlug
-        ? `${getAxisHubRoute("fr", "jeux")}/${definition.gameSlug}`
-        : getModuleHref(definition, "fr");
+      const href = getModuleHref(definition, "fr");
 
       expect(href, `${definition.id} resolves to no route`).toBeTruthy();
     }
@@ -89,48 +85,6 @@ describe("module visibility charter", () => {
           (definition) => !definition.unlisted
         )
       );
-    }
-  });
-
-  /**
-   * An unlisted module is relegated, never retired — otherwise `unlisted`
-   * becomes the feature flag this file exists to forbid, wearing a new word.
-   * It keeps its route, it keeps the axis crumb its URL promises, and it keeps
-   * a line in the exhaustive index a reader reaches when the menu did not
-   * offer what they were after.
-   */
-  // @req REQ-114
-  it("keeps an unlisted module routed, on its axis and in the site plan", () => {
-    // A ready module withdrawn from the menu stays in the site plan. A draft
-    // withdrawn from the Articles menu (nommer, frise, regards-colonisation)
-    // is withheld from the plan too, exactly as a draft always was.
-    const unlisted = MODULE_DEFINITIONS.filter(
-      (definition) =>
-        definition.unlisted && definition.editorialReadiness === "ready"
-    );
-
-    expect(
-      unlisted.length,
-      "no module exercises the unlisted state"
-    ).toBeGreaterThan(0);
-
-    const planned = new Set(
-      getSiteTree("fr").flatMap((section) =>
-        section.links.map((link) => link.href)
-      )
-    );
-
-    for (const definition of unlisted) {
-      const href = getModuleHref(definition, "fr");
-      expect(href, `${definition.id} is unlisted and unroutable`).toBeTruthy();
-      expect(
-        getAxisForPage(definition.page),
-        `${definition.id} lost the axis its URL promises`
-      ).toBe(definition.accessMode);
-      expect(
-        planned,
-        `${definition.id} is unlisted and absent from the site plan`
-      ).toContain(href);
     }
   });
 
@@ -172,45 +126,7 @@ describe("module visibility charter", () => {
   });
 
   /**
-   * The distinction the charter insists on: a draft module is not hidden and
-   * not unbuilt. It is reachable — by URL, by the header, by a crawler — and
-   * simply not yet worth being invited into. That is what separates this
-   * field from `NEXT_PUBLIC_FEATURE_QUIZ`, which made a finished route answer
-   * `notFound()` on one machine and serve on another.
-   */
-  // @req REQ-114
-  it("leaves a module in preparation reachable, listed and routed", () => {
-    const drafts = MODULE_DEFINITIONS.filter(
-      (definition) => definition.editorialReadiness === "draft"
-    );
-
-    expect(
-      drafts.length,
-      "no module exercises the draft state"
-    ).toBeGreaterThan(0);
-
-    for (const definition of drafts) {
-      const href = definition.gameSlug
-        ? `${getAxisHubRoute("fr", "jeux")}/${definition.gameSlug}`
-        : getModuleHref(definition, "fr");
-      expect(href, `${definition.id} is draft and unroutable`).toBeTruthy();
-      // A draft is listed as Bientôt unless it was withdrawn from the menu
-      // outright, as the old dossier surfaces were from the Articles axis.
-      if (!definition.unlisted) {
-        expect(getNavModules(definition.accessMode)).toContainEqual(definition);
-      }
-    }
-  });
-
-  /**
-   * Readiness and availability answer different questions, so nothing may
-   * make one stand in for the other: a `static` module has no table to
-   * consult, and marking it draft is the only way to say it is not ready.
-   * Tying readiness to `availability === "data"` would have left
-   * `regards-colonisation` permanently mature.
-   */
-  /**
-   * The other side of the same coin: reachable, and not invited. The charter
+   * A draft module is reachable, and not invited. The charter
    * asks for the inert row on *every* surface that lists modules, and the one
    * that broke the rule is the header — it resolved clickability from
    * `getModuleHref` alone, which answers "does this route exist", never "is it
@@ -229,27 +145,5 @@ describe("module visibility charter", () => {
         `${definition.id} is offered against its declared readiness`
       ).toBe(definition.editorialReadiness !== "draft");
     }
-  });
-
-  // @req REQ-114
-  it("lets a static module be declared unready", () => {
-    const colonisation = MODULE_DEFINITIONS.find(
-      (definition) => definition.id === "regards-colonisation"
-    );
-
-    expect(colonisation?.availability).toBe("static");
-    expect(colonisation?.editorialReadiness).toBe("draft");
-  });
-
-  /** The derived corpus now gives Appellations enough breadth to be offered. */
-  // @req REQ-114
-  it("offers Appellations once the published people fiches feed its corpus", () => {
-    const noms = MODULE_DEFINITIONS.find(
-      (definition) => definition.id === "noms"
-    );
-
-    expect(noms?.availability).toBe("data");
-    expect(noms?.dataSource).toBe("afrik_people_names");
-    expect(noms?.editorialReadiness).toBe("ready");
   });
 });

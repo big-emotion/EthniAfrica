@@ -6,11 +6,11 @@ import { getTranslation } from "@/lib/translations";
 /**
  * A hub blurb describes the axis, not the reader.
  *
- * The three axes are still filed by one criterion — what a reader hands in,
- * what the axis hands back — but that is the shelving rule, and stating it
- * as « il arrive avec…, il repart avec… » spent the opening sentence of
- * three pages, and their three meta descriptions, on a figure of speech
- * where a description was owed. These tests assert the frame that replaced
+ * The axis is filed by one criterion — what a reader hands in, what the
+ * axis hands back — but that is the shelving rule, and stating it as
+ * « il arrive avec…, il repart avec… » spent the opening sentence of the
+ * hub pages, and their meta descriptions, on a figure of speech where a
+ * description was owed. These tests assert the frame that replaced
  * it without pinning the prose: the wording stays editorial.
  */
 describe("hub blurbs", () => {
@@ -22,7 +22,7 @@ describe("hub blurbs", () => {
   it("titles the header panel plainly", () => {
     expect(hubs.menuLabel).toBe("Menu");
   });
-  const axes = ["atlas", "dossiers", "jeux"] as const;
+  const axes = ["atlas"] as const;
 
   // The hub paragraph renders inside max-w-[58ch]; past ~140 characters it
   // overflows the two lines the layout reserves for it.
@@ -72,13 +72,6 @@ describe("hub blurbs", () => {
       expect(hubs[axis].blurb.length).toBeLessThanOrEqual(BLURB_MAX_LENGTH);
     }
   });
-
-  // @req REQ-114
-  it("gives each axis its own promise rather than a shared template", () => {
-    const blurbs = axes.map((axis) => hubs[axis].blurb);
-
-    expect(new Set(blurbs).size).toBe(axes.length);
-  });
 });
 
 /**
@@ -92,7 +85,7 @@ describe("hub blurbs", () => {
  */
 describe("header panel blurbs", () => {
   const { hubs } = getTranslation("fr");
-  const axes = ["atlas", "dossiers", "jeux"] as const;
+  const axes = ["atlas"] as const;
 
   // `.sh-panel-blurb` caps at 52ch and sits on the panel header row, above
   // the module grid, which reserves two lines for it. 104 is those two lines.
@@ -101,16 +94,11 @@ describe("header panel blurbs", () => {
   const MENU_BLURB_MAX_LENGTH = 2 * 52;
 
   // @req REQ-113
-  it("describes the articles for the Articles axis and names modules for the other panels", () => {
+  it("names the modules listed under the panel", () => {
     for (const axis of axes) {
-      if (axis === "dossiers") {
-        // The panel describes the articles, in either locale.
-        expect(hubs[axis].menuBlurb).toMatch(/sujets|subjects/);
-      } else {
-        expect(
-          modulesNamedIn(axis, hubs[axis].menuBlurb).length
-        ).toBeGreaterThanOrEqual(2);
-      }
+      expect(
+        modulesNamedIn(axis, hubs[axis].menuBlurb).length
+      ).toBeGreaterThanOrEqual(2);
     }
   });
 
@@ -135,7 +123,7 @@ describe("header panel blurbs", () => {
 /**
  * The band above a hub names the page, not the product.
  *
- * It used to fall back to the product name, so `/fr/dossiers` opened on the
+ * It used to fall back to the product name, so a hub opened on the
  * brand qualifier — already spelled out in the bar directly above it — and told
  * a reader nothing about where they stood. The title the
  * band now carries states the axis *and* what the axis leads into, which is
@@ -143,7 +131,7 @@ describe("header panel blurbs", () => {
  */
 describe("hub page titles", () => {
   const { hubs, title } = getTranslation("fr");
-  const axes = ["atlas", "dossiers", "jeux"] as const;
+  const axes = ["atlas"] as const;
 
   // @req REQ-114
   it("keeps the short axis labels on the canonical access-mode map", () => {
@@ -158,12 +146,5 @@ describe("hub page titles", () => {
       expect(hubs[axis].pageTitle).toMatch(/peuples d'Afrique$/);
       expect(hubs[axis].pageTitle).not.toBe(title);
     }
-  });
-
-  // @req REQ-114
-  it("gives each axis its own band title", () => {
-    const pageTitles = axes.map((axis) => hubs[axis].pageTitle);
-
-    expect(new Set(pageTitles).size).toBe(axes.length);
   });
 });

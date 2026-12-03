@@ -25,35 +25,12 @@ export const TRAIL_PAGE_LABELS: Record<Language, Record<PageType, string>> = {
     about: "À propos",
     approach: "Notre démarche",
     sources: "Sources",
-    anecdotes: "Anecdotes",
-    proverbs: "Proverbes",
-    discoveries: "Découvertes",
-    names: "Appellations",
     // The public word DEC-038 gives the patronyme, which is why the trail
     // reads "nom" where the code says `patronymes`. Plural because the crumb
-    // points at the index, alongside "Peuples", "Pays" and "Appellations".
+    // points at the index, alongside "Peuples" and "Pays".
     patronymes: "Noms",
-    compare: "Comparer",
-    migrations: "Migrations",
-    quiz: "Quiz",
-    colonization: "Colonisation & résistances",
-    // Shorter than the module's own label ("Qui a donné ce nom ?"), which is a
-    // question and would wrap the crumb on a phone. The trail names the
-    // destination; the menu asks the question.
-    nommer: "Nommer",
-    dossierProportions: "Proportions",
-    dossierPopulations: "Populations",
-    dossierRessources: "Ressources",
-    dossierKongo: "Le royaume Kongo",
-    dossierLuba: "Luba : pouvoir et mémoire",
-    dossierLunda: "Lunda : alliances et circulations",
-    dossierSpiritualitesKongo:
-      "Spiritualités kongo : objets et transformations",
     glossary: "Glossaire",
-    wallpapers: "Fonds d’écran",
     atlasHub: ACCESS_MODE_LABELS.atlas,
-    dossiersHub: ACCESS_MODE_LABELS.dossiers,
-    jeuxHub: ACCESS_MODE_LABELS.jeux,
   },
 };
 
@@ -65,7 +42,7 @@ const fr = {
    * How the trail names a path segment the slug table does not address.
    *
    * Two kinds of segment end up here. The first sits below a fiche
-   * (`liens`, `score`). The second is a page that `PageType` deliberately
+   * (`liens`). The second is a page that `PageType` deliberately
    * ignores: the legal notices, the account and admin screens, the error
    * report. Those address no module of the corpus, so giving them a
    * `PageType` would widen a union that means "an addressable resource"
@@ -78,7 +55,6 @@ const fr = {
    */
   segments: {
     liens: "Liens",
-    score: "Score",
     accessibilite: "Accessibilité",
     admin: "Administration",
     assistant: "Claude et ChatGPT",
@@ -94,19 +70,6 @@ const fr = {
     "politique-de-donnees": "Politique de données",
     "report-error": "Signaler une erreur",
     signalements: "Signalements",
-    // The comparison's own segment: `/fr/comparer/peuples/PPL_A,PPL_B`
-    // names what is being compared before it names the pair.
-    peuples: "Peuples",
-    pays: "Pays",
-    familles: "Familles",
-    // The five chapters of the Nommer dossier. They are segments rather
-    // than page types on purpose (see NOMMER_CHAPTER_SLUGS in routing.ts),
-    // so this map is the only place the trail can learn their words.
-    "le-peuple": "Le peuple",
-    "le-pays": "Le pays",
-    "la-personne": "La personne",
-    "la-langue": "La langue",
-    "la-chose": "La chose",
   } as Record<string, string>,
   /**
    * Prefixes the fiche a reader arrived from. Provenance, not ancestry:

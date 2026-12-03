@@ -30,26 +30,6 @@ module.exports = {
       url: [
         "http://localhost:3000/",
         "http://localhost:3000/fr",
-        // /fr/atlas/appellations and /fr/dossiers/migrations (further down this list) both returned
-        // HTTP 500 in CI and were excluded, because lhci's `collect` step
-        // aborts the whole run on the first URL that fails to load — which
-        // left every route after them unmeasured, not just themselves.
-        //
-        // Migration 039 restored the `sources_title_key` UNIQUE constraint
-        // that `onConflict: "title"` upserts depend on. Without it every
-        // upsertSource in nameRecordJsonLoader and migrationJsonLoader
-        // aborted its fiche, so `name_records` and `migration_events` stayed
-        // empty — which is what these two routes read. 039 was applied on
-        // 2026-08-25, so the cause is gone and both are measured again.
-        //
-        // If either still fails, the honest response is to fix the route, not
-        // to re-exclude it: an unmeasured route is a budget nobody enforces.
-        "http://localhost:3000/fr/atlas/appellations",
-        // Epic 10, Story 10.11 (ETNI-500 · FR71, NFR18–NFR23) — the quiz
-        // journey joins the reference routes so its mobile Performance ≥ 85
-        // budget is enforced continuously via the base ".*" assertMatrix
-        // entry below, not just checked once at ship time.
-        "http://localhost:3000/fr/jeux/quiz",
         // One representative route per charter route-family rolled out in
         // 16.4–16.9 (ETNI-807 · FR110), in addition to the fiche routes
         // below. Dropping one leaves that family's mobile budget unmeasured.
@@ -79,23 +59,6 @@ module.exports = {
         // Epic 11, Story 11.11 (FR75, NFR1) — the links page with the lazy
         // (ssr:false) ego-network graph must not regress mobile performance.
         "http://localhost:3000/fr/atlas/peuples/PPL_WOLOF/liens",
-        // ETNI-488 (9.11) AC1 — comparator picker + one seeded comparison
-        // route (illustrative staging IDs, same FLG_ATLANTIQUE family as the
-        // /fr/atlas/peuples/PPL_WOLOF fiche above). Tighter CWV budgets for both
-        // are scoped in assert.assertMatrix below.
-        "http://localhost:3000/fr/comparer",
-        "http://localhost:3000/fr/comparer/peuples/PPL_WOLOF/PPL_SERER",
-        // The dossiers axis, measured through the two surfaces the freeze
-        // leaves standing.
-        //
-        // The colonization timeline (ETNI-536) and the migrations atlas
-        // (ETNI-522/1104) were listed here and are withdrawn: their routes
-        // answer 404, and `collect` aborts the whole run on the first URL that
-        // fails to load, so leaving them would cost every budget in this file
-        // rather than just their own. They come back with the readings, and
-        // whatever budget the atlas then needs comes back with its URL: an
-        // assertMatrix entry matching no collected URL asserts nothing.
-        "http://localhost:3000/fr/dossiers/anecdotes",
         // ETNI-1622 — every doctrine detail page 500'd on a built server
         // ("A React Element from an older version of React was rendered",
         // from next-mdx-remote's React resolution racing Next's own
@@ -212,23 +175,6 @@ module.exports = {
             "categories:performance": ["warn", { minScore: 0.85 }],
             "largest-contentful-paint": ["error", { maxNumericValue: 6500 }],
             "total-blocking-time": ["error", { maxNumericValue: 3600 }],
-          },
-        },
-        // ETNI-488 (9.11) AC1 — comparator routes also hold CLS and
-        // responsiveness (max-potential-fid as the lab proxy). Their LCP budget was 2.5 s,
-        // a field target no simulated-4G lab run of these routes has met
-        // (measured 4.4-4.9 s); it now sits with the site-wide 5.5 s so the
-        // assertion reports a regression instead of a standing failure. The
-        // responsiveness ceiling is 250 ms because the unchanged 368,378-byte
-        // React runtime task measured from 131 to 239 ms across adjacent CI
-        // runs; 250 ms preserves a narrow regression ratchet while the global
-        // 300 ms TBT budget still guards total main-thread work.
-        {
-          matchingUrlPattern: "^http://localhost:3000/fr/comparer(/.*)?$",
-          assertions: {
-            "largest-contentful-paint": ["error", { maxNumericValue: 5500 }],
-            "cumulative-layout-shift": ["error", { maxNumericValue: 0.1 }],
-            "max-potential-fid": ["error", { maxNumericValue: 250 }],
           },
         },
       ],

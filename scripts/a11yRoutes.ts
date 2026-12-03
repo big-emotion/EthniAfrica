@@ -1,16 +1,12 @@
 import type { Language } from "@/types/shared";
-import { DISCOVERY_SLUGS } from "@/lib/discoveries/slugs";
 import {
-  COMPARE_ENTITY_SEGMENTS,
   getCountryRoute,
   getFamilyRoute,
   getLocalizedRoute,
-  getNommerChapterRoute,
   getPeopleLinksRoute,
   getPeopleRoute,
   getStaticPageRoute,
 } from "@/lib/routing";
-import { isModulePublished } from "@/lib/hubs/moduleOffer";
 
 /**
  * The live Next.js routes the axe gate audits, in one importable module.
@@ -39,23 +35,9 @@ import { isModulePublished } from "@/lib/hubs/moduleOffer";
  * measure the redirect, not the admin/moderation charter chrome. The
  * segment after `admin` has no slug-table entry, so it is written out.
  *
- * The comparator journey (Epic 9, ETNI-485 · FR44) contributes its picker
- * shell and one seeded comparison, reusing FLG ids already known good above
- * so the route does not depend on unverified seed ids.
- *
  * The links page (Epic 11, Story 11.11 · AR20) mounts the EgoNetworkGraph
  * lazily (next/dynamic ssr:false); this gate keeps the graph's keyboard/ARIA
  * contract at zero serious/critical.
- *
- * The migrations route (Epic 12, Story 12.10 · ETNI-523 · FR84) audits the
- * server-rendered baseline: both the "Carte" and "Récit" tab panels are
- * `forceMount`-ed, so one load covers the Récit text equivalent plus the
- * inactive Carte panel's static markup. Interactive states need real DOM
- * interaction and live in e2e/migrations-atlas-a11y.spec.ts.
- *
- * The quiz route (Epic 10, Story 10.11 · ETNI-500 · FR71) audits the
- * server-rendered segment picker, for the same reason and with the same
- * division of labour with e2e/quiz-journey-a11y.spec.ts.
  *
  * The doctrine routes (ETNI-1622) are this gate's only coverage of an MDX
  * render through next-mdx-remote/rsc: every detail page 500'd on a built
@@ -67,7 +49,6 @@ import { isModulePublished } from "@/lib/hubs/moduleOffer";
  */
 const liveRoutesFor = (locale: Language): string[] => [
   `/${locale}`,
-  getLocalizedRoute(locale, "names"),
   getLocalizedRoute(locale, "peoples"),
   getLocalizedRoute(locale, "search"),
   // The bare search route above audits the empty state only. These two cover
@@ -82,40 +63,7 @@ const liveRoutesFor = (locale: Language): string[] => [
   getFamilyRoute(locale, "FLG_BANTU"),
   getPeopleRoute(locale, "PPL_WOLOF"),
   getCountryRoute(locale, "SEN"),
-  getLocalizedRoute(locale, "compare"),
-  `${getLocalizedRoute(locale, "compare")}/${COMPARE_ENTITY_SEGMENTS[locale].families}/FLG_BANTU/FLG_MANDE`,
   getPeopleLinksRoute(locale, "PPL_WOLOF"),
-  ...(isModulePublished("frise")
-    ? [getLocalizedRoute(locale, "migrations")]
-    : []),
-  getLocalizedRoute(locale, "quiz"),
-  ...(isModulePublished("regards-colonisation")
-    ? [getLocalizedRoute(locale, "colonization")]
-    : []),
-  ...(isModulePublished("nommer")
-    ? [
-        getLocalizedRoute(locale, "nommer"),
-        // One chapter, not five: they share a renderer, so auditing the fifth
-        // would audit the same tree four more times. `la-langue` is the one
-        // carrying a table and a set of name pairs, which is where the
-        // accessibility work is.
-        getNommerChapterRoute(locale, "la-langue"),
-      ]
-    : []),
-  // The one reading the freeze leaves standing, so withdrawing the dossiers
-  // does not withdraw the axis from this gate as well. The hub is deliberately
-  // not here: `qualityGateRoutes.test.ts` keeps every axis landing page out of
-  // both browser gates, and that rule does not bend for a freeze.
-  getLocalizedRoute(locale, "anecdotes"),
-  // Where a production is played (REQ-181, DEC-059): the entry that carries
-  // the consent facade and, once a reader clicks, a third-party frame. The
-  // result page's shelf navigates here and owns no player. Not the section
-  // route: it only redirects to the deck's first entry, so auditing it would
-  // audit whichever entry the catalogue happens to lead with. Composed from the
-  // slug table, so withdrawing the record fails here instead of turning into a
-  // 404 the gate reports as a clean run. The Lighthouse gate visits it too,
-  // which is why it must be audited here first (lighthouseAxeCoverage.test.ts).
-  `${getLocalizedRoute(locale, "discoveries")}/${DISCOVERY_SLUGS["video:origine-du-nom-mande"][locale]}`,
   getLocalizedRoute(locale, "doctrine"),
   `${getLocalizedRoute(locale, "doctrine")}/classifications-contestees`,
 ];

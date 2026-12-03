@@ -1,20 +1,11 @@
 import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
-import type { SearchCompanionsData } from "@/api/v2/schemas/searchCompanions";
 import { NameAddressProvider } from "@/components/search/NameAddressProvider";
 import { SearchFeed } from "@/components/search/SearchFeed";
 import { getLocalizedRoute, getNameAnswerRoute } from "@/lib/routing";
 import type { NameAnswer } from "@/lib/search/nameAnswer";
 import type { SearchResult } from "@/types/afrik-frontend";
-
-const noCompanions: SearchCompanionsData = {
-  subjects: [],
-  shorts: { count: 0, items: [] },
-  anecdotes: { count: 0, items: [] },
-  proverbs: { count: 0, items: [] },
-  quiz: { count: 0, item: null },
-};
 
 const emptyNaming: SearchResult["naming"] = {
   forms: [],
@@ -43,7 +34,6 @@ function renderFeed(
       results={subjects}
       subjects={subjects}
       leads={[]}
-      companions={noCompanions}
       nameAnswers={nameAnswers}
     />
   );
@@ -125,7 +115,6 @@ describe("a misspelling of a reviewed term", () => {
         subjects={[]}
         leads={[]}
         nameSuggestions={["Pygmée"]}
-        companions={noCompanions}
       />
     );
 
@@ -173,7 +162,6 @@ describe("a query no name answers to", () => {
         results={[]}
         subjects={[]}
         leads={leads}
-        companions={noCompanions}
       />
     );
   }
@@ -216,7 +204,6 @@ describe("a query no name answers to", () => {
           results={[]}
           subjects={[]}
           leads={leads}
-          companions={noCompanions}
         />
       </NameAddressProvider>
     );
@@ -241,52 +228,5 @@ describe("empty structured fields are not declared silences", () => {
     renderFeed("Lingala", [subject("people", "PPL_LINGALA", "Lingala")]);
 
     expect(screen.queryByText(/attestation datée/i)).toBeNull();
-  });
-});
-
-// @req REQ-180
-describe("a missing short is not a missing source", () => {
-  // The empty slot said « Aucune source que nous avons lue… » for a name whose
-  // fiche holds sources: absence of a video is not absence of knowledge.
-  // @req REQ-180
-  it("never claims that no source answers the name", () => {
-    const related: SearchCompanionsData = {
-      ...noCompanions,
-      subjects: [{ entityType: "people", entityId: "PPL_LINGALA" }],
-      shorts: {
-        count: 1,
-        items: [
-          {
-            id: "short-kikongo",
-            href: "/fr/decouvertes/kikongo",
-            name: "Kikongo",
-            description: "D’où vient le nom Kikongo ?",
-            publishedAt: "2026-09-01",
-            durationSeconds: 58,
-            watchUrl: "https://example.org/watch",
-            poster: { src: "/p.jpg", alt: "Kikongo", width: 90, height: 160 },
-            source: { title: "EthniAfrica", url: null, tier: "referenced" },
-            match: {
-              relation: "linked-family",
-              entityType: "languageFamily",
-              entityId: "FLG_BANTU",
-            },
-          },
-        ],
-      },
-    };
-    render(
-      <SearchFeed
-        query="Lingala"
-        language="fr"
-        state="exact"
-        results={[subject("people", "PPL_LINGALA", "Lingala")]}
-        subjects={[subject("people", "PPL_LINGALA", "Lingala")]}
-        leads={[]}
-        companions={related}
-      />
-    );
-
-    expect(screen.queryByText(/aucune source/i)).toBeNull();
   });
 });

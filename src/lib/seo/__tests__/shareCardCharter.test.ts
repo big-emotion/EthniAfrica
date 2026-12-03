@@ -9,7 +9,7 @@ import { SHARE_CARD_THEME } from "@/lib/seo/shareCard";
  * parchment, in the product's own faces, and its colours come from the token
  * spine like every other surface.
  *
- * The failure this prevents is measured, not hypothetical. Four routes emit a
+ * The failure this prevents is measured, not hypothetical. Four routes emitted a
  * card and each declared its own ground; three of them agreed on a cold slate
  * gradient that exists nowhere else in the product, so the surface a reader
  * meets *before* the site — in a feed, in a message — was the one surface that
@@ -96,7 +96,8 @@ describe("the card a reader meets before the site", () => {
   // @req REQ-019
   it("lets no card declare a ground of its own", () => {
     const drawings = cardDrawings();
-    expect(drawings.length).toBeGreaterThanOrEqual(3);
+    // Only proves the walk found something; the count moves with the routes.
+    expect(drawings.length).toBeGreaterThan(0);
 
     for (const source of drawings) {
       const code = read(source);

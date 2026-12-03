@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 
 import { GLOSSARY_ENTRIES } from "@/lib/glossaire/entries";
-import { getLocalizedRoute, getNommerChapterRoute } from "@/lib/routing";
+import { getLocalizedRoute } from "@/lib/routing";
 
 import GlossairePage from "../page";
 
@@ -58,23 +58,6 @@ describe("the glossary page", () => {
         expected.slice(0, 40).replace(/\s/g, " ")
       );
     }
-  });
-
-  // Each entry leads back into the dossier. Without it a glossary is an
-  // annexe nobody returns from.
-  // @req REQ-144
-  it("sends a term back to the chapter that puts it to work", async () => {
-    const { container } = render(await GlossairePage({ params: FR }));
-    const entry = GLOSSARY_ENTRIES.find((candidate) => candidate.chapterRef);
-
-    const link = container
-      .querySelector(`#terme-${entry.id}`)
-      ?.querySelector("a");
-
-    expect(link).toHaveAttribute(
-      "href",
-      getNommerChapterRoute("fr", entry.chapterRef)
-    );
   });
 
   // The first draft announced "Trente termes" over thirty-one entries. A count

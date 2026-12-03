@@ -346,7 +346,7 @@ describe("PageLayout — the section band a fiche must not raise", () => {
  *
  * It carried the product logo and, whenever a route passed no title of its
  * own, the product name — both already on screen in the bar immediately
- * above. On the three hubs that made the tallest element of the page a second
+ * above. On the hubs that made the tallest element of the page a second
  * copy of the masthead, under which the trail had already come and gone. The
  * band now states the page or is not raised at all, and the trail reads as
  * what follows a title rather than what precedes a logo.
@@ -354,9 +354,9 @@ describe("PageLayout — the section band a fiche must not raise", () => {
 describe("PageLayout — the band names the page, not the product", () => {
   // @req REQ-043
   it("carries no brand mark beside the title", () => {
-    mockPathname = getLocalizedRoute("fr", "dossiersHub");
+    mockPathname = getLocalizedRoute("fr", "about");
     render(
-      <PageLayout language="fr" title="Comprendre les peuples d'Afrique">
+      <PageLayout language="fr" title="À propos">
         <p>corps</p>
       </PageLayout>
     );
@@ -367,7 +367,7 @@ describe("PageLayout — the band names the page, not the product", () => {
 
   // @req REQ-043
   it("raises no band at all rather than falling back to the product name", () => {
-    mockPathname = getLocalizedRoute("fr", "dossiersHub");
+    mockPathname = getLocalizedRoute("fr", "about");
     render(
       <PageLayout language="fr">
         <p data-testid="content">corps</p>

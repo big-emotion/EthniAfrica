@@ -1,5 +1,6 @@
 import { getNameAnswerRoute } from "@/lib/routing";
 import { isLocale } from "@/lib/locale";
+import type { Language } from "@/types/shared";
 
 // Kept as data: the spellings are corpus names, not interface copy.
 import retiredStoryNames from "./retiredStoryNames.json";
@@ -58,10 +59,18 @@ export function resolveRetiredSectionPath(pathname: string): string | null {
   if (!head) return null;
 
   const tail = rest.slice(head.length + 1);
+  return STORY_HEADS.has(head) ? retiredStoryRoute(locale, tail) : `/${locale}`;
+}
+
+/**
+ * Where a retired story (a discovery or an article) is read now: the result
+ * page of the name it explained, or the home page. The public search API
+ * still lists the shorts, and links them here rather than through a 308.
+ */
+// @req REQ-091
+export function retiredStoryRoute(language: Language, slug: string): string {
   // Own keys only: `/fr/dossiers/constructor` must not read the prototype.
-  const name =
-    STORY_HEADS.has(head) && Object.hasOwn(STORY_NAMES, tail)
-      ? STORY_NAMES[tail]
-      : undefined;
-  return name ? getNameAnswerRoute(locale, name) : `/${locale}`;
+  return Object.hasOwn(STORY_NAMES, slug)
+    ? getNameAnswerRoute(language, STORY_NAMES[slug])
+    : `/${language}`;
 }

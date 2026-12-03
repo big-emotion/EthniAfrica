@@ -10,20 +10,15 @@ describe("feed lenses", () => {
   // lens with no content is not offered rather than offered with a zero.
   // @req REQ-178
   it("offers « Tout » alone when nothing else has content", () => {
-    expect(
-      buildFeedLenses({ shorts: 0, stories: 0, quiz: 0, fiches: 0 }, labels)
-    ).toEqual([{ id: "all", label: "Tout" }]);
+    expect(buildFeedLenses({ fiches: 0 }, labels)).toEqual([
+      { id: "all", label: "Tout" },
+    ]);
   });
 
   // @req REQ-178
-  it("lists the lenses that have content, in the validated order, each with its count", () => {
-    expect(
-      buildFeedLenses({ shorts: 5, stories: 3, quiz: 1, fiches: 98 }, labels)
-    ).toEqual([
+  it("lists the fiches lens with its count when fiches were found", () => {
+    expect(buildFeedLenses({ fiches: 98 }, labels)).toEqual([
       { id: "all", label: "Tout" },
-      { id: "shorts", label: "Shorts", count: 5 },
-      { id: "stories", label: "Récits", count: 3 },
-      { id: "quiz", label: "Jeux", count: 1 },
       { id: "fiches", label: "Fiches", count: 98 },
     ]);
   });
@@ -32,14 +27,12 @@ describe("feed lenses", () => {
   // @req REQ-198
   it("puts the timeline first, without a count, when a name history exists", () => {
     expect(
-      buildFeedLenses(
-        { timeline: 1, shorts: 2, stories: 0, quiz: 0, fiches: 3 },
-        labels
-      ).map(({ id, count }) => [id, count])
+      buildFeedLenses({ timeline: 1, fiches: 3 }, labels).map(
+        ({ id, count }) => [id, count]
+      )
     ).toEqual([
       ["timeline", undefined],
       ["all", undefined],
-      ["shorts", 2],
       ["fiches", 3],
     ]);
   });
@@ -51,16 +44,5 @@ describe("feed lenses", () => {
   it("opens on the timeline only when a name history exists", () => {
     expect(defaultFeedLens(1)).toBe("timeline");
     expect(defaultFeedLens(0)).toBe("all");
-  });
-
-  // @req REQ-178
-  it("never carries a zero or a missing count onto a tab", () => {
-    const lenses = buildFeedLenses(
-      { shorts: 0, stories: 2, quiz: 0, fiches: 7 },
-      labels
-    );
-
-    expect(lenses.map(({ id }) => id)).toEqual(["all", "stories", "fiches"]);
-    for (const lens of lenses.slice(1)) expect(lens.count).toBeGreaterThan(0);
   });
 });

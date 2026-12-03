@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { frenchPathForLegacyEnglish } from "@/lib/legacyEnglishPaths";
+import { resolveRetiredSectionPath } from "@/lib/retiredSectionPaths";
 import { getPageFromRoute } from "@/lib/routing";
 
 describe("frenchPathForLegacyEnglish", () => {
@@ -60,7 +61,9 @@ describe("frenchPathForLegacyEnglish", () => {
   });
 
   // Every French target of the head table must be a live page type, or the
-  // redirect would land a retired English link on a 404.
+  // redirect would land a retired English link on a 404. A target inside a
+  // section ETNI-2205 removed is sent on, in the same 308, to the page that
+  // replaced it — the home page or a name's result page.
   // @req REQ-140
   it("lands every translated head on a page the site serves", () => {
     for (const english of [
@@ -83,10 +86,13 @@ describe("frenchPathForLegacyEnglish", () => {
       "/en/wallpapers",
       "/en/games",
     ]) {
+      const french = frenchPathForLegacyEnglish(english);
+      const landing = resolveRetiredSectionPath(french) ?? french;
+
       expect(
-        getPageFromRoute(frenchPathForLegacyEnglish(english)),
-        english
-      ).not.toBeNull();
+        landing === "/fr" || getPageFromRoute(landing) !== null,
+        `${english} lands on ${landing}`
+      ).toBe(true);
     }
   });
 });

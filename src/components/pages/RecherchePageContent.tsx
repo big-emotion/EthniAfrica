@@ -785,7 +785,6 @@ export function RecherchePageContent({
               nameAnswers={nameAnswers}
               wordAnswers={wordAnswers}
               nameSuggestions={nameSuggestions}
-              companions={companions}
               resultCount={counts.all}
               presentation={feedPresentation}
               relation={relation ?? undefined}
