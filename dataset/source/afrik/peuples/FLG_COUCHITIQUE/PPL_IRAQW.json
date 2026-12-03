@@ -119,6 +119,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ap22qh5",
             "period": {
               "from": null,
               "to": null,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "as6xd5x",
             "period": {
               "from": null,
               "to": null,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "ajt0dqm",
             "period": {
               "from": 1893,
               "to": 1893,
@@ -195,6 +198,7 @@
         "periodLabel": "Écrit depuis 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awg182t",
             "period": {
               "from": null,
               "to": null,
@@ -217,6 +221,7 @@
             ]
           },
           {
+            "accountId": "a4t73ej",
             "period": {
               "from": 1894,
               "to": 1894,

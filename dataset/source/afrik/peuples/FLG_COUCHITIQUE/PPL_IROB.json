@@ -117,6 +117,7 @@
         "periodLabel": "Écrit dès 1878 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3ayqrv",
             "period": {
               "from": 1878,
               "to": 1878,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "a640hbl",
             "period": {
               "from": 1878,
               "to": 1878,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "aeciyci",
             "period": {
               "from": 1878,
               "to": 1878,

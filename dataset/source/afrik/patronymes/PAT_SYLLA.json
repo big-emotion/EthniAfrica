@@ -106,6 +106,7 @@
         "periodLabel": "Écrit sous une forme proche dès le XVIIe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "auunh0v",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "aia7l6a",
             "period": {
               "from": null,
               "to": null,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a1r40cj",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -190,6 +193,7 @@
             ]
           },
           {
+            "accountId": "aouipe6",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -212,6 +216,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "alqcwey",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -235,6 +240,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "ac80t5b",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -256,6 +262,7 @@
             ]
           },
           {
+            "accountId": "as5wv56",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -284,6 +291,7 @@
             ]
           },
           {
+            "accountId": "a0hq319",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -305,6 +313,7 @@
             ]
           },
           {
+            "accountId": "abg9gux",
             "period": {
               "from": 1917,
               "to": 1917,
@@ -336,6 +345,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "abc03h8",
             "period": {
               "from": null,
               "to": null,

@@ -178,6 +178,7 @@
         "periodLabel": "Usage contemporain, auto-désignation (Jaluo au singulier)",
         "accounts": [
           {
+            "accountId": "awulr0j",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +211,7 @@
         "periodLabel": "Écrit dès 1885 ; époque coloniale",
         "accounts": [
           {
+            "accountId": "at5k7yt",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -231,6 +233,7 @@
             ]
           },
           {
+            "accountId": "advjiit",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -252,6 +255,7 @@
             ]
           },
           {
+            "accountId": "atj3kjt",
             "period": {
               "from": 1885,
               "to": 1885,

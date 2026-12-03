@@ -117,6 +117,7 @@
         "periodLabel": "Écrit dès 1895 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5xd8cs",
             "period": {
               "from": null,
               "to": null,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "aokt2ku",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -160,6 +162,7 @@
             ]
           },
           {
+            "accountId": "agfe9zq",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -189,6 +192,7 @@
             ]
           },
           {
+            "accountId": "ap5kzb8",
             "period": {
               "from": null,
               "to": null,
@@ -219,6 +223,7 @@
             ]
           },
           {
+            "accountId": "ax82reu",
             "period": {
               "from": null,
               "to": null,
@@ -250,6 +255,7 @@
         "periodLabel": "Écrit dès 1981 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9h1a9k",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -271,6 +277,7 @@
             ]
           },
           {
+            "accountId": "a1xj6gp",
             "period": {
               "from": 1981,
               "to": 1981,

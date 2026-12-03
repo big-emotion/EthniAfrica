@@ -102,6 +102,7 @@
         "periodLabel": "Noté dès 1786 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa735e4",
             "period": {
               "from": null,
               "to": null,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "a4pfwxs",
             "period": {
               "from": 1786,
               "to": 1786,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "au35eqc",
             "period": {
               "from": 1786,
               "to": 1786,
@@ -174,6 +177,7 @@
             ]
           },
           {
+            "accountId": "awkobdq",
             "period": {
               "from": 1974,
               "to": 1975,
@@ -198,6 +202,7 @@
             ]
           },
           {
+            "accountId": "abc3vhi",
             "period": {
               "from": 1978,
               "to": 1978,

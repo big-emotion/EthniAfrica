@@ -113,6 +113,7 @@
         "periodLabel": "Forme proche écrite dès 1914 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "alxol5i",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ab0g4kj",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "afg51qm",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -197,6 +200,7 @@
             ]
           },
           {
+            "accountId": "aqscrel",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "aoqtjkg",
             "period": {
               "from": 1980,
               "to": 2019,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "aho6had",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -282,6 +288,7 @@
             ]
           },
           {
+            "accountId": "aqxi4ff",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -305,6 +312,7 @@
             ]
           },
           {
+            "accountId": "am5a7gc",
             "period": {
               "from": null,
               "to": null,

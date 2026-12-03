@@ -128,6 +128,7 @@
         "periodLabel": "Écrit depuis 1999 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2270tt",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "ajz4mpx",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -170,6 +172,7 @@
             ]
           },
           {
+            "accountId": "aitg4na",
             "period": {
               "from": 1853,
               "to": 1857,
@@ -192,6 +195,7 @@
             ]
           },
           {
+            "accountId": "atci8lt",
             "period": {
               "from": 1853,
               "to": 1858,
@@ -225,6 +229,7 @@
         "periodLabel": "Écrit depuis 1999",
         "accounts": [
           {
+            "accountId": "a8vb8uj",
             "period": {
               "from": 1999,
               "to": 2000,

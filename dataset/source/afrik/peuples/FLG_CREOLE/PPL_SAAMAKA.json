@@ -148,6 +148,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "am41zk7",
             "period": {
               "from": null,
               "to": null,
@@ -169,6 +170,7 @@
             ]
           },
           {
+            "accountId": "ajtmv2x",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -192,6 +194,7 @@
             ]
           },
           {
+            "accountId": "al30umg",
             "period": {
               "from": 1690,
               "to": 1712,
@@ -226,6 +229,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a6o0x2k",
             "period": {
               "from": null,
               "to": null,
@@ -248,6 +252,7 @@
             ]
           },
           {
+            "accountId": "axnj3l9",
             "period": {
               "from": 1770,
               "to": 1770,
@@ -270,6 +275,7 @@
             ]
           },
           {
+            "accountId": "agelhpm",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -302,6 +308,7 @@
         "periodLabel": "Écrit depuis 1770 ; encore rencontré",
         "accounts": [
           {
+            "accountId": "ai8e3p6",
             "period": {
               "from": null,
               "to": null,
@@ -324,6 +331,7 @@
             ]
           },
           {
+            "accountId": "asc2xd9",
             "period": {
               "from": 1770,
               "to": 1770,

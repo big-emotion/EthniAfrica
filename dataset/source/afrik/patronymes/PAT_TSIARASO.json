@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1898 ; porté encore à la fin du XXe siècle",
         "accounts": [
           {
+            "accountId": "ane0801",
             "period": {
               "from": 1997,
               "to": 1997,
@@ -116,6 +117,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "artr21j",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -138,6 +140,7 @@
             ]
           },
           {
+            "accountId": "ajappt1",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "ap40iox",
             "period": {
               "from": 1840,
               "to": 1840,

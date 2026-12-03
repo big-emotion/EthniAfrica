@@ -127,6 +127,7 @@
         "periodLabel": "Titre pris en 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab9j72r",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "a587qip",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -171,6 +173,7 @@
             ]
           },
           {
+            "accountId": "act27i0",
             "period": {
               "from": 1891,
               "to": 1949,
@@ -202,6 +205,7 @@
             ]
           },
           {
+            "accountId": "aysebcn",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -225,6 +229,7 @@
             ]
           },
           {
+            "accountId": "a6fd3ek",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +261,7 @@
             ]
           },
           {
+            "accountId": "av4nwjm",
             "period": {
               "from": null,
               "to": null,

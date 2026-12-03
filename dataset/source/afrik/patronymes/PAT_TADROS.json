@@ -91,6 +91,7 @@
         "periodLabel": "Écrit Tadrous dès 1823 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajqknh4",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -112,6 +113,7 @@
             ]
           },
           {
+            "accountId": "ayyvsgi",
             "period": {
               "from": 1823,
               "to": 1823,
@@ -145,6 +147,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ae6r0yd",
             "period": {
               "from": 2022,
               "to": 2022,

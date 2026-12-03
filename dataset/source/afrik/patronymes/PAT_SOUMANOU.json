@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 1994 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6gcktv",
             "period": {
               "from": null,
               "to": null,
@@ -118,6 +119,7 @@
             ]
           },
           {
+            "accountId": "aq8pp5t",
             "period": {
               "from": 1994,
               "to": 1994,

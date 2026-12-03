@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le XVe siècle ; nom de l'État depuis 1975",
         "accounts": [
           {
+            "accountId": "aylnjiu",
             "period": {
               "from": 1975,
               "to": null,
@@ -68,6 +69,7 @@
             ]
           },
           {
+            "accountId": "ad6llye",
             "period": {
               "from": null,
               "to": null,
@@ -99,6 +101,7 @@
             ]
           },
           {
+            "accountId": "ay8csvb",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -127,6 +130,7 @@
             "hypothesisGroup": "choix du nom Bénin en 1975"
           },
           {
+            "accountId": "aydz9xh",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -154,6 +158,7 @@
             ]
           },
           {
+            "accountId": "avuh5em",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -175,6 +180,7 @@
             ]
           },
           {
+            "accountId": "ax7f8aj",
             "period": {
               "from": 1400,
               "to": 1599,
@@ -198,6 +204,7 @@
             ]
           },
           {
+            "accountId": "awj6sc2",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -227,6 +234,7 @@
             ]
           },
           {
+            "accountId": "aewte2w",
             "period": {
               "from": 1200,
               "to": 1299,
@@ -249,6 +257,7 @@
             ]
           },
           {
+            "accountId": "ahjm8ey",
             "period": {
               "from": null,
               "to": 1000,
@@ -271,6 +280,7 @@
             ]
           },
           {
+            "accountId": "aaoup5n",
             "period": {
               "from": null,
               "to": null,
@@ -292,6 +302,7 @@
             ]
           },
           {
+            "accountId": "a77sqi1",
             "period": {
               "from": null,
               "to": null,
@@ -324,6 +335,7 @@
         "periodLabel": "Écrit dès 1734 ; nom de l'État jusqu'en 1975",
         "accounts": [
           {
+            "accountId": "axnz4nu",
             "period": {
               "from": 1960,
               "to": 1975,
@@ -364,6 +376,7 @@
             ]
           },
           {
+            "accountId": "a3rjvdx",
             "period": {
               "from": 1894,
               "to": 1960,
@@ -393,6 +406,7 @@
             ]
           },
           {
+            "accountId": "avk6hsh",
             "period": {
               "from": null,
               "to": null,
@@ -425,6 +439,7 @@
             ]
           },
           {
+            "accountId": "awe1g9a",
             "period": {
               "from": 1734,
               "to": 1734,
@@ -448,6 +463,7 @@
             ]
           },
           {
+            "accountId": "afoye74",
             "period": {
               "from": 1685,
               "to": null,
@@ -475,6 +491,7 @@
             ]
           },
           {
+            "accountId": "a81t3m4",
             "period": {
               "from": null,
               "to": null,
@@ -507,6 +524,7 @@
             ]
           },
           {
+            "accountId": "afxozfx",
             "period": {
               "from": 1789,
               "to": 1864,
@@ -549,6 +567,7 @@
             ]
           },
           {
+            "accountId": "agadzhl",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -581,6 +600,7 @@
             ]
           },
           {
+            "accountId": "aecutae",
             "period": {
               "from": 1793,
               "to": 1793,

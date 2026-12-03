@@ -136,6 +136,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6662qn",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "ad6zhj0",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "apjwvjd",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -224,6 +227,7 @@
         "periodLabel": "Écrit au début du XVIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8ye4uz",
             "period": {
               "from": null,
               "to": null,
@@ -277,6 +281,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahjtkw2",
             "period": {
               "from": 1800,
               "to": 1899,

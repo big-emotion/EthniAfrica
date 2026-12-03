@@ -171,6 +171,7 @@
         "periodLabel": "Écrit dans le Coran ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8i5qjq",
             "period": {
               "from": null,
               "to": null,
@@ -193,6 +194,7 @@
             ]
           },
           {
+            "accountId": "a47uiw6",
             "period": {
               "from": null,
               "to": null,
@@ -215,6 +217,7 @@
             ]
           },
           {
+            "accountId": "au387el",
             "period": {
               "from": null,
               "to": null,
@@ -235,6 +238,7 @@
             ]
           },
           {
+            "accountId": "avuifu1",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -256,6 +260,7 @@
             ]
           },
           {
+            "accountId": "a15qr7i",
             "period": {
               "from": null,
               "to": null,
@@ -288,6 +293,7 @@
             ]
           },
           {
+            "accountId": "acp2mti",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -308,6 +314,7 @@
             ]
           },
           {
+            "accountId": "aw36ou2",
             "period": {
               "from": null,
               "to": null,
@@ -327,6 +334,7 @@
             ]
           },
           {
+            "accountId": "afczlx8",
             "period": {
               "from": null,
               "to": null,

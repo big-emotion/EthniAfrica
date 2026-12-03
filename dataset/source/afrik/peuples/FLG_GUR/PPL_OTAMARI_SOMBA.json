@@ -121,6 +121,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adnrjfe",
             "period": {
               "from": null,
               "to": null,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "a4z92rx",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -176,6 +178,7 @@
         "periodLabel": "Écrit dès 1986",
         "accounts": [
           {
+            "accountId": "a2q34od",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -198,6 +201,7 @@
             ]
           },
           {
+            "accountId": "age7xwc",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -232,6 +236,7 @@
         "periodLabel": "Écrit dès 1909",
         "accounts": [
           {
+            "accountId": "aj55uxh",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "acyalj4",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -276,6 +282,7 @@
             ]
           },
           {
+            "accountId": "a5oiz0d",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -298,6 +305,7 @@
             ]
           },
           {
+            "accountId": "aqhcy7d",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -320,6 +328,7 @@
             ]
           },
           {
+            "accountId": "a1g0e5s",
             "period": {
               "from": 1945,
               "to": 1945,
@@ -342,6 +351,7 @@
             ]
           },
           {
+            "accountId": "am6vm4x",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -364,6 +374,7 @@
             ]
           },
           {
+            "accountId": "ab0jz7q",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -386,6 +397,7 @@
             ]
           },
           {
+            "accountId": "atygm9a",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -408,6 +420,7 @@
             ]
           },
           {
+            "accountId": "amsafdh",
             "period": {
               "from": null,
               "to": null,
@@ -440,6 +453,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2m6jor",
             "period": {
               "from": 1988,
               "to": 1988,

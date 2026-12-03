@@ -274,6 +274,7 @@
         "periodLabel": "Écrit depuis 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqx41xf",
             "period": {
               "from": null,
               "to": null,
@@ -295,6 +296,7 @@
             ]
           },
           {
+            "accountId": "ah6hsn3",
             "period": {
               "from": 1855,
               "to": 1857,
@@ -335,6 +337,7 @@
         "periodLabel": "Écrit dès 1857",
         "accounts": [
           {
+            "accountId": "ahvjpi4",
             "period": {
               "from": 1851,
               "to": 1857,
@@ -364,6 +367,7 @@
             ]
           },
           {
+            "accountId": "acez3wz",
             "period": {
               "from": 1864,
               "to": 1864,
@@ -396,6 +400,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aznr98r",
             "period": {
               "from": 2023,
               "to": 2023,

@@ -155,6 +155,7 @@
         "periodLabel": "Connu dès 1729 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "agnhcjk",
             "period": {
               "from": null,
               "to": null,
@@ -186,6 +187,7 @@
             ]
           },
           {
+            "accountId": "as5f9de",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -207,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a7sy4n1",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -228,6 +231,7 @@
             ]
           },
           {
+            "accountId": "amz3nhe",
             "period": {
               "from": 1729,
               "to": 1731,
@@ -250,6 +254,7 @@
             ]
           },
           {
+            "accountId": "ajbyjri",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -271,6 +276,7 @@
             ]
           },
           {
+            "accountId": "ax5ouxh",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -293,6 +299,7 @@
             ]
           },
           {
+            "accountId": "aekb48r",
             "period": {
               "from": 1730,
               "to": 1730,
@@ -325,6 +332,7 @@
             ]
           },
           {
+            "accountId": "a67qfbg",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -358,6 +366,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aown46l",
             "period": {
               "from": 1934,
               "to": 1934,

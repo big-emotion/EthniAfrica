@@ -129,6 +129,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "am5jenm",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
         "periodLabel": "Écrit dès 1907 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aojnlvi",
             "period": {
               "from": null,
               "to": null,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aghfvk9",
             "period": {
               "from": null,
               "to": null,
@@ -212,6 +215,7 @@
             ]
           },
           {
+            "accountId": "al5s6sr",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -235,6 +239,7 @@
             ]
           },
           {
+            "accountId": "apdvkqr",
             "period": {
               "from": 1777,
               "to": 1778,
@@ -255,6 +260,7 @@
             ]
           },
           {
+            "accountId": "ab0d73h",
             "period": {
               "from": 1543,
               "to": 1565,
@@ -276,6 +282,7 @@
             ]
           },
           {
+            "accountId": "aoveeez",
             "period": {
               "from": 1503,
               "to": 1503,

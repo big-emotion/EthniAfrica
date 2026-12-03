@@ -141,6 +141,7 @@
         "periodLabel": "En usage aujourd'hui, surtout depuis 1974",
         "accounts": [
           {
+            "accountId": "a6hsyvv",
             "period": {
               "from": null,
               "to": null,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "at5g94s",
             "period": {
               "from": 1974,
               "to": null,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a1b98vv",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "am2kg5h",
             "period": {
               "from": 1840,
               "to": 1890,
@@ -239,6 +243,7 @@
         "periodLabel": "XIXe siècle et début du XXe siècle",
         "accounts": [
           {
+            "accountId": "a0givsi",
             "period": {
               "from": 1840,
               "to": 1890,
@@ -261,6 +266,7 @@
             ]
           },
           {
+            "accountId": "asg6tn4",
             "period": {
               "from": 1890,
               "to": 1913,
@@ -282,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a1ep0p6",
             "period": {
               "from": null,
               "to": null,
@@ -315,6 +322,7 @@
         "periodLabel": "XIXe siècle et début du XXe siècle",
         "accounts": [
           {
+            "accountId": "aksc1m7",
             "period": {
               "from": null,
               "to": null,
@@ -336,6 +344,7 @@
             ]
           },
           {
+            "accountId": "ao7khcx",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -359,6 +368,7 @@
             ]
           },
           {
+            "accountId": "axrgq9k",
             "period": {
               "from": null,
               "to": 1900,
@@ -391,6 +401,7 @@
         "periodLabel": "De 1898 à 1974 environ",
         "accounts": [
           {
+            "accountId": "avrkkm1",
             "period": {
               "from": 1898,
               "to": 1936,
@@ -413,6 +424,7 @@
             ]
           },
           {
+            "accountId": "aihaqz2",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -434,6 +446,7 @@
             ]
           },
           {
+            "accountId": "agco9uf",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -467,6 +480,7 @@
         "periodLabel": "Depuis la fin du XIXe siècle",
         "accounts": [
           {
+            "accountId": "akxbkm0",
             "period": {
               "from": null,
               "to": null,
@@ -489,6 +503,7 @@
             ]
           },
           {
+            "accountId": "aug2wcq",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -512,6 +527,7 @@
             ]
           },
           {
+            "accountId": "a7d3q0j",
             "period": {
               "from": null,
               "to": null,

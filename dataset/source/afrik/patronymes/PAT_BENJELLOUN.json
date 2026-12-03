@@ -119,6 +119,7 @@
         "periodLabel": "Écrit sous une forme proche vers 1820 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayycs71",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "aoo5w0p",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "asez1bt",
             "period": {
               "from": 1820,
               "to": 1865,
@@ -184,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a0cqj11",
             "period": {
               "from": 1820,
               "to": 1820,

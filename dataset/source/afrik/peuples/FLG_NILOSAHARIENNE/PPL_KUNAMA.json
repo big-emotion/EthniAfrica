@@ -136,6 +136,7 @@
         "periodLabel": "Écrit Kunáma dès 1864 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7elgf5",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "a1gh1w0",
             "period": {
               "from": 1864,
               "to": 1864,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "a6bju5z",
             "period": {
               "from": 900,
               "to": 999,
@@ -197,6 +200,7 @@
             ]
           },
           {
+            "accountId": "ax9htwl",
             "period": {
               "from": 872,
               "to": 872,
@@ -216,6 +220,7 @@
             ]
           },
           {
+            "accountId": "ahhutef",
             "period": {
               "from": 1864,
               "to": 1864,
@@ -249,6 +254,7 @@
         "periodLabel": "Écrit dès 1864",
         "accounts": [
           {
+            "accountId": "ab75yoe",
             "period": {
               "from": 1864,
               "to": 1864,

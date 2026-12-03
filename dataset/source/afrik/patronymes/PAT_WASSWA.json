@@ -94,6 +94,7 @@
         "periodLabel": "Attesté vers 1865 sous la forme Waswa ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0jzkv9",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -116,6 +117,7 @@
             ]
           },
           {
+            "accountId": "aqyqso0",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -144,6 +146,7 @@
             ]
           },
           {
+            "accountId": "a0i42fw",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -171,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a63h683",
             "period": {
               "from": null,
               "to": null,

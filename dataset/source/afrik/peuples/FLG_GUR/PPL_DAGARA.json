@@ -160,6 +160,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6wbhzt",
             "period": {
               "from": null,
               "to": null,
@@ -193,6 +194,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajr2rnt",
             "period": {
               "from": null,
               "to": null,
@@ -226,6 +228,7 @@
         "periodLabel": "Époque coloniale ; encore employé",
         "accounts": [
           {
+            "accountId": "av8e1mk",
             "period": {
               "from": null,
               "to": null,
@@ -247,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a4pg9uq",
             "period": {
               "from": null,
               "to": null,
@@ -280,6 +284,7 @@
         "periodLabel": "En usage chez des historiens",
         "accounts": [
           {
+            "accountId": "asvd1lg",
             "period": {
               "from": null,
               "to": null,

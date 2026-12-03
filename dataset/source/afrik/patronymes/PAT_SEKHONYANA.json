@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1851 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aekfere",
             "period": {
               "from": null,
               "to": null,
@@ -120,6 +121,7 @@
             ]
           },
           {
+            "accountId": "ax5t0xp",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -141,6 +143,7 @@
             ]
           },
           {
+            "accountId": "aivodan",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "a5ydwzy",
             "period": {
               "from": 1851,
               "to": 1851,

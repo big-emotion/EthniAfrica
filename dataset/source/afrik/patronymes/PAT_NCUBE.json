@@ -121,6 +121,7 @@
         "periodLabel": "Écrit Ncubes dès 1905 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atkye57",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "ajc98o1",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -163,6 +165,7 @@
             ]
           },
           {
+            "accountId": "avvp2sf",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -184,6 +187,7 @@
             ]
           },
           {
+            "accountId": "acymo0e",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +210,7 @@
             ]
           },
           {
+            "accountId": "alh161m",
             "period": {
               "from": 1905,
               "to": 1905,

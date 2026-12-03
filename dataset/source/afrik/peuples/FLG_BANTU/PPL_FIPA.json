@@ -119,6 +119,7 @@
         "periodLabel": "Écrit dès 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9ss8qc",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "awhyih4",
             "period": {
               "from": 1920,
               "to": 1961,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "absswzd",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -183,6 +186,7 @@
             ]
           },
           {
+            "accountId": "ajtoqif",
             "period": {
               "from": null,
               "to": 1860,
@@ -217,6 +221,7 @@
         "periodLabel": "Écrit dès 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aedla8n",
             "period": {
               "from": 1893,
               "to": 1893,
@@ -238,6 +243,7 @@
             ]
           },
           {
+            "accountId": "aya1q5q",
             "period": {
               "from": null,
               "to": 1860,

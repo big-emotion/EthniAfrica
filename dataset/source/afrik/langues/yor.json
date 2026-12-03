@@ -32,6 +32,7 @@
         "periodLabel": "Écrit dès 1615 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac068en",
             "period": {
               "from": 1999,
               "to": null,
@@ -54,6 +55,7 @@
             ]
           },
           {
+            "accountId": "avnmgln",
             "period": {
               "from": null,
               "to": null,
@@ -84,6 +86,7 @@
             ]
           },
           {
+            "accountId": "aihdyfw",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -104,6 +107,7 @@
             ]
           },
           {
+            "accountId": "agwmnq7",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -131,6 +135,7 @@
             ]
           },
           {
+            "accountId": "a8mr8vg",
             "period": {
               "from": 1615,
               "to": 1615,
@@ -164,6 +169,7 @@
             ]
           },
           {
+            "accountId": "akflc5g",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -186,6 +192,7 @@
             ]
           },
           {
+            "accountId": "aw96fm5",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -219,6 +226,7 @@
         "periodLabel": "Années 1820-1830",
         "accounts": [
           {
+            "accountId": "ad2x52g",
             "period": {
               "from": 1820,
               "to": 1839,
@@ -240,6 +248,7 @@
             ]
           },
           {
+            "accountId": "aytny28",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -272,6 +281,7 @@
         "periodLabel": "XIXe siècle, en Sierra Leone",
         "accounts": [
           {
+            "accountId": "armrusn",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -293,6 +303,7 @@
             ]
           },
           {
+            "accountId": "a4f5923",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -325,6 +336,7 @@
         "periodLabel": "En usage au Bénin et au Brésil",
         "accounts": [
           {
+            "accountId": "auauq1t",
             "period": {
               "from": null,
               "to": null,
@@ -346,6 +358,7 @@
             ]
           },
           {
+            "accountId": "aafw2bt",
             "period": {
               "from": 1900,
               "to": 1910,
@@ -366,6 +379,7 @@
             ]
           },
           {
+            "accountId": "a60l8tq",
             "period": {
               "from": null,
               "to": null,

@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 2017 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahylia9",
             "period": {
               "from": 1996,
               "to": 2017,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "afn19zv",
             "period": {
               "from": 1842,
               "to": 2004,
@@ -166,6 +168,7 @@
             ]
           },
           {
+            "accountId": "ae4i144",
             "period": {
               "from": 2017,
               "to": 2017,

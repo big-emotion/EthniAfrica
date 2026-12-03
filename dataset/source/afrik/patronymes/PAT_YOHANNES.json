@@ -109,6 +109,7 @@
         "periodLabel": "Écrit ዮሐንስ dès 1865 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "aook70n",
             "period": {
               "from": null,
               "to": null,
@@ -131,6 +132,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "awrgkif",
             "period": {
               "from": 1865,
               "to": 1865,

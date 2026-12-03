@@ -109,6 +109,7 @@
         "periodLabel": "Écrit Abd-el-Rahman dès 1696 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ags5va4",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "ayu4hkj",
             "period": {
               "from": 1696,
               "to": 1696,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "aoss8jy",
             "period": {
               "from": null,
               "to": null,

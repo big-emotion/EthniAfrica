@@ -116,6 +116,7 @@
         "periodLabel": "Écrit dès 1895",
         "accounts": [
           {
+            "accountId": "apt9aeq",
             "period": {
               "from": 1724,
               "to": 1728,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "azandr4",
             "period": {
               "from": 1864,
               "to": 1881,
@@ -160,6 +162,7 @@
             ]
           },
           {
+            "accountId": "apglu3u",
             "period": {
               "from": 1895,
               "to": 1895,

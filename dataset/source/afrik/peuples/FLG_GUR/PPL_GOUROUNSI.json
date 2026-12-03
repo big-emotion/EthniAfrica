@@ -126,6 +126,7 @@
         "periodLabel": "Écrit depuis le XIXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa1nuj3",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "as0rjfq",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "asmgorl",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -191,6 +194,7 @@
             ]
           },
           {
+            "accountId": "aeph9z0",
             "period": {
               "from": 1888,
               "to": 1892,
@@ -213,6 +217,7 @@
             ]
           },
           {
+            "accountId": "aaci070",
             "period": {
               "from": 1817,
               "to": 1819,
@@ -244,6 +249,7 @@
             ]
           },
           {
+            "accountId": "a5u9lum",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -266,6 +272,7 @@
             ]
           },
           {
+            "accountId": "abg62lj",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -298,6 +305,7 @@
         "periodLabel": "Relevé vers 1932",
         "accounts": [
           {
+            "accountId": "a6rhh5k",
             "period": {
               "from": 1932,
               "to": 1932,

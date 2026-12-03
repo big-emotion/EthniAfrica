@@ -131,6 +131,7 @@
         "periodLabel": "Relevé à la fin du XXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a64mioa",
             "period": {
               "from": null,
               "to": null,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "a9thjlk",
             "period": {
               "from": 1997,
               "to": 1997,

@@ -187,6 +187,7 @@
         "periodLabel": "Écrit en arabe au XIIe siècle, en portugais vers 1453, en anglais en 1613",
         "accounts": [
           {
+            "accountId": "a7nbrl2",
             "period": {
               "from": null,
               "to": null,
@@ -225,6 +226,7 @@
             ]
           },
           {
+            "accountId": "axhrcic",
             "period": {
               "from": null,
               "to": null,
@@ -273,6 +275,7 @@
             ]
           },
           {
+            "accountId": "apk4bsx",
             "period": {
               "from": -499,
               "to": -400,
@@ -294,6 +297,7 @@
             ]
           },
           {
+            "accountId": "a75hccj",
             "period": {
               "from": 1154,
               "to": 1154,
@@ -332,6 +336,7 @@
             ]
           },
           {
+            "accountId": "ad7u7k9",
             "period": {
               "from": 1440,
               "to": 1460,
@@ -360,6 +365,7 @@
             ]
           },
           {
+            "accountId": "avr1cfp",
             "period": {
               "from": 1550,
               "to": 1600,
@@ -392,6 +398,7 @@
             ]
           },
           {
+            "accountId": "a4q54r3",
             "period": {
               "from": 1613,
               "to": 1613,
@@ -423,6 +430,7 @@
             ]
           },
           {
+            "accountId": "a4fx9ob",
             "period": {
               "from": 1845,
               "to": 1846,
@@ -452,6 +460,7 @@
         "namedBy": "Les auteurs grecs, puis latins",
         "accounts": [
           {
+            "accountId": "aq08nb7",
             "period": {
               "from": -499,
               "to": -400,
@@ -472,6 +481,7 @@
             ]
           },
           {
+            "accountId": "anplcwh",
             "period": {
               "from": 1550,
               "to": 1613,

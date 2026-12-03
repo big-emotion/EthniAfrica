@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 1922 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aby0z6n",
             "period": {
               "from": null,
               "to": null,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "aadjktw",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "afe7ctk",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "a0lukgx",
             "period": {
               "from": null,
               "to": null,
@@ -199,6 +203,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a3ivsif",
             "period": {
               "from": null,
               "to": null,

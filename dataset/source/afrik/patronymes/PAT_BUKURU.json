@@ -96,6 +96,7 @@
         "periodLabel": "Écrit en 2005 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "aioe68c",
             "period": {
               "from": null,
               "to": null,
@@ -118,6 +119,7 @@
             ]
           },
           {
+            "accountId": "a3zp9jj",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -139,6 +141,7 @@
             ]
           },
           {
+            "accountId": "ax0f33z",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -161,6 +164,7 @@
             ]
           },
           {
+            "accountId": "anu55gk",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -190,6 +194,7 @@
             ]
           },
           {
+            "accountId": "amo4huc",
             "period": {
               "from": null,
               "to": null,
@@ -211,6 +216,7 @@
             ]
           },
           {
+            "accountId": "akx42cb",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +238,7 @@
             ]
           },
           {
+            "accountId": "aub2u1p",
             "period": {
               "from": null,
               "to": null,

@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès le milieu du XIXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arefqyb",
             "period": {
               "from": null,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "au8bz2d",
             "period": {
               "from": null,
               "to": null,
@@ -59,6 +61,7 @@
             ]
           },
           {
+            "accountId": "acepx97",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -93,6 +96,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "albdpri",
             "period": {
               "from": 1894,
               "to": 1895,

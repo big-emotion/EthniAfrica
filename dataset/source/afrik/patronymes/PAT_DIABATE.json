@@ -179,6 +179,7 @@
         "periodLabel": "Écrit dès 1892 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4z6irn",
             "period": {
               "from": null,
               "to": null,
@@ -221,6 +222,7 @@
             ]
           },
           {
+            "accountId": "a3lcafj",
             "period": {
               "from": null,
               "to": null,
@@ -252,6 +254,7 @@
             ]
           },
           {
+            "accountId": "a51amtu",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -273,6 +276,7 @@
             ]
           },
           {
+            "accountId": "ac5jbn2",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -301,6 +305,7 @@
             ]
           },
           {
+            "accountId": "ax2vt7m",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -330,6 +335,7 @@
             ]
           },
           {
+            "accountId": "at8not4",
             "period": {
               "from": null,
               "to": null,
@@ -357,6 +363,7 @@
             ]
           },
           {
+            "accountId": "ardj13g",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -384,6 +391,7 @@
             ]
           },
           {
+            "accountId": "aphh0xs",
             "period": {
               "from": null,
               "to": null,
@@ -404,6 +412,7 @@
             ]
           },
           {
+            "accountId": "afy5wwz",
             "period": {
               "from": null,
               "to": null,
@@ -436,6 +445,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a5kxq54",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -464,6 +474,7 @@
             ]
           },
           {
+            "accountId": "a0qwycv",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -496,6 +507,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ahtvw7g",
             "period": {
               "from": null,
               "to": null,

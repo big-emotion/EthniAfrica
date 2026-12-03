@@ -160,6 +160,7 @@
         "periodLabel": "Écrit dès le XVIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a91p1z8",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +182,7 @@
             ]
           },
           {
+            "accountId": "asos26b",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a4b82go",
             "period": {
               "from": null,
               "to": 1776,
@@ -235,6 +238,7 @@
             ]
           },
           {
+            "accountId": "a5mvzva",
             "period": {
               "from": 1600,
               "to": 1630,
@@ -256,6 +260,7 @@
             ]
           },
           {
+            "accountId": "a2s47eb",
             "period": {
               "from": 1210,
               "to": 1248,
@@ -289,6 +294,7 @@
         "periodLabel": "Avant l'époque moderne",
         "accounts": [
           {
+            "accountId": "akxe9tt",
             "period": {
               "from": null,
               "to": null,

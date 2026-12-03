@@ -46,6 +46,7 @@
         "periodLabel": "Vers 1600 selon la tradition ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a78qktj",
             "period": {
               "from": null,
               "to": null,
@@ -68,6 +69,7 @@
             ]
           },
           {
+            "accountId": "al5r34n",
             "period": {
               "from": 1994,
               "to": 2007,
@@ -90,6 +92,7 @@
             ]
           },
           {
+            "accountId": "alonqnv",
             "period": {
               "from": 1994,
               "to": 1998,
@@ -111,6 +114,7 @@
             ]
           },
           {
+            "accountId": "arh5xcm",
             "period": {
               "from": 1974,
               "to": 1980,
@@ -132,6 +136,7 @@
             ]
           },
           {
+            "accountId": "asvewby",
             "period": {
               "from": 1600,
               "to": 1600,
@@ -165,6 +170,7 @@
         "periodLabel": "Du XVe siècle aux années 1970",
         "accounts": [
           {
+            "accountId": "acrhf2t",
             "period": {
               "from": null,
               "to": 1974,
@@ -196,6 +202,7 @@
             ]
           },
           {
+            "accountId": "al5r5vb",
             "period": {
               "from": 1880,
               "to": 1889,
@@ -217,6 +224,7 @@
             ]
           },
           {
+            "accountId": "alv46sy",
             "period": {
               "from": 1400,
               "to": 1430,

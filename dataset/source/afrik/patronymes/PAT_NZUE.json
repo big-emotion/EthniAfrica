@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1912 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "axfy1dz",
             "period": {
               "from": null,
               "to": null,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "ajwr3c1",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a08k7rg",
             "period": {
               "from": 1912,
               "to": 1912,

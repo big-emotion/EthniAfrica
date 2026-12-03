@@ -278,6 +278,7 @@
         "periodLabel": "Pour tout l'ensemble depuis 1900 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aeac7r1",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -299,6 +300,7 @@
             ]
           },
           {
+            "accountId": "a51mk1p",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -321,6 +323,7 @@
             ]
           },
           {
+            "accountId": "afaj4ry",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -343,6 +346,7 @@
             ]
           },
           {
+            "accountId": "aid56ru",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -365,6 +369,7 @@
             ]
           },
           {
+            "accountId": "a2dxv65",
             "period": {
               "from": null,
               "to": 1939,
@@ -386,6 +391,7 @@
             ]
           },
           {
+            "accountId": "av504wk",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -413,6 +419,7 @@
             ]
           },
           {
+            "accountId": "ag5i7ic",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -434,6 +441,7 @@
             ]
           },
           {
+            "accountId": "awhpffm",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -455,6 +463,7 @@
             ]
           },
           {
+            "accountId": "ae2z78t",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -476,6 +485,7 @@
             ]
           },
           {
+            "accountId": "a0q40o0",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -507,6 +517,7 @@
             ]
           },
           {
+            "accountId": "abgxjxf",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -528,6 +539,7 @@
             ]
           },
           {
+            "accountId": "a6ybreq",
             "period": {
               "from": 1588,
               "to": 1588,

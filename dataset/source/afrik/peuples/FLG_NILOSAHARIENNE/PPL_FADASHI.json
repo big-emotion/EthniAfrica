@@ -111,6 +111,7 @@
         "periodLabel": "Écrit depuis 1994 ; un lieu porte un nom proche dès 1874",
         "accounts": [
           {
+            "accountId": "a5andfa",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -134,6 +135,7 @@
             ]
           },
           {
+            "accountId": "a63nwkc",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "au4wt5w",
             "period": {
               "from": 1870,
               "to": 1874,

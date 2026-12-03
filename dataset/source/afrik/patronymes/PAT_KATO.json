@@ -85,6 +85,7 @@
         "periodLabel": "Écrit dès 1885 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8w816d",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -107,6 +108,7 @@
             ]
           },
           {
+            "accountId": "anfshrs",
             "period": {
               "from": 1885,
               "to": 1885,
@@ -140,6 +142,7 @@
             ]
           },
           {
+            "accountId": "a49xpoa",
             "period": {
               "from": null,
               "to": null,

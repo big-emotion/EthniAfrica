@@ -167,6 +167,7 @@
         "periodLabel": "Écrit depuis 1858 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axwbxcb",
             "period": {
               "from": null,
               "to": null,
@@ -189,6 +190,7 @@
             ]
           },
           {
+            "accountId": "ahzuttz",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -210,6 +212,7 @@
             ]
           },
           {
+            "accountId": "at0snw2",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -231,6 +234,7 @@
             ]
           },
           {
+            "accountId": "agsxh60",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -271,6 +275,7 @@
         "periodLabel": "Cité avant 728 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azquri6",
             "period": {
               "from": null,
               "to": null,
@@ -303,6 +308,7 @@
             ]
           },
           {
+            "accountId": "afay9d0",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -325,6 +331,7 @@
             ]
           },
           {
+            "accountId": "au65mjn",
             "period": {
               "from": null,
               "to": 728,

@@ -143,6 +143,7 @@
         "periodLabel": "Écrit dès le XIXe siècle",
         "accounts": [
           {
+            "accountId": "areetlx",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "a04n7cl",
             "period": {
               "from": null,
               "to": 1854,
@@ -199,6 +201,7 @@
         "periodLabel": "Écrit dès 1819",
         "accounts": [
           {
+            "accountId": "av0po8p",
             "period": {
               "from": null,
               "to": null,
@@ -221,6 +224,7 @@
             ]
           },
           {
+            "accountId": "auwpe41",
             "period": {
               "from": 1460,
               "to": 1500,
@@ -243,6 +247,7 @@
             ]
           },
           {
+            "accountId": "a3agvct",
             "period": {
               "from": 1817,
               "to": 1819,
@@ -266,6 +271,7 @@
             ]
           },
           {
+            "accountId": "a2m8myd",
             "period": {
               "from": 1824,
               "to": 1824,
@@ -288,6 +294,7 @@
             ]
           },
           {
+            "accountId": "ah4g27o",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -321,6 +328,7 @@
         "periodLabel": "Écrit dès 1881",
         "accounts": [
           {
+            "accountId": "anecrvf",
             "period": {
               "from": 1881,
               "to": 1881,

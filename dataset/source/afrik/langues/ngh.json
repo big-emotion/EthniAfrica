@@ -32,6 +32,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al046a5",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -60,6 +61,7 @@
             ]
           },
           {
+            "accountId": "agk3p7t",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -88,6 +90,7 @@
             ]
           },
           {
+            "accountId": "asrzs6c",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -125,6 +128,7 @@
             ]
           },
           {
+            "accountId": "axl0z3h",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +160,7 @@
         "periodLabel": "En usage chez les linguistes",
         "accounts": [
           {
+            "accountId": "aiduzcy",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -178,6 +183,7 @@
             ]
           },
           {
+            "accountId": "abyzzz7",
             "period": {
               "from": null,
               "to": null,
@@ -221,6 +227,7 @@
         "periodLabel": "Écrit dès 1937",
         "accounts": [
           {
+            "accountId": "a0mycks",
             "period": {
               "from": 1937,
               "to": 1937,
@@ -243,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a58q83a",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -265,6 +273,7 @@
             ]
           },
           {
+            "accountId": "akhq3ph",
             "period": {
               "from": null,
               "to": null,
@@ -296,6 +305,7 @@
         "periodLabel": "Écrit en 1930",
         "accounts": [
           {
+            "accountId": "ar8ftq9",
             "period": {
               "from": 1930,
               "to": 1930,

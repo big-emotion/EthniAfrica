@@ -164,6 +164,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a1a7lu1",
             "period": {
               "from": null,
               "to": null,
@@ -186,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a5uaofm",
             "period": {
               "from": null,
               "to": null,
@@ -208,6 +210,7 @@
             ]
           },
           {
+            "accountId": "amz1zf1",
             "period": {
               "from": 1991,
               "to": null,
@@ -240,6 +243,7 @@
         "periodLabel": "Écrit dès 1910, sous une forme proche",
         "accounts": [
           {
+            "accountId": "a16zxib",
             "period": {
               "from": null,
               "to": null,
@@ -262,6 +266,7 @@
             ]
           },
           {
+            "accountId": "ay90a4m",
             "period": {
               "from": null,
               "to": null,
@@ -284,6 +289,7 @@
             ]
           },
           {
+            "accountId": "ahujpzo",
             "period": {
               "from": null,
               "to": 1599,
@@ -306,6 +312,7 @@
             ]
           },
           {
+            "accountId": "ahk4721",
             "period": {
               "from": 1840,
               "to": 1899,
@@ -326,6 +333,7 @@
             ]
           },
           {
+            "accountId": "augkd3c",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -349,6 +357,7 @@
             ]
           },
           {
+            "accountId": "ap5aeqk",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -382,6 +391,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "amp0ohu",
             "period": {
               "from": null,
               "to": null,
@@ -415,6 +425,7 @@
         "periodLabel": "Écrit dès 1913",
         "accounts": [
           {
+            "accountId": "a6mmlpd",
             "period": {
               "from": null,
               "to": null,
@@ -437,6 +448,7 @@
             ]
           },
           {
+            "accountId": "a1vl8ev",
             "period": {
               "from": 1610,
               "to": 1612,
@@ -459,6 +471,7 @@
             ]
           },
           {
+            "accountId": "a9dbcfx",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -480,6 +493,7 @@
             ]
           },
           {
+            "accountId": "aarjf8v",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -502,6 +516,7 @@
             ]
           },
           {
+            "accountId": "a40l5qo",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -535,6 +550,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aqwa97x",
             "period": {
               "from": null,
               "to": null,

@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aatfpnn",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "a09szd9",
             "period": {
               "from": null,
               "to": null,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "arbfssl",
             "period": {
               "from": 1885,
               "to": 1885,
@@ -83,6 +86,7 @@
             ]
           },
           {
+            "accountId": "akvrfd3",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -116,6 +120,7 @@
         "periodLabel": "Écrit en 1859",
         "accounts": [
           {
+            "accountId": "ahoj6c8",
             "period": {
               "from": 1849,
               "to": 1859,

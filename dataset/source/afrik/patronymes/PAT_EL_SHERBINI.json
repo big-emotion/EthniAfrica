@@ -118,6 +118,7 @@
         "periodLabel": "Écrit el Cherbini dès 1727 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ay1nhjg",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "ak0e3uj",
             "period": {
               "from": 1727,
               "to": 1728,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "aaf5055",
             "period": {
               "from": 1768,
               "to": 1768,
@@ -208,6 +211,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "adp25s6",
             "period": {
               "from": 1985,
               "to": 1985,

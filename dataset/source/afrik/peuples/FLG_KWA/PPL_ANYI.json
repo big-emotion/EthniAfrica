@@ -144,6 +144,7 @@
         "periodLabel": "Écrit depuis la fin des années 1880 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a88j0c8",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "aht3e8h",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "awfsu98",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "awvzu55",
             "period": {
               "from": 1887,
               "to": 1889,
@@ -249,6 +253,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ahy3rob",
             "period": {
               "from": null,
               "to": null,
@@ -291,6 +296,7 @@
         "periodLabel": "Noté en 1904",
         "accounts": [
           {
+            "accountId": "adt64n4",
             "period": {
               "from": 1904,
               "to": 1904,

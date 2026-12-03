@@ -141,6 +141,7 @@
         "periodLabel": "Écrit depuis 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azscbxk",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "ajtaws3",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -184,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a0m6qpm",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -205,6 +208,7 @@
             ]
           },
           {
+            "accountId": "ab2gjfg",
             "period": {
               "from": 1860,
               "to": 1860,

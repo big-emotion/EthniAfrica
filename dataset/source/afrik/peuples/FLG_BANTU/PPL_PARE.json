@@ -124,6 +124,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahosmvb",
             "period": {
               "from": null,
               "to": null,
@@ -146,6 +147,7 @@
             ]
           },
           {
+            "accountId": "arc121i",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -178,6 +180,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1848 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a86j2nn",
             "period": {
               "from": null,
               "to": null,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "ah84k9n",
             "period": {
               "from": 1800,
               "to": 1880,
@@ -221,6 +225,7 @@
             ]
           },
           {
+            "accountId": "a6d7txb",
             "period": {
               "from": 1848,
               "to": 1860,
@@ -261,6 +266,7 @@
         "periodLabel": "Écrit depuis 1847 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amdnafs",
             "period": {
               "from": null,
               "to": null,
@@ -283,6 +289,7 @@
             ]
           },
           {
+            "accountId": "a7sudtv",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -304,6 +311,7 @@
             ]
           },
           {
+            "accountId": "anf547l",
             "period": {
               "from": 1770,
               "to": 1800,
@@ -325,6 +333,7 @@
             ]
           },
           {
+            "accountId": "ak6c1jg",
             "period": {
               "from": 1847,
               "to": 1860,
@@ -365,6 +374,7 @@
         "periodLabel": "En usage au XXe siècle",
         "accounts": [
           {
+            "accountId": "acsfflo",
             "period": {
               "from": 1984,
               "to": 1984,

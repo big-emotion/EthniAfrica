@@ -143,6 +143,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a3zfx25",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
         "periodLabel": "Attesté depuis le XVIe siècle jusqu'à son abandon officiel en 1974",
         "accounts": [
           {
+            "accountId": "aydzia2",
             "period": {
               "from": null,
               "to": null,
@@ -213,6 +215,7 @@
             ]
           },
           {
+            "accountId": "arlswb4",
             "period": {
               "from": null,
               "to": null,
@@ -257,6 +260,7 @@
             ]
           },
           {
+            "accountId": "alxchls",
             "period": {
               "from": null,
               "to": null,

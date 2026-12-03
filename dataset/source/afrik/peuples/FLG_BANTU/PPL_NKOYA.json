@@ -146,6 +146,7 @@
         "periodLabel": "Écrit Makonya en 1900 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7qkhth",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "ajqz4ok",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "adcnqqw",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -212,6 +215,7 @@
             ]
           },
           {
+            "accountId": "aeflwe3",
             "period": {
               "from": 1947,
               "to": 1947,
@@ -235,6 +239,7 @@
             ]
           },
           {
+            "accountId": "a3pt1j0",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -258,6 +263,7 @@
             ]
           },
           {
+            "accountId": "amjkh1v",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -281,6 +287,7 @@
             ]
           },
           {
+            "accountId": "ampwy06",
             "period": {
               "from": 1700,
               "to": 1799,
@@ -314,6 +321,7 @@
         "periodLabel": "En usage en 1994",
         "accounts": [
           {
+            "accountId": "awex4wa",
             "period": {
               "from": 1994,
               "to": 1994,

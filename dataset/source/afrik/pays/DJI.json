@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1862 ; nom de l'État depuis 1977",
         "accounts": [
           {
+            "accountId": "af5f8d0",
             "period": {
               "from": 1977,
               "to": null,
@@ -50,6 +51,7 @@
             ]
           },
           {
+            "accountId": "aqt9i1s",
             "period": {
               "from": 1977,
               "to": 1977,
@@ -81,6 +83,7 @@
             ]
           },
           {
+            "accountId": "aob1oyz",
             "period": {
               "from": null,
               "to": null,
@@ -113,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a7bw8w0",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -143,6 +147,7 @@
             ]
           },
           {
+            "accountId": "a2hcbr4",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -165,6 +170,7 @@
             ]
           },
           {
+            "accountId": "ajwt2eg",
             "period": {
               "from": 1862,
               "to": 1862,
@@ -198,6 +204,7 @@
             ]
           },
           {
+            "accountId": "a40g1g2",
             "period": {
               "from": null,
               "to": 1862,
@@ -230,6 +237,7 @@
         "periodLabel": "De 1967 au 27 juin 1977",
         "accounts": [
           {
+            "accountId": "ai8uy4u",
             "period": {
               "from": 1967,
               "to": 1977,
@@ -261,6 +269,7 @@
             ]
           },
           {
+            "accountId": "ahllycf",
             "period": {
               "from": 1967,
               "to": 1967,
@@ -294,6 +303,7 @@
         "periodLabel": "De 1896 à 1967",
         "accounts": [
           {
+            "accountId": "aobwg0b",
             "period": {
               "from": 1896,
               "to": 1967,
@@ -326,6 +336,7 @@
             ]
           },
           {
+            "accountId": "aurtbvv",
             "period": {
               "from": 1896,
               "to": 1896,

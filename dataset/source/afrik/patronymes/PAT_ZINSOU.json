@@ -105,6 +105,7 @@
         "periodLabel": "Forme proche écrite dès 1973 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a23k6kv",
             "period": {
               "from": null,
               "to": null,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "akva33f",
             "period": {
               "from": 1973,
               "to": 1973,

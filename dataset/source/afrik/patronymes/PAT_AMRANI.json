@@ -137,6 +137,7 @@
         "periodLabel": "Écrit dès 1926 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aq9mkcv",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "ahm9758",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aij3m5r",
             "period": {
               "from": 1926,
               "to": 1926,
@@ -210,6 +213,7 @@
             ]
           },
           {
+            "accountId": "aeqmfgx",
             "period": {
               "from": null,
               "to": null,
@@ -243,6 +247,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "adphfj2",
             "period": {
               "from": 2024,
               "to": 2024,

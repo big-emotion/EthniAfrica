@@ -110,6 +110,7 @@
         "periodLabel": "Écrit dès 2009 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7hcvkn",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "a6692tn",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -165,6 +167,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a3q13lz",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -197,6 +200,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "accqb9f",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -219,6 +223,7 @@
             ]
           },
           {
+            "accountId": "a2x6obg",
             "period": {
               "from": null,
               "to": null,

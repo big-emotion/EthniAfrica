@@ -110,6 +110,7 @@
         "periodLabel": "Écrit depuis 1967 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awii2nb",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "abho2zb",
             "period": {
               "from": 1967,
               "to": 1967,
@@ -166,6 +168,7 @@
         "periodLabel": "Écrit depuis 2007 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahh30ed",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -200,6 +203,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av5copv",
             "period": {
               "from": null,
               "to": null,

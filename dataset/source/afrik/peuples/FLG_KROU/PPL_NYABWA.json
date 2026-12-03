@@ -200,6 +200,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adhyky0",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -222,6 +223,7 @@
             ]
           },
           {
+            "accountId": "a8je33w",
             "period": {
               "from": 1988,
               "to": 1989,
@@ -254,6 +256,7 @@
             ]
           },
           {
+            "accountId": "aynialj",
             "period": {
               "from": null,
               "to": null,
@@ -286,6 +289,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aq5689k",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -308,6 +312,7 @@
             ]
           },
           {
+            "accountId": "a4x6fc3",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -341,6 +346,7 @@
         "periodLabel": "Début du XXe siècle",
         "accounts": [
           {
+            "accountId": "as59u74",
             "period": {
               "from": 1905,
               "to": null,

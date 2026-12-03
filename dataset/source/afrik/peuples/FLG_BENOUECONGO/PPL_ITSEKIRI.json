@@ -166,6 +166,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atnrw45",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +189,7 @@
             ]
           },
           {
+            "accountId": "apjprkb",
             "period": {
               "from": null,
               "to": null,
@@ -221,6 +223,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aksfhck",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -252,6 +255,7 @@
         "shortLine": "Le nom sous lequel les sources désignent le royaume itsekiri et sa capitale.",
         "accounts": [
           {
+            "accountId": "af27izc",
             "period": {
               "from": null,
               "to": null,

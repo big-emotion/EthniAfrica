@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 2018 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7sgxeb",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -128,6 +129,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a7wigli",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "aufwb9l",
             "period": {
               "from": 2018,
               "to": 2018,

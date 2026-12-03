@@ -93,6 +93,7 @@
         "periodLabel": "Écrit muinyi dès 1860 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "auwawwn",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "a5m53fv",
             "period": {
               "from": null,
               "to": null,
@@ -135,6 +137,7 @@
             ]
           },
           {
+            "accountId": "anwcm6j",
             "period": {
               "from": 1860,
               "to": 1860,

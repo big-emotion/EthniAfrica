@@ -153,6 +153,7 @@
         "periodLabel": "Écrit depuis 1903 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ak5ectw",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "ayqwemz",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -198,6 +200,7 @@
             ]
           },
           {
+            "accountId": "a1543cd",
             "period": {
               "from": 1658,
               "to": 1658,
@@ -232,6 +235,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a47hn7r",
             "period": {
               "from": null,
               "to": null,

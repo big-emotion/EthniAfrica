@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 2023 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azdllnc",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -125,6 +126,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "ap7sy3a",
             "period": {
               "from": null,
               "to": null,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "adgw7y3",
             "period": {
               "from": 2023,
               "to": 2023,

@@ -135,6 +135,7 @@
         "periodLabel": "Écrit depuis le XIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a089kw2",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "adfs3jf",
             "period": {
               "from": 1501,
               "to": 1600,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "afqrj9v",
             "period": {
               "from": 1314,
               "to": 1344,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a9tskpt",
             "period": {
               "from": 1286,
               "to": 1287,
@@ -232,6 +236,7 @@
             ]
           },
           {
+            "accountId": "anx2j42",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a6uuqau",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -276,6 +282,7 @@
             ]
           },
           {
+            "accountId": "aa503fk",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -298,6 +305,7 @@
             ]
           },
           {
+            "accountId": "a9yxcgc",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -320,6 +328,7 @@
             ]
           },
           {
+            "accountId": "a51i3zj",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -342,6 +351,7 @@
             ]
           },
           {
+            "accountId": "alh0ik0",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -375,6 +385,7 @@
         "periodLabel": "Écrit de 1642 au XVIIIe siècle",
         "accounts": [
           {
+            "accountId": "a1e21vq",
             "period": {
               "from": 1642,
               "to": 1728,
@@ -409,6 +420,7 @@
         "periodLabel": "Écrit dès le XVe siècle sous réserve",
         "accounts": [
           {
+            "accountId": "a85obsh",
             "period": {
               "from": 1401,
               "to": 1500,
@@ -430,6 +442,7 @@
             ]
           },
           {
+            "accountId": "aaujs28",
             "period": {
               "from": null,
               "to": null,

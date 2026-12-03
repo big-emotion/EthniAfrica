@@ -137,6 +137,7 @@
         "periodLabel": "Écrit dès 1860, sous une forme proche",
         "accounts": [
           {
+            "accountId": "ahgeshm",
             "period": {
               "from": null,
               "to": null,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a4c1vuv",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "ad2t76z",
             "period": {
               "from": 1845,
               "to": 1880,
@@ -213,6 +216,7 @@
         "periodLabel": "Écrit dès 1860",
         "accounts": [
           {
+            "accountId": "atwjj4l",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -236,6 +240,7 @@
             ]
           },
           {
+            "accountId": "awcfsz0",
             "period": {
               "from": 1845,
               "to": 1880,

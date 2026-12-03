@@ -105,6 +105,7 @@
         "periodLabel": "Au Liberia dès 1860 environ ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "anldygc",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "akyd1xb",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "aijcjzj",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -168,6 +171,7 @@
             ]
           },
           {
+            "accountId": "au430t7",
             "period": {
               "from": null,
               "to": null,

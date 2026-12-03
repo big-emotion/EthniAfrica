@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1929",
         "accounts": [
           {
+            "accountId": "at0t8jp",
             "period": {
               "from": null,
               "to": null,
@@ -120,6 +121,7 @@
             ]
           },
           {
+            "accountId": "arqgsul",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -142,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a70lirz",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -163,6 +166,7 @@
             ]
           },
           {
+            "accountId": "axm0vaz",
             "period": {
               "from": 1929,
               "to": 1929,

@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1956",
         "accounts": [
           {
+            "accountId": "amq3w8i",
             "period": {
               "from": 1956,
               "to": 1956,

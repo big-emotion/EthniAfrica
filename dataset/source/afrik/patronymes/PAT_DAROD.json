@@ -106,6 +106,7 @@
         "periodLabel": "Écrit dès 1848 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "afvw0rp",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "a3keaa7",
             "period": {
               "from": null,
               "to": null,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aciod67",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "a88blow",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -203,6 +207,7 @@
             ]
           },
           {
+            "accountId": "agmk3jv",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -225,6 +230,7 @@
             ]
           },
           {
+            "accountId": "a1djtwz",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -247,6 +253,7 @@
             ]
           },
           {
+            "accountId": "aec2xwg",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -269,6 +276,7 @@
             ]
           },
           {
+            "accountId": "axq2ued",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -292,6 +300,7 @@
             ]
           },
           {
+            "accountId": "ag26yaw",
             "period": {
               "from": null,
               "to": null,
@@ -323,6 +332,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ah4e9lv",
             "period": {
               "from": 2017,
               "to": 2017,

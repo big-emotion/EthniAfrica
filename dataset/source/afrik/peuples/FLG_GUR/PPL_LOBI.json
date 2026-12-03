@@ -152,6 +152,7 @@
         "periodLabel": "Écrit dès 1888 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag31s6l",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "ak8tmdz",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +196,7 @@
             ]
           },
           {
+            "accountId": "apo1y1g",
             "period": {
               "from": null,
               "to": null,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "acny667",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -236,6 +240,7 @@
             ]
           },
           {
+            "accountId": "aj0sjnf",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -257,6 +262,7 @@
             ]
           },
           {
+            "accountId": "a0ccy9d",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -280,6 +286,7 @@
             ]
           },
           {
+            "accountId": "ayq4l6o",
             "period": {
               "from": 1770,
               "to": 1770,
@@ -313,6 +320,7 @@
         "periodLabel": "Usage décrit à la fin du XXe siècle",
         "accounts": [
           {
+            "accountId": "arz2on8",
             "period": {
               "from": null,
               "to": null,

@@ -133,6 +133,7 @@
         "periodLabel": "Écrit depuis 1859 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao06e0h",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "aepfnh6",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "ae8mb96",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -210,6 +213,7 @@
         "periodLabel": "Écrit de 1830 au début du XXe siècle",
         "accounts": [
           {
+            "accountId": "a4wi3dv",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -232,6 +236,7 @@
             ]
           },
           {
+            "accountId": "a9ffy7y",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -253,6 +258,7 @@
             ]
           },
           {
+            "accountId": "aerorai",
             "period": {
               "from": 1830,
               "to": 1830,
@@ -276,6 +282,7 @@
             ]
           },
           {
+            "accountId": "a5xpur4",
             "period": {
               "from": 1830,
               "to": 1830,

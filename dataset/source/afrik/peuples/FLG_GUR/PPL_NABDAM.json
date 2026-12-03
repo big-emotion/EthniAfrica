@@ -125,6 +125,7 @@
         "periodLabel": "Écrit depuis 1920 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0ekgu7",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "aj5abud",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "anmnvj6",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -203,6 +206,7 @@
         "periodLabel": "Écrit Fra-Fra en 1920",
         "accounts": [
           {
+            "accountId": "a3lwtry",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -225,6 +229,7 @@
             ]
           },
           {
+            "accountId": "aqicp83",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -258,6 +263,7 @@
         "periodLabel": "Écrit Grunshi en 1920",
         "accounts": [
           {
+            "accountId": "avw4nr1",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -292,6 +298,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az8ui9g",
             "period": {
               "from": null,
               "to": null,
@@ -324,6 +331,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "apq2qhu",
             "period": {
               "from": null,
               "to": null,

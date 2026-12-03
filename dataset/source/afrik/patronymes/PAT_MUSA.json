@@ -189,6 +189,7 @@
         "periodLabel": "Porté au Mali dès le XIVe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "auu3nks",
             "period": {
               "from": null,
               "to": 600,
@@ -210,6 +211,7 @@
             ]
           },
           {
+            "accountId": "aacremb",
             "period": {
               "from": 600,
               "to": 699,
@@ -232,6 +234,7 @@
             ]
           },
           {
+            "accountId": "avq81n9",
             "period": {
               "from": null,
               "to": null,
@@ -252,6 +255,7 @@
             ]
           },
           {
+            "accountId": "a5erakg",
             "period": {
               "from": 1307,
               "to": 1332,
@@ -279,6 +283,7 @@
             ]
           },
           {
+            "accountId": "ahurxj1",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -301,6 +306,7 @@
             ]
           },
           {
+            "accountId": "a9mgtfi",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -323,6 +329,7 @@
             ]
           },
           {
+            "accountId": "a6m0fye",
             "period": {
               "from": 1876,
               "to": 1876,
@@ -351,6 +358,7 @@
             ]
           },
           {
+            "accountId": "a5re6y6",
             "period": {
               "from": null,
               "to": null,
@@ -371,6 +379,7 @@
             ]
           },
           {
+            "accountId": "akbg0qb",
             "period": {
               "from": null,
               "to": null,
@@ -391,6 +400,7 @@
             ]
           },
           {
+            "accountId": "a3fi47m",
             "period": {
               "from": null,
               "to": null,
@@ -421,6 +431,7 @@
             ]
           },
           {
+            "accountId": "ay7yfe5",
             "period": {
               "from": null,
               "to": null,
@@ -441,6 +452,7 @@
             ]
           },
           {
+            "accountId": "adi5hle",
             "period": {
               "from": null,
               "to": null,
@@ -461,6 +473,7 @@
             ]
           },
           {
+            "accountId": "a9ftbkt",
             "period": {
               "from": null,
               "to": null,

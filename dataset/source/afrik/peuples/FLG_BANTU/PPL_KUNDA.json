@@ -141,6 +141,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aoqp750",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "a97iocr",
             "period": {
               "from": null,
               "to": null,
@@ -184,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a037un1",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "ad453gu",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "aklyd5r",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -261,6 +266,7 @@
         "periodLabel": "Avant la migration ; gardé par une partie des Kunda",
         "accounts": [
           {
+            "accountId": "a21joof",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -294,6 +300,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ay16r3k",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -316,6 +323,7 @@
             ]
           },
           {
+            "accountId": "aiueu6r",
             "period": {
               "from": 1897,
               "to": 1897,

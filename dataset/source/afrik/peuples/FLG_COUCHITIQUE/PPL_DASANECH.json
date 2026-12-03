@@ -181,6 +181,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awmlffc",
             "period": {
               "from": null,
               "to": null,
@@ -214,6 +215,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4ju3yi",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +258,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9nppk1",
             "period": {
               "from": null,
               "to": null,
@@ -277,6 +280,7 @@
             ]
           },
           {
+            "accountId": "al40xaw",
             "period": {
               "from": 1972,
               "to": 1976,
@@ -299,6 +303,7 @@
             "formAsWritten": "Marille"
           },
           {
+            "accountId": "avnrfm7",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -332,6 +337,7 @@
         "periodLabel": "De 1888 au début du XXe siècle",
         "accounts": [
           {
+            "accountId": "ayzs27k",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -354,6 +360,7 @@
             ]
           },
           {
+            "accountId": "a8hw1rh",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -376,6 +383,7 @@
             ]
           },
           {
+            "accountId": "ayxy7uj",
             "period": {
               "from": 1981,
               "to": null,
@@ -408,6 +416,7 @@
         "periodLabel": "Fin du XIXe siècle",
         "accounts": [
           {
+            "accountId": "atv2p5i",
             "period": {
               "from": 1895,
               "to": 1897,
@@ -441,6 +450,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4xc2s7",
             "period": {
               "from": null,
               "to": null,
@@ -462,6 +472,7 @@
             ]
           },
           {
+            "accountId": "axbw2vd",
             "period": {
               "from": null,
               "to": 1974,

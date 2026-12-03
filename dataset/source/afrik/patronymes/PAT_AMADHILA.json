@@ -111,6 +111,7 @@
         "periodLabel": "Relevé dès 1995 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ammgg5a",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "afuzk9l",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -165,6 +167,7 @@
             ]
           },
           {
+            "accountId": "auhxxnq",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -187,6 +190,7 @@
             ]
           },
           {
+            "accountId": "a7pgcg1",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -210,6 +214,7 @@
             ]
           },
           {
+            "accountId": "a8qsaen",
             "period": {
               "from": null,
               "to": null,
@@ -241,6 +246,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a1z8gal",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -274,6 +280,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aavi1m1",
             "period": {
               "from": 2024,
               "to": 2024,

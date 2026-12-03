@@ -19,6 +19,7 @@
         "periodLabel": "Nom de l'État depuis 1964",
         "accounts": [
           {
+            "accountId": "adqyb2h",
             "period": {
               "from": 1964,
               "to": null,
@@ -42,6 +43,7 @@
             ]
           },
           {
+            "accountId": "apx2zkl",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -63,6 +65,7 @@
             ]
           },
           {
+            "accountId": "av5iz1e",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -90,6 +93,7 @@
             ]
           },
           {
+            "accountId": "adgpylj",
             "period": {
               "from": null,
               "to": null,
@@ -120,6 +124,7 @@
             ]
           },
           {
+            "accountId": "asw9wfr",
             "period": {
               "from": 2016,
               "to": 2025,
@@ -141,6 +146,7 @@
             ]
           },
           {
+            "accountId": "aq4kojh",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -172,6 +178,7 @@
         "periodLabel": "Du 26 avril au 28 octobre 1964",
         "accounts": [
           {
+            "accountId": "a0inrj4",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -205,6 +212,7 @@
         "periodLabel": "Nom d'un lac, écrit dès 1852 sous une forme proche ; nom du territoire puis de l'État de 1920 à 1964",
         "accounts": [
           {
+            "accountId": "auawfbi",
             "period": {
               "from": 1961,
               "to": 1964,
@@ -238,6 +246,7 @@
             ]
           },
           {
+            "accountId": "ag063jg",
             "period": {
               "from": 1920,
               "to": 1961,
@@ -269,6 +278,7 @@
             ]
           },
           {
+            "accountId": "agu5xw5",
             "period": {
               "from": 1858,
               "to": 1860,
@@ -291,6 +301,7 @@
             ]
           },
           {
+            "accountId": "ab0rvyw",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -324,6 +335,7 @@
             ]
           },
           {
+            "accountId": "audpw9x",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -355,6 +367,7 @@
         "periodLabel": "Écrit dès 1298 sous une forme proche ; nom de l'État du 10 décembre 1963 au 26 avril 1964",
         "accounts": [
           {
+            "accountId": "aw214r0",
             "period": {
               "from": 1963,
               "to": 1964,
@@ -387,6 +400,7 @@
             ]
           },
           {
+            "accountId": "axpdzyh",
             "period": {
               "from": 1890,
               "to": 1963,
@@ -408,6 +422,7 @@
             ]
           },
           {
+            "accountId": "azqqjtc",
             "period": {
               "from": 1298,
               "to": 1298,
@@ -431,6 +446,7 @@
             ]
           },
           {
+            "accountId": "aym4765",
             "period": {
               "from": null,
               "to": null,
@@ -473,6 +489,7 @@
             ]
           },
           {
+            "accountId": "aj3zkel",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -505,6 +522,7 @@
             ]
           },
           {
+            "accountId": "aegyqrc",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -527,6 +545,7 @@
             ]
           },
           {
+            "accountId": "abqj2l1",
             "period": {
               "from": 800,
               "to": 869,
@@ -559,6 +578,7 @@
         "periodLabel": "Des années 1880 à la première guerre mondiale",
         "accounts": [
           {
+            "accountId": "agrdo4m",
             "period": {
               "from": 1914,
               "to": 1918,
@@ -580,6 +600,7 @@
             ]
           },
           {
+            "accountId": "avy1e84",
             "period": {
               "from": 1883,
               "to": 1889,
@@ -601,6 +622,7 @@
             ]
           },
           {
+            "accountId": "ao6k83l",
             "period": {
               "from": null,
               "to": null,

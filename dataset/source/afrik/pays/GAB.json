@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le début du XVIe siècle ; nom de l'État depuis 1960",
         "accounts": [
           {
+            "accountId": "a56u0rg",
             "period": {
               "from": 1960,
               "to": null,
@@ -50,6 +51,7 @@
             ]
           },
           {
+            "accountId": "ahg88x8",
             "period": {
               "from": null,
               "to": null,
@@ -81,6 +83,7 @@
             ]
           },
           {
+            "accountId": "avve1ig",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -101,6 +104,7 @@
             ]
           },
           {
+            "accountId": "a4eek0u",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -121,6 +125,7 @@
             ]
           },
           {
+            "accountId": "au4mzmi",
             "period": {
               "from": 1839,
               "to": 1839,
@@ -151,6 +156,7 @@
             ]
           },
           {
+            "accountId": "aplupjz",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -182,6 +188,7 @@
             ]
           },
           {
+            "accountId": "auoovou",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -205,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a3q1lbs",
             "period": {
               "from": 2006,
               "to": 2006,

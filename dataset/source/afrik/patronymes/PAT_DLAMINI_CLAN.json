@@ -142,6 +142,7 @@
         "periodLabel": "Écrit dès 1905 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "au3bvkn",
             "period": {
               "from": null,
               "to": null,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "awpod8c",
             "period": {
               "from": null,
               "to": null,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "aazwnf9",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "aekm6hj",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -234,6 +238,7 @@
             ]
           },
           {
+            "accountId": "aji4k7l",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -256,6 +261,7 @@
             ]
           },
           {
+            "accountId": "ad9261s",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -285,6 +291,7 @@
             ]
           },
           {
+            "accountId": "ayfzl8b",
             "period": {
               "from": null,
               "to": null,
@@ -305,6 +312,7 @@
             ]
           },
           {
+            "accountId": "a0sqc6a",
             "period": {
               "from": null,
               "to": null,
@@ -325,6 +333,7 @@
             ]
           },
           {
+            "accountId": "aecdg99",
             "period": {
               "from": null,
               "to": null,

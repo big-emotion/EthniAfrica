@@ -16,6 +16,7 @@
         "periodLabel": "Écrit Wasegua en 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akubl9o",
             "period": {
               "from": null,
               "to": null,
@@ -47,6 +48,7 @@
             ]
           },
           {
+            "accountId": "anmv5p6",
             "period": {
               "from": 1844,
               "to": 1860,
@@ -76,6 +78,7 @@
             ]
           },
           {
+            "accountId": "aamlk4s",
             "period": {
               "from": 1836,
               "to": 1836,
@@ -98,6 +101,7 @@
             ]
           },
           {
+            "accountId": "ak02vao",
             "period": {
               "from": 1500,
               "to": 1800,
@@ -120,6 +124,7 @@
             ]
           },
           {
+            "accountId": "aakdkpj",
             "period": {
               "from": 2003,
               "to": 2003,

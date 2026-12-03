@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1924 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ader6k8",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "aftwwmi",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "aht9nrn",
             "period": {
               "from": 1888,
               "to": 1888,

@@ -137,6 +137,7 @@
         "periodLabel": "Écrit depuis 1964 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aigigf6",
             "period": {
               "from": 1997,
               "to": 1997,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a1kvebc",
             "period": {
               "from": 1979,
               "to": 1987,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "ah4z5pj",
             "period": {
               "from": 1964,
               "to": 1969,

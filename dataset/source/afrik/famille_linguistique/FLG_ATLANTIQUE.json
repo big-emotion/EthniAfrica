@@ -28,6 +28,7 @@
         "periodLabel": "Aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4tysie",
             "period": {
               "from": null,
               "to": null,
@@ -69,6 +70,7 @@
         "periodLabel": "Depuis 1854",
         "accounts": [
           {
+            "accountId": "ah4gmod",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -91,6 +93,7 @@
             ]
           },
           {
+            "accountId": "a6igvte",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -112,6 +115,7 @@
             ]
           },
           {
+            "accountId": "as1pene",
             "period": {
               "from": 1965,
               "to": 1990,
@@ -143,6 +147,7 @@
             ]
           },
           {
+            "accountId": "ayn15p3",
             "period": {
               "from": 1927,
               "to": 1928,
@@ -179,6 +184,7 @@
             ]
           },
           {
+            "accountId": "adp29n0",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -228,6 +234,7 @@
         "periodLabel": "Depuis 1924 au moins",
         "accounts": [
           {
+            "accountId": "aghect4",
             "period": {
               "from": 1924,
               "to": 1980,
@@ -248,6 +255,7 @@
             ]
           },
           {
+            "accountId": "alf8rcu",
             "period": {
               "from": 1924,
               "to": 1924,

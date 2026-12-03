@@ -123,6 +123,7 @@
         "periodLabel": "Depuis 1854",
         "accounts": [
           {
+            "accountId": "a5hgu8h",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -146,6 +147,7 @@
             ]
           },
           {
+            "accountId": "aibi0qo",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -180,6 +182,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ajesp6s",
             "period": {
               "from": 1928,
               "to": 1947,

@@ -129,6 +129,7 @@
         "periodLabel": "Écrit en 2001 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a021fdw",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "a4243ic",
             "period": {
               "from": null,
               "to": null,
@@ -173,6 +175,7 @@
             ]
           },
           {
+            "accountId": "a2kummk",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -206,6 +209,7 @@
         "periodLabel": "Rapporté en 2003",
         "accounts": [
           {
+            "accountId": "a40zhw4",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -240,6 +244,7 @@
         "periodLabel": "Écrit Buma dès 1888",
         "accounts": [
           {
+            "accountId": "a2561a3",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -262,6 +267,7 @@
             ]
           },
           {
+            "accountId": "a1mvbdg",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -306,6 +312,7 @@
         "periodLabel": "Écrit Donyiro dès 1888 ; Dongiro en 2003",
         "accounts": [
           {
+            "accountId": "awlhay4",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -329,6 +336,7 @@
             ]
           },
           {
+            "accountId": "aygi3ul",
             "period": {
               "from": 1888,
               "to": 1894,

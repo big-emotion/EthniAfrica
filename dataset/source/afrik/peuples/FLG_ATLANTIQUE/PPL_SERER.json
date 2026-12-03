@@ -217,6 +217,7 @@
         "periodLabel": "Écrit dès le XVe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a53o5hm",
             "period": {
               "from": null,
               "to": null,
@@ -238,6 +239,7 @@
             ]
           },
           {
+            "accountId": "alyby69",
             "period": {
               "from": 1444,
               "to": 1455,
@@ -261,6 +263,7 @@
             ]
           },
           {
+            "accountId": "agj6sim",
             "period": {
               "from": null,
               "to": null,
@@ -281,6 +284,7 @@
             ]
           },
           {
+            "accountId": "an68g3o",
             "period": {
               "from": null,
               "to": null,
@@ -301,6 +305,7 @@
             ]
           },
           {
+            "accountId": "ak53zw7",
             "period": {
               "from": null,
               "to": null,
@@ -321,6 +326,7 @@
             ]
           },
           {
+            "accountId": "aop5ika",
             "period": {
               "from": null,
               "to": null,
@@ -341,6 +347,7 @@
             ]
           },
           {
+            "accountId": "a45wde3",
             "period": {
               "from": null,
               "to": null,
@@ -373,6 +380,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a12gibk",
             "period": {
               "from": null,
               "to": null,
@@ -394,6 +402,7 @@
             ]
           },
           {
+            "accountId": "a1jbfr4",
             "period": {
               "from": 1853,
               "to": 1853,

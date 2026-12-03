@@ -93,6 +93,7 @@
         "periodLabel": "Attesté dès 1909 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa2r5r5",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a8qk3zl",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "aippjxs",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "aut6qrz",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -181,6 +185,7 @@
             ]
           },
           {
+            "accountId": "a7tcqcx",
             "period": {
               "from": null,
               "to": null,
@@ -201,6 +206,7 @@
             ]
           },
           {
+            "accountId": "abfvuk3",
             "period": {
               "from": null,
               "to": null,

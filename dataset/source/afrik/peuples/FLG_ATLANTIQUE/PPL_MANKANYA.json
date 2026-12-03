@@ -147,6 +147,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa4gx5c",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "a1s3i2n",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -202,6 +204,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4t0f42",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -225,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a40gxuf",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -258,6 +262,7 @@
         "periodLabel": "Depuis au moins 1917",
         "accounts": [
           {
+            "accountId": "au3n4sz",
             "period": {
               "from": null,
               "to": null,
@@ -280,6 +285,7 @@
             ]
           },
           {
+            "accountId": "anh7zf2",
             "period": {
               "from": 1989,
               "to": 1989,
@@ -312,6 +318,7 @@
             ]
           },
           {
+            "accountId": "abwz245",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -334,6 +341,7 @@
             ]
           },
           {
+            "accountId": "a6rz9zy",
             "period": {
               "from": 1917,
               "to": 1917,
@@ -356,6 +364,7 @@
             ]
           },
           {
+            "accountId": "a1vy783",
             "period": {
               "from": null,
               "to": null,
@@ -388,6 +397,7 @@
         "periodLabel": "Nom ancien, d'avant la division en trois groupes",
         "accounts": [
           {
+            "accountId": "aq0i5a6",
             "period": {
               "from": 1989,
               "to": 2003,
@@ -410,6 +420,7 @@
             ]
           },
           {
+            "accountId": "agk583m",
             "period": {
               "from": 1989,
               "to": 1989,
@@ -432,6 +443,7 @@
             ]
           },
           {
+            "accountId": "amrh0it",
             "period": {
               "from": 2003,
               "to": 2003,

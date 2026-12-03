@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès le XIe siècle sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "asy5ari",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "amafw91",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "axo6yop",
             "period": {
               "from": 1566,
               "to": 1591,
@@ -163,6 +166,7 @@
             ]
           },
           {
+            "accountId": "aad5mt9",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -184,6 +188,7 @@
             ]
           },
           {
+            "accountId": "acbxmz7",
             "period": {
               "from": 1917,
               "to": 1917,
@@ -205,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a7jayiv",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -226,6 +232,7 @@
             ]
           },
           {
+            "accountId": "aefvyva",
             "period": {
               "from": 1001,
               "to": 1100,
@@ -248,6 +255,7 @@
             ]
           },
           {
+            "accountId": "alfqf34",
             "period": {
               "from": null,
               "to": null,

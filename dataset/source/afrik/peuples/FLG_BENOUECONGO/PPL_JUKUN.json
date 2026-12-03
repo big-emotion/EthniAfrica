@@ -156,6 +156,7 @@
         "periodLabel": "Relevé depuis 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al84lct",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -188,6 +189,7 @@
             ]
           },
           {
+            "accountId": "awnwb3z",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -218,6 +220,7 @@
         "periodLabel": "Relevé en 1931 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avwkm52",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -250,6 +253,7 @@
         "periodLabel": "Écrit depuis 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a29pbnw",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -272,6 +276,7 @@
             ]
           },
           {
+            "accountId": "a2efnfq",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -293,6 +298,7 @@
             ]
           },
           {
+            "accountId": "aiz5jci",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -314,6 +320,7 @@
             ]
           },
           {
+            "accountId": "a2c0y64",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -336,6 +343,7 @@
             ]
           },
           {
+            "accountId": "als3syk",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -369,6 +377,7 @@
         "periodLabel": "Attesté du XIVe au XVIIe siècle",
         "accounts": [
           {
+            "accountId": "avc787f",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -391,6 +400,7 @@
             ]
           },
           {
+            "accountId": "a1bshtd",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -411,6 +421,7 @@
             ]
           },
           {
+            "accountId": "aa4zglf",
             "period": {
               "from": 1562,
               "to": 1671,
@@ -432,6 +443,7 @@
             ]
           },
           {
+            "accountId": "a7jmwvs",
             "period": {
               "from": 1349,
               "to": 1385,
@@ -464,6 +476,7 @@
         "periodLabel": "Relevé depuis 1854",
         "accounts": [
           {
+            "accountId": "a0eks3g",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -485,6 +498,7 @@
             ]
           },
           {
+            "accountId": "aofmsej",
             "period": {
               "from": 1854,
               "to": 1854,

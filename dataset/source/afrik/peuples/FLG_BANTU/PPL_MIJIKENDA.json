@@ -153,6 +153,7 @@
         "periodLabel": "Écrit depuis 1944 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ak9uf1g",
             "period": {
               "from": 1974,
               "to": 1974,
@@ -185,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a2uykb0",
             "period": {
               "from": 1944,
               "to": 1944,
@@ -207,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a71mvzf",
             "period": {
               "from": 1945,
               "to": 1945,
@@ -228,6 +231,7 @@
             ]
           },
           {
+            "accountId": "aqxfhe8",
             "period": {
               "from": 1833,
               "to": 1833,
@@ -261,6 +265,7 @@
         "periodLabel": "Écrit dès 1833",
         "accounts": [
           {
+            "accountId": "am6cly0",
             "period": {
               "from": 1833,
               "to": 1833,
@@ -284,6 +289,7 @@
             ]
           },
           {
+            "accountId": "acqiidg",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -306,6 +312,7 @@
             ]
           },
           {
+            "accountId": "abu6el7",
             "period": {
               "from": 1974,
               "to": 1974,
@@ -339,6 +346,7 @@
         "periodLabel": "Rapporté en 1850",
         "accounts": [
           {
+            "accountId": "aob50mm",
             "period": {
               "from": 1850,
               "to": 1850,

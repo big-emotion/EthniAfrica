@@ -106,6 +106,7 @@
         "periodLabel": "Écrit dès 1986 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "auca025",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -129,6 +130,7 @@
             "birth": true
           },
           {
+            "accountId": "alxmwxn",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -151,6 +153,7 @@
             "aspect": "meaning"
           },
           {
+            "accountId": "acxerb0",
             "period": {
               "from": null,
               "to": null,
@@ -171,6 +174,7 @@
             ]
           },
           {
+            "accountId": "agz74rz",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +195,7 @@
             ]
           },
           {
+            "accountId": "am40xgb",
             "period": {
               "from": null,
               "to": null,
@@ -211,6 +216,7 @@
             ]
           },
           {
+            "accountId": "adioppj",
             "period": {
               "from": null,
               "to": null,
@@ -243,6 +249,7 @@
         "periodLabel": "Écrit dès 1929",
         "accounts": [
           {
+            "accountId": "azi8woe",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -266,6 +273,7 @@
             "birth": true
           },
           {
+            "accountId": "aneu4zs",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -287,6 +295,7 @@
             "era": "modern"
           },
           {
+            "accountId": "a0c029s",
             "period": {
               "from": 1500,
               "to": 1500,

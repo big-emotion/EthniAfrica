@@ -147,6 +147,7 @@
         "periodLabel": "Écrit dès 1969 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "abg23iz",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "akc85xr",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "asd5mch",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -221,6 +224,7 @@
             ]
           },
           {
+            "accountId": "ahkvs18",
             "period": {
               "from": null,
               "to": null,

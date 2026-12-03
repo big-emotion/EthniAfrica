@@ -160,6 +160,7 @@
         "periodLabel": "En usage avant 1730 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akyucbk",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +181,7 @@
             ]
           },
           {
+            "accountId": "a1ejd0i",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -200,6 +202,7 @@
             ]
           },
           {
+            "accountId": "a936l7a",
             "period": {
               "from": 1739,
               "to": 1740,
@@ -220,6 +223,7 @@
             ]
           },
           {
+            "accountId": "a20dt1r",
             "period": {
               "from": 1730,
               "to": 1730,
@@ -248,6 +252,7 @@
             ]
           },
           {
+            "accountId": "at3chng",
             "period": {
               "from": 1774,
               "to": 1774,
@@ -269,6 +274,7 @@
             ]
           },
           {
+            "accountId": "azekxvj",
             "period": {
               "from": 1774,
               "to": 1774,
@@ -290,6 +296,7 @@
             ]
           },
           {
+            "accountId": "aljsj2k",
             "period": {
               "from": 2021,
               "to": 2023,

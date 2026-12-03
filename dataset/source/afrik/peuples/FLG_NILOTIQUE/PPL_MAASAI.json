@@ -141,6 +141,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a8slh8r",
             "period": {
               "from": null,
               "to": null,
@@ -171,6 +172,7 @@
             ]
           },
           {
+            "accountId": "aanatd5",
             "period": {
               "from": null,
               "to": null,
@@ -213,6 +215,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ajmp668",
             "period": {
               "from": null,
               "to": null,
@@ -233,6 +236,7 @@
             ]
           },
           {
+            "accountId": "at31284",
             "period": {
               "from": null,
               "to": null,

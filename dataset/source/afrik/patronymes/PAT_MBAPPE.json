@@ -210,6 +210,7 @@
         "periodLabel": "Écrit Mbape dès 1912 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3i55dv",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +233,7 @@
             ]
           },
           {
+            "accountId": "a7w2nth",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -260,6 +262,7 @@
             ]
           },
           {
+            "accountId": "ayc2c84",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -289,6 +292,7 @@
             ]
           },
           {
+            "accountId": "ay04eb4",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -316,6 +320,7 @@
             ]
           },
           {
+            "accountId": "ah0w143",
             "period": {
               "from": 1945,
               "to": 1945,
@@ -355,6 +360,7 @@
             "carrier": "Kum'a Ndumbe III, auteur du Livre Blanc de Bele Bele"
           },
           {
+            "accountId": "aqw6ae3",
             "period": {
               "from": null,
               "to": null,
@@ -384,6 +390,7 @@
             ]
           },
           {
+            "accountId": "abgvhbp",
             "period": {
               "from": null,
               "to": null,
@@ -416,6 +423,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "az7xpjc",
             "period": {
               "from": 1945,
               "to": 1945,
@@ -456,6 +464,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2bb4n3",
             "period": {
               "from": 1912,
               "to": 1912,

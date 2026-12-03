@@ -116,6 +116,7 @@
         "periodLabel": "Écrit dès 1960 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4h1hz3",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "ar6b0j6",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -158,6 +160,7 @@
             ]
           },
           {
+            "accountId": "angwuc5",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -180,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aqpgsdu",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -214,6 +218,7 @@
         "periodLabel": "Écrit en 1940-1941",
         "accounts": [
           {
+            "accountId": "a52az1r",
             "period": {
               "from": 1940,
               "to": 1941,

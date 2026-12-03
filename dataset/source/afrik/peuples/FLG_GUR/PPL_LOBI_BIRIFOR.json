@@ -132,6 +132,7 @@
         "periodLabel": "Écrit Birifo dès 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anv0yhx",
             "period": {
               "from": null,
               "to": null,
@@ -172,6 +173,7 @@
             ]
           },
           {
+            "accountId": "amp18yg",
             "period": {
               "from": null,
               "to": null,
@@ -212,6 +214,7 @@
             ]
           },
           {
+            "accountId": "a91w5kh",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +235,7 @@
             ]
           },
           {
+            "accountId": "ahov6yg",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -255,6 +259,7 @@
             ]
           },
           {
+            "accountId": "aqricgt",
             "period": {
               "from": 1795,
               "to": 1810,
@@ -288,6 +293,7 @@
         "periodLabel": "Usage rapporté au XXe siècle",
         "accounts": [
           {
+            "accountId": "a7st6mw",
             "period": {
               "from": null,
               "to": null,

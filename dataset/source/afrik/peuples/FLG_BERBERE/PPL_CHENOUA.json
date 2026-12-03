@@ -131,6 +131,7 @@
         "periodLabel": "Écrit dès 1912 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ak4o6hp",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -153,6 +154,7 @@
             ]
           },
           {
+            "accountId": "axz86tq",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -187,6 +189,7 @@
         "periodLabel": "Écrit dès 1738 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "asdnvmo",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "adk1qha",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -230,6 +234,7 @@
             ]
           },
           {
+            "accountId": "ap9bg5g",
             "period": {
               "from": 1738,
               "to": 1738,
@@ -264,6 +269,7 @@
         "periodLabel": "Écrit dès 1738",
         "accounts": [
           {
+            "accountId": "acyyjha",
             "period": {
               "from": 1840,
               "to": 1840,
@@ -285,6 +291,7 @@
             ]
           },
           {
+            "accountId": "a0p6qit",
             "period": {
               "from": 1738,
               "to": 1738,
@@ -319,6 +326,7 @@
         "periodLabel": "Écrit dès 1912",
         "accounts": [
           {
+            "accountId": "a0g3ifp",
             "period": {
               "from": 1912,
               "to": 1912,

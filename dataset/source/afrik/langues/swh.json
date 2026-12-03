@@ -34,6 +34,7 @@
         "periodLabel": "Écrit dès le XIVe siècle",
         "accounts": [
           {
+            "accountId": "aaj6y09",
             "period": {
               "from": null,
               "to": null,
@@ -55,6 +56,7 @@
             ]
           },
           {
+            "accountId": "axo3k58",
             "period": {
               "from": 1331,
               "to": 1331,
@@ -88,6 +90,7 @@
             ]
           },
           {
+            "accountId": "aw3aiom",
             "period": {
               "from": null,
               "to": null,
@@ -119,6 +122,7 @@
             ]
           },
           {
+            "accountId": "aplbg7u",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -141,6 +145,7 @@
             ]
           },
           {
+            "accountId": "alb1tao",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -175,6 +180,7 @@
         "periodLabel": "Écrit dès 1850",
         "accounts": [
           {
+            "accountId": "az533do",
             "period": {
               "from": null,
               "to": null,
@@ -196,6 +202,7 @@
             ]
           },
           {
+            "accountId": "ah97qef",
             "period": {
               "from": 2010,
               "to": null,
@@ -217,6 +224,7 @@
             ]
           },
           {
+            "accountId": "a8oyk0e",
             "period": {
               "from": 1850,
               "to": 1850,

@@ -110,6 +110,7 @@
         "periodLabel": "Écrit dès 1953 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5wvyeu",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "aq1qqt9",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "a5agr3k",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -176,6 +179,7 @@
             ]
           },
           {
+            "accountId": "astf3c0",
             "period": {
               "from": 1953,
               "to": 1953,
@@ -199,6 +203,7 @@
             ]
           },
           {
+            "accountId": "ak8c1us",
             "period": {
               "from": null,
               "to": null,
@@ -231,6 +236,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aap9wha",
             "period": {
               "from": 2026,
               "to": 2026,

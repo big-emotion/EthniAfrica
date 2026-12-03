@@ -16,6 +16,7 @@
         "periodLabel": "Écrit en 1934 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aozp7ns",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "ag587i9",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "a0wqok4",
             "period": {
               "from": 1800,
               "to": 1880,
@@ -83,6 +86,7 @@
             ]
           },
           {
+            "accountId": "avl1xvz",
             "period": {
               "from": 1700,
               "to": 1799,
@@ -116,6 +120,7 @@
         "periodLabel": "XIXe-XXe siècle",
         "accounts": [
           {
+            "accountId": "alb1cjs",
             "period": {
               "from": null,
               "to": 1854,
@@ -139,6 +144,7 @@
             ]
           },
           {
+            "accountId": "acf2u8g",
             "period": {
               "from": 2000,
               "to": 2000,

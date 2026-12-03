@@ -19,6 +19,7 @@
         "periodLabel": "Forme proche notée en 1801 ; nom de l'État depuis 1966",
         "accounts": [
           {
+            "accountId": "ajsep1e",
             "period": {
               "from": 1966,
               "to": null,
@@ -61,6 +62,7 @@
             ]
           },
           {
+            "accountId": "a7jp0wl",
             "period": {
               "from": null,
               "to": null,
@@ -102,6 +104,7 @@
             ]
           },
           {
+            "accountId": "ap01ci2",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -123,6 +126,7 @@
             ]
           },
           {
+            "accountId": "a1nj1dr",
             "period": {
               "from": 1963,
               "to": 1963,
@@ -161,6 +165,7 @@
             ]
           },
           {
+            "accountId": "anymyv0",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -183,6 +188,7 @@
             ]
           },
           {
+            "accountId": "auho92j",
             "period": {
               "from": 1801,
               "to": 1801,
@@ -206,6 +212,7 @@
             ]
           },
           {
+            "accountId": "aho7evj",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -228,6 +235,7 @@
             ]
           },
           {
+            "accountId": "aodvzli",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -250,6 +258,7 @@
             ]
           },
           {
+            "accountId": "ac1wujd",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -292,6 +301,7 @@
         "periodLabel": "Écrit dès 1871 ; nom du protectorat britannique de 1885 à 1966",
         "accounts": [
           {
+            "accountId": "al1dfmr",
             "period": {
               "from": null,
               "to": 1966,
@@ -315,6 +325,7 @@
             ]
           },
           {
+            "accountId": "av6zezu",
             "period": {
               "from": null,
               "to": 1966,
@@ -346,6 +357,7 @@
             ]
           },
           {
+            "accountId": "adxd6c3",
             "period": {
               "from": 1966,
               "to": 1966,
@@ -369,6 +381,7 @@
             ]
           },
           {
+            "accountId": "aj6n8vs",
             "period": {
               "from": 1884,
               "to": 1885,
@@ -399,6 +412,7 @@
             ]
           },
           {
+            "accountId": "asssanm",
             "period": {
               "from": 1871,
               "to": 1871,

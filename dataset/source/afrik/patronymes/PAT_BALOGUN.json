@@ -214,6 +214,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a5f2tj6",
             "period": {
               "from": null,
               "to": null,
@@ -245,6 +246,7 @@
             ]
           },
           {
+            "accountId": "a1ueead",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -273,6 +275,7 @@
             ]
           },
           {
+            "accountId": "aeordf7",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -294,6 +297,7 @@
             ]
           },
           {
+            "accountId": "ac4ynz8",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -316,6 +320,7 @@
             ]
           },
           {
+            "accountId": "axf3mvo",
             "period": {
               "from": null,
               "to": null,
@@ -337,6 +342,7 @@
             "claimStatus": "contested"
           },
           {
+            "accountId": "aew77p8",
             "period": {
               "from": null,
               "to": null,
@@ -357,6 +363,7 @@
             ]
           },
           {
+            "accountId": "apwnolh",
             "period": {
               "from": null,
               "to": null,
@@ -377,6 +384,7 @@
             ]
           },
           {
+            "accountId": "ablbhrt",
             "period": {
               "from": null,
               "to": null,

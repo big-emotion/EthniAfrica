@@ -103,6 +103,7 @@
         "periodLabel": "Écrit dès 1951 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adlo6wd",
             "period": {
               "from": 1951,
               "to": 1958,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "aybb700",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -156,6 +158,7 @@
             ]
           },
           {
+            "accountId": "a577ohq",
             "period": {
               "from": 1951,
               "to": 1951,

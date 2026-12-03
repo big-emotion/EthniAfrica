@@ -163,6 +163,7 @@
         "periodLabel": "Écrit Bambéte dès 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3rd5g4",
             "period": {
               "from": null,
               "to": null,
@@ -184,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aatgebt",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -206,6 +208,7 @@
             ]
           },
           {
+            "accountId": "adjh8b3",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -240,6 +243,7 @@
         "periodLabel": "Écrit dès 1879 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aaqyynu",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -262,6 +266,7 @@
             ]
           },
           {
+            "accountId": "adgmgw1",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -285,6 +290,7 @@
             ]
           },
           {
+            "accountId": "a4kls3z",
             "period": {
               "from": 1854,
               "to": 1854,

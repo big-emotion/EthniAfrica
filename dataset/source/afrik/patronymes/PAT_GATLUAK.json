@@ -135,6 +135,7 @@
         "periodLabel": "Écrit dès 1924 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "axg2ym1",
             "period": {
               "from": null,
               "to": null,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "ah85ms1",
             "period": {
               "from": null,
               "to": null,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a99ar8d",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -216,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a4ncl14",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -246,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a1fj9u4",
             "period": {
               "from": null,
               "to": null,
@@ -287,6 +292,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "al9kpu4",
             "period": {
               "from": 1943,
               "to": 1943,

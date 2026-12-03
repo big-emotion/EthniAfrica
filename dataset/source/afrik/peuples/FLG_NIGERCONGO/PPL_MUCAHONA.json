@@ -121,6 +121,7 @@
         "periodLabel": "Écrit dès 1960 ; une forme proche en 2022",
         "accounts": [
           {
+            "accountId": "a7lfpda",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "asootny",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "aaqp910",
             "period": {
               "from": 1960,
               "to": 1960,

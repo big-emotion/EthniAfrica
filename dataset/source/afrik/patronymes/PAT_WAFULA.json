@@ -85,6 +85,7 @@
         "periodLabel": "Écrit dès 1949 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adtkt0a",
             "period": {
               "from": 1961,
               "to": 1961,
@@ -106,6 +107,7 @@
             ]
           },
           {
+            "accountId": "aiiz3c2",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -128,6 +130,7 @@
             ]
           },
           {
+            "accountId": "ahnncub",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -149,6 +152,7 @@
             ]
           },
           {
+            "accountId": "a26dqal",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -178,6 +182,7 @@
             ]
           },
           {
+            "accountId": "anwwz6a",
             "period": {
               "from": null,
               "to": null,

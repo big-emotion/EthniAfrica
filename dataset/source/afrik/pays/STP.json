@@ -19,6 +19,7 @@
         "periodLabel": "Nom de l'État depuis 1975",
         "accounts": [
           {
+            "accountId": "awjo7xm",
             "period": {
               "from": 1975,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "a6yr4pp",
             "period": {
               "from": null,
               "to": null,
@@ -73,6 +75,7 @@
             ]
           },
           {
+            "accountId": "abci0md",
             "period": {
               "from": 1500,
               "to": 1599,
@@ -106,6 +109,7 @@
         "periodLabel": "Écrit dès 1483",
         "accounts": [
           {
+            "accountId": "a4x18l4",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -138,6 +142,7 @@
             ]
           },
           {
+            "accountId": "a75de6v",
             "period": {
               "from": 1483,
               "to": 1483,
@@ -159,6 +164,7 @@
             ]
           },
           {
+            "accountId": "a22ctmi",
             "period": {
               "from": 1471,
               "to": 1480,
@@ -211,6 +217,7 @@
         "periodLabel": "Écrit vers 1505-1508",
         "accounts": [
           {
+            "accountId": "a10zh37",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -264,6 +271,7 @@
         "periodLabel": "Écrit vers 1505-1508",
         "accounts": [
           {
+            "accountId": "ah1dzut",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -297,6 +305,7 @@
             ]
           },
           {
+            "accountId": "axvh450",
             "period": {
               "from": 2010,
               "to": 2010,

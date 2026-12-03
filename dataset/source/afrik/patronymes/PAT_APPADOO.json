@@ -117,6 +117,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3oj7r8",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "adb350p",
             "period": {
               "from": 2016,
               "to": 2016,

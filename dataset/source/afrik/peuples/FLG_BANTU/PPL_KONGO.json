@@ -450,6 +450,7 @@
         "periodLabel": "Écrit dès 1490",
         "accounts": [
           {
+            "accountId": "ads15pa",
             "period": {
               "from": null,
               "to": null,
@@ -492,6 +493,7 @@
             ]
           },
           {
+            "accountId": "azhq9kg",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -520,6 +522,7 @@
             ]
           },
           {
+            "accountId": "ajztodb",
             "period": {
               "from": 1490,
               "to": 1490,
@@ -553,6 +556,7 @@
             ]
           },
           {
+            "accountId": "aqq2ytd",
             "period": {
               "from": null,
               "to": 1400,
@@ -575,6 +579,7 @@
             ]
           },
           {
+            "accountId": "aszd06t",
             "period": {
               "from": 1887,
               "to": 1994,
@@ -615,6 +620,7 @@
             ]
           },
           {
+            "accountId": "a6u699m",
             "period": {
               "from": 1887,
               "to": 2015,
@@ -656,6 +662,7 @@
             ]
           },
           {
+            "accountId": "ap6ke62",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -676,6 +683,7 @@
             ]
           },
           {
+            "accountId": "alte569",
             "period": {
               "from": 1953,
               "to": 1953,
@@ -713,6 +721,7 @@
             ]
           },
           {
+            "accountId": "a1b1w6z",
             "period": {
               "from": 1482,
               "to": 1482,
@@ -746,6 +755,7 @@
         "periodLabel": "Écrit dès 1886",
         "accounts": [
           {
+            "accountId": "apnx1gt",
             "period": {
               "from": null,
               "to": null,
@@ -795,6 +805,7 @@
             ]
           },
           {
+            "accountId": "a0t7zrc",
             "period": {
               "from": 1886,
               "to": 1886,
@@ -834,6 +845,7 @@
         "periodLabel": "Écrit dès 1591",
         "accounts": [
           {
+            "accountId": "a40qzl0",
             "period": {
               "from": null,
               "to": null,
@@ -873,6 +885,7 @@
             ]
           },
           {
+            "accountId": "a8u6vjw",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -901,6 +914,7 @@
             ]
           },
           {
+            "accountId": "accbhrh",
             "period": {
               "from": 1591,
               "to": 1591,
@@ -940,6 +954,7 @@
             ]
           },
           {
+            "accountId": "acpko77",
             "period": {
               "from": 1500,
               "to": 1700,
@@ -974,6 +989,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "avei6f7",
             "period": {
               "from": null,
               "to": null,
@@ -996,6 +1012,7 @@
             ]
           },
           {
+            "accountId": "asnlig3",
             "period": {
               "from": 1591,
               "to": 1591,
@@ -1024,6 +1041,7 @@
             ]
           },
           {
+            "accountId": "acs764i",
             "period": {
               "from": 1485,
               "to": 1491,

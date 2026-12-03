@@ -145,6 +145,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0mju9r",
             "period": {
               "from": null,
               "to": null,
@@ -167,6 +168,7 @@
             ]
           },
           {
+            "accountId": "askgmas",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "aacf9tt",
             "period": {
               "from": 1980,
               "to": 1989,
@@ -221,6 +224,7 @@
         "periodLabel": "Écrit depuis 1843 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aes9d84",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -242,6 +246,7 @@
             ]
           },
           {
+            "accountId": "aa6rj59",
             "period": {
               "from": 1861,
               "to": 1863,
@@ -263,6 +268,7 @@
             ]
           },
           {
+            "accountId": "ab8l6cj",
             "period": {
               "from": 1843,
               "to": 1843,
@@ -286,6 +292,7 @@
             ]
           },
           {
+            "accountId": "a88nji6",
             "period": {
               "from": 1834,
               "to": 1836,
@@ -319,6 +326,7 @@
         "periodLabel": "Écrit depuis 1836 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayx3tk9",
             "period": {
               "from": null,
               "to": null,
@@ -340,6 +348,7 @@
             ]
           },
           {
+            "accountId": "akkxm0t",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -361,6 +370,7 @@
             ]
           },
           {
+            "accountId": "apba50p",
             "period": {
               "from": 1841,
               "to": 1841,
@@ -382,6 +392,7 @@
             ]
           },
           {
+            "accountId": "a3snqin",
             "period": {
               "from": 1834,
               "to": 1836,
@@ -405,6 +416,7 @@
             ]
           },
           {
+            "accountId": "acbw9r0",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -438,6 +450,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "azn9v12",
             "period": {
               "from": null,
               "to": null,

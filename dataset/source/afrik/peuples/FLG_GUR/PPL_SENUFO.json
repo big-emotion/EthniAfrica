@@ -193,6 +193,7 @@
         "periodLabel": "Forme proche écrite vers 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "asmum7l",
             "period": {
               "from": null,
               "to": null,
@@ -214,6 +215,7 @@
             ]
           },
           {
+            "accountId": "a50pcdb",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -237,6 +239,7 @@
             ]
           },
           {
+            "accountId": "a60myrw",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -269,6 +272,7 @@
         "periodLabel": "Écrit depuis 1887 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axjhlwx",
             "period": {
               "from": null,
               "to": null,
@@ -290,6 +294,7 @@
             ]
           },
           {
+            "accountId": "avt2shg",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -311,6 +316,7 @@
             ]
           },
           {
+            "accountId": "av1j4hw",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -334,6 +340,7 @@
             ]
           },
           {
+            "accountId": "aktbrjj",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -356,6 +363,7 @@
             ]
           },
           {
+            "accountId": "as3fay4",
             "period": {
               "from": null,
               "to": null,
@@ -387,6 +395,7 @@
         "periodLabel": "Vers 1900",
         "accounts": [
           {
+            "accountId": "afxdkog",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -409,6 +418,7 @@
             ]
           },
           {
+            "accountId": "akyuxmw",
             "period": {
               "from": 1904,
               "to": 1904,

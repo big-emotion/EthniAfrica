@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 2019 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9pocid",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "alydzdy",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "agbu65m",
             "period": {
               "from": 2019,
               "to": 2019,

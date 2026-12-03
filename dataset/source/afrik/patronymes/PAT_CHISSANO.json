@@ -121,6 +121,7 @@
         "periodLabel": "Écrit dès 1972",
         "accounts": [
           {
+            "accountId": "alfsk39",
             "period": {
               "from": null,
               "to": null,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "aaff3d8",
             "period": {
               "from": 1974,
               "to": 1974,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "a4iiynz",
             "period": {
               "from": 1972,
               "to": 1972,

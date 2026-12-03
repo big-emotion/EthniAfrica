@@ -151,6 +151,7 @@
         "periodLabel": "Écrit depuis 1594 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "am2cr66",
             "period": {
               "from": null,
               "to": null,
@@ -172,6 +173,7 @@
             ]
           },
           {
+            "accountId": "a54f8al",
             "period": {
               "from": 1916,
               "to": 1916,
@@ -193,6 +195,7 @@
             ]
           },
           {
+            "accountId": "araupqo",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "atn78n9",
             "period": {
               "from": 1594,
               "to": 1594,

@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 2009 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "alt6ktb",
             "period": {
               "from": null,
               "to": null,
@@ -118,6 +119,7 @@
             ]
           },
           {
+            "accountId": "a1bh5of",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -141,6 +143,7 @@
             ]
           },
           {
+            "accountId": "ac3a4ko",
             "period": {
               "from": null,
               "to": null,

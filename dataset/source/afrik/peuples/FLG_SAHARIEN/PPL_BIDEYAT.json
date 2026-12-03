@@ -148,6 +148,7 @@
         "periodLabel": "Écrit dès 1881",
         "accounts": [
           {
+            "accountId": "adxh13c",
             "period": {
               "from": 1871,
               "to": 1881,
@@ -171,6 +172,7 @@
             ]
           },
           {
+            "accountId": "aqbi4sb",
             "period": {
               "from": 1871,
               "to": 1881,
@@ -204,6 +206,7 @@
         "periodLabel": "Écrit dès 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "alek7xe",
             "period": {
               "from": 1871,
               "to": 1881,
@@ -226,6 +229,7 @@
             ]
           },
           {
+            "accountId": "as48kpk",
             "period": {
               "from": 1871,
               "to": 1881,
@@ -260,6 +264,7 @@
         "periodLabel": "Écrit dès 1881",
         "accounts": [
           {
+            "accountId": "a0635me",
             "period": {
               "from": 1871,
               "to": 1881,
@@ -283,6 +288,7 @@
             ]
           },
           {
+            "accountId": "aipuc8y",
             "period": {
               "from": 1871,
               "to": 1881,
@@ -304,6 +310,7 @@
             ]
           },
           {
+            "accountId": "a6stskz",
             "period": {
               "from": 1871,
               "to": 1881,
@@ -336,6 +343,7 @@
         "periodLabel": "Écrit dès 1881",
         "accounts": [
           {
+            "accountId": "aeptwfi",
             "period": {
               "from": 1871,
               "to": 1881,

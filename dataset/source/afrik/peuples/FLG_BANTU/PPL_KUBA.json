@@ -164,6 +164,7 @@
         "periodLabel": "Écrit depuis 1910 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac0d7mg",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -186,6 +187,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "ao7opit",
             "period": {
               "from": 1907,
               "to": 1910,
@@ -208,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a1x8487",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -240,6 +243,7 @@
         "periodLabel": "Écrit depuis 1885 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa4cs6t",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -262,6 +266,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "aybr0m1",
             "period": {
               "from": 1907,
               "to": 1910,
@@ -284,6 +289,7 @@
             ]
           },
           {
+            "accountId": "arkswhh",
             "period": {
               "from": 1885,
               "to": 1888,
@@ -312,6 +318,7 @@
             ]
           },
           {
+            "accountId": "aqub3da",
             "period": {
               "from": 1910,
               "to": 1910,

@@ -101,6 +101,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "agdhdhj",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "ae5b48u",
             "period": {
               "from": null,
               "to": null,

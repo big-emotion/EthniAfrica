@@ -153,6 +153,7 @@
         "periodLabel": "Écrit dès 1838 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "am1xhr6",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "ajl86tq",
             "period": {
               "from": 1838,
               "to": 1838,
@@ -204,6 +206,7 @@
             ]
           },
           {
+            "accountId": "attwyx0",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -225,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a1f7to1",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -247,6 +251,7 @@
             ]
           },
           {
+            "accountId": "aa0orin",
             "period": {
               "from": 2005,
               "to": 2017,
@@ -279,6 +284,7 @@
             ]
           },
           {
+            "accountId": "a4mow6b",
             "period": {
               "from": null,
               "to": null,
@@ -321,6 +327,7 @@
         "periodLabel": "Écrit dès 2005",
         "accounts": [
           {
+            "accountId": "aagsj0a",
             "period": {
               "from": 2005,
               "to": 2005,

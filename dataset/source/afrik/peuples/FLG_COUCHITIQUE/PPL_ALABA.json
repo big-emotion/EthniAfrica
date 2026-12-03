@@ -121,6 +121,7 @@
         "periodLabel": "Cité depuis le XVe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2wnc9d",
             "period": {
               "from": null,
               "to": null,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "ahco6oa",
             "period": {
               "from": 1401,
               "to": 1500,
@@ -176,6 +178,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "awmp41x",
             "period": {
               "from": 1885,
               "to": 1888,

@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1520 ; nom de l'État depuis 1975",
         "accounts": [
           {
+            "accountId": "aki0ljf",
             "period": {
               "from": 2010,
               "to": null,
@@ -61,6 +62,7 @@
             ]
           },
           {
+            "accountId": "a4vx02s",
             "period": {
               "from": null,
               "to": null,
@@ -103,6 +105,7 @@
             ]
           },
           {
+            "accountId": "arh6f8y",
             "period": {
               "from": 1992,
               "to": 1992,
@@ -124,6 +127,7 @@
             ]
           },
           {
+            "accountId": "ahn5fc4",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -145,6 +149,7 @@
             ]
           },
           {
+            "accountId": "ahrbvkw",
             "period": {
               "from": 1575,
               "to": 1575,
@@ -175,6 +180,7 @@
             ]
           },
           {
+            "accountId": "arimoq7",
             "period": {
               "from": 1520,
               "to": 1520,
@@ -204,6 +210,7 @@
             ]
           },
           {
+            "accountId": "arcbsla",
             "period": {
               "from": 1500,
               "to": 1500,
@@ -226,6 +233,7 @@
             ]
           },
           {
+            "accountId": "auw7lpv",
             "period": {
               "from": null,
               "to": null,
@@ -277,6 +285,7 @@
         "periodLabel": "De 1975 à 1992",
         "accounts": [
           {
+            "accountId": "agmy1md",
             "period": {
               "from": 1975,
               "to": 1992,
@@ -318,6 +327,7 @@
             ]
           },
           {
+            "accountId": "ai1vuxi",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -351,6 +361,7 @@
         "periodLabel": "À l'indépendance, en 1975",
         "accounts": [
           {
+            "accountId": "abwth1b",
             "period": {
               "from": 1975,
               "to": 1975,

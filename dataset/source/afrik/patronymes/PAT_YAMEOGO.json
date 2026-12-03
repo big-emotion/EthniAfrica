@@ -133,6 +133,7 @@
         "periodLabel": "Écrit dès 1960 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aha26se",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "argusti",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "aj922e5",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -208,6 +211,7 @@
             ]
           },
           {
+            "accountId": "ac5xdym",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -231,6 +235,7 @@
             ]
           },
           {
+            "accountId": "aof60dc",
             "period": {
               "from": null,
               "to": null,
@@ -262,6 +267,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aawm32i",
             "period": {
               "from": null,
               "to": null,
@@ -303,6 +309,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "altsddf",
             "period": {
               "from": 2025,
               "to": 2025,

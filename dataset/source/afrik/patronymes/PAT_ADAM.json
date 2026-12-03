@@ -195,6 +195,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac57u01",
             "period": {
               "from": null,
               "to": null,
@@ -227,6 +228,7 @@
             ]
           },
           {
+            "accountId": "ai3z3c6",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -248,6 +250,7 @@
             ]
           },
           {
+            "accountId": "abgg1ke",
             "period": {
               "from": null,
               "to": null,
@@ -269,6 +272,7 @@
             ]
           },
           {
+            "accountId": "aaxdvmr",
             "period": {
               "from": null,
               "to": null,
@@ -300,6 +304,7 @@
         "periodLabel": "Écrit dès 1981",
         "accounts": [
           {
+            "accountId": "aelhupr",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -323,6 +328,7 @@
             ]
           },
           {
+            "accountId": "aeph9i0",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -355,6 +361,7 @@
         "periodLabel": "Écrit dès 1856 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6qspqt",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -375,6 +382,7 @@
             ]
           },
           {
+            "accountId": "a2cvupy",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -409,6 +417,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "at6ohr1",
             "period": {
               "from": null,
               "to": null,
@@ -430,6 +439,7 @@
             ]
           },
           {
+            "accountId": "ad9emnp",
             "period": {
               "from": 2026,
               "to": 2026,

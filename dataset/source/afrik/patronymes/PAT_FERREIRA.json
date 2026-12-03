@@ -87,6 +87,7 @@
         "periodLabel": "Écrit dès 991 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqfpp75",
             "period": {
               "from": null,
               "to": null,
@@ -118,6 +119,7 @@
             ]
           },
           {
+            "accountId": "a3yj12k",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -139,6 +141,7 @@
             ]
           },
           {
+            "accountId": "aryifc4",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -160,6 +163,7 @@
             ]
           },
           {
+            "accountId": "aom9pgj",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -180,6 +184,7 @@
             ]
           },
           {
+            "accountId": "ajbuujs",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -201,6 +206,7 @@
             ]
           },
           {
+            "accountId": "aaares2",
             "period": {
               "from": 991,
               "to": 991,

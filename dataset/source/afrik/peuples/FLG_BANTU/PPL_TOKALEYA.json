@@ -118,6 +118,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4atj6v",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "acd28ze",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "a5sxzty",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -195,6 +198,7 @@
         "periodLabel": "Écrit Batoka en 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9w7isa",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -217,6 +221,7 @@
             ]
           },
           {
+            "accountId": "ammvfjq",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -239,6 +244,7 @@
             ]
           },
           {
+            "accountId": "ahaf294",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -261,6 +267,7 @@
             ]
           },
           {
+            "accountId": "afpoqeq",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -284,6 +291,7 @@
             ]
           },
           {
+            "accountId": "adf97jk",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -318,6 +326,7 @@
         "periodLabel": "Écrit Balea en 1920 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az1vwkv",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -340,6 +349,7 @@
             ]
           },
           {
+            "accountId": "ac0tyqv",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -362,6 +372,7 @@
             ]
           },
           {
+            "accountId": "ah8gesq",
             "period": {
               "from": 1920,
               "to": 1920,

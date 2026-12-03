@@ -163,6 +163,7 @@
         "periodLabel": "Écrit dès 1873 ; pour ce groupe depuis 1949-1950",
         "accounts": [
           {
+            "accountId": "aqcx2si",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -185,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a0eojbj",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -206,6 +208,7 @@
             ]
           },
           {
+            "accountId": "am3ox3b",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -228,6 +231,7 @@
             ]
           },
           {
+            "accountId": "a4k5kqd",
             "period": {
               "from": 1963,
               "to": 1963,
@@ -250,6 +254,7 @@
             ]
           },
           {
+            "accountId": "aejh9hp",
             "period": {
               "from": 1949,
               "to": 1950,
@@ -272,6 +277,7 @@
             ]
           },
           {
+            "accountId": "aatsgnr",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -294,6 +300,7 @@
             ]
           },
           {
+            "accountId": "a07v2hx",
             "period": {
               "from": null,
               "to": 728,

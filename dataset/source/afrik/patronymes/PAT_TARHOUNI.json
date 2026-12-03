@@ -113,6 +113,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahnsjp9",
             "period": {
               "from": null,
               "to": null,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "altklab",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "apsg8g3",
             "period": {
               "from": null,
               "to": null,

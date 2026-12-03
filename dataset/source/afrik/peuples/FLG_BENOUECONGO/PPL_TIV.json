@@ -134,6 +134,7 @@
         "periodLabel": "Écrit depuis 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahfrcmu",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ah1npxb",
             "period": {
               "from": 1920,
               "to": 1929,
@@ -174,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a77u2bo",
             "period": {
               "from": null,
               "to": 1854,
@@ -196,6 +199,7 @@
             ]
           },
           {
+            "accountId": "ai7zlro",
             "period": {
               "from": null,
               "to": null,
@@ -227,6 +231,7 @@
         "periodLabel": "XIXe siècle - années 1920",
         "accounts": [
           {
+            "accountId": "ahahlm9",
             "period": {
               "from": 1900,
               "to": 1929,
@@ -248,6 +253,7 @@
             ]
           },
           {
+            "accountId": "a1t3vaw",
             "period": {
               "from": null,
               "to": 1854,
@@ -270,6 +276,7 @@
             ]
           },
           {
+            "accountId": "aohc0jr",
             "period": {
               "from": null,
               "to": null,
@@ -290,6 +297,7 @@
             ]
           },
           {
+            "accountId": "aphtuhu",
             "period": {
               "from": null,
               "to": null,
@@ -310,6 +318,7 @@
             ]
           },
           {
+            "accountId": "arpymwr",
             "period": {
               "from": null,
               "to": null,

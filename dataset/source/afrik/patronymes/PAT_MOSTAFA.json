@@ -118,6 +118,7 @@
         "periodLabel": "Écrit sous une forme proche vers 1640 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "as5a2hw",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "ay5j8hk",
             "period": {
               "from": 1860,
               "to": 2022,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "a5oe5w3",
             "period": {
               "from": 1640,
               "to": 1641,
@@ -207,6 +210,7 @@
             ]
           },
           {
+            "accountId": "aqsj6yv",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +243,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "at2fzr1",
             "period": {
               "from": 2022,
               "to": 2022,

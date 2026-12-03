@@ -131,6 +131,7 @@
         "periodLabel": "Écrit depuis 1888 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amg4yaf",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "acho8ns",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a28fxvb",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -207,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a8e9bzz",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -229,6 +233,7 @@
             ]
           },
           {
+            "accountId": "a53bsww",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -263,6 +268,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a9vht4x",
             "period": {
               "from": null,
               "to": 1950,
@@ -295,6 +301,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6k6ui9",
             "period": {
               "from": null,
               "to": null,

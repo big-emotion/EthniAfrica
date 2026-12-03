@@ -140,6 +140,7 @@
         "periodLabel": "Écrit depuis 1861 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ae0ebbe",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -161,6 +162,7 @@
             ]
           },
           {
+            "accountId": "avvou84",
             "period": {
               "from": 1859,
               "to": 1861,
@@ -195,6 +197,7 @@
         "periodLabel": "Écrit depuis 1861 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0rogvq",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -216,6 +219,7 @@
             ]
           },
           {
+            "accountId": "ah3mohk",
             "period": {
               "from": 1859,
               "to": 1861,
@@ -250,6 +254,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avk2riw",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -282,6 +287,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a90hkt0",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -314,6 +320,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ah9dsly",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -346,6 +353,7 @@
         "periodLabel": "Pour les peuples, écrit depuis 1981 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0wilrd",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -367,6 +375,7 @@
             ]
           },
           {
+            "accountId": "a5a148z",
             "period": {
               "from": null,
               "to": null,
@@ -387,6 +396,7 @@
             ]
           },
           {
+            "accountId": "aubsypc",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -410,6 +420,7 @@
             ]
           },
           {
+            "accountId": "as7xo1h",
             "period": {
               "from": 1859,
               "to": 1861,
@@ -432,6 +443,7 @@
             ]
           },
           {
+            "accountId": "antlysn",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -454,6 +466,7 @@
             ]
           },
           {
+            "accountId": "a0g06iy",
             "period": {
               "from": 1985,
               "to": 1986,
@@ -476,6 +489,7 @@
             ]
           },
           {
+            "accountId": "a2t2x0u",
             "period": {
               "from": 1985,
               "to": 1986,
@@ -498,6 +512,7 @@
             ]
           },
           {
+            "accountId": "a6vkzkx",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -520,6 +535,7 @@
             ]
           },
           {
+            "accountId": "aoit5sc",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -552,6 +568,7 @@
         "periodLabel": "Écrit depuis 1861 ; remplacé par Kavango pour les peuples",
         "accounts": [
           {
+            "accountId": "alje9gx",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -572,6 +589,7 @@
             ]
           },
           {
+            "accountId": "a8x7toc",
             "period": {
               "from": 1985,
               "to": 1986,
@@ -593,6 +611,7 @@
             ]
           },
           {
+            "accountId": "ahizax8",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -614,6 +633,7 @@
             ]
           },
           {
+            "accountId": "aru3u0e",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -647,6 +667,7 @@
             ]
           },
           {
+            "accountId": "aa9tur8",
             "period": {
               "from": 1700,
               "to": 1799,

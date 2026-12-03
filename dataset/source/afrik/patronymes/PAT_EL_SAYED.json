@@ -122,6 +122,7 @@
         "periodLabel": "Écrit El Sayed dès 1709 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayvt6zj",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "axkuc2k",
             "period": {
               "from": 1709,
               "to": 1709,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "arks1q6",
             "period": {
               "from": null,
               "to": null,

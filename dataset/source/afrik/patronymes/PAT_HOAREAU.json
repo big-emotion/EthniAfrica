@@ -101,6 +101,7 @@
         "periodLabel": "Porté à Mahé dès 1805 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a04ois4",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "ajtjfyu",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -142,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a1zd33n",
             "period": {
               "from": 1806,
               "to": 1904,
@@ -163,6 +166,7 @@
             ]
           },
           {
+            "accountId": "aqfzx36",
             "period": {
               "from": 1805,
               "to": 1805,
@@ -184,6 +188,7 @@
             ]
           },
           {
+            "accountId": "amgo9sl",
             "period": {
               "from": null,
               "to": null,

@@ -98,6 +98,7 @@
         "periodLabel": "Écrit Fay dès 1858 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a203lu3",
             "period": {
               "from": null,
               "to": null,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "aatm8f8",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -139,6 +141,7 @@
             ]
           },
           {
+            "accountId": "ajqv3h3",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -161,6 +164,7 @@
             ]
           },
           {
+            "accountId": "aaiv94y",
             "period": {
               "from": 1858,
               "to": 1858,

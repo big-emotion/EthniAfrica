@@ -235,6 +235,7 @@
         "periodLabel": "Forme proche écrite dès 1900 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0wyoz7",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +269,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "amw2cvf",
             "period": {
               "from": null,
               "to": null,
@@ -340,6 +342,7 @@
             ]
           },
           {
+            "accountId": "aua3df1",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -363,6 +366,7 @@
             ]
           },
           {
+            "accountId": "av6vlc8",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -395,6 +399,7 @@
             ]
           },
           {
+            "accountId": "al87un2",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -427,6 +432,7 @@
             ]
           },
           {
+            "accountId": "achlret",
             "period": {
               "from": 1900,
               "to": 1900,

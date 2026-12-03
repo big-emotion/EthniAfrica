@@ -117,6 +117,7 @@
         "periodLabel": "Écrit dès 1867 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0tdvfq",
             "period": {
               "from": 1893,
               "to": 1893,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "a4nhoz7",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -172,6 +174,7 @@
         "periodLabel": "Écrit en 1893",
         "accounts": [
           {
+            "accountId": "aumv78z",
             "period": {
               "from": 1893,
               "to": 1893,

@@ -87,6 +87,7 @@
         "periodLabel": "Donné en 1921 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a51rc3n",
             "period": {
               "from": null,
               "to": null,
@@ -108,6 +109,7 @@
             ]
           },
           {
+            "accountId": "aqk0q3h",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -139,6 +141,7 @@
             ]
           },
           {
+            "accountId": "akoo48l",
             "period": {
               "from": null,
               "to": null,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "aybopzn",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -181,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aowko7g",
             "period": {
               "from": null,
               "to": null,

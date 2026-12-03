@@ -145,6 +145,7 @@
         "periodLabel": "Depuis la fin des années 1980",
         "accounts": [
           {
+            "accountId": "a7pmxr8",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -167,6 +168,7 @@
             ]
           },
           {
+            "accountId": "ask054c",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -199,6 +201,7 @@
             ]
           },
           {
+            "accountId": "a0bgjei",
             "period": {
               "from": null,
               "to": 1989,
@@ -221,6 +224,7 @@
             ]
           },
           {
+            "accountId": "aexfj3b",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -243,6 +247,7 @@
             ]
           },
           {
+            "accountId": "awlj9ih",
             "period": {
               "from": 1953,
               "to": 1953,

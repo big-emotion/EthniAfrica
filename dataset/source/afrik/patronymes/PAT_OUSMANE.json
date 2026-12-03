@@ -166,6 +166,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "alc3l50",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +189,7 @@
             ]
           },
           {
+            "accountId": "af844ml",
             "period": {
               "from": null,
               "to": null,
@@ -229,6 +231,7 @@
         "periodLabel": "Écrit dès 1981",
         "accounts": [
           {
+            "accountId": "ar97nmo",
             "period": {
               "from": 1981,
               "to": 1981,

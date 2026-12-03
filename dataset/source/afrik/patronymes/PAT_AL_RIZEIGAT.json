@@ -147,6 +147,7 @@
         "periodLabel": "Écrit Rizaykat en 1922",
         "accounts": [
           {
+            "accountId": "aogen1w",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -170,6 +171,7 @@
             ]
           },
           {
+            "accountId": "agt90ip",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -202,6 +204,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aciin40",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -234,6 +237,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a33li25",
             "period": {
               "from": 1922,
               "to": 1922,

@@ -266,6 +266,7 @@
         "periodLabel": "Écrit depuis 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anw2upf",
             "period": {
               "from": null,
               "to": null,
@@ -288,6 +289,7 @@
             "era": "modern"
           },
           {
+            "accountId": "aj1scat",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -339,6 +341,7 @@
             ]
           },
           {
+            "accountId": "a7veu1i",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -367,6 +370,7 @@
             ]
           },
           {
+            "accountId": "alji11m",
             "period": {
               "from": 1800,
               "to": 1880,
@@ -388,6 +392,7 @@
             ]
           },
           {
+            "accountId": "aiynre5",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -410,6 +415,7 @@
             ]
           },
           {
+            "accountId": "aqbsobp",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -450,6 +456,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aq94k3v",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -484,6 +491,7 @@
         "periodLabel": "Milieu du XXe siècle",
         "accounts": [
           {
+            "accountId": "av08gj5",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -506,6 +514,7 @@
             ]
           },
           {
+            "accountId": "aa0ln3b",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -539,6 +548,7 @@
             ]
           },
           {
+            "accountId": "a6eo2em",
             "period": {
               "from": 1913,
               "to": 1913,

@@ -129,6 +129,7 @@
         "periodLabel": "Noté en 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avfer0l",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -162,6 +163,7 @@
         "periodLabel": "Écrit depuis le début du XVIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0eo7b2",
             "period": {
               "from": null,
               "to": null,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aka0ywy",
             "period": {
               "from": 1705,
               "to": 1705,
@@ -205,6 +208,7 @@
             ]
           },
           {
+            "accountId": "as2gvye",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -250,6 +254,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aobyred",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -271,6 +276,7 @@
             ]
           },
           {
+            "accountId": "ac8t8tq",
             "period": {
               "from": 1812,
               "to": 1812,

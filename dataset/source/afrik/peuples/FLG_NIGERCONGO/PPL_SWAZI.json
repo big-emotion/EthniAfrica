@@ -160,6 +160,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a4qinxi",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a85xbr9",
             "period": {
               "from": 1977,
               "to": 1977,
@@ -209,6 +211,7 @@
             ]
           },
           {
+            "accountId": "ajwnunv",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -257,6 +260,7 @@
         "periodLabel": "Écrit depuis 1846 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a04crol",
             "period": {
               "from": null,
               "to": null,
@@ -277,6 +281,7 @@
             ]
           },
           {
+            "accountId": "a756qs4",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -297,6 +302,7 @@
             ]
           },
           {
+            "accountId": "aprlom2",
             "period": {
               "from": 1846,
               "to": 1846,
@@ -318,6 +324,7 @@
             ]
           },
           {
+            "accountId": "ag2ffpz",
             "period": {
               "from": null,
               "to": null,
@@ -349,6 +356,7 @@
         "periodLabel": "Fin du XVIe siècle, selon la tradition ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ai5t4s3",
             "period": {
               "from": 1963,
               "to": 1963,
@@ -371,6 +379,7 @@
             ]
           },
           {
+            "accountId": "a46i3io",
             "period": {
               "from": null,
               "to": 1840,
@@ -392,6 +401,7 @@
             ]
           },
           {
+            "accountId": "a1scj2a",
             "period": {
               "from": null,
               "to": null,

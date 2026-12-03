@@ -32,6 +32,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a01v7xk",
             "period": {
               "from": 2012,
               "to": null,
@@ -54,6 +55,7 @@
             ]
           },
           {
+            "accountId": "ai6iqre",
             "period": {
               "from": null,
               "to": null,
@@ -86,6 +88,7 @@
         "periodLabel": "Écrit dès le XVe siècle",
         "accounts": [
           {
+            "accountId": "amj5qxt",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -108,6 +111,7 @@
             ]
           },
           {
+            "accountId": "ayccqjg",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -129,6 +133,7 @@
             ]
           },
           {
+            "accountId": "ag2ue7b",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -150,6 +155,7 @@
             ]
           },
           {
+            "accountId": "aqpev1p",
             "period": {
               "from": 1809,
               "to": 1814,
@@ -178,6 +184,7 @@
             ]
           },
           {
+            "accountId": "anc9mny",
             "period": {
               "from": 1415,
               "to": 1415,
@@ -200,6 +207,7 @@
             ]
           },
           {
+            "accountId": "anbpc7r",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +240,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aobg04v",
             "period": {
               "from": 2012,
               "to": null,

@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1453 ; nom de l'État indépendant depuis 1956",
         "accounts": [
           {
+            "accountId": "a89mejp",
             "period": {
               "from": 1956,
               "to": null,
@@ -69,6 +70,7 @@
             ]
           },
           {
+            "accountId": "aqc70ht",
             "period": {
               "from": null,
               "to": null,
@@ -100,6 +102,7 @@
             ]
           },
           {
+            "accountId": "aggjscs",
             "period": {
               "from": 1912,
               "to": 1956,
@@ -130,6 +133,7 @@
             ]
           },
           {
+            "accountId": "ahm0q32",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -152,6 +156,7 @@
             ]
           },
           {
+            "accountId": "a5hhyfo",
             "period": {
               "from": 1453,
               "to": 1453,
@@ -175,6 +180,7 @@
             ]
           },
           {
+            "accountId": "aafk7wm",
             "period": {
               "from": 1090,
               "to": null,
@@ -198,6 +204,7 @@
             ]
           },
           {
+            "accountId": "avio94v",
             "period": {
               "from": 1070,
               "to": 1070,
@@ -220,6 +227,7 @@
             ]
           },
           {
+            "accountId": "aa3w1in",
             "period": {
               "from": null,
               "to": null,
@@ -240,6 +248,7 @@
             ]
           },
           {
+            "accountId": "ar14j8s",
             "period": {
               "from": null,
               "to": null,
@@ -260,6 +269,7 @@
             ]
           },
           {
+            "accountId": "a9n46ek",
             "period": {
               "from": null,
               "to": null,
@@ -280,6 +290,7 @@
             ]
           },
           {
+            "accountId": "ave90w9",
             "period": {
               "from": null,
               "to": null,
@@ -310,6 +321,7 @@
             ]
           },
           {
+            "accountId": "abr7yd8",
             "period": {
               "from": 1989,
               "to": 1989,
@@ -342,6 +354,7 @@
             ]
           },
           {
+            "accountId": "a674ukb",
             "period": {
               "from": null,
               "to": null,
@@ -374,6 +387,7 @@
         "periodLabel": "Attesté dès le début du VIIIe siècle",
         "accounts": [
           {
+            "accountId": "a90o8ve",
             "period": {
               "from": null,
               "to": null,
@@ -397,6 +411,7 @@
             ]
           },
           {
+            "accountId": "ash19vw",
             "period": {
               "from": null,
               "to": null,
@@ -418,6 +433,7 @@
             ]
           },
           {
+            "accountId": "ayk9pjt",
             "period": {
               "from": 700,
               "to": 710,
@@ -451,6 +467,7 @@
         "periodLabel": "Époque du protectorat",
         "accounts": [
           {
+            "accountId": "acgt884",
             "period": {
               "from": 1912,
               "to": 1912,

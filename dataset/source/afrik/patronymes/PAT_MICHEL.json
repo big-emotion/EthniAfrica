@@ -101,6 +101,7 @@
         "periodLabel": "Écrit à Mahé dès 1856 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aq2nrdz",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "aim5z8q",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "amrhyvq",
             "period": {
               "from": null,
               "to": null,

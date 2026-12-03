@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 1902 sous une forme proche, Fumbi ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a81b5gu",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "am07uje",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "atwhprv",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -180,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aqpb8kj",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -202,6 +206,7 @@
             ]
           },
           {
+            "accountId": "adlh95v",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -231,6 +236,7 @@
             ]
           },
           {
+            "accountId": "a4d4x3v",
             "period": {
               "from": 1200,
               "to": 1500,
@@ -253,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a0t1yl8",
             "period": {
               "from": null,
               "to": null,
@@ -289,6 +296,7 @@
             "carrier": "Les chefs de clan et officiants baganda réunis pour Roscoe par Sir Apolo Kagwa, katikkiro du Buganda"
           },
           {
+            "accountId": "alhw24e",
             "period": {
               "from": null,
               "to": null,
@@ -319,6 +327,7 @@
             ]
           },
           {
+            "accountId": "a11c0so",
             "period": {
               "from": null,
               "to": null,
@@ -340,6 +349,7 @@
             ]
           },
           {
+            "accountId": "ahbcfiq",
             "period": {
               "from": null,
               "to": null,
@@ -361,6 +371,7 @@
             ]
           },
           {
+            "accountId": "avaot7c",
             "period": {
               "from": null,
               "to": null,
@@ -382,6 +393,7 @@
             ]
           },
           {
+            "accountId": "agc4ddy",
             "period": {
               "from": null,
               "to": null,
@@ -413,6 +425,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aqetwx6",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -445,6 +458,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ag57apu",
             "period": {
               "from": 1902,
               "to": 1902,

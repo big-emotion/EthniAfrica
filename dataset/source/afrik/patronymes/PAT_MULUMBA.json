@@ -111,6 +111,7 @@
         "periodLabel": "Écrit dès 1913 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8iak8m",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -134,6 +135,7 @@
             ]
           },
           {
+            "accountId": "a3ev93j",
             "period": {
               "from": 1913,
               "to": 1913,

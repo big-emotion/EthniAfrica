@@ -114,6 +114,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "as7y05d",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -136,6 +137,7 @@
             ]
           },
           {
+            "accountId": "anusclg",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -168,6 +170,7 @@
         "periodLabel": "Écrit Xinâx dès 1622 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anq2104",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -190,6 +193,7 @@
             ]
           },
           {
+            "accountId": "asw5rs5",
             "period": {
               "from": null,
               "to": null,
@@ -211,6 +215,7 @@
             ]
           },
           {
+            "accountId": "a0rii60",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +237,7 @@
             ]
           },
           {
+            "accountId": "ake78ik",
             "period": {
               "from": null,
               "to": null,
@@ -253,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a7b4sv3",
             "period": {
               "from": 1622,
               "to": 1622,
@@ -287,6 +294,7 @@
         "periodLabel": "Écrit dès 1920",
         "accounts": [
           {
+            "accountId": "aoig3no",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -309,6 +317,7 @@
             ]
           },
           {
+            "accountId": "anin3o7",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -343,6 +352,7 @@
         "periodLabel": "En usage chez des Oromo du Metekel",
         "accounts": [
           {
+            "accountId": "a3vjt8x",
             "period": {
               "from": 2012,
               "to": 2012,

@@ -96,6 +96,7 @@
         "periodLabel": "Écrit sous une forme proche dès le XIVe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "asrr3b8",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -117,6 +118,7 @@
             ]
           },
           {
+            "accountId": "aukkbp6",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -138,6 +140,7 @@
             ]
           },
           {
+            "accountId": "atzrpj3",
             "period": {
               "from": 1801,
               "to": 1801,
@@ -167,6 +170,7 @@
             ]
           },
           {
+            "accountId": "a04pryu",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -201,6 +205,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a81efrn",
             "period": {
               "from": 2022,
               "to": 2022,

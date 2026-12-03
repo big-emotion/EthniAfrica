@@ -116,6 +116,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acbbgua",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -150,6 +151,7 @@
         "periodLabel": "Écrit dès 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abw4wrx",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -172,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a7e6l8x",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -195,6 +198,7 @@
             ]
           },
           {
+            "accountId": "a656mbs",
             "period": {
               "from": null,
               "to": null,

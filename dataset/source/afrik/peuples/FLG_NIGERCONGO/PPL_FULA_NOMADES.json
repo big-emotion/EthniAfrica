@@ -159,6 +159,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "afdx1rh",
             "period": {
               "from": 1990,
               "to": 1994,
@@ -181,6 +182,7 @@
             ]
           },
           {
+            "accountId": "ahc6c69",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -214,6 +216,7 @@
         "periodLabel": "Écrit depuis 1962 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akasbp9",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -237,6 +240,7 @@
             ]
           },
           {
+            "accountId": "aq2msna",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -259,6 +263,7 @@
             ]
           },
           {
+            "accountId": "apausvt",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -292,6 +297,7 @@
         "periodLabel": "Écrit au moins depuis 1962 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ai0b2fc",
             "period": {
               "from": 1990,
               "to": 1994,
@@ -314,6 +320,7 @@
             ]
           },
           {
+            "accountId": "a7qkqw6",
             "period": {
               "from": 1962,
               "to": 1962,
