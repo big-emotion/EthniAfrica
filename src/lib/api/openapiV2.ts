@@ -2113,6 +2113,13 @@ const options: swaggerJsdoc.Options = {
           description:
             "One dated account of a name. Accounts sharing a hypothesisGroup are competing hypotheses, shown side by side and never ranked.",
           properties: {
+            accountId: {
+              type: "string",
+              pattern: "^a[0-9a-z]{6}$",
+              example: "a6fx997",
+              description:
+                "The account's stable identifier, unique within its fiche: assigned once and never changed or reused, whatever later happens to the account's text, period or position (REQ-220).",
+            },
             period: {
               type: "object",
               description:
