@@ -5,8 +5,10 @@ import { describe, expect, it } from "vitest";
 
 // Readers land on Abaza and find an empty fiche. The name is the ethnonym of
 // the Abazins of the north-west Caucasus, and in Egypt the name of an
-// aristocratic family of the Nile delta. Only the English Wikipedia article was
-// read, and it is cited as such: the books it relies on were not consulted.
+// aristocratic family of the Nile delta. No scholarly work was read: the origin
+// rests on the English Wikipedia article, cited as such, and the books it relies
+// on were not consulted. A 2019 community interview adds where the family lives
+// today, and says nothing about where the name comes from.
 
 interface Account {
   statement: string;
@@ -57,15 +59,26 @@ describe("the family name Abaza, from the Caucasus to the Nile delta", () => {
   });
 
   // @req REQ-196
-  it("says plainly that only an encyclopedia article was read", () => {
+  it("says plainly that no scholarly work was read", () => {
     const consulted = fiche.sources.filter(
       (source: { sourceKey: string }) =>
         source.sourceKey !== "afrik-candidate-queue"
     );
-
-    expect(consulted).toHaveLength(1);
-    expect(consulted[0].source_kind).toBe("encyclopedia");
-    expect(consulted[0].notes).toMatch(/n'ont pas été consultés/);
+    const kinds = consulted.map(
+      (source: { source_kind: string }) => source.source_kind
+    );
+    expect(kinds).not.toContain("academic");
+    const encyclopedia = consulted.filter(
+      (source: { source_kind: string }) => source.source_kind === "encyclopedia"
+    );
+    expect(encyclopedia).toHaveLength(1);
+    expect(encyclopedia[0].notes).toMatch(/n'ont pas été consultés/);
+    const interview = consulted.find(
+      (source: { source_kind: string }) => source.source_kind === "community"
+    );
+    expect(interview?.notes).toMatch(
+      /ne dit ni comment .* ni d'où vient le nom/
+    );
   });
 
   // @req REQ-196

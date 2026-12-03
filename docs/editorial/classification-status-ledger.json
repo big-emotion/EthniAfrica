@@ -1135,6 +1135,11 @@
     "rationale": "La fiche dit que 'le terme Barotse est d'origine coloniale britannique, derive du nom Barotseland' et peut etre percu comme impose par les puissances coloniales europeennes."
   },
   {
+    "id": "PPL_LUBA",
+    "status": "colonial-legacy",
+    "rationale": "La fiche dit que « les subdivisions Luba-Katanga et Luba-Kasaï viennent de distinctions administratives belges » ; elle ne trouve aucune source qui juge offensant le nom Luba lui-même. Le statut porte sur ce découpage, pas sur le nom."
+  },
+  {
     "id": "PPL_LUGURU",
     "status": "contested",
     "rationale": "Prose mince : la fiche ne signale qu'une confusion possible autour de la designation Kami, sous-groupe oriental desormais integre a l'identite Waluguru, sans acteur colonial."
