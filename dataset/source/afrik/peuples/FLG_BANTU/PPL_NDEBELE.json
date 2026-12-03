@@ -26,7 +26,10 @@
       "historicalRegion": "Matabeleland, dans l'ouest du Zimbabwe, où Mzilikazi s'est installé après avoir traversé le Limpopo, selon South African History Online",
       "currentCountries": ["ZWE"]
     },
-    "ethnicities": ["Ndebele"],
+    "ethnicities": [
+      "Ndebele",
+      "Amaveni (descendants de captifs intégrés à la nation ndebele)"
+    ],
     "origins": {
       "ancientOrigins": "Selon Leonard D. Ngcongco (1996), Mzilikazi, fils d'un chef khumalo, rompt avec Chaka en 1822, puis s'établit en 1824 sur la rivière Olifants, en pays pedi. South African History Online donne une date plus ancienne pour la défaite de Mzilikazi par Chaka (1817) : les deux sources ne s'accordent pas.",
       "formationPeriod": "South African History Online écrit que Mzilikazi, battu par les Voortrekkers en 1836, a traversé le Limpopo et s'est installé dans une région qui a pris plus tard le nom de Matabeleland. Il est présenté comme le fondateur des Ndebele du Zimbabwe.",
@@ -43,7 +46,7 @@
     },
     "organization": {
       "traditionalPoliticalSystem": "Nous n'avons pas encore lu de source écrite qui traite ce point (recherche dans Glottolog, South African History Online, Ngcongco 1996, Moffat 1842 et Livingstone 1857).",
-      "clanOrganization": "Nous n'avons pas encore lu de source écrite qui traite ce point (recherche dans Glottolog, South African History Online, Ngcongco 1996, Moffat 1842 et Livingstone 1857).",
+      "clanOrganization": "Organisation en trois strates sociales issues de la migration : les Abezansi (aristocratie nguni originelle de Mzilikazi), les Abenhla (groupes assimilés au Transvaal) et les Amahole (populations locales zimbabwéennes soumises). Les Khumalo constituent le clan royal. Les izibongo (noms de clans et chants de louange) structurent l'identité clanique. Les principaux clans nguni sont les Khumalo (clan royal), Mthethwa, Nxumalo, Ndlovu, Dlomo, Sibanda et Mpofu.",
       "ageClassSystems": "Nous n'avons pas encore lu de source écrite qui traite ce point (recherche dans Glottolog, South African History Online, Ngcongco 1996, Moffat 1842 et Livingstone 1857).",
       "roleOfLineages": "Nous n'avons pas encore lu de source écrite qui traite ce point (recherche dans Glottolog, South African History Online, Ngcongco 1996, Moffat 1842 et Livingstone 1857).",
       "religiousAuthority": "Nous n'avons pas encore lu de source écrite qui traite ce point (recherche dans Glottolog, South African History Online, Ngcongco 1996, Moffat 1842 et Livingstone 1857)."

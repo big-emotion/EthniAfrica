@@ -4870,7 +4870,9 @@ export const STRICT_MODEL_DRIFT_CEILINGS: Readonly<
   // to 08 filled the model keys of their fiches and dropped non-model ones.
   // 5646 -> 5618 on 2026-12-02: the consolidated premium peoples and
   // surnames batches of November did the same for their fiches.
-  peuple: 5618,
+  // 5618 -> 5617 on 2026-12-03: the six batches held back from that
+  // consolidation.
+  peuple: 5617,
   // 108 -> 105 on 2026-09-19: FLG_KHOE gained `classificationStatus`,
   // `originOfHistoricalTerm` and `whyProblematic` when its historical
   // appellations were written from the sources it cites. 105 -> 104 the next

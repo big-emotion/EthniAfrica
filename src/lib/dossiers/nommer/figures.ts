@@ -191,13 +191,16 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 370 -> 368 on 2026-10-18: the Guwa and Mobe fiches, both contested, withdrawn after wave 24.
     // 369 -> 370 on 2026-11-07: PPL_LULUA gained a whyProblematic and, read
     // from it, colonial-legacy (premium peoples batch 02).
-    value: 370,
+    // 370 -> 371 on 2026-12-03: PPL_LUBA declares colonial-legacy for its
+    // Luba-Katanga / Luba-Kasaï split, inherited from Belgian administration.
+    value: 371,
     // Recounted on 2026-10-18 (contested had not followed the folds), then
     // 213/156 -> 214/155 on 2026-11-03: Gourmantché moved to contested.
     // Its sources show the name written before colonial rule.
     // 214/155 -> 214/156 on 2026-11-08, recounted after the premium batches.
+    // 214/156 -> 214/157 on 2026-12-03: PPL_LUBA, colonial-legacy.
     method:
-      "fiches dont classificationStatus vaut contested (214) ou colonial-legacy (156)",
+      "fiches dont classificationStatus vaut contested (214) ou colonial-legacy (157)",
     countedOn: COUNTED_ON,
   },
   "status-other": {
@@ -232,7 +235,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 275 -> 277 the same day: PPL_MAKA and PPL_NJEM added without a status, which the model leaves out until a fiche is reviewed.
     // 275 -> 273 on 2026-11-08: premium peoples batch 04 rewrote eight people fiches (Adioukrou, Aowin, Mano, Wan, Vili, Hausa, Wolof, Aka) from sources read one by one.
     // 273 -> 272 the same day: PPL_LULUA declared colonial-legacy (premium peoples batch 02).
-    value: 272,
+    // 272 -> 271 on 2026-12-03: PPL_LUBA declared colonial-legacy.
+    value: 271,
     method: "fiches sans classificationStatus",
     countedOn: COUNTED_ON,
   },
@@ -260,7 +264,9 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // century) instead of saying « à l'époque coloniale ».
     // 199 -> 197 on 2026-10-18: the Taal and Mbogo fiches, which counted, withdrawn after wave 24.
     // 199 -> 200 on 2026-11-08: premium peoples batch 04 rewrote eight people fiches (Adioukrou, Aowin, Mano, Wan, Vili, Hausa, Wolof, Aka) from sources read one by one.
-    value: 200,
+    // 200 -> 199 on 2026-12-03: the six premium batches held back from the
+    // 2026-12-02 consolidation rewrote their fiches from sources read one by one.
+    value: 199,
     method: "radical colonial dans originOfExonyms + whyProblematic",
     countedOn: "2026-10-09",
   },
@@ -294,7 +300,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 155 -> 152 on 2026-10-18: the Taal, Mbogo and « Africains d'origine récente » fiches, which counted, withdrawn after wave 24.
     // 153 -> 157 on 2026-11-08: premium peoples batch 04 rewrote eight people fiches (Adioukrou, Aowin, Mano, Wan, Vili, Hausa, Wolof, Aka) from sources read one by one.
     // 157 -> 162 on 2026-11-08: recounted after the consolidated premium peoples batches 02 to 08.
-    value: 162,
+    // 162 -> 164 on 2026-12-03: recounted after the six premium batches held back from the 2026-12-02 consolidation.
+    value: 164,
     method: "radical administr dans originOfExonyms + whyProblematic",
     countedOn: COUNTED_ON,
   },
@@ -321,7 +328,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 108 -> 107 on 2026-10-14: the twenty-one people fiches of waves 14 to 19, folded or withdrawn, left with what they counted.
     // 107 -> 108 on 2026-10-15: PPL_TUAREG's origin text now says European
     // travellers took the name up from 1802 (Hornemann, Caillié). 111 -> 109 on 2026-11-03: two of the eight people fiches rewritten from their sources no longer use the stem.
-    value: 109,
+    // 109 -> 110 on 2026-12-03: recounted after the six premium batches held back from the 2026-12-02 consolidation.
+    value: 110,
     method: "radical europ dans originOfExonyms + whyProblematic",
     countedOn: "2026-10-09",
   },
@@ -344,7 +352,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 102 -> 101 the same day: PPL_WIYANA's whyProblematic no longer says the Mossi
     // neighbours imposed Gurunsi; it tells Jacob's hypothesis of a Moore nickname instead. 102 -> 104 on 2026-11-03: two of the eight people fiches rewritten from their sources now say a name comes from neighbours.
     // 104 -> 119 on 2026-11-08: recounted after the consolidated premium peoples batches 02 to 08, whose rewritten fiches name more neighbours as the source of a name.
-    value: 119,
+    // 119 -> 120 on 2026-12-03: recounted after the six premium batches held back from the 2026-12-02 consolidation.
+    value: 120,
     method: "radical voisin dans originOfExonyms + whyProblematic",
     countedOn: "2026-10-09",
   },
@@ -385,7 +394,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // which no source said; it tells Jacob's « gibier de battue » hypothesis without that label.
     // 49 -> 48 on 2026-11-08: premium peoples batch 04 rewrote eight people fiches (Adioukrou, Aowin, Mano, Wan, Vili, Hausa, Wolof, Aka) from sources read one by one.
     // 48 -> 46 on 2026-11-08: recounted after the consolidated premium peoples batches 02 to 08.
-    value: 46,
+    // 46 -> 45 on 2026-12-03: recounted after the six premium batches held back from the 2026-12-02 consolidation.
+    value: 45,
     method: `radicaux ${PEJORATIVE_STEMS.join(", ")} dans originOfExonyms + whyProblematic`,
     countedOn: "2026-10-09",
   },
@@ -415,7 +425,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 63 -> 61 on 2026-10-11: twenty-four duplicate people fiches of waves 4 and 5 folded
     // into their keepers.
     // 61 -> 60 on 2026-10-14: the twenty-one people fiches of waves 14 to 19, folded or withdrawn, left with what they counted. 60 -> 61 on 2026-11-07: premium peoples batch 02 rewrote the origin and problem texts of eight people fiches from the sources read.
-    value: 61,
+    // 61 -> 59 on 2026-12-03: recounted after the six premium batches held back from the 2026-12-02 consolidation.
+    value: 59,
     method: "radical swahili dans originOfExonyms + whyProblematic",
     countedOn: COUNTED_ON,
   },
@@ -523,7 +534,8 @@ export const NOMMER_FIGURES: Record<FigureKey, CorpusFigure> = {
     // 631 -> 632 on 2026-10-18: PAT_LADO now cites a source of its own (Seligman 1932: two Bari named Lado alone on p. 270, a chief « Laro Lado » on p. 268), on which it is filed as a personal name; it cited only the candidate queue before.
     // 632 -> 633 on 2026-10-18: PAT_SANOU now records the Sanoh spelling from the provisional Burkina Faso patronym project; its source remains unverified.
     // 633 -> 659 on 2026-12-02: the consolidated premium surnames batches of November gave twenty-six candidate-only fiches a source of their own.
-    value: 659,
+    // 659 -> 660 on 2026-12-03: one more, from the six premium batches held back from that consolidation.
+    value: 660,
     method:
       "fiches dataset/source/afrik/patronymes/PAT_*.json portant un nameSystem et " +
       "au moins une source autre que la file d'attente des candidats — les fiches " +
