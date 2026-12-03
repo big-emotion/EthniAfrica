@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 
+import { getNameAnswerRoute } from "@/lib/routing";
+
 import {
   discoveryPath,
   eligiblePublications,
-  orderedDeck,
-  resolvePublication,
   type DiscoveryPublication,
 } from "../catalog";
 
@@ -37,17 +37,24 @@ function item(
 }
 
 describe("Découvertes publication contracts", () => {
-  // @req REQ-158
-  it("keeps immutable identities and exact paths separate", () => {
-    const publication = item("anecdote:burkina-faso", {
-      slug: { fr: "burkina-faso-trois-langues" },
+  // ETNI-2205 removed the discoveries feed, so a short is read on the result
+  // page of the name it explains, or on the home page when it explains none.
+  // @req REQ-180
+  it("sends a short to the result page of the name it explains", () => {
+    const publication = item("video:origine-du-nom-mande", {
+      slug: { fr: "origine-du-nom-mande" },
     });
     expect(discoveryPath("fr", publication)).toBe(
-      "/fr/decouvertes/burkina-faso-trois-langues"
+      getNameAnswerRoute("fr", "mandé")
     );
   });
 
-  // @req REQ-157
+  // @req REQ-180
+  it("sends a short that explains no corpus name to the home page", () => {
+    expect(discoveryPath("fr", item("unknown"))).toBe("/fr");
+  });
+
+  // @req REQ-180
   it("excludes draft, untitled, unsourced and uncleared items independently", () => {
     const ready = item("ready");
     const records = [
@@ -69,7 +76,7 @@ describe("Découvertes publication contracts", () => {
 
   // A proverb may stand while its photo is still being sourced, but a photo it
   // does carry is held to the same clearance as every other kind's.
-  // @req REQ-157
+  // @req REQ-180
   it("lets a proverb stand without a photo and still refuses an anecdote without one", () => {
     const records = [
       item("proverb", { kind: "proverb", image: undefined }),
@@ -80,14 +87,7 @@ describe("Découvertes publication contracts", () => {
     ]);
   });
 
-  // @req REQ-158
-  it("resolves only a known slug and never substitutes an unknown item", () => {
-    const records = [item("one"), item("two")];
-    expect(resolvePublication(records, "fr", "one-fr")?.id).toBe("one");
-    expect(resolvePublication(records, "fr", "missing")).toBeNull();
-  });
-
-  // @req REQ-157
+  // @req REQ-180
   it("refuses a proverb whose photo has no cleared licence or no file page", () => {
     const records = [
       item("cleared", { kind: "proverb", image: photo }),
@@ -105,17 +105,8 @@ describe("Découvertes publication contracts", () => {
     ]);
   });
 
-  // @req REQ-156
-  it("draws every eligible ID once and pins a direct-entry item first", () => {
-    const records = [item("a"), item("b"), item("c")];
-    const deck = orderedDeck(records, "b", () => 0);
-    expect(deck[0]).toBe("b");
-    expect(new Set(deck).size).toBe(3);
-    expect(deck).toHaveLength(3);
-  });
-
-  // @req REQ-158
-  it("rejects ambiguous or unsafe publication slugs before exposing a deck", () => {
+  // @req REQ-180
+  it("rejects ambiguous or unsafe publication slugs", () => {
     const entries = [
       item("safe"),
       item("duplicate", { slug: { fr: "safe-fr" } }),
@@ -153,7 +144,7 @@ const cover = {
 };
 
 describe("Découvertes carousels", () => {
-  // @req REQ-157
+  // @req REQ-180
   it("publishes a carousel on its own frames, without the file page an outside photo owes", () => {
     const entry = item("carousel:exemple", {
       kind: "carousel",
@@ -169,7 +160,7 @@ describe("Découvertes carousels", () => {
 
   // A single frame renders a track with nowhere to go, and publishing it
   // would promise the reader a series the publication does not have.
-  // @req REQ-157
+  // @req REQ-180
   it("withholds a carousel of one frame", () => {
     const entry = item("carousel:seule", {
       kind: "carousel",
@@ -181,7 +172,7 @@ describe("Découvertes carousels", () => {
     expect(eligiblePublications([entry])).toEqual([]);
   });
 
-  // @req REQ-157
+  // @req REQ-180
   it("withholds a carousel whose frames are not all described", () => {
     const entry = item("carousel:muet", {
       kind: "carousel",
@@ -195,7 +186,7 @@ describe("Découvertes carousels", () => {
     expect(eligiblePublications([entry])).toEqual([]);
   });
 
-  // @req REQ-157
+  // @req REQ-180
   it("withholds a carousel that declares the kind and carries no frames at all", () => {
     const entry = item("carousel:vide", {
       kind: "carousel",

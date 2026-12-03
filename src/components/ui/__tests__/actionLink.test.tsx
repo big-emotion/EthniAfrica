@@ -46,7 +46,7 @@ describe("ActionLink — actions charter form A", () => {
   // @req REQ-091
   it("draws an arrow on every action link", () => {
     render(
-      <ActionLink href={getLocalizedRoute("fr", "dossiersHub")}>
+      <ActionLink href={getLocalizedRoute("fr", "atlasHub")}>
         Remonter
       </ActionLink>
     );
@@ -70,12 +70,12 @@ describe("ActionLink — actions charter form A", () => {
   // @req REQ-091
   it("carries the charter's label size and target height", () => {
     render(
-      <ActionLink href={getLocalizedRoute("fr", "jeuxHub")}>
-        Se tester
+      <ActionLink href={getLocalizedRoute("fr", "atlasHub")}>
+        Parcourir
       </ActionLink>
     );
 
-    const link = screen.getByRole("link", { name: "Se tester" });
+    const link = screen.getByRole("link", { name: "Parcourir" });
     expect(link.className).toContain("text-afh-small");
     expect(link.className).toContain("min-h-11");
   });
@@ -83,12 +83,12 @@ describe("ActionLink — actions charter form A", () => {
   // @req REQ-091
   it("is bare at rest and underlines only on hover and focus", () => {
     render(
-      <ActionLink href={getLocalizedRoute("fr", "jeuxHub")}>
-        Se tester
+      <ActionLink href={getLocalizedRoute("fr", "atlasHub")}>
+        Parcourir
       </ActionLink>
     );
 
-    const link = screen.getByRole("link", { name: "Se tester" });
+    const link = screen.getByRole("link", { name: "Parcourir" });
     // `underline` unprefixed would be the rest state; only the prefixed
     // forms may appear.
     expect(link.className).not.toMatch(/(?:^|\s)underline(?:\s|$)/);

@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 
-import { CHAPITRE_LA_LANGUE } from "@/lib/dossiers/nommer/chapters/laLangue";
 import { GLOSSARY_ENTRIES } from "@/lib/glossaire/entries";
 import { DID_YOU_KNOW_FACTS } from "@/lib/home/didYouKnowFacts";
 
@@ -11,7 +10,6 @@ const FLAT_1862_CLAIM =
   /(forg\w*|coined|devised|created|introduced)[^.]{0,80}1862|1862[^.]{0,40}(forg\w*|coined|devised)/i;
 
 const bantuCopy = {
-  "fr chapter": JSON.stringify(CHAPITRE_LA_LANGUE),
   "fr glossary": JSON.stringify(GLOSSARY_ENTRIES),
   "fr did-you-know": JSON.stringify(
     DID_YOU_KNOW_FACTS.find((f) => f.id === "bantou")
@@ -28,7 +26,7 @@ describe("dating of the word « Bantu »", () => {
 
   // @req REQ-113
   it("the reader-facing Bantu explanations name the earlier 1857/1858 use", () => {
-    for (const surface of ["fr chapter", "fr did-you-know"] as const) {
+    for (const surface of ["fr did-you-know"] as const) {
       expect(bantuCopy[surface]).toMatch(/1857/);
       expect(bantuCopy[surface]).toMatch(/1858/);
     }

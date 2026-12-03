@@ -1,10 +1,7 @@
 import { notFound } from "next/navigation";
 import { ModuleAvailabilityProvider } from "@/components/hubs/ModuleAvailabilityProvider";
-import { DossierMenuProvider } from "@/components/dossiers/DossierMenuProvider";
 import { getModuleAvailabilityMap } from "@/lib/hubs/moduleAvailability";
-import { getDossierMenuEntries } from "@/lib/dossiers/menu";
 import { isLocale } from "@/lib/locale";
-import type { Language } from "@/types/shared";
 
 /**
  * `[lang]` is a dynamic segment with nothing below it that constrains what it
@@ -41,9 +38,7 @@ export default async function LangLayout({
 
   return (
     <ModuleAvailabilityProvider value={await getModuleAvailabilityMap()}>
-      <DossierMenuProvider value={getDossierMenuEntries(lang as Language)}>
-        {children}
-      </DossierMenuProvider>
+      {children}
     </ModuleAvailabilityProvider>
   );
 }

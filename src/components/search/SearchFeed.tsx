@@ -2,7 +2,6 @@
 
 import { Fragment, useState, type ReactNode } from "react";
 
-import type { SearchCompanionsData } from "@/api/v2/schemas/searchCompanions";
 import { getSearchEntityLabel } from "@/components/search/searchEntityAccent";
 import { inCountry } from "@/lib/atlas/countryPreposition";
 import { getCountryCommonName } from "@/lib/countryNames";
@@ -21,15 +20,9 @@ import { FurtherBlock } from "@/components/search/feed/FurtherBlock";
 import { LensesBlock } from "@/components/search/feed/LensesBlock";
 import { SeeAlso } from "@/components/search/feed/SeeAlso";
 import { OwedBlock } from "@/components/search/feed/OwedBlock";
-import {
-  PlatesBlock,
-  type FeedPlateItem,
-} from "@/components/search/feed/PlatesBlock";
-import { QuizBlock } from "@/components/search/feed/QuizBlock";
 import { SearchFeedBlock } from "@/components/search/feed/SearchFeedBlock";
 import { SearchFeedContributionAction } from "@/components/search/feed/SearchFeedContributionAction";
 import { SearchFeedLayout } from "@/components/search/feed/SearchFeedLayout";
-import { isOnName, ShortsBlock } from "@/components/search/feed/ShortsBlock";
 import { SpellingChoicesBlock } from "@/components/search/feed/SpellingChoicesBlock";
 import { OriginBlock } from "@/components/search/answer/OriginBlock";
 import { CountriesAnswer } from "@/components/search/feed/CountriesAnswer";
@@ -50,7 +43,6 @@ import {
   type NextStepCard,
 } from "@/components/search/timeline/NameClosing";
 import { NameTimeline } from "@/components/search/timeline/NameTimeline";
-import { TimelineShortRow } from "@/components/search/timeline/TimelineShortRow";
 import { nameClosingCopy } from "@/lib/i18n/copy/nameClosing";
 import { deduceSilences } from "@/lib/search/nameClosing";
 import { buildNameTimeline } from "@/lib/search/nameTimeline";
@@ -58,7 +50,6 @@ import type { NameHistory } from "@/lib/afrik/parsers/nameHistoryParser";
 import { nameAnswerCopy } from "@/lib/i18n/copy/nameAnswer";
 import { searchAnswerCopy } from "@/lib/i18n/copy/searchAnswer";
 import { searchFeedCopy } from "@/lib/i18n/copy/searchFeed";
-import { formatProductionNameQuestion } from "@/lib/editorial/productionNameQuestion";
 import { normalizeString } from "@/lib/normalize";
 import { ANSWER_BLOCKS, type FeedBlockId } from "@/lib/search/resultGrammar";
 import type { AnswerKind, WordAnswer } from "@/lib/search/answer";
@@ -125,7 +116,6 @@ export interface SearchFeedProps {
   wordAnswers?: readonly WordAnswer[];
   /** Reviewed terms a near spelling may have meant; offered as choices, never applied. */
   nameSuggestions?: readonly string[];
-  companions: SearchCompanionsData;
   resultCount?: number;
   presentation?: SearchFeedPresentation;
   relation?: SearchFeedRelation;
@@ -156,13 +146,7 @@ export interface SearchFeedProps {
   ) => void;
 }
 
-export type SearchFeedSurface =
-  | "answer"
-  | "timeline"
-  | "next"
-  // The one video of « Histoire du nom » (brief 11 §2), apart from the
-  // timeline's fiche link so the audit can tell a video from a fiche.
-  | "timeline_short";
+export type SearchFeedSurface = "answer" | "timeline" | "next";
 
 export interface SubjectNameHistory {
   subject: SearchResult;
@@ -374,7 +358,6 @@ function SearchFeedReading({
   nameAnswers = [],
   wordAnswers = [],
   nameSuggestions = [],
-  companions: loadedCompanions,
   resultCount,
   presentation,
   relation,
@@ -386,8 +369,6 @@ function SearchFeedReading({
   const [activeLens, setActiveLens] = useState<FeedLensId>(() =>
     defaultFeedLens(nameHistories.length)
   );
-  const [selectedOption, setSelectedOption] = useState<number | null>(null);
-  const [validatedOption, setValidatedOption] = useState<number | null>(null);
   // The name each timeline has open, by subject. It lives here, not in the
   // timeline: « Tout » unmounts the timeline, and the closing band must keep
   // naming what the chips show when the reader comes back.
@@ -397,25 +378,6 @@ function SearchFeedReading({
   const nameHref = useNameSearchHref(language);
   const relatedOnly =
     state === "widened" && subjects.length === 0 && results.length > 0;
-  // A related-only answer shows no shelf, so that nothing unrelated sits under
-  // it. A piece found by the reader's own word is the exception: it answers the
-  // very word that was typed. A misspelling shows none either: with nothing
-  // answering, the companions come from the first lead, and a « Jeux » lens
-  // titled with the reader's spelling over a game about that lead would treat
-  // two names as one before the reader chose it (brief 16).
-  const wordShorts = loadedCompanions.shorts.items.filter(
-    ({ match }) => match.relation === "word"
-  );
-  const companions: SearchCompanionsData =
-    relatedOnly || state === "typo"
-      ? {
-          subjects: [],
-          shorts: { count: wordShorts.length, items: wordShorts },
-          anecdotes: { count: 0, items: [] },
-          proverbs: { count: 0, items: [] },
-          quiz: { count: 0, item: null },
-        }
-      : loadedCompanions;
   const derivedForms = resultForms(
     state,
     query,
@@ -458,27 +420,6 @@ function SearchFeedReading({
     ];
   });
 
-  const combinedPlates: FeedPlateItem[] = [
-    ...companions.anecdotes.items.map((item) => ({
-      ...item,
-      type: "anecdote" as const,
-    })),
-    ...companions.proverbs.items.map((item) => ({
-      ...item,
-      type: "proverb" as const,
-    })),
-  ];
-  const plateOrder = new Map(
-    (presentation?.plates?.order ?? []).map((id, index) => [id, index])
-  );
-  const plates =
-    plateOrder.size > 0
-      ? [...combinedPlates].sort(
-          (left, right) =>
-            (plateOrder.get(left.id) ?? Number.MAX_SAFE_INTEGER) -
-            (plateOrder.get(right.id) ?? Number.MAX_SAFE_INTEGER)
-        )
-      : combinedPlates;
   // A misspelling's leads are its choices, never fiches it found. The search
   // also finds a family-name lead by its spelling (Tchicaya for « tchikaya »),
   // and the chip's search already leads to that fiche: listed again under
@@ -590,17 +531,6 @@ function SearchFeedReading({
           ? getLocalizedSearchResultName(subjects[0], language)
           : query);
 
-  // A piece found by the reader's word answers it: the confession would deny
-  // what the shelf below is showing.
-  const hasWordPiece = companions.shorts.items.some(
-    ({ match }) => match.relation === "word"
-  );
-  // No entity answers to the word, whether the search found nothing or only
-  // related fiches: what we hold is the piece.
-  const answeredByWord =
-    hasWordPiece &&
-    subjects.length === 0 &&
-    (state === "unknown" || state === "widened");
   // A reviewed answer matched on the term alone (no fiche answered to the
   // spelling): the confession would deny the answer shown right below it.
   const answeredByReview =
@@ -613,30 +543,27 @@ function SearchFeedReading({
   const confesses =
     state === "unknown" &&
     !wordPage &&
-    !answeredByWord &&
     !answeredByReview &&
     !presentation?.answer;
   const verdict =
     presentation?.answer?.verdict ??
     (state === "recorded"
       ? copy.answer.recorded(ficheRows.length)
-      : answeredByWord
-        ? answerCopy.wordName
-        : answeredByReview
-          ? copy.answer.exact
-          : state === "unknown"
-            ? answerCopy.unknownName
-            : state === "typo"
-              ? copy.answer.typo
-              : state === "widened"
-                ? relation?.kind === "family" && relationLabel
-                  ? copy.answer.relationFamilyVerdict(relationLabel)
-                  : relation?.kind === "country"
-                    ? copy.answer.relationCountryVerdict(
-                        inCountry(relation.id, displayName, language)
-                      )
-                    : copy.answer.relatedOnly
-                : copy.answer.exact);
+      : answeredByReview
+        ? copy.answer.exact
+        : state === "unknown"
+          ? answerCopy.unknownName
+          : state === "typo"
+            ? copy.answer.typo
+            : state === "widened"
+              ? relation?.kind === "family" && relationLabel
+                ? copy.answer.relationFamilyVerdict(relationLabel)
+                : relation?.kind === "country"
+                  ? copy.answer.relationCountryVerdict(
+                      inCountry(relation.id, displayName, language)
+                    )
+                  : copy.answer.relatedOnly
+              : copy.answer.exact);
   const summary =
     presentation?.answer?.summary ??
     (state === "recorded"
@@ -644,9 +571,7 @@ function SearchFeedReading({
       : answeredByReview
         ? copy.answer.exactSummary
         : state === "unknown"
-          ? hasWordPiece
-            ? answerCopy.wordNameBody
-            : answerCopy.unknownNameBody
+          ? answerCopy.unknownNameBody
           : state === "typo"
             ? typoWording.summary(displayName)
             : state === "widened"
@@ -676,9 +601,6 @@ function SearchFeedReading({
   const lenses = buildFeedLenses(
     {
       timeline: nameHistories.length,
-      shorts: companions.shorts.items.length,
-      stories: plates.length,
-      quiz: companions.quiz.item ? 1 : 0,
       fiches:
         ficheRows.length > 0
           ? resultCount === undefined
@@ -703,27 +625,9 @@ function SearchFeedReading({
       answers: answered.length > 0,
       appellations: forms.length > 0,
       fiches: ficheRows.length > 0,
-      shorts: hasWordPiece,
     },
     { relatedOnly, wordPage }
   );
-
-  const exactSubjectIds = new Set(
-    companions.shorts.items.flatMap(({ match }) =>
-      match.relation === "exact"
-        ? [`${match.entityType}:${match.entityId}`]
-        : []
-    )
-  );
-  const needsEmptyShort =
-    !hasWordPiece &&
-    (state === "unknown" ||
-      state === "widened" ||
-      companions.shorts.items.length === 0 ||
-      companions.subjects.some(
-        ({ entityType, entityId }) =>
-          !exactSubjectIds.has(`${entityType}:${entityId}`)
-      ));
 
   // The reviewed answer of a subject takes the place of its automatic origin;
   // when one answer covers several subjects it is shown once, under the first.
@@ -1076,77 +980,6 @@ function SearchFeedReading({
         );
       case "fiche-link":
         return ficheLinkBlock("answer");
-      case "shorts":
-        return needsEmptyShort ? (
-          <ShortsBlock
-            items={companions.shorts.items}
-            reviewed={Boolean(presentation)}
-            title={presentation?.shorts?.title}
-            subtitle={presentation?.shorts?.subtitle ?? undefined}
-            language={language}
-            allHref={getLocalizedRoute(language, "discoveries")}
-            emptySlot={
-              presentation?.shorts?.emptySlot ?? {
-                name: displayName,
-                question: formatProductionNameQuestion(displayName, language),
-                body: copy.emptyShort.body,
-                action: copy.emptyShort.action,
-              }
-            }
-            contributionTarget={contributionTarget}
-          />
-        ) : (
-          <ShortsBlock
-            items={companions.shorts.items}
-            reviewed={Boolean(presentation)}
-            title={presentation?.shorts?.title}
-            subtitle={presentation?.shorts?.subtitle ?? undefined}
-            language={language}
-            allHref={getLocalizedRoute(language, "discoveries")}
-          />
-        );
-      case "plates":
-        return (
-          <PlatesBlock
-            items={plates}
-            reviewed={Boolean(presentation)}
-            title={presentation?.plates?.title}
-            subtitle={presentation?.plates?.subtitle ?? undefined}
-            language={language}
-            allHref={getLocalizedRoute(language, "discoveries")}
-          />
-        );
-      case "quiz":
-        return companions.quiz.item ? (
-          <QuizBlock
-            reviewed={Boolean(presentation)}
-            question={companions.quiz.item}
-            selectedOption={selectedOption}
-            onSelectOption={setSelectedOption}
-            onValidate={(option) =>
-              setValidatedOption(option ?? selectedOption)
-            }
-            language={language}
-            questionCountLabel={
-              presentation?.quiz?.questionCountLabel ??
-              copy.blocks.questionCount
-            }
-            allHref={getLocalizedRoute(language, "quiz")}
-            result={
-              validatedOption === null
-                ? undefined
-                : {
-                    isCorrect:
-                      validatedOption === companions.quiz.item.correctOption,
-                    isLastQuestion: true,
-                    onNext: () => {
-                      setSelectedOption(null);
-                      setValidatedOption(null);
-                    },
-                  }
-            }
-          />
-        ) : null;
       case "fiches":
         // A misspelling's fiches bear another name than the one searched:
         // each card says what its fiche is about, under the caution.
@@ -1297,24 +1130,6 @@ function SearchFeedReading({
       })),
       language
     );
-    // Brief 11 §2: the first piece made on the name, under the subject it is
-    // about. An `exact` piece names its subject; a `word` piece has none, so
-    // it goes under the first. The rest stay in the « Shorts » filter.
-    const timelineShort = companions.shorts.items
-      .filter(isOnName)
-      .map((item) => ({
-        item,
-        host:
-          item.match.relation === "word"
-            ? nameHistories[0]?.subject
-            : nameHistories.find(
-                ({ subject }) =>
-                  "entityId" in item.match &&
-                  keyOf(subject) ===
-                    `${item.match.entityType}:${item.match.entityId}`
-              )?.subject,
-      }))
-      .find(({ host }) => host);
     return (
       <SearchFeedLayout
         className="text-afh-text"
@@ -1350,18 +1165,6 @@ function SearchFeedReading({
                 !sharedName && index === 0
                   ? ficheLinkBlock("timeline")
                   : undefined
-              }
-              video={
-                timelineShort?.host === subject ? (
-                  <TimelineShortRow
-                    item={timelineShort.item}
-                    subjectType={subject.type}
-                    language={language}
-                    onNavigate={() =>
-                      onResultNavigate?.("short", 1, "timeline_short")
-                    }
-                  />
-                ) : undefined
               }
               subject={{ type: subject.type, id: subject.id }}
               openName={openNames[keyOf(subject)]}
@@ -1461,16 +1264,6 @@ function SearchFeedReading({
       Exclude<FeedLensId, "all" | "timeline">,
       ReactNode
     > = {
-      shorts: (
-        <ShortsBlock
-          grouped
-          items={companions.shorts.items}
-          reviewed={Boolean(presentation)}
-          language={language}
-        />
-      ),
-      stories: renderBlock("plates"),
-      quiz: renderBlock("quiz"),
       fiches: presentation?.fiches?.items ? (
         renderBlock("fiches")
       ) : (

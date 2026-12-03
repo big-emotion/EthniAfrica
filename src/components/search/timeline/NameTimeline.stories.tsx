@@ -29,9 +29,6 @@ const frame: Decorator = (Story, { parameters }) => (
 const approvedLenses: FeedLens[] = [
   { id: "timeline", label: "Histoire du nom" },
   { id: "all", label: "Tout" },
-  { id: "shorts", label: "Shorts", count: 6 },
-  { id: "stories", label: "Récits", count: 5 },
-  { id: "quiz", label: "Jeux", count: 1 },
   { id: "fiches", label: "Fiches", count: 114 },
 ];
 

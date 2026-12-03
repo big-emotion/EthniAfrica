@@ -1,4 +1,3 @@
-import { getAxisHubRoute } from "@/lib/hubs/axisRoutes";
 import { getLocalizedRoute, type PageType } from "@/lib/routing";
 import type { Language } from "@/types/shared";
 
@@ -14,14 +13,9 @@ import type { Language } from "@/types/shared";
  */
 // @req REQ-114
 export function getModuleHref(
-  module: { page?: PageType | null; gameSlug?: string },
+  module: { page?: PageType | null },
   language: Language
 ): string | null {
-  // A game has no PageType of its own — keeping PageType a closed union is
-  // why it is addressed by slug — so the slug wins over any page. The axis
-  // segment above it still comes from the slug table, not from this string.
-  if (module.gameSlug)
-    return `${getAxisHubRoute(language, "jeux")}/${module.gameSlug}`;
   if (module.page) return getLocalizedRoute(language, module.page);
   return null;
 }

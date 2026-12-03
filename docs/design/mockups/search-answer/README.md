@@ -17,7 +17,6 @@ of these mockups, so a rendering test and a mockup say the same words.
 | --------------------- | ------------------- | ------------------------------------------------------------------------------------------- |
 | `Main.dc.html`        | home                | The home with the search field, the entry to the answer page.                               |
 | `Peul.dc.html`        | `peul`              | A people with several names: the full answer, "Tout" tab, six blocks.                       |
-| `Peul-Shorts.dc.html` | `peul`, Shorts tab  | The same query with a media filter active, showing that tabs filter under the field.        |
 | `Lingala.dc.html` | `lingala` | A language with a debated origin (two readings side by side) and geography as a declared speaker estimate in millions, not a sum of peoples. |
 | `Bantou.dc.html`      | `bantou`            | A family treated as a myth to undo, in a light tone.                                        |
 | `Congo.dc.html` | `congo` | Two countries sharing a name: former names in time, each country's peoples by share, the unsplit percentage declared. |

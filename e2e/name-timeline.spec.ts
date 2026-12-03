@@ -366,16 +366,18 @@ test.describe("?q=peul hands the reader on to Fulɓe", () => {
 
   // @req REQ-198
   // @req REQ-180
-  test("@smoke the hand-off and the video row are 44px targets, and the hand-off lands on Fulɓe's chips", async ({
+  test("@smoke the hand-off is a 44px target, no video shows although the API lists one, and the hand-off lands on Fulɓe's chips", async ({
     page,
   }) => {
     const handOff = page.getByRole("button", {
       name: "Lire l'histoire du nom Fulɓe",
     });
-    const video = page.getByRole("link", { name: /^Une vidéo sur ce peuple/ });
-    await expect(video).toHaveAttribute("href", FULBE_SHORT.href);
+    // The shorts went with the discoveries (ETNI-2205): the companions API
+    // still lists one for Fula, and the page draws no row for it.
+    await expect(
+      page.getByRole("link", { name: /^Une vidéo sur ce peuple/ })
+    ).toHaveCount(0);
     expect((await handOff.boundingBox())!.height).toBeGreaterThanOrEqual(44);
-    expect((await video.boundingBox())!.height).toBeGreaterThanOrEqual(44);
     await expect(page.locator("video, iframe")).toHaveCount(0);
 
     await handOff.click();

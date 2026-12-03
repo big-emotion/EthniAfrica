@@ -73,42 +73,12 @@ export interface SearchFeedCopy {
     relationSummary: string;
   };
   shelves: {
-    shorts: string;
-    plates: string;
-    quiz: string;
     fichesFoundTitle: (count: number) => string;
-  };
-  relation: {
-    exact: string;
-    linkedFamily: string;
-    linkedPeople: string;
-    linkedCountry: string;
-    recent: string;
-    word: string;
-  };
-  emptyShort: {
-    body: string;
-    action: string;
-  };
-  seeAll: string;
-  labels: {
-    anecdote: string;
-    proverb: string;
-    photoCredit: string;
-    source: string;
-    discoveries: string;
-    noShortYet: string;
-    seeMore: string;
-    playWithName: string;
-    allQuestions: string;
   };
   filters: {
     label: string;
     seeAlso: string;
     all: string;
-    shorts: string;
-    stories: string;
-    quiz: string;
     fiches: string;
     /** The name-history timeline (REQ-198), the default when a name has one. */
     timeline: string;
@@ -117,9 +87,6 @@ export interface SearchFeedCopy {
   lens: {
     /** The page's one heading while a filter is on, named for the searched name. */
     title: {
-      shorts: (name: string) => string;
-      stories: (name: string) => string;
-      quiz: (name: string) => string;
       fiches: (name: string) => string;
     };
     /**
@@ -145,7 +112,6 @@ export interface SearchFeedCopy {
     ficheLink: (name: string) => string;
     ficheMeta: string;
     groupMeta: (count: number) => string;
-    questionCount: string;
   };
   status: {
     loading: string;
@@ -161,18 +127,6 @@ export interface SearchFeedCopy {
     self: Partial<
       Record<"people" | "language" | "languageFamily", (self: string) => string>
     >;
-  };
-  /**
-   * The one video in « Histoire du nom » (brief 11 §2). A piece matched
-   * `exact` is matched on the subject, not on the name form, so the eyebrow
-   * names the subject by its kind and never says « sur ce nom ».
-   */
-  timelineShort: {
-    eyebrow: Record<
-      "people" | "country" | "language" | "languageFamily" | "patronyme",
-      string
-    >;
-    duration: (minutes: number, seconds: string) => string;
   };
 }
 
@@ -247,51 +201,18 @@ export const searchFeedCopy: Record<Language, SearchFeedCopy> = {
         "Aucun nom n’a été cherché : ces fiches partagent seulement ce filtre.",
     },
     shelves: {
-      shorts: "Les vidéos",
-      plates: "Récits et proverbes",
-      quiz: "Vérifier ce que vous avez lu",
       fichesFoundTitle: (count) =>
         count === 1 ? "La fiche trouvée" : "Les fiches trouvées",
-    },
-    relation: {
-      exact: "Sur ce nom",
-      linkedFamily: "Même famille de langues",
-      linkedPeople: "Peuple lié",
-      linkedCountry: "Même pays",
-      recent: "Récemment ajouté",
-      word: "Sur ce mot",
-    },
-    emptyShort: {
-      body: "Nous n’avons pas encore fait de vidéo sur ce nom.",
-      action: "Proposer une source",
-    },
-    seeAll: "Tout voir",
-    labels: {
-      anecdote: "Anecdote",
-      proverb: "Proverbe",
-      photoCredit: "Image",
-      source: "Source",
-      discoveries: "Découvertes",
-      noShortYet: "Pas encore de short",
-      seeMore: "Voir plus",
-      playWithName: "Joue avec ce nom",
-      allQuestions: "Toutes les questions",
     },
     filters: {
       label: "Filtrer ce fil de résultats",
       seeAlso: "Voir aussi",
       all: "Tout",
-      shorts: "Shorts",
-      stories: "Récits",
-      quiz: "Jeux",
       fiches: "Fiches",
       timeline: "Histoire du nom",
     },
     lens: {
       title: {
-        shorts: (name) => `Vidéos sur ${name}`,
-        stories: (name) => `Récits et proverbes sur ${name}`,
-        quiz: (name) => `Jeux sur ${name}`,
         fiches: (name) => `Fiches sur ${name}`,
       },
       fichesFoundTitle: (query) =>
@@ -311,7 +232,6 @@ export const searchFeedCopy: Record<Language, SearchFeedCopy> = {
       ficheLink: (name) => `Voir la fiche complète · ${name}`,
       ficheMeta: "Fiche EthniAfrica",
       groupMeta: (count) => `${count} fiches`,
-      questionCount: "Une question tirée de cette page",
     },
     status: {
       loading: "Chargement en cours",
@@ -326,21 +246,6 @@ export const searchFeedCopy: Record<Language, SearchFeedCopy> = {
         languageFamily: (self) =>
           `Le nom employé par les personnes qui la parlent : ${self}.`,
       },
-    },
-    timelineShort: {
-      eyebrow: {
-        people: "Une vidéo sur ce peuple",
-        country: "Une vidéo sur ce pays",
-        language: "Une vidéo sur cette langue",
-        languageFamily: "Une vidéo sur cette famille de langues",
-        patronyme: "Une vidéo sur ce nom de famille",
-      },
-      duration: (minutes, seconds) =>
-        minutes === 0
-          ? `${Number(seconds)} s`
-          : Number(seconds) === 0
-            ? `${minutes} min`
-            : `${minutes} min ${seconds}`,
     },
   },
 };

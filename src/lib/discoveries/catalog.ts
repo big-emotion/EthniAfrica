@@ -4,7 +4,7 @@ import {
   formatProductionNameQuestion,
   formatProductionPosterAlt,
 } from "@/lib/editorial/productionNameQuestion";
-import { getLocalizedRoute } from "@/lib/routing";
+import { retiredStoryRoute } from "@/lib/retiredSectionPaths";
 
 export type DiscoverySubjectKind =
   "country" | "family" | "people" | "language" | "patronyme";
@@ -189,7 +189,7 @@ function isHttpsUrl(value: string): boolean {
   }
 }
 
-// @req REQ-157
+// @req REQ-180
 export function eligiblePublications(
   records: readonly DiscoveryPublication[]
 ): DiscoveryPublication[] {
@@ -218,41 +218,14 @@ export function eligiblePublications(
   });
 }
 
-// @req REQ-158
+/**
+ * Where a short is read on the site since ETNI-2205 removed the discoveries
+ * feed: the result page of the name it explains.
+ */
+// @req REQ-180
 export function discoveryPath(
   language: Language,
   entry: DiscoveryPublication
 ): string {
-  return `${getLocalizedRoute(language, "discoveries")}/${encodeURIComponent(entry.slug[language])}`;
-}
-
-// @req REQ-158
-export function resolvePublication(
-  records: readonly DiscoveryPublication[],
-  language: Language,
-  slug: string
-): DiscoveryPublication | null {
-  return (
-    eligiblePublications(records).find(
-      (entry) => entry.slug[language] === slug
-    ) ?? null
-  );
-}
-
-// @req REQ-156
-export function orderedDeck(
-  records: readonly DiscoveryPublication[],
-  leadingId: string | null = null,
-  random: () => number = Math.random
-): string[] {
-  const ids = eligiblePublications(records).map((entry) => entry.id);
-  for (let index = ids.length - 1; index > 0; index -= 1) {
-    const target = Math.floor(random() * (index + 1));
-    [ids[index], ids[target]] = [ids[target], ids[index]];
-  }
-  if (leadingId) {
-    const index = ids.indexOf(leadingId);
-    if (index > 0) [ids[0], ids[index]] = [ids[index], ids[0]];
-  }
-  return ids;
+  return retiredStoryRoute(language, entry.slug[language]);
 }

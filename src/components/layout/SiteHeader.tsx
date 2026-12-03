@@ -1,7 +1,5 @@
 "use client";
 
-import { getLocalizedRoute } from "@/lib/routing";
-
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -12,56 +10,32 @@ import {
   useState,
   type RefObject,
 } from "react";
-import {
-  Castle,
-  ChevronDown,
-  Circle,
-  Flame,
-  Gem,
-  Menu,
-  Ruler,
-  Search,
-  Signature,
-  ChartNoAxesColumnIncreasing,
-  type LucideIcon,
-} from "lucide-react";
+import { ChevronDown, Menu, Search, type LucideIcon } from "lucide-react";
 
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
-import { ActionLink } from "@/components/ui/ActionLink";
 import { useHeaderReveal } from "@/hooks/use-header-reveal";
 import { PRODUCT_NAME } from "@/lib/brand";
 import { cn } from "@/lib/utils";
 import { getTranslation } from "@/lib/translations";
-import { discoveriesCopy } from "@/lib/i18n/copy/discoveries";
 import {
   ACCENT_BY_ACCESS_MODE,
-  ACCENT_CYCLE,
   ACCESS_MODES,
-  RUBRIC_FILED_AXES,
-  RUBRIC_MENU_LIMIT,
-  RUBRIC_PANEL_LIMIT,
   accentForModule,
   getNavModules,
   type AccessMode,
   type HubModuleDefinition,
-  type ModuleGroupId,
 } from "@/lib/hubs/moduleRegistry";
-import { getGroupedModules } from "@/lib/hubs/moduleGroups";
 import { glyphForModule } from "@/lib/hubs/moduleGlyphs";
-import { useDossierMenu } from "@/components/dossiers/DossierMenuProvider";
-import type { DossierMenuEntry } from "@/lib/dossiers/menu";
-import type { DossierRubric } from "@/lib/afrik/parsers/dossierTypes";
 import { getModuleHref } from "@/lib/hubs/moduleHref";
 import { isModuleOffered } from "@/lib/hubs/moduleOffer";
 import { useModuleAvailability } from "@/components/hubs/ModuleAvailabilityProvider";
 import type { Language } from "@/types/shared";
 
 /**
- * The header carries three intentions, not ten modules (atlas charter §3).
- * Explorer when the reader knows what they are looking for, Comprendre when
- * they want to know where what they are reading comes from, Jouer when they
- * want the corpus to answer. The modules live behind the click — a panel on
+ * The header carries intentions, not modules (atlas charter §3). Since
+ * ETNI-2205 removed Articles, Jouer and Découvertes, one is left: Parcourir.
+ * The modules live behind the click — a panel on
  * a wide viewport, a tray below 1200px — and both are generated from
  * `moduleRegistry.ts`, never hand-listed.
  *
@@ -85,26 +59,7 @@ import type { Language } from "@/types/shared";
 // its band at, so the header and the band below it change shape together.
 const NAV_BREAKPOINT_PX = 1200;
 
-/**
- * A glyph per rubric, not per dossier.
- *
- * Seven dossiers used to carry one each, and four of them shipped without: they
- * wore the blank `Circle` fallback beside twenty modules carrying a sign, which
- * no test could see and no diff showed. A corpus that grows by a file cannot
- * also grow by an icon import, so the sign belongs to the domain — every
- * dossier under Organisation shows the same castle, which is what a rubric
- * means.
- */
-const RUBRIC_GLYPHS: Record<DossierRubric, LucideIcon> = {
-  noms: Signature,
-  organisation: Castle,
-  religions: Flame,
-  territoires: Ruler,
-  populations: ChartNoAxesColumnIncreasing,
-  economie: Gem,
-};
-
-/** What a card of the menu needs, whether a module or a dossier declared it. */
+/** What a card of the menu needs. */
 interface MenuEntry {
   id: string;
   href: string | null;
@@ -112,7 +67,6 @@ interface MenuEntry {
   offered: boolean;
   glyph: LucideIcon;
   accent: string;
-  group?: ModuleGroupId;
 }
 
 const isCurrentRoute = (pathname: string, href: string) =>
@@ -141,7 +95,6 @@ export function SiteHeader({
   // Resolved once per request by the `[lang]` layout; `null` on any surface
   // rendered without it, which `isModuleOffered` reads as "declared half only".
   const moduleAvailability = useModuleAvailability();
-  const dossierMenu = useDossierMenu();
 
   const [openAxis, setOpenAxis] = useState<AccessMode | null>(null);
   const [trayOpen, setTrayOpen] = useState(false);
@@ -227,14 +180,7 @@ export function SiteHeader({
     setOpenAxis((current) => (current === null ? null : next));
   }, []);
 
-  /**
-   * One card of the menu, whatever declared it.
-   *
-   * Two things reach this now: a module, which is a surface of the axis, and a
-   * dossier, which is a record of the corpus. They render identically because
-   * a reader choosing between them is choosing between two readings, not
-   * between two kinds of declaration.
-   */
+  /** One card of the menu: a module of the axis. */
   const navEntry = (entry: MenuEntry) => {
     const Glyph = entry.glyph;
     const testId = `site-nav-module-${entry.id}`;
@@ -301,120 +247,11 @@ export function SiteHeader({
       offered: href !== null && isModuleOffered(definition, moduleAvailability),
       glyph: glyphForModule(definition.id),
       accent: accentForModule(definition),
-      group: definition.group,
     };
   };
 
-  /**
-   * A dossier of the corpus as a card.
-   *
-   * Its glyph comes from its rubric, not from itself: a per-dossier glyph is
-   * one more file to edit per publication, and it is what let four dossiers
-   * ship wearing the blank fallback disc without any gate noticing. Its accent
-   * cycles by position for the same reason — declared per entry, it is a
-   * chance per entry to file a duplicate beside its neighbour.
-   */
-  const dossierAsEntry = (
-    dossier: DossierMenuEntry,
-    index: number
-  ): MenuEntry => ({
-    id: dossier.id,
-    href: dossier.href,
-    label: dossier.title,
-    offered: dossier.offered,
-    glyph: RUBRIC_GLYPHS[dossier.rubric] ?? Circle,
-    accent: ACCENT_CYCLE[index % ACCENT_CYCLE.length],
-    group: `dossiers-${dossier.rubric}` as ModuleGroupId,
-  });
-
-  /**
-   * An axis's modules, filed under rubric headings where the axis declares
-   * them (`RUBRIC_FILED_AXES`) and flat where it does not.
-   *
-   * The dossiers axis grew to eleven modules and the panel still drew one row
-   * of eleven cards, four of them about the Congo — so the reader met a wave
-   * of publication where the axis meant to show a set of subjects. Filing is
-   * declared on the registry rather than tested for here, because
-   * `axis === "dossiers"` written in this file is what once gave that axis a
-   * navigation unlike its two neighbours.
-   *
-   * The panel and the tray file the same rubrics and cut them differently.
-   * The panel hangs off a pinned bar, so its constraint is height: one reading
-   * per rubric (`RUBRIC_PANEL_LIMIT`), six rubrics abreast, and a way out to
-   * the hub when the rubric can open more than that one. The tray scrolls and
-   * is the whole of the phone's navigation, so it lists the axis down to
-   * `RUBRIC_MENU_LIMIT` and counts what it withholds — which is also why a
-   * dossier in preparation is still listed there, inert, rather than dropped.
-   *
-   * The heading rank follows: `h3` under the panel's `h2`, `h4` under the
-   * tray's `h3`. Same label, different rank.
-   */
-  const axisModules = (axis: AccessMode, surface: "panel" | "tray") => {
-    const modules = getNavModules(axis).map(moduleAsEntry);
-    if (!RUBRIC_FILED_AXES.includes(axis)) return modules.map(navEntry);
-
-    // The axis's surfaces and its corpus, in one list. The dossiers arrive
-    // newest first (`getDossierMenuEntries`), which is the order the cap keeps.
-    const entries = [
-      ...modules,
-      ...dossierMenu.map((dossier, index) =>
-        dossierAsEntry(dossier, modules.length + index)
-      ),
-    ];
-
-    const Heading = surface === "panel" ? "h3" : "h4";
-    return getGroupedModules(entries).map((rubric) => {
-      const open = rubric.modules.filter((entry) => entry.offered);
-
-      // The panel spends its one card on a reading the click opens, and falls
-      // back to the first in preparation when the rubric has none: five of the
-      // six rubrics have no open reading today, and dropping their card would
-      // leave the row a set of bare headings. The chip is what a reader is owed
-      // there — there is a reading here, and it is not ready.
-      const shown =
-        surface === "panel"
-          ? (open.length > 0 ? open : rubric.modules).slice(
-              0,
-              RUBRIC_PANEL_LIMIT
-            )
-          : rubric.modules.slice(0, RUBRIC_MENU_LIMIT);
-
-      // What the way out is worth reaching for. The panel counts *open*
-      // readings, because the hub holds nothing more it can open once the
-      // rubric's only published dossier is already on the card; the tray
-      // counts everything it withheld, listed or not.
-      const withheld =
-        surface === "panel"
-          ? open.length - RUBRIC_PANEL_LIMIT
-          : rubric.modules.length - shown.length;
-
-      return (
-        <section key={rubric.id} className="sh-rubric">
-          <Heading className="sh-rubric-name">
-            {t.hubs.moduleGroupNames[rubric.id]}
-          </Heading>
-          <div className="sh-rubric-entries">
-            {shown.map(navEntry)}
-            {/* A menu is not an index. Past the cap the rubric stops listing
-                and points at the hub, which is the surface that owes a reader
-                every dossier. Without this a rubric holding a hundred readings
-                would print a hundred cards into every page of the site. */}
-            {withheld > 0 ? (
-              <Link
-                href={getLocalizedRoute(language, "dossiersHub")}
-                data-testid={`site-nav-rubric-more-${rubric.id}`}
-                className="sh-rubric-more"
-              >
-                {surface === "panel"
-                  ? t.hubs.seeMoreInRubric
-                  : t.hubs.moreInRubric(withheld)}
-              </Link>
-            ) : null}
-          </div>
-        </section>
-      );
-    });
-  };
+  const axisModules = (axis: AccessMode) =>
+    getNavModules(axis).map(moduleAsEntry).map(navEntry);
 
   return (
     <header
@@ -484,26 +321,6 @@ export function SiteHeader({
               </span>
             </button>
           ))}
-          {/* A destination beside the three disclosures, not a fourth axis:
-              their pill, a neutral seed and no caret (atlas charter §3). */}
-          <Link
-            href={getLocalizedRoute(language, "discoveries")}
-            data-testid="site-discoveries-link"
-            aria-current={
-              isCurrentRoute(
-                pathname,
-                getLocalizedRoute(language, "discoveries")
-              )
-                ? "page"
-                : undefined
-            }
-            className="sh-axis sh-axis-link min-h-11"
-          >
-            <span className="sh-axis-pill">
-              <span className="sh-seed sh-seed-neutral" aria-hidden="true" />
-              {discoveriesCopy[language].title}
-            </span>
-          </Link>
         </div>
 
         <div className="sh-controls">
@@ -546,70 +363,18 @@ export function SiteHeader({
           className={cn("sh-panel", ACCENT_BY_ACCESS_MODE[openAxis])}
         >
           <div className="sh-panel-head">
-            <h2 className="sh-panel-title">
-              {openAxis === "dossiers" ? (
-                <ActionLink href={getLocalizedRoute(language, "dossiersHub")}>
-                  {axisLabel(openAxis)}
-                </ActionLink>
-              ) : (
-                axisLabel(openAxis)
-              )}
-            </h2>
+            <h2 className="sh-panel-title">{axisLabel(openAxis)}</h2>
             <p className="sh-panel-blurb">{t.hubs[openAxis].menuBlurb}</p>
           </div>
-          {/* One panel shape for the three axes.
-
-              Dossiers used to render a theme directory here instead — eight
-              bare text links with an arrow, beside two axes drawing module
-              cards. A reader crossing the bar met two different navigations
-              under one bar, and the axis that reads as unfinished is the one
-              that looks unlike its neighbours. It also had nowhere to put
-              **Bientôt**, so a withdrawn dossier and a published one were
-              spelled identically.
-
-              The theme directory came back as headings rather than as links:
-              filing eleven dossiers under six domain rubrics gives the reader
-              the subjects without promising six pages the editorial has not
-              written. */}
-          <div
-            className={cn(
-              "sh-grid",
-              RUBRIC_FILED_AXES.includes(openAxis) && "sh-grid-filed"
-            )}
-          >
-            {axisModules(openAxis, "panel")}
-          </div>
+          <div className="sh-grid">{axisModules(openAxis)}</div>
         </div>
       ) : null}
 
       <Sheet open={trayOpen} onOpenChange={setTrayOpen}>
         <SheetContent side="right" className="sh-tray">
           <SheetTitle className="sh-tray-title">{t.hubs.menuLabel}</SheetTitle>
-          <Link
-            href={getLocalizedRoute(language, "discoveries")}
-            data-testid="site-discoveries-tray-link"
-            aria-current={
-              isCurrentRoute(
-                pathname,
-                getLocalizedRoute(language, "discoveries")
-              )
-                ? "page"
-                : undefined
-            }
-            className="sh-fold-trigger sh-dest-row min-h-11"
-            onClick={() => setTrayOpen(false)}
-          >
-            <span className="sh-seed sh-seed-neutral" aria-hidden="true" />
-            {discoveriesCopy[language].title}
-          </Link>
           {ACCESS_MODES.map((axis) => {
-            // Everything the fold opens onto, not everything the registry
-            // declares: the dossiers axis also carries its corpus, and a
-            // badge reading 4 over eleven entries is a count that contradicts
-            // the list under it.
-            const entryCount =
-              getNavModules(axis).length +
-              (RUBRIC_FILED_AXES.includes(axis) ? dossierMenu.length : 0);
+            const entryCount = getNavModules(axis).length;
             const expanded = openTrayAxis === axis;
 
             return (
@@ -637,7 +402,7 @@ export function SiteHeader({
                 </h3>
                 {expanded ? (
                   <div id={`sh-fold-${axis}`} className="sh-fold-body">
-                    {axisModules(axis, "tray")}
+                    {axisModules(axis)}
                   </div>
                 ) : null}
               </div>
@@ -872,40 +637,6 @@ export function SiteHeader({
           }
         }
 
-        /* Découvertes wears the axes' pill but takes no accent: the ink stands
-           in wherever an axis reads --accent, so the row teaches no fourth hue.
-           Declared after the axis rules so each override wins by order. */
-        .sh-axis-link {
-          text-decoration: none;
-        }
-        .sh-seed-neutral {
-          background: var(--sh-ink-2);
-        }
-        .sh-axis-link:hover .sh-axis-pill {
-          border-color: var(--sh-ink-2);
-        }
-        .sh-axis-link:focus-visible .sh-axis-pill {
-          outline-color: var(--sh-ink);
-        }
-        .sh-axis-link[aria-current="page"] {
-          color: var(--sh-ink);
-        }
-        .sh-axis-link[aria-current="page"] .sh-axis-pill {
-          border-color: var(--sh-ink-2);
-          background: color-mix(in srgb, var(--sh-ink) 8%, transparent);
-        }
-        /* In the drawer it is a fold trigger's row with nothing to unfold. */
-        .sh-dest-row {
-          border-bottom: 1px solid var(--afh-border);
-          text-decoration: none;
-        }
-        .sh-dest-row[aria-current="page"] {
-          text-decoration: underline;
-          text-underline-offset: 5px;
-        }
-        .sh-dest-row.sh-fold-trigger:focus-visible {
-          outline-color: var(--sh-ink);
-        }
         .sh-icon {
           display: inline-grid;
           place-items: center;
@@ -1009,83 +740,6 @@ export function SiteHeader({
           gap: 9px;
           max-width: var(--afh-shell-max);
           margin: 0 auto;
-        }
-        /* The six rubrics abreast, across the width of the bar.
-
-           Three shapes were measured before this one. Full-width bands, one
-           per rubric, pushed the last two rubrics below the fold. An auto-fill
-           grid of columns fixed the height but not the holes: six rubrics into
-           five tracks wraps the sixth onto a second row that starts below the
-           tallest of the first, so a 240px void opened in the middle. Flowed
-           CSS columns closed the void and cost the row — a flowed column fills
-           to its own height before starting the next, which is what put
-           Territoires and Économie *under* Organisation rather than beside it.
-
-           None of the three was survivable while a rubric was four cards tall.
-           Now that it is one (RUBRIC_PANEL_LIMIT), equal grid tracks hold: the
-           rubrics are the same height, so there is no void to balance, and the
-           narrow desktop widths where six tracks will not fit wrap into a
-           second row that costs one card-height instead of four.
-
-           auto-fit rather than a literal repeat(6, ...): the rubrics come from
-           MODULE_GROUP_ORDER and an empty one is dropped, so their number is a
-           property of the corpus.
-
-           172px is the floor a rubric name needs, not a round number: a name
-           is a single word under 0.16em of tracking, so it has nowhere to wrap
-           and a narrower track lets it run out over its neighbour — measured
-           at 900px, where ORGANISATION (166px of ink) sat across RELIGIONS. It
-           still admits six tracks at the 1200px desktop reference. */
-        .sh-grid-filed {
-          grid-template-columns: repeat(auto-fit, minmax(172px, 1fr));
-          gap: 9px 12px;
-        }
-        .sh-rubric {
-          /* Kept from the flowed-column layout it replaces: a rubric that
-             split across a break would put a heading over some of its
-             dossiers and the rest under the next heading. */
-          break-inside: avoid;
-        }
-        .sh-rubric-entries {
-          display: grid;
-          grid-template-columns: minmax(0, 1fr);
-          gap: 9px;
-        }
-        /* Deliberately not a card: it is a way out of the rubric, not one more
-           reading in it, and a reader scanning four cards must not take the
-           count for a fifth. */
-        .sh-rubric-more {
-          font-size: var(--afh-text-small);
-          color: var(--afh-fg-muted);
-          text-decoration: none;
-          padding: 4px 2px;
-          min-height: 44px;
-          display: flex;
-          align-items: center;
-          text-align: left;
-        }
-        .sh-rubric-more:hover,
-        .sh-rubric-more:focus-visible {
-          color: var(--afh-text);
-          text-decoration: underline;
-        }
-        .sh-rubric-name {
-          margin: 0 0 7px;
-          /* Sized at --afh-text-small rather than at the kicker's 12px:
-             brand-charter.md §8.5 — a label that keeps only its tracking and
-             loses its size stops filing the block and reads as a caption
-             between cards. It carries no colour of its own so it does not
-             compete with the per-module accents on the tiles below it. */
-          font-size: var(--afh-text-small);
-          font-weight: 600;
-          text-transform: uppercase;
-          letter-spacing: 0.16em;
-          color: var(--afh-fg-muted);
-          /* Opts out of the mobile centring styles/mobile-text.css puts on
-             the body below 768px, the way that file says a component should:
-             a rubric files the cards under it, so it has to start on the same
-             reading edge they do. */
-          text-align: left;
         }
 
         .sh-entry {
@@ -1237,14 +891,8 @@ export function SiteHeader({
           gap: 8px;
           padding: 0 18px 15px;
         }
-        /* The fold's own 8px separates two cards; two rubrics are two
-           subjects and need to read as further apart than that. */
-        .sh-fold-body .sh-rubric + .sh-rubric {
-          margin-top: 7px;
-        }
-
         /* Mobile first: the phone and tablet get the burger and the tray;
-           the three axes and the destination only join the wide bar when it fits.
+           the axis only joins the wide bar when it fits.
            One component, one switch, so the two branches cannot disagree
            about which viewport they are on. */
         .sh-axes,

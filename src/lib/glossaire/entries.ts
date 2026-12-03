@@ -27,7 +27,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Les personnes appelées Dinka à l’international emploient aussi Jieng pour se nommer.",
     corpusPresence: "instantiated",
     seeAlso: ["endonyme", "exonyme"],
-    chapterRef: "le-peuple",
     sourceRefs: ["afrik-ppl-dinka"],
   },
   {
@@ -41,7 +40,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Un chercheur peut regrouper plusieurs peuples selon la famille de langues qu’ils parlent. Ce classement ne correspond pas forcément à la manière dont ces peuples se définissent.",
     corpusPresence: "instantiated",
     seeAlso: ["reification-ethnique"],
-    chapterRef: "la-langue",
   },
   {
     id: "endonyme",
@@ -52,7 +50,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     corpusExample: "Ovaherero, « les possesseurs de bétail » en otjiherero.",
     corpusPresence: "instantiated",
     seeAlso: ["autonyme", "exonyme"],
-    chapterRef: "le-peuple",
     sourceRefs: ["afrik-ppl-herero"],
   },
   {
@@ -65,7 +62,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     corpusExample:
       "La source citée juge peu probable le rapprochement entre Kaffa et « café ». Elle propose plutôt de suivre le mot arabe qahwa, passé par le turc kahve.",
     corpusPresence: "instantiated",
-    chapterRef: "la-chose",
     sourceRefs: ["coffee-qahwa"],
   },
   {
@@ -80,7 +76,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     sourceRefs: ["afrik-ppl-dinka"],
     corpusPresence: "instantiated",
     seeAlso: ["endonyme", "exonyme-depreciatif"],
-    chapterRef: "le-peuple",
   },
   {
     id: "exonyme-depreciatif",
@@ -93,7 +88,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Selon la source citée, des colons néerlandais auraient créé « Hottentot » pour se moquer des sons à clics du khoekhoe.",
     corpusPresence: "instantiated",
     seeAlso: ["exonyme"],
-    chapterRef: "le-peuple",
     sourceRefs: ["britannica-khoekhoe"],
   },
   {
@@ -106,7 +100,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     corpusExample: "« Denka » pour Dinka, dans la littérature coloniale.",
     corpusPresence: "instantiated",
     seeAlso: ["exonyme"],
-    chapterRef: "le-peuple",
   },
   {
     id: "onomastique",
@@ -132,7 +125,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     corpusExample: "Les trente fiches de nom du relevé présenté ici.",
     corpusPresence: "instantiated",
     seeAlso: ["patronyme-matronyme", "jamu", "oriki", "nisba"],
-    chapterRef: "la-personne",
     sourceRefs: ["afrik-naming-taxonomy"],
   },
   {
@@ -147,7 +139,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     corpusPresence: "instantiated",
     absenceReason: undefined,
     seeAlso: ["patronyme-matronyme", "fixation-patronymique"],
-    chapterRef: "la-personne",
     sourceRefs: ["afrik-naming-taxonomy"],
   },
   {
@@ -161,7 +152,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Bilād as-sūdān, « le pays des Noirs », employé par les géographes arabes, devenu le Soudan.",
     corpusPresence: "instantiated",
     seeAlso: ["toponyme", "hydronyme", "oronyme"],
-    chapterRef: "le-pays",
   },
   {
     id: "ethnonyme",
@@ -174,7 +164,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Dinka et Jieng désignent le même peuple, mais ces noms ont des origines et des usages différents.",
     corpusPresence: "instantiated",
     seeAlso: ["exonyme", "endonyme", "tribu"],
-    chapterRef: "le-peuple",
   },
   {
     id: "glossonyme",
@@ -187,7 +176,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Le mot « bantou » a été proposé au XIXe siècle pour regrouper des langues. Il ne désigne pas un peuple unique.",
     corpusPresence: "instantiated",
     seeAlso: ["ethnonyme", "reification-ethnique"],
-    chapterRef: "la-langue",
     sourceRefs: ["bleek-1862"],
   },
   {
@@ -200,7 +188,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Le fleuve Niger a donné son nom à deux pays, et le lac Tchad à un troisième.",
     corpusPresence: "instantiated",
     seeAlso: ["toponyme", "choronyme", "oronyme"],
-    chapterRef: "le-pays",
   },
   {
     id: "jamu",
@@ -213,7 +200,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Dix-huit fiches du relevé présenté ici décrivent un nom de clan.",
     corpusPresence: "instantiated",
     seeAlso: ["anthroponyme", "oriki"],
-    chapterRef: "la-personne",
     sourceRefs: ["dec-040"],
   },
   {
@@ -227,7 +213,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Deux fiches du relevé présenté ici décrivent cette manière de nommer les personnes.",
     corpusPresence: "instantiated",
     seeAlso: ["anthroponyme"],
-    chapterRef: "la-personne",
     sourceRefs: ["afrik-naming-taxonomy"],
   },
   {
@@ -241,7 +226,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Les noms maghrébins en Ben ou en Bou, comme Benali ou Bouzid, en font partie.",
     corpusPresence: "instantiated",
     seeAlso: ["nisba", "jamu", "anthroponyme"],
-    chapterRef: "la-personne",
     sourceRefs: ["afrik-naming-taxonomy"],
   },
   {
@@ -255,7 +239,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Quatre fiches du relevé présenté ici décrivent cette manière de nommer les personnes.",
     corpusPresence: "instantiated",
     seeAlso: ["jamu", "anthroponyme"],
-    chapterRef: "la-personne",
     sourceRefs: ["afrik-naming-taxonomy"],
   },
   {
@@ -269,7 +252,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Deux fiches du relevé présenté ici décrivent un nom de louange.",
     corpusPresence: "instantiated",
     seeAlso: ["jamu", "anthroponyme"],
-    chapterRef: "la-personne",
     sourceRefs: ["afrik-naming-taxonomy"],
   },
   {
@@ -282,7 +264,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Selon l’explication présentée dans le dossier, Kenya viendrait de Kirinyaga, interprété en kikuyu comme « la montagne de blancheur ».",
     corpusPresence: "instantiated",
     seeAlso: ["toponyme", "hydronyme", "choronyme"],
-    chapterRef: "le-pays",
   },
   {
     id: "patronyme-matronyme",
@@ -295,7 +276,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Dans le premier relevé de trente fiches présenté ici, treize indiquaient une transmission par le père, treize une autre transmission et quatre ne précisaient pas ce point.",
     corpusPresence: "instantiated",
     seeAlso: ["anthroponyme", "fixation-patronymique", "chaine-patronymique"],
-    chapterRef: "la-personne",
     sourceRefs: ["afrik-naming-taxonomy"],
   },
   {
@@ -309,7 +289,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     absenceReason:
       "Le relevé utilisé pour ce glossaire ne comprend pas de fiche sur le postnom. Ce terme est expliqué parce que le chapitre l'emploie.",
     seeAlso: ["anthroponyme", "tradition-inventee"],
-    chapterRef: "la-personne",
     sourceRefs: ["zaire-authenticite-1972"],
   },
   {
@@ -324,7 +303,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     absenceReason:
       "Nous ne tenons pas de fiches de divinités. Le terme est défini parce que le chapitre « La chose » en a besoin.",
     seeAlso: ["transculturation"],
-    chapterRef: "la-chose",
     sourceRefs: ["mami-wata-pidgin"],
   },
   {
@@ -338,7 +316,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Lors du relevé utilisé pour le dossier, les 54 fiches de pays proposaient une explication de leur nom sans l’accompagner d’une source. Le dossier précise les références ajoutées depuis.",
     corpusPresence: "instantiated",
     seeAlso: ["choronyme", "hydronyme", "oronyme"],
-    chapterRef: "le-pays",
   },
 
   // ── Ce que nommer produit ───────────────────────────────────────────────
@@ -352,7 +329,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     corpusExample: `Nos fiches recensent ${formatNommerFigure({ figureKey: "corpus-exonyms" })} noms donnés de l’extérieur et ${formatNommerFigure({ figureKey: "corpus-autonyms" })} noms employés par les peuples eux-mêmes. ${formatNommerFigure({ figureKey: "status-undeclared" })} fiches sur ${formatNommerFigure({ figureKey: "corpus-peoples" })} ne précisent pas si le nom est contesté ou hérité de la colonisation.`,
     corpusPresence: "instantiated",
     seeAlso: ["exonyme", "endonyme"],
-    chapterRef: "le-peuple",
   },
   {
     id: "fixation-patronymique",
@@ -365,7 +341,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "L'état civil colonial exigeait un nom de forme européenne ; là où il n'en existait pas, l'agent en inscrivait un.",
     corpusPresence: "instantiated",
     seeAlso: ["patronyme-matronyme", "reification-ethnique"],
-    chapterRef: "la-personne",
     sourceRefs: ["civil-registration-surnames"],
   },
   {
@@ -379,7 +354,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Dans l’exemple étudié ici, des acheteuses ouest-africaines donnent des noms aux motifs de wax fabriqués aux Pays-Bas.",
     corpusPresence: "instantiated",
     seeAlso: ["transculturation", "tradition-inventee"],
-    chapterRef: "la-chose",
     sourceRefs: ["trc-leiden-vlisco"],
   },
   {
@@ -393,7 +367,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "« Bantou » a d’abord désigné une famille de langues, puis a été appliqué à des peuples et utilisé dans une loi organisant des écoles séparées en 1953.",
     corpusPresence: "instantiated",
     seeAlso: ["tribu", "glossonyme", "emique-etique"],
-    chapterRef: "la-langue",
     sourceRefs: ["bantu-education-act-1953"],
   },
   {
@@ -407,7 +380,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Keïta et Coulibaly, dont la tradition fait remonter le pacte à Soundiata.",
     corpusPresence: "instantiated",
     seeAlso: ["jamu"],
-    chapterRef: "la-personne",
     sourceRefs: [
       "canut-2002-senankuya",
       "canut-2006-mali-senankuya",
@@ -426,7 +398,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "Le postnom, décrété en 1972, se porte aujourd'hui comme un héritage.",
     corpusPresence: "instantiated",
     seeAlso: ["postnom", "indigenisation"],
-    chapterRef: "la-personne",
     sourceRefs: ["zaire-authenticite-1972"],
   },
   {
@@ -440,7 +411,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
       "La représentation de Mami Wata en femme au serpent est rapprochée d’une affiche imprimée en couleurs à Hambourg dans les années 1880.",
     corpusPresence: "instantiated",
     seeAlso: ["indigenisation", "theonyme"],
-    chapterRef: "la-chose",
     sourceRefs: ["drewal-2012"],
   },
   {
@@ -456,7 +426,6 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
     absenceReason:
       "Ce terme est expliqué pour aider à comprendre les textes qui l'utilisent. Nous préférons le mot « peuple » pour présenter les groupes.",
     seeAlso: ["ethnonyme", "reification-ethnique"],
-    chapterRef: "le-peuple",
   },
   {
     id: "type-de-source",

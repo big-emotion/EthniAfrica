@@ -32,8 +32,6 @@ export interface AboutCopy {
  */
 const ACCENT_CLASS: Record<AccessMode, string> = {
   atlas: "afh-accent-ocre",
-  dossiers: "afh-accent-teal",
-  jeux: "afh-accent-perv",
 };
 
 /**
@@ -83,7 +81,7 @@ export const aboutCopy: Record<Language, AboutCopy> = {
       title: "Ce que vous pouvez explorer",
       paragraphs: [
         "Vous pouvez chercher un nom, retrouver ses différentes formes, situer les populations et les langues concernées, puis consulter les sources pour aller plus loin.",
-        "Les articles développent une question. Les vidéos proposent un premier éclairage. La rubrique Parcourir permet de poursuivre la recherche à votre rythme.",
+        "Nos vidéos, publiées sur nos réseaux sociaux, proposent un premier éclairage. La rubrique Parcourir permet de poursuivre la recherche à votre rythme.",
       ],
       accessModes: [
         {
@@ -92,20 +90,6 @@ export const aboutCopy: Record<Language, AboutCopy> = {
           description:
             "Chercher un nom et voir d’où il vient, puis les peuples, les langues, les familles de langues, les pays et les noms qui le portent.",
           accentClass: ACCENT_CLASS.atlas,
-        },
-        {
-          id: "dossiers",
-          label: "Articles",
-          description:
-            "Des articles qui développent les sujets de nos vidéos et de nos carrousels, avec leurs références, puis des anecdotes et des proverbes.",
-          accentClass: ACCENT_CLASS.dossiers,
-        },
-        {
-          id: "jeux",
-          label: "Jouer",
-          description:
-            "Jouez à notre quiz et découvrez, avec le jeu Mercator, comment les cartes peuvent déformer la taille des pays.",
-          accentClass: ACCENT_CLASS.jeux,
         },
       ],
     },

@@ -4,9 +4,9 @@ const fr = {
   home: {
     title: "L'accueil",
     blurb:
-      "EthniAfrica s'ouvre par l'intention, pas par le sommaire : chercher, comprendre ou jouer déplie ses modules sur l'accueil même, et le clic suivant est le module.",
+      "EthniAfrica s'ouvre sur une recherche : vous tapez un nom, et la page de réponse raconte d'où il vient.",
     label: "Accueil",
-    note: "Le globe et les trois axes.",
+    note: "La recherche d'un nom.",
   },
   corpus: {
     title: "Parcourir, dans l'ordre AFRIK",
@@ -37,35 +37,6 @@ const fr = {
       "Recherche libre",
       "Quand on sait ce qu'on cherche et pas où le trouver.",
     ],
-    compare: ["Comparer", "Mettre deux entités du même type côte à côte."],
-  },
-  dossiers: {
-    title: "Articles",
-    blurb:
-      "Les sujets de nos vidéos et de nos carrousels, développés par écrit, avec leurs références.",
-    all: "Tous les articles",
-    nommerTitle: "Qui a donné ce nom ?",
-    nommerNote: "Le dossier fondateur, et ses cinq chapitres.",
-    names: [
-      "Appellations",
-      "Les noms employés par les peuples et ceux que d’autres leur donnent.",
-    ],
-    migrations: [
-      "Premiers repères de migrations",
-      "Six événements sourcés, pas une frise de trois millénaires.",
-    ],
-    colonization: "Regards : colonisation et résistances",
-    doctrine: [
-      "Comment nous travaillons",
-      "Les trois questions posées à un nom, et comment nous traitons les sources, les désaccords et les corrections.",
-    ],
-  },
-  play: {
-    title: "Jouer",
-    hub: ["Jouer", "L'axe et ses parties."],
-    blurb:
-      "Chaque partie est tirée de nos fiches : gagner suppose d'avoir lu quelque chose, jamais d'avoir deviné.",
-    quiz: "Le quiz",
   },
   contribute: {
     title: "Participer",
@@ -88,6 +59,10 @@ const fr = {
     title: "Le site",
     blurb: "Qui publie, sous quelles règles, et comment lire les données.",
     about: "À propos",
+    doctrine: [
+      "Comment nous travaillons",
+      "Les trois questions posées à un nom, et comment nous traitons les sources, les désaccords et les corrections.",
+    ],
     approach: "Notre démarche",
     glossary: [
       "Glossaire",
