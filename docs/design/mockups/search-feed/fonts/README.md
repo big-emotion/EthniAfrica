@@ -13,5 +13,5 @@ axis, matching the application configuration.
 
 Both families are distributed under the SIL Open Font License. The repository
 keeps the upstream licence texts in
-`src/app/[lang]/comparer/_fonts/OFL-Fraunces.txt` and
-`src/app/[lang]/comparer/_fonts/OFL-NunitoSans.txt`.
+`src/lib/seo/_fonts/OFL-Fraunces.txt` and
+`src/lib/seo/_fonts/OFL-NunitoSans.txt`.
