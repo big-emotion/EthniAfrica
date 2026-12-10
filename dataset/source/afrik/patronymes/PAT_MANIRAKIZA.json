@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 2005 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aguykxh",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -136,6 +137,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "acd20ba",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -159,6 +161,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "azd265b",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "aap4gib",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -203,6 +207,7 @@
             ]
           },
           {
+            "accountId": "ak20hjr",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -226,6 +231,7 @@
             ]
           },
           {
+            "accountId": "aghuffy",
             "period": {
               "from": null,
               "to": null,
@@ -247,6 +253,7 @@
             ]
           },
           {
+            "accountId": "aju4rb5",
             "period": {
               "from": null,
               "to": null,

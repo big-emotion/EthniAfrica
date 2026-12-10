@@ -127,6 +127,7 @@
         "periodLabel": "Écrit comme nom de personne dès 1925",
         "accounts": [
           {
+            "accountId": "ajb6u1l",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "aj18w2l",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "aah9na4",
             "period": {
               "from": null,
               "to": null,

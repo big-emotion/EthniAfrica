@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1937 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aihw6xh",
             "period": {
               "from": 1943,
               "to": 1943,
@@ -116,6 +117,7 @@
             ]
           },
           {
+            "accountId": "a8o482v",
             "period": {
               "from": 1937,
               "to": 1937,

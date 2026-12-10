@@ -130,6 +130,7 @@
         "periodLabel": "Écrit dès 1982 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a24x9mp",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "a7urfol",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +196,7 @@
             ]
           },
           {
+            "accountId": "azijsth",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -216,6 +219,7 @@
             ]
           },
           {
+            "accountId": "ai3c6te",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "ab5iufh",
             "period": {
               "from": null,
               "to": null,
@@ -259,6 +264,7 @@
             ]
           },
           {
+            "accountId": "a6spf4i",
             "period": {
               "from": null,
               "to": null,
@@ -280,6 +286,7 @@
             ]
           },
           {
+            "accountId": "anp7toe",
             "period": {
               "from": null,
               "to": null,
@@ -321,6 +328,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ar0zjoc",
             "period": {
               "from": null,
               "to": null,

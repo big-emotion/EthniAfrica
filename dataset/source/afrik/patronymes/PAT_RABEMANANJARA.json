@@ -95,6 +95,7 @@
         "periodLabel": "Écrit dès 1938 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9j4dp4",
             "period": {
               "from": null,
               "to": null,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "aql8g6t",
             "period": {
               "from": 1938,
               "to": 1938,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "a9s3mzo",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +180,7 @@
         "periodLabel": "Porté dès 1913 par Jacques Rabemananjara",
         "accounts": [
           {
+            "accountId": "azq57dr",
             "period": {
               "from": 1913,
               "to": 1913,

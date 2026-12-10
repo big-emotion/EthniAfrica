@@ -186,6 +186,7 @@
         "periodLabel": "Écrit dès 1971 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqxwdhp",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -208,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a28spzw",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +241,7 @@
             ]
           },
           {
+            "accountId": "az1qr8u",
             "period": {
               "from": 1971,
               "to": 1974,
@@ -272,6 +275,7 @@
         "periodLabel": "Écrit chez Greenberg en 1980 ; ancien",
         "accounts": [
           {
+            "accountId": "ajlnf4h",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -293,6 +297,7 @@
             ]
           },
           {
+            "accountId": "a8lqjtq",
             "period": {
               "from": 1928,
               "to": 1930,
@@ -324,6 +329,7 @@
             ]
           },
           {
+            "accountId": "ah39993",
             "period": {
               "from": 1880,
               "to": 1930,
@@ -354,6 +360,7 @@
             ]
           },
           {
+            "accountId": "awwy17x",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -375,6 +382,7 @@
             ]
           },
           {
+            "accountId": "a6gyh6j",
             "period": {
               "from": 1927,
               "to": 1930,

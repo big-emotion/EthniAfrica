@@ -101,6 +101,7 @@
         "periodLabel": "Écrit au Cap-Vert dès 1510 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1ydt89",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "acaztsm",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -142,6 +144,7 @@
             ]
           },
           {
+            "accountId": "aruo34e",
             "period": {
               "from": 1510,
               "to": 1510,
@@ -165,6 +168,7 @@
             ]
           },
           {
+            "accountId": "axqpmw2",
             "period": {
               "from": null,
               "to": null,

@@ -121,6 +121,7 @@
         "periodLabel": "Écrit Moceguejos dès 1571 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "apq7ru4",
             "period": {
               "from": null,
               "to": null,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "ata4bsz",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -175,6 +177,7 @@
             ]
           },
           {
+            "accountId": "arwt3lw",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a2md7dv",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "amnlfiv",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -250,6 +255,7 @@
             ]
           },
           {
+            "accountId": "a9z9ixu",
             "period": {
               "from": 1700,
               "to": 1778,
@@ -272,6 +278,7 @@
             ]
           },
           {
+            "accountId": "armf33a",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -294,6 +301,7 @@
             ]
           },
           {
+            "accountId": "a87v1g3",
             "period": {
               "from": 1571,
               "to": 1571,
@@ -328,6 +336,7 @@
         "periodLabel": "Écrit depuis 1949",
         "accounts": [
           {
+            "accountId": "awaxr9e",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -362,6 +371,7 @@
         "periodLabel": "Écrit depuis 1949",
         "accounts": [
           {
+            "accountId": "an3xbxc",
             "period": {
               "from": 1949,
               "to": 1949,

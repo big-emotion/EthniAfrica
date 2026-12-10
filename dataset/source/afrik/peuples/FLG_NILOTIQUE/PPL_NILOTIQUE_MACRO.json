@@ -203,6 +203,7 @@
         "periodLabel": "Écrit dès 1899 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "asyhtk9",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -225,6 +226,7 @@
             ]
           },
           {
+            "accountId": "a56txwd",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -256,6 +258,7 @@
             ]
           },
           {
+            "accountId": "arrwbr6",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -277,6 +280,7 @@
             ]
           },
           {
+            "accountId": "a9wizni",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -298,6 +302,7 @@
             ]
           },
           {
+            "accountId": "a0lwenz",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -326,6 +331,7 @@
             ]
           },
           {
+            "accountId": "astlosa",
             "period": {
               "from": 1899,
               "to": 1899,
@@ -348,6 +354,7 @@
             ]
           },
           {
+            "accountId": "a748vyy",
             "period": {
               "from": 1912,
               "to": 1932,
@@ -391,6 +398,7 @@
         "periodLabel": "Écrit dès 1932 ; ancien",
         "accounts": [
           {
+            "accountId": "aeh2kn8",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -413,6 +421,7 @@
             ]
           },
           {
+            "accountId": "ahhdhsj",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -434,6 +443,7 @@
             ]
           },
           {
+            "accountId": "aplyk7i",
             "period": {
               "from": 1932,
               "to": 1932,

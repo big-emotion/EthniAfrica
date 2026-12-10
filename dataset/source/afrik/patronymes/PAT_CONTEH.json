@@ -112,6 +112,7 @@
         "periodLabel": "Une forme proche écrite dès 1907 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0riavq",
             "period": {
               "from": null,
               "to": null,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "amevpak",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "ae0kpos",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -176,6 +179,7 @@
             ]
           },
           {
+            "accountId": "ast8354",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -198,6 +202,7 @@
             ]
           },
           {
+            "accountId": "ac0a4wv",
             "period": {
               "from": 1907,
               "to": 1907,

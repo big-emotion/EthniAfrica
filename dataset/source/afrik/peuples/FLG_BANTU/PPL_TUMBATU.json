@@ -127,6 +127,7 @@
         "periodLabel": "Une forme proche est citée au XIIIe siècle ; écrit Watumbatu en 1939",
         "accounts": [
           {
+            "accountId": "aapiovs",
             "period": {
               "from": 1939,
               "to": 1939,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a6qt5uw",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "awnvxls",
             "period": {
               "from": 1200,
               "to": 1299,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "acmaa4y",
             "period": {
               "from": null,
               "to": null,
@@ -246,6 +250,7 @@
         "periodLabel": "Écrit en 1872",
         "accounts": [
           {
+            "accountId": "asxrq8i",
             "period": {
               "from": 1872,
               "to": 1872,

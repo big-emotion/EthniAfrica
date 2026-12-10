@@ -121,6 +121,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amhhkyn",
             "period": {
               "from": null,
               "to": null,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "ad9ipwe",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -176,6 +178,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aqgm7du",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -209,6 +212,7 @@
         "periodLabel": "Écrit dès 1860",
         "accounts": [
           {
+            "accountId": "ah93sv8",
             "period": {
               "from": 1860,
               "to": 1860,

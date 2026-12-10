@@ -121,6 +121,7 @@
         "periodLabel": "Écrit dès 1624 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ak1zgdv",
             "period": {
               "from": null,
               "to": null,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a1a5z3y",
             "period": {
               "from": 1626,
               "to": 1626,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "a2zlksk",
             "period": {
               "from": 1506,
               "to": 1506,
@@ -186,6 +189,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "an6eldn",
             "period": {
               "from": 1624,
               "to": 1624,
@@ -209,6 +213,7 @@
             ]
           },
           {
+            "accountId": "a9scn2i",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +244,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "afyz038",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -272,6 +278,7 @@
         "periodLabel": "Écrit dès 1626",
         "accounts": [
           {
+            "accountId": "af31esu",
             "period": {
               "from": 1626,
               "to": 1626,

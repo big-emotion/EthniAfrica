@@ -138,6 +138,7 @@
         "periodLabel": "Usage ancien et contemporain",
         "accounts": [
           {
+            "accountId": "a3g56ct",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aqkxv9w",
             "period": {
               "from": 1974,
               "to": null,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "acw4dbo",
             "period": {
               "from": 1600,
               "to": 1600,
@@ -219,6 +222,7 @@
         "periodLabel": "Du XVe siècle aux années 1970",
         "accounts": [
           {
+            "accountId": "aba3fpp",
             "period": {
               "from": null,
               "to": 1974,
@@ -250,6 +254,7 @@
             ]
           },
           {
+            "accountId": "a1sindl",
             "period": {
               "from": 1880,
               "to": 1889,
@@ -271,6 +276,7 @@
             ]
           },
           {
+            "accountId": "a0l6f54",
             "period": {
               "from": 1414,
               "to": 1430,

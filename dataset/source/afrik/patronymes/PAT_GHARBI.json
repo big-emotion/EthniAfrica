@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès les années 1730",
         "accounts": [
           {
+            "accountId": "a1o3fws",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "aiyib62",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "af1k95t",
             "period": {
               "from": 1735,
               "to": 1738,
@@ -180,6 +183,7 @@
             ]
           },
           {
+            "accountId": "apwpbx2",
             "period": {
               "from": null,
               "to": null,
@@ -212,6 +216,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "akof62f",
             "period": {
               "from": 2021,
               "to": 2021,

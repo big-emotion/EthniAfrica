@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 1912, sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "alifgxt",
             "period": {
               "from": null,
               "to": null,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "a2fik8n",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "avbvzfo",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -178,6 +181,7 @@
             ]
           },
           {
+            "accountId": "aux6e8x",
             "period": {
               "from": 1912,
               "to": 1912,

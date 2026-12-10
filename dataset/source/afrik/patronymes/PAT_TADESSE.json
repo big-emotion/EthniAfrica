@@ -109,6 +109,7 @@
         "periodLabel": "Écrit Taddese dès 1936 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "asi5t2y",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "ag0mes5",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -171,6 +173,7 @@
             ]
           },
           {
+            "accountId": "aqw8eup",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -194,6 +197,7 @@
             ]
           },
           {
+            "accountId": "amu7v8v",
             "period": {
               "from": null,
               "to": null,

@@ -141,6 +141,7 @@
         "periodLabel": "Écrit depuis 1895 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5vdghf",
             "period": {
               "from": 1980,
               "to": 1982,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "aovybdw",
             "period": {
               "from": 1895,
               "to": 1897,
@@ -196,6 +198,7 @@
         "periodLabel": "Employé par des auteurs avant 1982",
         "accounts": [
           {
+            "accountId": "a931fcq",
             "period": {
               "from": null,
               "to": 1982,

@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1897 ; nom du pays depuis 1914, de l'État depuis 1960",
         "accounts": [
           {
+            "accountId": "a0yhy6t",
             "period": {
               "from": 1999,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "af94jdn",
             "period": {
               "from": 1963,
               "to": 1963,
@@ -82,6 +84,7 @@
             ]
           },
           {
+            "accountId": "ads0p83",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -113,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a3aipym",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -158,6 +162,7 @@
             ]
           },
           {
+            "accountId": "apb2l8x",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -186,6 +191,7 @@
             ]
           },
           {
+            "accountId": "a0dbnuk",
             "period": {
               "from": null,
               "to": null,
@@ -217,6 +223,7 @@
             ]
           },
           {
+            "accountId": "a832xvj",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -263,6 +270,7 @@
             ]
           },
           {
+            "accountId": "ag1x522",
             "period": {
               "from": 1862,
               "to": 1862,
@@ -285,6 +293,7 @@
             ]
           },
           {
+            "accountId": "a7gs092",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -307,6 +316,7 @@
             ]
           },
           {
+            "accountId": "aps4qla",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -328,6 +338,7 @@
             ]
           },
           {
+            "accountId": "amza3cj",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -379,6 +390,7 @@
         "periodLabel": "À l'indépendance, en 1960",
         "accounts": [
           {
+            "accountId": "adzmzx7",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -410,6 +422,7 @@
         "periodLabel": "De 1914 à 1960",
         "accounts": [
           {
+            "accountId": "a7c5xr2",
             "period": {
               "from": 1914,
               "to": 1960,
@@ -442,6 +455,7 @@
             ]
           },
           {
+            "accountId": "a8xz6wa",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -480,6 +494,7 @@
         "periodLabel": "De 1900 à 1914",
         "accounts": [
           {
+            "accountId": "ap1y4gn",
             "period": {
               "from": 1900,
               "to": 1901,
@@ -503,6 +518,7 @@
             ]
           },
           {
+            "accountId": "a752afp",
             "period": {
               "from": 1900,
               "to": 1914,
@@ -551,6 +567,7 @@
         "periodLabel": "De 1900 à 1914",
         "accounts": [
           {
+            "accountId": "ajuuptu",
             "period": {
               "from": 1900,
               "to": 1901,
@@ -574,6 +591,7 @@
             ]
           },
           {
+            "accountId": "aiqjvdh",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -606,6 +624,7 @@
         "periodLabel": "Fin du XIXe siècle",
         "accounts": [
           {
+            "accountId": "anhhi25",
             "period": {
               "from": 1894,
               "to": 1894,

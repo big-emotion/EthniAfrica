@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 1988",
         "accounts": [
           {
+            "accountId": "ai4essl",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "arod50x",
             "period": {
               "from": 1988,
               "to": 1988,

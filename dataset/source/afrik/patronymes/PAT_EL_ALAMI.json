@@ -122,6 +122,7 @@
         "periodLabel": "Écrit dès 2004",
         "accounts": [
           {
+            "accountId": "ahqbajd",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "ayk6f5r",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +183,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "atenfjn",
             "period": {
               "from": 2017,
               "to": 2017,

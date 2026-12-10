@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le IXe siècle ; nom de l'État depuis 1956",
         "accounts": [
           {
+            "accountId": "agafxpt",
             "period": {
               "from": 2011,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "anjgowt",
             "period": {
               "from": 1956,
               "to": null,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "a0w454y",
             "period": {
               "from": null,
               "to": null,
@@ -92,6 +95,7 @@
             ]
           },
           {
+            "accountId": "aguew1e",
             "period": {
               "from": null,
               "to": null,
@@ -113,6 +117,7 @@
             ]
           },
           {
+            "accountId": "aa6hbps",
             "period": {
               "from": 800,
               "to": 899,
@@ -146,6 +151,7 @@
         "periodLabel": "1899-1956",
         "accounts": [
           {
+            "accountId": "aq047u4",
             "period": {
               "from": 1899,
               "to": 1956,
@@ -208,6 +214,7 @@
         "periodLabel": "1969-1985",
         "accounts": [
           {
+            "accountId": "adwftfk",
             "period": {
               "from": 1969,
               "to": 1985,

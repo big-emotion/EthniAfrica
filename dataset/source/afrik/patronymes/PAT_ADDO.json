@@ -105,6 +105,7 @@
         "periodLabel": "Forme proche Adow dès 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aw77su3",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "a7na9bq",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ai87etn",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -171,6 +174,7 @@
             ]
           },
           {
+            "accountId": "avqzkxw",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -193,6 +197,7 @@
             ]
           },
           {
+            "accountId": "a81v0iz",
             "period": {
               "from": 2003,
               "to": 2003,

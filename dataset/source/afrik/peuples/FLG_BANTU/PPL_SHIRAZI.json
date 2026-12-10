@@ -144,6 +144,7 @@
         "periodLabel": "Une forme proche est écrite en 1268 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "an6cs3y",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "ajnmvia",
             "period": {
               "from": 1175,
               "to": 1200,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "a2c70kt",
             "period": {
               "from": 1268,
               "to": 1269,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a0r4qu5",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -231,6 +235,7 @@
             ]
           },
           {
+            "accountId": "am74km0",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -253,6 +258,7 @@
             ]
           },
           {
+            "accountId": "a02rhhu",
             "period": {
               "from": 1985,
               "to": 1985,

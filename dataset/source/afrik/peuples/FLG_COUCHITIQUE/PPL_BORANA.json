@@ -141,6 +141,7 @@
         "periodLabel": "Écrit dès le XVIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azcx0dj",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "ak29gtq",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +196,7 @@
             ]
           },
           {
+            "accountId": "a1sfkwy",
             "period": {
               "from": 1844,
               "to": 1844,
@@ -216,6 +219,7 @@
             ]
           },
           {
+            "accountId": "aq0caav",
             "period": {
               "from": 1500,
               "to": 1599,
@@ -237,6 +241,7 @@
             ]
           },
           {
+            "accountId": "a5qjdbk",
             "period": {
               "from": 1563,
               "to": 1597,
@@ -259,6 +264,7 @@
             ]
           },
           {
+            "accountId": "adtitly",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -281,6 +287,7 @@
             ]
           },
           {
+            "accountId": "ajcasav",
             "period": {
               "from": 1844,
               "to": 1844,
@@ -314,6 +321,7 @@
         "periodLabel": "Écrit dès le XVIe siècle ; abandonné",
         "accounts": [
           {
+            "accountId": "anldbhb",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -336,6 +344,7 @@
             ]
           },
           {
+            "accountId": "a9df8nt",
             "period": {
               "from": 1563,
               "to": 1597,

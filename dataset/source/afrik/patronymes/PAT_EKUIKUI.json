@@ -97,6 +97,7 @@
         "periodLabel": "Porté par des rois de Bailundo",
         "accounts": [
           {
+            "accountId": "aftsmu2",
             "period": {
               "from": 1876,
               "to": 1890,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "aa8ki1h",
             "period": {
               "from": 1903,
               "to": 1939,
@@ -142,6 +144,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "ag3wu71",
             "period": {
               "from": 1903,
               "to": 1939,

@@ -115,6 +115,7 @@
         "periodLabel": "Écrit Farih dès 1856 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aoox3oo",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -136,6 +137,7 @@
             ]
           },
           {
+            "accountId": "ajxhpio",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a41xt1e",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -186,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a4rllzx",
             "period": {
               "from": null,
               "to": null,

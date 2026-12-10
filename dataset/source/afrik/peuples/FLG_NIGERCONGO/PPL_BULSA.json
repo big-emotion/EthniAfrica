@@ -110,6 +110,7 @@
         "periodLabel": "Écrit depuis 1920 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7mdl6v",
             "period": {
               "from": null,
               "to": null,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "a1iha6m",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -166,6 +168,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2kvu3l",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -198,6 +201,7 @@
         "periodLabel": "Écrit depuis 1910",
         "accounts": [
           {
+            "accountId": "abdw8tc",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "ah7qzun",
             "period": {
               "from": 1910,
               "to": 1910,

@@ -133,6 +133,7 @@
         "periodLabel": "Écrit dès 1899 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ad97pmp",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "anl26nq",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -198,6 +200,7 @@
         "periodLabel": "Écrit dès 1899 ; cité par les catalogues de langues",
         "accounts": [
           {
+            "accountId": "a33tuq5",
             "period": {
               "from": null,
               "to": null,
@@ -219,6 +222,7 @@
             ]
           },
           {
+            "accountId": "aocrngu",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -253,6 +257,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "assk5hz",
             "period": {
               "from": null,
               "to": null,
@@ -285,6 +290,7 @@
         "periodLabel": "Écrit dès 1897 ; employé à la fin du XIXe siècle",
         "accounts": [
           {
+            "accountId": "acqi8xn",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -307,6 +313,7 @@
             ]
           },
           {
+            "accountId": "armkej6",
             "period": {
               "from": 1895,
               "to": 1897,
@@ -336,6 +343,7 @@
             ]
           },
           {
+            "accountId": "a1ss8hx",
             "period": {
               "from": 1899,
               "to": 1899,

@@ -121,6 +121,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1907 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atyaa3h",
             "period": {
               "from": null,
               "to": null,
@@ -153,6 +154,7 @@
             "claimStatus": "contested"
           },
           {
+            "accountId": "aywegw4",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -182,6 +184,7 @@
             ]
           },
           {
+            "accountId": "akq47ex",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -204,6 +207,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aeapk2c",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -225,6 +229,7 @@
             ]
           },
           {
+            "accountId": "ax4zssm",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +261,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a4llmcm",
             "period": {
               "from": 1907,
               "to": 1907,

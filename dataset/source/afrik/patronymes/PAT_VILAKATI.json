@@ -89,6 +89,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a933ia7",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -121,6 +122,7 @@
         "periodLabel": "Écrit dès 1929 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "att82jh",
             "period": {
               "from": 1929,
               "to": 1929,

@@ -258,6 +258,7 @@
         "periodLabel": "Usage ancien et contemporain",
         "accounts": [
           {
+            "accountId": "al0xd5q",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -280,6 +281,7 @@
             ]
           },
           {
+            "accountId": "ai96qbt",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -301,6 +303,7 @@
             ]
           },
           {
+            "accountId": "aom7nh5",
             "period": {
               "from": 1770,
               "to": 1799,
@@ -333,6 +336,7 @@
         "periodLabel": "Écrit dès 1860",
         "accounts": [
           {
+            "accountId": "ai458cc",
             "period": {
               "from": 1860,
               "to": 1860,

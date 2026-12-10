@@ -138,6 +138,7 @@
         "periodLabel": "Écrit dès 1902 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aws82hm",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "axn0din",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -182,6 +184,7 @@
             ]
           },
           {
+            "accountId": "afcrs5g",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -204,6 +207,7 @@
             ]
           },
           {
+            "accountId": "ae7w79q",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -238,6 +242,7 @@
         "periodLabel": "Écrit dès 1923",
         "accounts": [
           {
+            "accountId": "a6qphig",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -272,6 +277,7 @@
         "periodLabel": "Écrit en 1923",
         "accounts": [
           {
+            "accountId": "abc1rrm",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -295,6 +301,7 @@
             ]
           },
           {
+            "accountId": "a4b9ny0",
             "period": {
               "from": null,
               "to": null,

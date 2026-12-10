@@ -269,6 +269,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "acav6jy",
             "period": {
               "from": null,
               "to": null,
@@ -291,6 +292,7 @@
             ]
           },
           {
+            "accountId": "aone395",
             "period": {
               "from": 1969,
               "to": 1979,
@@ -333,6 +335,7 @@
             ]
           },
           {
+            "accountId": "aukxj3f",
             "period": {
               "from": 1969,
               "to": 1979,
@@ -356,6 +359,7 @@
             ]
           },
           {
+            "accountId": "agfyepa",
             "period": {
               "from": 1969,
               "to": 1979,
@@ -392,6 +396,7 @@
             ]
           },
           {
+            "accountId": "av6u5ia",
             "period": {
               "from": null,
               "to": 1450,
@@ -437,6 +442,7 @@
             ]
           },
           {
+            "accountId": "ax4joo3",
             "period": {
               "from": 1450,
               "to": 1620,
@@ -458,6 +464,7 @@
             ]
           },
           {
+            "accountId": "al2tzhz",
             "period": {
               "from": 1723,
               "to": 1724,
@@ -491,6 +498,7 @@
         "periodLabel": "Écrit vers 1506, sous une forme proche",
         "accounts": [
           {
+            "accountId": "aicqnjm",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -524,6 +532,7 @@
             ]
           },
           {
+            "accountId": "awh17d0",
             "period": {
               "from": 1600,
               "to": 1799,
@@ -545,6 +554,7 @@
             ]
           },
           {
+            "accountId": "ad2x1he",
             "period": {
               "from": 1817,
               "to": 1817,
@@ -573,6 +583,7 @@
             ]
           },
           {
+            "accountId": "a0f2js5",
             "period": {
               "from": null,
               "to": null,
@@ -601,6 +612,7 @@
             ]
           },
           {
+            "accountId": "am6816f",
             "period": {
               "from": 1875,
               "to": 1959,
@@ -634,6 +646,7 @@
         "periodLabel": "Écrit depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7covts",
             "period": {
               "from": null,
               "to": null,
@@ -665,6 +678,7 @@
             ]
           },
           {
+            "accountId": "air4dz7",
             "period": {
               "from": 1600,
               "to": 1720,
@@ -686,6 +700,7 @@
             ]
           },
           {
+            "accountId": "am7j4q9",
             "period": {
               "from": 1902,
               "to": 1904,
@@ -726,6 +741,7 @@
         "periodLabel": "Écrit dès 1819, sous une forme proche",
         "accounts": [
           {
+            "accountId": "ax8jlwu",
             "period": {
               "from": 1817,
               "to": 1817,
@@ -749,6 +765,7 @@
             ]
           },
           {
+            "accountId": "apfbm5f",
             "period": {
               "from": 1700,
               "to": 1740,
@@ -770,6 +787,7 @@
             ]
           },
           {
+            "accountId": "a2z5que",
             "period": {
               "from": 1902,
               "to": 1904,
@@ -798,6 +816,7 @@
             ]
           },
           {
+            "accountId": "azedtkw",
             "period": {
               "from": null,
               "to": 1700,
@@ -841,6 +860,7 @@
         "periodLabel": "Attesté en 1904",
         "accounts": [
           {
+            "accountId": "ag58mk7",
             "period": {
               "from": 1904,
               "to": 1904,

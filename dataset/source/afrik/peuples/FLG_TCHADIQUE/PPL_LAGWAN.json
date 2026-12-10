@@ -148,6 +148,7 @@
         "periodLabel": "Usage actuel",
         "accounts": [
           {
+            "accountId": "aipffdx",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +182,7 @@
         "periodLabel": "Cité dès 1823 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a11me8z",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a9iffpa",
             "period": {
               "from": 1823,
               "to": 1823,
@@ -237,6 +240,7 @@
         "periodLabel": "Cité dès 1852",
         "accounts": [
           {
+            "accountId": "a5dgs3g",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -260,6 +264,7 @@
             ]
           },
           {
+            "accountId": "ae6l50p",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -294,6 +299,7 @@
         "periodLabel": "Cité dès 1852",
         "accounts": [
           {
+            "accountId": "aslh06y",
             "period": {
               "from": 1852,
               "to": 1852,

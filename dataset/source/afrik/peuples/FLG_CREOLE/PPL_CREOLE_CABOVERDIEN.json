@@ -165,6 +165,7 @@
         "periodLabel": "Écrit depuis 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ancf15w",
             "period": {
               "from": null,
               "to": null,
@@ -186,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a51s9y5",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -219,6 +221,7 @@
         "periodLabel": "Écrit depuis 1849 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aawflj2",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -240,6 +243,7 @@
             ]
           },
           {
+            "accountId": "ac3pksp",
             "period": {
               "from": 1849,
               "to": 1849,

@@ -161,6 +161,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6lsee1",
             "period": {
               "from": null,
               "to": null,
@@ -182,6 +183,7 @@
             ]
           },
           {
+            "accountId": "a78i42c",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -204,6 +206,7 @@
             ]
           },
           {
+            "accountId": "ag3p5iw",
             "period": {
               "from": 1827,
               "to": 1827,
@@ -227,6 +230,7 @@
             ]
           },
           {
+            "accountId": "aut17ms",
             "period": {
               "from": null,
               "to": null,
@@ -247,6 +251,7 @@
             ]
           },
           {
+            "accountId": "a1u9umf",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -269,6 +274,7 @@
             ]
           },
           {
+            "accountId": "a2hnxgk",
             "period": {
               "from": 1976,
               "to": 1980,
@@ -302,6 +308,7 @@
         "periodLabel": "Écrit depuis 1930 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9ddfxo",
             "period": {
               "from": null,
               "to": null,
@@ -323,6 +330,7 @@
             ]
           },
           {
+            "accountId": "a26payp",
             "period": {
               "from": 1100,
               "to": 1600,
@@ -345,6 +353,7 @@
             ]
           },
           {
+            "accountId": "a5ajd50",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -367,6 +376,7 @@
             ]
           },
           {
+            "accountId": "a8ayv48",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -389,6 +399,7 @@
             ]
           },
           {
+            "accountId": "a1lnixq",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -423,6 +434,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a8dix9j",
             "period": {
               "from": 1941,
               "to": 1941,
@@ -446,6 +458,7 @@
             ]
           },
           {
+            "accountId": "awtg68f",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -478,6 +491,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "atzd7fz",
             "period": {
               "from": 1800,
               "to": 1900,
@@ -498,6 +512,7 @@
             ]
           },
           {
+            "accountId": "absp8iu",
             "period": {
               "from": 1823,
               "to": 1827,
@@ -521,6 +536,7 @@
             ]
           },
           {
+            "accountId": "a8yor85",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -543,6 +559,7 @@
             ]
           },
           {
+            "accountId": "av054ck",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -576,6 +593,7 @@
         "periodLabel": "Depuis le XXe siècle",
         "accounts": [
           {
+            "accountId": "ana20na",
             "period": {
               "from": 1974,
               "to": 1974,

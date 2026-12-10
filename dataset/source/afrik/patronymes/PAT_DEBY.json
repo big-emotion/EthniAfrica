@@ -164,6 +164,7 @@
         "periodLabel": "Écrit depuis 1988",
         "accounts": [
           {
+            "accountId": "athkqvg",
             "period": {
               "from": null,
               "to": null,
@@ -186,6 +187,7 @@
             ]
           },
           {
+            "accountId": "aduleer",
             "period": {
               "from": null,
               "to": null,
@@ -207,6 +209,7 @@
             ]
           },
           {
+            "accountId": "afyvmxc",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -230,6 +233,7 @@
             ]
           },
           {
+            "accountId": "awnvbt6",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +265,7 @@
             ]
           },
           {
+            "accountId": "ajlbe5r",
             "period": {
               "from": null,
               "to": null,

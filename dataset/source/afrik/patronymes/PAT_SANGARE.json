@@ -292,6 +292,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "arjutt9",
             "period": {
               "from": null,
               "to": null,
@@ -324,6 +325,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "ayzux6c",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -353,6 +355,7 @@
             ]
           },
           {
+            "accountId": "asd25in",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -375,6 +378,7 @@
             ]
           },
           {
+            "accountId": "ai0huu2",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -400,6 +404,7 @@
             "collector": "E. A. Bogacheva, lors d'entretiens menés en 2017"
           },
           {
+            "accountId": "an0ue6a",
             "period": {
               "from": null,
               "to": null,
@@ -421,6 +426,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "apito5g",
             "period": {
               "from": null,
               "to": null,
@@ -443,6 +449,7 @@
             "collector": "Aly Gilbert Iffono, historien guinéen, dans son Lexique historique de la Guinée-Conakry"
           },
           {
+            "accountId": "amw1bf7",
             "period": {
               "from": null,
               "to": null,
@@ -463,6 +470,7 @@
             ]
           },
           {
+            "accountId": "av2m0gg",
             "period": {
               "from": null,
               "to": null,
@@ -483,6 +491,7 @@
             ]
           },
           {
+            "accountId": "ayf2xjz",
             "period": {
               "from": null,
               "to": null,
@@ -503,6 +512,7 @@
             ]
           },
           {
+            "accountId": "agpl08h",
             "period": {
               "from": null,
               "to": null,
@@ -532,6 +542,7 @@
             ]
           },
           {
+            "accountId": "a298bxd",
             "period": {
               "from": null,
               "to": null,
@@ -552,6 +563,7 @@
             ]
           },
           {
+            "accountId": "atg0bvq",
             "period": {
               "from": null,
               "to": null,
@@ -583,6 +595,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "af5e5e0",
             "period": {
               "from": null,
               "to": null,
@@ -603,6 +616,7 @@
             ]
           },
           {
+            "accountId": "aysxhws",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -632,6 +646,7 @@
             ]
           },
           {
+            "accountId": "aijjqum",
             "period": {
               "from": 1887,
               "to": 1892,

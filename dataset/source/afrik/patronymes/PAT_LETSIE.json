@@ -138,6 +138,7 @@
         "periodLabel": "Pris en 1829 ; écrit dès 1842 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "auq0nxc",
             "period": {
               "from": 1829,
               "to": 1829,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a14laaa",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "au4fpan",
             "period": {
               "from": 1847,
               "to": 1847,
@@ -202,6 +205,7 @@
             ]
           },
           {
+            "accountId": "ahvau8k",
             "period": {
               "from": 1842,
               "to": 1842,

@@ -149,6 +149,7 @@
         "periodLabel": "Écrit dès 1957 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahoq1bk",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -172,6 +173,7 @@
             ]
           },
           {
+            "accountId": "at4tcq3",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -206,6 +208,7 @@
         "periodLabel": "Écrit dès 1960",
         "accounts": [
           {
+            "accountId": "a4fe8u9",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -238,6 +241,7 @@
         "periodLabel": "Écrit dès 1892",
         "accounts": [
           {
+            "accountId": "aohc14a",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -260,6 +264,7 @@
             ]
           },
           {
+            "accountId": "ahgrdvs",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -281,6 +286,7 @@
             ]
           },
           {
+            "accountId": "aih0orj",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -304,6 +310,7 @@
             ]
           },
           {
+            "accountId": "awanzpf",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -326,6 +333,7 @@
             ]
           },
           {
+            "accountId": "advoleh",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -360,6 +368,7 @@
         "periodLabel": "Écrit dès 1892",
         "accounts": [
           {
+            "accountId": "a9r97qe",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -382,6 +391,7 @@
             ]
           },
           {
+            "accountId": "aaieflz",
             "period": {
               "from": 1892,
               "to": 1892,

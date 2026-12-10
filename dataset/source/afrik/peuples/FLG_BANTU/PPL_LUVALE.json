@@ -126,6 +126,7 @@
         "periodLabel": "Écrit dès la fin du XVIIIe siècle, sous une forme proche",
         "accounts": [
           {
+            "accountId": "an4q05b",
             "period": {
               "from": null,
               "to": null,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "a3fkdeq",
             "period": {
               "from": 1795,
               "to": 1799,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "a7ovvei",
             "period": {
               "from": null,
               "to": 1797,
@@ -198,6 +201,7 @@
             ]
           },
           {
+            "accountId": "ahgd37m",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -230,6 +234,7 @@
         "periodLabel": "Écrit dès 1857, sous une forme proche",
         "accounts": [
           {
+            "accountId": "adsq7sl",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -264,6 +269,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "anggz8u",
             "period": {
               "from": 1700,
               "to": 1750,

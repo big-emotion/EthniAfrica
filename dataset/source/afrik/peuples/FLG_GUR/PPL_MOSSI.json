@@ -200,6 +200,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aih2j2u",
             "period": {
               "from": null,
               "to": null,
@@ -233,6 +234,7 @@
         "periodLabel": "Écrit depuis le XVIIe siècle pour des faits du XIIIe ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ai8ivpv",
             "period": {
               "from": null,
               "to": null,
@@ -255,6 +257,7 @@
             ]
           },
           {
+            "accountId": "aaougxx",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -277,6 +280,7 @@
             ]
           },
           {
+            "accountId": "axbrp25",
             "period": {
               "from": 1912,
               "to": 1925,
@@ -298,6 +302,7 @@
             ]
           },
           {
+            "accountId": "au3c0m1",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -319,6 +324,7 @@
             ]
           },
           {
+            "accountId": "aihbgx0",
             "period": {
               "from": 1488,
               "to": 1488,
@@ -346,6 +352,7 @@
             ]
           },
           {
+            "accountId": "auwj38c",
             "period": {
               "from": 1337,
               "to": 1337,
@@ -367,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a2rl9c2",
             "period": {
               "from": 1250,
               "to": 1250,

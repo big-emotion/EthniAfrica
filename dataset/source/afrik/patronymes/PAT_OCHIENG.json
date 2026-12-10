@@ -110,6 +110,7 @@
         "periodLabel": "Forme proche écrite dès 1902 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4bhhng",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "apapy58",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "a2gzuyz",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -192,6 +195,7 @@
             ]
           },
           {
+            "accountId": "ag8lb31",
             "period": {
               "from": null,
               "to": null,
@@ -235,6 +239,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ajy0lvc",
             "period": {
               "from": null,
               "to": null,

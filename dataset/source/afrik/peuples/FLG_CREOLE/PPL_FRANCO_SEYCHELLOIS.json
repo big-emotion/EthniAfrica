@@ -135,6 +135,7 @@
         "periodLabel": "Écrit depuis le début des années 1980 au moins",
         "accounts": [
           {
+            "accountId": "au2p2np",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "ajnkrlz",
             "period": {
               "from": 1980,
               "to": null,
@@ -188,6 +190,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aq29sv9",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -221,6 +224,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a646rn2",
             "period": {
               "from": null,
               "to": null,
@@ -242,6 +246,7 @@
             ]
           },
           {
+            "accountId": "ahkohv5",
             "period": {
               "from": 1770,
               "to": 1770,
@@ -272,6 +277,7 @@
             ]
           },
           {
+            "accountId": "a8zf0j4",
             "period": {
               "from": 1756,
               "to": 1756,
@@ -322,6 +328,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajc0wsk",
             "period": {
               "from": 1994,
               "to": 1994,

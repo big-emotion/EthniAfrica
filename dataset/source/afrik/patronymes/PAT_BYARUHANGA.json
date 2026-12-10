@@ -103,6 +103,7 @@
         "periodLabel": "Écrit dès 1949 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj6u841",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "aevo7f2",
             "period": {
               "from": 1949,
               "to": 1950,

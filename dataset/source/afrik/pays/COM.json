@@ -19,6 +19,7 @@
         "periodLabel": "Forme komr écrite dès le XIIe siècle ; nom de l'État depuis 1975",
         "accounts": [
           {
+            "accountId": "aaltpa2",
             "period": {
               "from": 2001,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "ab6lay7",
             "period": {
               "from": null,
               "to": null,
@@ -83,6 +85,7 @@
             ]
           },
           {
+            "accountId": "auf5zjj",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -114,6 +117,7 @@
             ]
           },
           {
+            "accountId": "agipxk6",
             "period": {
               "from": 1870,
               "to": 1870,
@@ -135,6 +139,7 @@
             ]
           },
           {
+            "accountId": "a4fhhks",
             "period": {
               "from": 1500,
               "to": 1530,
@@ -157,6 +162,7 @@
             ]
           },
           {
+            "accountId": "at697em",
             "period": {
               "from": 1325,
               "to": 1325,
@@ -179,6 +185,7 @@
             ]
           },
           {
+            "accountId": "af4k57i",
             "period": {
               "from": 1100,
               "to": 1199,
@@ -212,6 +219,7 @@
             ]
           },
           {
+            "accountId": "ao6yn3r",
             "period": {
               "from": null,
               "to": null,
@@ -243,6 +251,7 @@
             ]
           },
           {
+            "accountId": "aclp6oz",
             "period": {
               "from": null,
               "to": null,
@@ -274,6 +283,7 @@
             ]
           },
           {
+            "accountId": "apb2dsl",
             "period": {
               "from": null,
               "to": null,
@@ -305,6 +315,7 @@
         "periodLabel": "Nom du pays en shikomor",
         "accounts": [
           {
+            "accountId": "a1u4bi9",
             "period": {
               "from": null,
               "to": null,
@@ -337,6 +348,7 @@
         "periodLabel": "Nom du pays en arabe",
         "accounts": [
           {
+            "accountId": "a1iujbs",
             "period": {
               "from": null,
               "to": null,
@@ -369,6 +381,7 @@
             ]
           },
           {
+            "accountId": "aiswiqz",
             "period": {
               "from": null,
               "to": null,
@@ -400,6 +413,7 @@
             ]
           },
           {
+            "accountId": "a55adrj",
             "period": {
               "from": 680,
               "to": 720,
@@ -432,6 +446,7 @@
         "periodLabel": "De 1978 à 2001",
         "accounts": [
           {
+            "accountId": "av3zvu6",
             "period": {
               "from": 1978,
               "to": 2001,
@@ -473,6 +488,7 @@
             ]
           },
           {
+            "accountId": "ahyn3zx",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -505,6 +521,7 @@
         "periodLabel": "De 1975 à 1978",
         "accounts": [
           {
+            "accountId": "asqrl0d",
             "period": {
               "from": 1975,
               "to": 1978,
@@ -537,6 +554,7 @@
             ]
           },
           {
+            "accountId": "aplth3k",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -570,6 +588,7 @@
         "periodLabel": "De 1946 à 1975",
         "accounts": [
           {
+            "accountId": "anlmgtg",
             "period": {
               "from": 1946,
               "to": 1975,
@@ -600,6 +619,7 @@
             ]
           },
           {
+            "accountId": "akwzu3y",
             "period": {
               "from": 1946,
               "to": 1946,

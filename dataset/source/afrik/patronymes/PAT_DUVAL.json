@@ -101,6 +101,7 @@
         "periodLabel": "Écrit à Port-Louis dès 1728",
         "accounts": [
           {
+            "accountId": "ac4ydq8",
             "period": {
               "from": 1925,
               "to": 2022,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "a5kwatw",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -151,6 +153,7 @@
             ]
           },
           {
+            "accountId": "a9sgdc6",
             "period": {
               "from": 1728,
               "to": 1728,

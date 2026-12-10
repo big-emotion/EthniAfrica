@@ -264,6 +264,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ahsfcy1",
             "period": {
               "from": null,
               "to": null,
@@ -295,6 +296,7 @@
             ]
           },
           {
+            "accountId": "am67uaa",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -327,6 +329,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "axqa9nq",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -347,6 +350,7 @@
             ]
           },
           {
+            "accountId": "axh9eun",
             "period": {
               "from": null,
               "to": null,
@@ -367,6 +371,7 @@
             ]
           },
           {
+            "accountId": "al4vnhc",
             "period": {
               "from": null,
               "to": null,
@@ -390,6 +395,7 @@
             "collector": "Djibril Tamsir Niane, dans les notes de l'épopée"
           },
           {
+            "accountId": "abvmdaw",
             "period": {
               "from": null,
               "to": null,
@@ -414,6 +420,7 @@
             "collector": "Molinie, officier de la marine française, en 1959"
           },
           {
+            "accountId": "ad2mp5s",
             "period": {
               "from": null,
               "to": null,
@@ -453,6 +460,7 @@
             ]
           },
           {
+            "accountId": "agly03h",
             "period": {
               "from": null,
               "to": null,
@@ -473,6 +481,7 @@
             ]
           },
           {
+            "accountId": "a48g8r1",
             "period": {
               "from": null,
               "to": null,
@@ -494,6 +503,7 @@
             ]
           },
           {
+            "accountId": "a40i8wo",
             "period": {
               "from": null,
               "to": null,

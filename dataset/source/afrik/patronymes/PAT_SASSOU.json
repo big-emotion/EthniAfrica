@@ -89,6 +89,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aopkcly",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "a1500p0",
             "period": {
               "from": 2021,
               "to": 2021,

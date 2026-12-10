@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a6l2qsr",
             "period": {
               "from": 2003,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "am0fua7",
             "period": {
               "from": null,
               "to": null,
@@ -72,6 +74,7 @@
         "periodLabel": "Écrit dès 1903",
         "accounts": [
           {
+            "accountId": "arzb4du",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -95,6 +98,7 @@
             ]
           },
           {
+            "accountId": "aa1vnaj",
             "period": {
               "from": 1861,
               "to": 1861,

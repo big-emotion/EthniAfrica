@@ -200,6 +200,7 @@
         "periodLabel": "Pour des peuples depuis 1980 au moins",
         "accounts": [
           {
+            "accountId": "a7u9euk",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -221,6 +222,7 @@
             ]
           },
           {
+            "accountId": "agh4bch",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -243,6 +245,7 @@
             ]
           },
           {
+            "accountId": "aekbxqp",
             "period": {
               "from": null,
               "to": 1963,

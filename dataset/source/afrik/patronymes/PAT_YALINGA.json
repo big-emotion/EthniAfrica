@@ -107,6 +107,7 @@
         "periodLabel": "Attesté comme lieu aujourd'hui",
         "accounts": [
           {
+            "accountId": "aajiprv",
             "period": {
               "from": 2020,
               "to": 2020,

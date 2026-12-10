@@ -115,6 +115,7 @@
         "periodLabel": "Écrit Alaguian depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azupwn6",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a9hqts5",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aefypeq",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -193,6 +196,7 @@
         "periodLabel": "Écrit depuis 1892",
         "accounts": [
           {
+            "accountId": "a664kd1",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -215,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a088s1r",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -248,6 +253,7 @@
         "periodLabel": "Écrit en 1904",
         "accounts": [
           {
+            "accountId": "alze257",
             "period": {
               "from": 1904,
               "to": 1904,

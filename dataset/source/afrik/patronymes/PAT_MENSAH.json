@@ -85,6 +85,7 @@
         "periodLabel": "Forme proche écrite dès 1858",
         "accounts": [
           {
+            "accountId": "aji1xgt",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -106,6 +107,7 @@
             ]
           },
           {
+            "accountId": "aashxa5",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -127,6 +129,7 @@
             ]
           },
           {
+            "accountId": "ajosfyf",
             "period": {
               "from": 1858,
               "to": 1858,

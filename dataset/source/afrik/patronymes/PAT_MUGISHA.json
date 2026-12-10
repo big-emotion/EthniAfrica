@@ -85,6 +85,7 @@
         "periodLabel": "Donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a08yqwk",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -107,6 +108,7 @@
             ]
           },
           {
+            "accountId": "aro5t6i",
             "period": {
               "from": 2026,
               "to": 2026,

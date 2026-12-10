@@ -121,6 +121,7 @@
         "periodLabel": "Titre attesté vers 1500 ; écrit dès 1520",
         "accounts": [
           {
+            "accountId": "a37fscv",
             "period": {
               "from": null,
               "to": null,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a4l7frb",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +167,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aeyz8uk",
             "period": {
               "from": 1622,
               "to": 1623,
@@ -186,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a2kgrdm",
             "period": {
               "from": 1520,
               "to": 1520,
@@ -215,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a30xzej",
             "period": {
               "from": 1500,
               "to": 1500,
@@ -236,6 +241,7 @@
             ]
           },
           {
+            "accountId": "al1japq",
             "period": {
               "from": null,
               "to": null,
@@ -257,6 +263,7 @@
             ]
           },
           {
+            "accountId": "axacux6",
             "period": {
               "from": null,
               "to": null,

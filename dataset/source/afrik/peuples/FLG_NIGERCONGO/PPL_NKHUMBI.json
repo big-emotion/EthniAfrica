@@ -17,6 +17,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "afnbh15",
             "period": {
               "from": null,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "ad6a9d6",
             "period": {
               "from": null,
               "to": null,
@@ -72,6 +74,7 @@
         "periodLabel": "Écrit dès 1824",
         "accounts": [
           {
+            "accountId": "acpsx2y",
             "period": {
               "from": null,
               "to": null,
@@ -93,6 +96,7 @@
             ]
           },
           {
+            "accountId": "aml5rma",
             "period": {
               "from": 1824,
               "to": 1824,
@@ -116,6 +120,7 @@
             ]
           },
           {
+            "accountId": "a0g51pe",
             "period": {
               "from": null,
               "to": 1904,

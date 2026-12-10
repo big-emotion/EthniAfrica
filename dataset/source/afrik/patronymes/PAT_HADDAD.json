@@ -127,6 +127,7 @@
         "periodLabel": "Noté dès 1864 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ai0ni5q",
             "period": {
               "from": 2021,
               "to": 2022,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "awqqrrd",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "al2t0rw",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -213,6 +216,7 @@
             ]
           },
           {
+            "accountId": "a229tti",
             "period": {
               "from": 1864,
               "to": 1864,
@@ -236,6 +240,7 @@
             ]
           },
           {
+            "accountId": "azl7m4g",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +273,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "amq8eq8",
             "period": {
               "from": 1872,
               "to": 1872,

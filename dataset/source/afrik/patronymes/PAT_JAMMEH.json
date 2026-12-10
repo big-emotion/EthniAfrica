@@ -111,6 +111,7 @@
         "periodLabel": "Porté au Niumi avant l'époque coloniale ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aolqcn2",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "ahd2jzn",
             "period": {
               "from": 1978,
               "to": 1978,

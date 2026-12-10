@@ -132,6 +132,7 @@
         "periodLabel": "Écrit depuis 1951 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4bd52y",
             "period": {
               "from": 1951,
               "to": 1951,
@@ -155,6 +156,7 @@
             ]
           },
           {
+            "accountId": "ayo3yen",
             "period": {
               "from": 1886,
               "to": 1886,
@@ -189,6 +191,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ao11zn4",
             "period": {
               "from": 1951,
               "to": 1951,

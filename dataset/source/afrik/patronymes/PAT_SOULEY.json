@@ -124,6 +124,7 @@
         "periodLabel": "Forme proche écrite dès 1972 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "anuj22e",
             "period": {
               "from": null,
               "to": null,
@@ -155,6 +156,7 @@
             ]
           },
           {
+            "accountId": "afpmvcl",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "afipv26",
             "period": {
               "from": 1966,
               "to": 1972,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "aroumxs",
             "period": {
               "from": null,
               "to": null,

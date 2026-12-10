@@ -145,6 +145,7 @@
         "periodLabel": "Écrit depuis 1731 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ad06tpi",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "au4hj6m",
             "period": {
               "from": 1616,
               "to": 1620,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "akuqyfc",
             "period": {
               "from": 1731,
               "to": 1731,
@@ -217,6 +220,7 @@
             ]
           },
           {
+            "accountId": "a0wqbpu",
             "period": {
               "from": 1992,
               "to": 1992,

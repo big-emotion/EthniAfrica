@@ -96,6 +96,7 @@
         "periodLabel": "Écrit dès 1211 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "apjziaq",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "ahecxwj",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "ae6hlmn",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "anprzxz",
             "period": {
               "from": 1308,
               "to": 1308,
@@ -189,6 +193,7 @@
             ]
           },
           {
+            "accountId": "a6d30hd",
             "period": {
               "from": 1211,
               "to": 1211,
@@ -223,6 +228,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "apbhlvo",
             "period": {
               "from": null,
               "to": null,

@@ -197,6 +197,7 @@
         "periodLabel": "Écrit Dé dès 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3lkdsb",
             "period": {
               "from": null,
               "to": null,
@@ -228,6 +229,7 @@
             ]
           },
           {
+            "accountId": "a8vq4u1",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -250,6 +252,7 @@
             ]
           },
           {
+            "accountId": "anmoahg",
             "period": {
               "from": 1955,
               "to": 1955,
@@ -272,6 +275,7 @@
             ]
           },
           {
+            "accountId": "abph5fh",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -301,6 +305,7 @@
             ]
           },
           {
+            "accountId": "atu7euv",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -336,6 +341,7 @@
         "periodLabel": "Écrit Déwoi dès 1854",
         "accounts": [
           {
+            "accountId": "araop0x",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -358,6 +364,7 @@
             ]
           },
           {
+            "accountId": "ar9x4bx",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -380,6 +387,7 @@
             ]
           },
           {
+            "accountId": "a8jq7st",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -415,6 +423,7 @@
         "periodLabel": "Écrit Denwoin dès 1955 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9n8mpg",
             "period": {
               "from": null,
               "to": null,
@@ -445,6 +454,7 @@
             ]
           },
           {
+            "accountId": "alh6wt2",
             "period": {
               "from": 1955,
               "to": 1955,
@@ -481,6 +491,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aere9d5",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -503,6 +514,7 @@
             ]
           },
           {
+            "accountId": "a849901",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -537,6 +549,7 @@
         "periodLabel": "Rapporté en 1979",
         "accounts": [
           {
+            "accountId": "agohus7",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -571,6 +584,7 @@
         "periodLabel": "Rapporté en 1979",
         "accounts": [
           {
+            "accountId": "aiuw5gm",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -605,6 +619,7 @@
         "periodLabel": "Rapporté en 1979",
         "accounts": [
           {
+            "accountId": "aaoh7us",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -639,6 +654,7 @@
         "periodLabel": "Rapporté en 1979",
         "accounts": [
           {
+            "accountId": "acd2vpp",
             "period": {
               "from": 1979,
               "to": 1979,

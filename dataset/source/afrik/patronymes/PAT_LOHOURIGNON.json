@@ -191,6 +191,7 @@
         "periodLabel": "Écrit dès 2006 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "albnx5x",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -212,6 +213,7 @@
             ]
           },
           {
+            "accountId": "ay9w730",
             "period": {
               "from": null,
               "to": null,
@@ -252,6 +254,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "anxenra",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -273,6 +276,7 @@
             ]
           },
           {
+            "accountId": "auy6dxc",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -294,6 +298,7 @@
             ]
           },
           {
+            "accountId": "axgspjd",
             "period": {
               "from": 2021,
               "to": 2021,

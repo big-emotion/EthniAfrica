@@ -147,6 +147,7 @@
         "periodLabel": "Écrit depuis 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aokzz1g",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "aobwx5c",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "a43s724",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -211,6 +214,7 @@
             ]
           },
           {
+            "accountId": "afnwmuw",
             "period": {
               "from": 1891,
               "to": 1898,
@@ -232,6 +236,7 @@
             ]
           },
           {
+            "accountId": "ap0459k",
             "period": {
               "from": 1875,
               "to": 1880,
@@ -253,6 +258,7 @@
             ]
           },
           {
+            "accountId": "aa2id7j",
             "period": {
               "from": 1857,
               "to": 1860,
@@ -282,6 +288,7 @@
             ]
           },
           {
+            "accountId": "abeenby",
             "period": {
               "from": null,
               "to": 1850,
@@ -325,6 +332,7 @@
         "periodLabel": "En usage depuis le XIXe siècle",
         "accounts": [
           {
+            "accountId": "awmomd0",
             "period": {
               "from": 1908,
               "to": 1908,

@@ -152,6 +152,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a29zmbo",
             "period": {
               "from": null,
               "to": null,
@@ -173,6 +174,7 @@
             ]
           },
           {
+            "accountId": "au0zqz5",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +196,7 @@
             ]
           },
           {
+            "accountId": "a09bzv0",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "amqehrq",
             "period": {
               "from": null,
               "to": null,
@@ -234,6 +238,7 @@
             ]
           },
           {
+            "accountId": "a3tbk7d",
             "period": {
               "from": null,
               "to": null,
@@ -273,6 +278,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aqtlqne",
             "period": {
               "from": null,
               "to": null,

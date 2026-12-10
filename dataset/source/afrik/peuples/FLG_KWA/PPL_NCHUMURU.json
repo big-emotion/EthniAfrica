@@ -126,6 +126,7 @@
         "periodLabel": "Écrit dès 1932",
         "accounts": [
           {
+            "accountId": "aazic4w",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "abpmsp7",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "ag2tpos",
             "period": {
               "from": 1932,
               "to": 1933,
@@ -203,6 +206,7 @@
         "periodLabel": "Écrit dès 1924",
         "accounts": [
           {
+            "accountId": "a4noeo7",
             "period": {
               "from": null,
               "to": null,
@@ -223,6 +227,7 @@
             ]
           },
           {
+            "accountId": "am4fzz9",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -263,6 +268,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av181tn",
             "period": {
               "from": null,
               "to": null,

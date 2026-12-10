@@ -85,6 +85,7 @@
         "periodLabel": "Écrit dès 1952 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "arf3fcz",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -107,6 +108,7 @@
             ]
           },
           {
+            "accountId": "agyeuqb",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -129,6 +131,7 @@
             ]
           },
           {
+            "accountId": "azqn72s",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -158,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aqmpsw5",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -180,6 +184,7 @@
             ]
           },
           {
+            "accountId": "auiuegh",
             "period": {
               "from": null,
               "to": null,

@@ -138,6 +138,7 @@
         "periodLabel": "Écrit en 2015 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av1vqle",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -161,6 +162,7 @@
             ]
           },
           {
+            "accountId": "apgz1zb",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aofo83b",
             "period": {
               "from": 1854,
               "to": 1856,
@@ -216,6 +219,7 @@
         "periodLabel": "Écrit dès 1856 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9wfovf",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "a5n0r06",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "ar7mswd",
             "period": {
               "from": 1854,
               "to": 1856,
@@ -288,6 +294,7 @@
             ]
           },
           {
+            "accountId": "arjvkx5",
             "period": {
               "from": 1809,
               "to": 1814,
@@ -310,6 +317,7 @@
             ]
           },
           {
+            "accountId": "aua84az",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -343,6 +351,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1856",
         "accounts": [
           {
+            "accountId": "aeprypm",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -365,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a8xdrvd",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -387,6 +397,7 @@
             ]
           },
           {
+            "accountId": "a4i6inw",
             "period": {
               "from": 1854,
               "to": 1856,

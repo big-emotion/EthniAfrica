@@ -135,6 +135,7 @@
         "periodLabel": "Écrit Bayeye en 1856 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2kkmdm",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "assqryg",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "aarx9c2",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "ax0xamv",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -243,6 +247,7 @@
         "periodLabel": "Écrit en 1856 et en 1857",
         "accounts": [
           {
+            "accountId": "a2vg3gr",
             "period": {
               "from": null,
               "to": null,
@@ -264,6 +269,7 @@
             ]
           },
           {
+            "accountId": "asynmd2",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -296,6 +302,7 @@
             ]
           },
           {
+            "accountId": "a8r1yia",
             "period": {
               "from": 1856,
               "to": 1856,

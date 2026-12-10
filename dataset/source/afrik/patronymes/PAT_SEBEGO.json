@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1842 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aedl0nd",
             "period": {
               "from": null,
               "to": null,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "aohs57k",
             "period": {
               "from": 1827,
               "to": 1842,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "ag2cndq",
             "period": {
               "from": 1826,
               "to": 1826,

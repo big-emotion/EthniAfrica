@@ -118,6 +118,7 @@
         "periodLabel": "Écrit Maghraoua au XIVe siècle, chez Ibn Khaldoun",
         "accounts": [
           {
+            "accountId": "aerus1z",
             "period": {
               "from": 601,
               "to": 1100,
@@ -141,6 +142,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "ajycfkl",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -163,6 +165,7 @@
             ]
           },
           {
+            "accountId": "aiygwfx",
             "period": {
               "from": null,
               "to": null,
@@ -184,6 +187,7 @@
             ]
           },
           {
+            "accountId": "awrc0mh",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -206,6 +210,7 @@
             ]
           },
           {
+            "accountId": "aqje8yy",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -229,6 +234,7 @@
             ]
           },
           {
+            "accountId": "alu27rf",
             "period": {
               "from": null,
               "to": null,

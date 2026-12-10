@@ -203,6 +203,7 @@
         "periodLabel": "Écrit dès 1798 sous une forme proche ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7ylwdu",
             "period": {
               "from": null,
               "to": null,
@@ -225,6 +226,7 @@
             ]
           },
           {
+            "accountId": "apywqlk",
             "period": {
               "from": 1875,
               "to": 1880,
@@ -247,6 +249,7 @@
             ]
           },
           {
+            "accountId": "anpjoj7",
             "period": {
               "from": 1700,
               "to": 1799,
@@ -268,6 +271,7 @@
             ]
           },
           {
+            "accountId": "anby1n8",
             "period": {
               "from": 1798,
               "to": 1798,
@@ -297,6 +301,7 @@
             ]
           },
           {
+            "accountId": "abxz6sl",
             "period": {
               "from": 1680,
               "to": 1680,
@@ -319,6 +324,7 @@
             ]
           },
           {
+            "accountId": "aibxmqb",
             "period": {
               "from": null,
               "to": 1873,
@@ -352,6 +358,7 @@
         "periodLabel": "Écrit dès 1873",
         "accounts": [
           {
+            "accountId": "aimlam8",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -395,6 +402,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a26edff",
             "period": {
               "from": null,
               "to": null,

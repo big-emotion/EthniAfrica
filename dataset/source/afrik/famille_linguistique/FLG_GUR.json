@@ -16,6 +16,7 @@
         "periodLabel": "Écrit dès 1927, peut-être dès 1895 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arkdgep",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "a2xrwti",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -60,6 +62,7 @@
             ]
           },
           {
+            "accountId": "aibtph4",
             "period": {
               "from": 1963,
               "to": 1980,
@@ -82,6 +85,7 @@
             ]
           },
           {
+            "accountId": "a2xgnax",
             "period": {
               "from": null,
               "to": null,
@@ -112,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a0ajds2",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -158,6 +163,7 @@
             ]
           },
           {
+            "accountId": "aan0bwf",
             "period": {
               "from": null,
               "to": null,
@@ -198,6 +204,7 @@
         "periodLabel": "Depuis 1924 au moins",
         "accounts": [
           {
+            "accountId": "auw12u0",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -220,6 +227,7 @@
             ]
           },
           {
+            "accountId": "a0eyz6p",
             "period": {
               "from": 1914,
               "to": 1914,

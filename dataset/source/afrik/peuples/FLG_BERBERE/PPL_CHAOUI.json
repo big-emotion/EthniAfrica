@@ -125,6 +125,7 @@
         "periodLabel": "Écrit dès 1896 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aizx5vn",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "atqunwt",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -193,6 +195,7 @@
         "periodLabel": "Écrit dès 1724 sous la forme Chauvies ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "auxopcr",
             "period": {
               "from": null,
               "to": null,
@@ -215,6 +218,7 @@
             ]
           },
           {
+            "accountId": "a8g3zjs",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -236,6 +240,7 @@
             ]
           },
           {
+            "accountId": "axywktc",
             "period": {
               "from": 1724,
               "to": 1724,
@@ -258,6 +263,7 @@
             ]
           },
           {
+            "accountId": "aduuew4",
             "period": {
               "from": 1500,
               "to": 1530,
@@ -280,6 +286,7 @@
             ]
           },
           {
+            "accountId": "ajkll62",
             "period": {
               "from": 1990,
               "to": 1990,

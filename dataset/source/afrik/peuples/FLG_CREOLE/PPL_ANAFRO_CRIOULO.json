@@ -154,6 +154,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al61iso",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a74yh7u",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -208,6 +210,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agaeugj",
             "period": {
               "from": null,
               "to": null,
@@ -229,6 +232,7 @@
             ]
           },
           {
+            "accountId": "adtlsfq",
             "period": {
               "from": 1935,
               "to": null,
@@ -260,6 +264,7 @@
         "periodLabel": "Écrit depuis 1594 ; sorti de l'usage",
         "accounts": [
           {
+            "accountId": "aopk18q",
             "period": {
               "from": 1450,
               "to": 1800,
@@ -281,6 +286,7 @@
             ]
           },
           {
+            "accountId": "a7oam6i",
             "period": {
               "from": null,
               "to": null,
@@ -301,6 +307,7 @@
             ]
           },
           {
+            "accountId": "a0rb7uq",
             "period": {
               "from": 1594,
               "to": 1594,

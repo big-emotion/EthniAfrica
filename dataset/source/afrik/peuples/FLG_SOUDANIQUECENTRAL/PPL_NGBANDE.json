@@ -144,6 +144,7 @@
         "periodLabel": "Écrit depuis 1921 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aoqmyw9",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "asakfw0",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "avl7hbn",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -221,6 +224,7 @@
         "periodLabel": "Écrit de 1899 aux années 1950",
         "accounts": [
           {
+            "accountId": "a9gozdk",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -243,6 +247,7 @@
             ]
           },
           {
+            "accountId": "att53v1",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -264,6 +269,7 @@
             ]
           },
           {
+            "accountId": "a2epwyt",
             "period": {
               "from": 1896,
               "to": 1899,

@@ -212,6 +212,7 @@
         "periodLabel": "Écrit dès 1877 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aphxfed",
             "period": {
               "from": null,
               "to": null,
@@ -233,6 +234,7 @@
             ]
           },
           {
+            "accountId": "avixmw3",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -255,6 +257,7 @@
             ]
           },
           {
+            "accountId": "axmuqw9",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -283,6 +286,7 @@
             ]
           },
           {
+            "accountId": "avuge1t",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -311,6 +315,7 @@
             ]
           },
           {
+            "accountId": "a7epfed",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -333,6 +338,7 @@
             ]
           },
           {
+            "accountId": "asvxpxm",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -362,6 +368,7 @@
             ]
           },
           {
+            "accountId": "aral9hk",
             "period": {
               "from": 1866,
               "to": 1866,

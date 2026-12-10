@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1859 ; nom de l'État depuis 1962",
         "accounts": [
           {
+            "accountId": "aupb1x2",
             "period": {
               "from": 1962,
               "to": null,
@@ -40,6 +41,7 @@
             ]
           },
           {
+            "accountId": "aqx3mmt",
             "period": {
               "from": null,
               "to": null,
@@ -80,6 +82,7 @@
             ]
           },
           {
+            "accountId": "a0ikd01",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -113,6 +116,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ac3k6p0",
             "period": {
               "from": null,
               "to": null,
@@ -146,6 +150,7 @@
         "periodLabel": "Du XIXe siècle à 1962",
         "accounts": [
           {
+            "accountId": "alpy5ba",
             "period": {
               "from": null,
               "to": 1962,
@@ -166,6 +171,7 @@
             ]
           },
           {
+            "accountId": "amosasc",
             "period": {
               "from": 1890,
               "to": 1916,
@@ -187,6 +193,7 @@
             ]
           },
           {
+            "accountId": "az4hr7p",
             "period": {
               "from": 1860,
               "to": 1860,

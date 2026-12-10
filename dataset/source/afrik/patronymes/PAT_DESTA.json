@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1921 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aek78ps",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "ayldhdp",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -170,6 +172,7 @@
             ]
           },
           {
+            "accountId": "a51csxt",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -193,6 +196,7 @@
             ]
           },
           {
+            "accountId": "ak0srtd",
             "period": {
               "from": null,
               "to": null,

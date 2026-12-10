@@ -194,6 +194,7 @@
         "periodLabel": "Écrit depuis 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aww5ick",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -225,6 +226,7 @@
         "shortLine": "La forme courte du nom, employée en français et par les linguistes.",
         "accounts": [
           {
+            "accountId": "ammjubs",
             "period": {
               "from": null,
               "to": null,
@@ -257,6 +259,7 @@
         "periodLabel": "Nom de la région ; nom du peuple dans la traite",
         "accounts": [
           {
+            "accountId": "ajyf3sb",
             "period": {
               "from": 1670,
               "to": 1780,
@@ -279,6 +282,7 @@
             ]
           },
           {
+            "accountId": "ab5pimp",
             "period": {
               "from": null,
               "to": null,

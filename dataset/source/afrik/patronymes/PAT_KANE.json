@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1921",
         "accounts": [
           {
+            "accountId": "aeop8xy",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "adzsitp",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "av2s6xz",
             "period": {
               "from": 1921,
               "to": 1921,

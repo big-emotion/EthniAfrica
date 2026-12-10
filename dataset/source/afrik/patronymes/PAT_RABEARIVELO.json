@@ -111,6 +111,7 @@
         "periodLabel": "Publié dès 1924",
         "accounts": [
           {
+            "accountId": "aom1pym",
             "period": {
               "from": null,
               "to": null,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "arilntb",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -160,6 +162,7 @@
             ]
           },
           {
+            "accountId": "afqx3uo",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -190,6 +193,7 @@
             ]
           },
           {
+            "accountId": "aboy3m2",
             "period": {
               "from": 1901,
               "to": 1903,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "ae3trj7",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -242,6 +247,7 @@
             ]
           },
           {
+            "accountId": "akxj2uy",
             "period": {
               "from": null,
               "to": null,

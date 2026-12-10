@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1878 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2m4wru",
             "period": {
               "from": null,
               "to": null,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "aqcjgo6",
             "period": {
               "from": 1450,
               "to": 1450,
@@ -142,6 +144,7 @@
             ]
           },
           {
+            "accountId": "absj52y",
             "period": {
               "from": 1878,
               "to": 1878,
@@ -165,6 +168,7 @@
             ]
           },
           {
+            "accountId": "a2vvo8a",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -187,6 +191,7 @@
             ]
           },
           {
+            "accountId": "ao1v49p",
             "period": {
               "from": 1983,
               "to": 1983,

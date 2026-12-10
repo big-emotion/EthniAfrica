@@ -117,6 +117,7 @@
         "periodLabel": "Écrit dès 1822 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a833f6s",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "avbqo7t",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "athlshm",
             "period": {
               "from": 1868,
               "to": 1868,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "af1in4s",
             "period": {
               "from": 1822,
               "to": 1822,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "av5hl1g",
             "period": {
               "from": null,
               "to": null,
@@ -258,6 +263,7 @@
             ]
           },
           {
+            "accountId": "a9sq0au",
             "period": {
               "from": null,
               "to": null,

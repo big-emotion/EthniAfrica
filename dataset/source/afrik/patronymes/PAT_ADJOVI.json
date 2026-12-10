@@ -93,6 +93,7 @@
         "periodLabel": "Porté au XIXe siècle ; aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqvcdm0",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "ati8a84",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "al838d3",
             "period": {
               "from": 1846,
               "to": 1891,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "azr0xn9",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -181,6 +185,7 @@
             ]
           },
           {
+            "accountId": "autjgrd",
             "period": {
               "from": null,
               "to": null,

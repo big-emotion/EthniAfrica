@@ -118,6 +118,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6rz9np",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "asmmigi",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "axx33lt",
             "period": {
               "from": null,
               "to": null,

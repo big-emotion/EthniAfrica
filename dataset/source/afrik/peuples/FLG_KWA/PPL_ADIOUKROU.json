@@ -227,6 +227,7 @@
         "periodLabel": "Écrit Ogyukru dès 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a35thic",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -249,6 +250,7 @@
             ]
           },
           {
+            "accountId": "amb1ztf",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -271,6 +273,7 @@
             ]
           },
           {
+            "accountId": "ah8kcu4",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -293,6 +296,7 @@
             ]
           },
           {
+            "accountId": "a8duyzq",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -315,6 +319,7 @@
             ]
           },
           {
+            "accountId": "ahghxt0",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -337,6 +342,7 @@
             ]
           },
           {
+            "accountId": "aj0o3t5",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -378,6 +384,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ajdlzsh",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -407,6 +414,7 @@
             ]
           },
           {
+            "accountId": "atobjux",
             "period": {
               "from": null,
               "to": null,
@@ -440,6 +448,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a8rtpyy",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -474,6 +483,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a9pw4yg",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -502,6 +512,7 @@
             ]
           },
           {
+            "accountId": "ab2uwtj",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -534,6 +545,7 @@
         "periodLabel": "Écrit dès 1904",
         "accounts": [
           {
+            "accountId": "ad6mw20",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -556,6 +568,7 @@
             ]
           },
           {
+            "accountId": "ase8nbz",
             "period": {
               "from": 1904,
               "to": 1904,

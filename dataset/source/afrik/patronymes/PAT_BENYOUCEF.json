@@ -123,6 +123,7 @@
         "periodLabel": "Relevé en 2020 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "awcfkth",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -145,6 +146,7 @@
             ]
           },
           {
+            "accountId": "asix675",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "aqyga5o",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "a4i70h6",
             "period": {
               "from": null,
               "to": null,

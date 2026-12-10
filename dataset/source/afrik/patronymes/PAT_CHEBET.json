@@ -110,6 +110,7 @@
         "periodLabel": "Écrit dès 2023 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "art41nv",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "airt6dl",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "ayvk6u7",
             "period": {
               "from": null,
               "to": null,
@@ -203,6 +206,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2a2qc0",
             "period": {
               "from": 2023,
               "to": 2023,

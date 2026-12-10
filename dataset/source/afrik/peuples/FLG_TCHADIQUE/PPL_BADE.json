@@ -140,6 +140,7 @@
         "periodLabel": "Écrit depuis 1823 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4dtwst",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "aj4y0kg",
             "period": {
               "from": null,
               "to": 1859,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "an9ty1t",
             "period": {
               "from": 1823,
               "to": 1823,

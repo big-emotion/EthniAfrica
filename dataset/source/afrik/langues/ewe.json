@@ -47,6 +47,7 @@
         "periodLabel": "Écrit dès 1906",
         "accounts": [
           {
+            "accountId": "a7szwiw",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -102,6 +103,7 @@
         "periodLabel": "Écrit dès 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atrx8g1",
             "period": {
               "from": null,
               "to": null,
@@ -134,6 +136,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "aykx0pn",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -157,6 +160,7 @@
             ]
           },
           {
+            "accountId": "aay1n7c",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -179,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aspxvvj",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -212,6 +217,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "a0l6irg",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -245,6 +251,7 @@
         "periodLabel": "Noté en 1906",
         "accounts": [
           {
+            "accountId": "as4a1pm",
             "period": {
               "from": 1906,
               "to": 1906,

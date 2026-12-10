@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1258 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aoer9ne",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "amkkhtd",
             "period": {
               "from": 1926,
               "to": 1928,
@@ -144,6 +146,7 @@
             ]
           },
           {
+            "accountId": "azqnxtd",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -165,6 +168,7 @@
             ]
           },
           {
+            "accountId": "ankmfiw",
             "period": {
               "from": null,
               "to": 1528,
@@ -185,6 +189,7 @@
             ]
           },
           {
+            "accountId": "alvfm02",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -206,6 +211,7 @@
             ]
           },
           {
+            "accountId": "a2m0avd",
             "period": {
               "from": 1917,
               "to": 1917,
@@ -227,6 +233,7 @@
             ]
           },
           {
+            "accountId": "apdsutt",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -248,6 +255,7 @@
             ]
           },
           {
+            "accountId": "aof7fxb",
             "period": {
               "from": 1258,
               "to": 1258,
@@ -270,6 +278,7 @@
             ]
           },
           {
+            "accountId": "apwiblc",
             "period": {
               "from": null,
               "to": null,

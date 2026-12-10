@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1856, sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aaghfpt",
             "period": {
               "from": null,
               "to": null,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "aro6hzv",
             "period": {
               "from": null,
               "to": null,
@@ -144,6 +146,7 @@
             ]
           },
           {
+            "accountId": "ad7c7g1",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -164,6 +167,7 @@
             ]
           },
           {
+            "accountId": "azebd88",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -197,6 +201,7 @@
             ]
           },
           {
+            "accountId": "a7n9oss",
             "period": {
               "from": null,
               "to": null,

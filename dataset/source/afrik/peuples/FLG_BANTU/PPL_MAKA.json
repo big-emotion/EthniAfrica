@@ -17,6 +17,7 @@
         "periodLabel": "Écrit en 1906 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9s28yb",
             "period": {
               "from": 1966,
               "to": 1968,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "a19elfr",
             "period": {
               "from": 1906,
               "to": 1907,
@@ -60,6 +62,7 @@
             ]
           },
           {
+            "accountId": "aqma9r1",
             "period": {
               "from": 1902,
               "to": 1903,
@@ -100,6 +103,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ax1t8mb",
             "period": {
               "from": null,
               "to": null,

@@ -109,6 +109,7 @@
         "periodLabel": "Publié dès 1996 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azymm9s",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "a942f76",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "acdq8br",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a9rpti2",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -226,6 +230,7 @@
             ]
           },
           {
+            "accountId": "a3dku2s",
             "period": {
               "from": null,
               "to": null,

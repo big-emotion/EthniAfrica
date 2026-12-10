@@ -16,6 +16,7 @@
         "periodLabel": "Depuis 1927",
         "accounts": [
           {
+            "accountId": "aapco0i",
             "period": {
               "from": null,
               "to": null,
@@ -73,6 +74,7 @@
             ]
           },
           {
+            "accountId": "a6itoqh",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -104,6 +106,7 @@
             ]
           },
           {
+            "accountId": "a7xs2de",
             "period": {
               "from": 1963,
               "to": 1980,
@@ -124,6 +127,7 @@
             ]
           },
           {
+            "accountId": "a48c6er",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -151,6 +155,7 @@
             ]
           },
           {
+            "accountId": "asgi1ti",
             "period": {
               "from": 1924,
               "to": 1924,

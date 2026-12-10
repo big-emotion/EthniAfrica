@@ -97,6 +97,7 @@
         "periodLabel": "Le mot est décrit en 1936 ; le nom est porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "av74m4y",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "aznhkxz",
             "period": {
               "from": null,
               "to": null,

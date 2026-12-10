@@ -158,6 +158,7 @@
         "periodLabel": "Écrit seul depuis 1862 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amq8naz",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +195,7 @@
             ]
           },
           {
+            "accountId": "avpp0sc",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -214,6 +216,7 @@
             ]
           },
           {
+            "accountId": "ae5akpr",
             "period": {
               "from": 1862,
               "to": 1862,
@@ -235,6 +238,7 @@
             ]
           },
           {
+            "accountId": "a47iroj",
             "period": {
               "from": null,
               "to": null,
@@ -266,6 +270,7 @@
         "periodLabel": "Écrit dès 1670 ; remplacé aujourd'hui par Nama",
         "accounts": [
           {
+            "accountId": "afatlba",
             "period": {
               "from": 1838,
               "to": 1838,
@@ -287,6 +292,7 @@
             ]
           },
           {
+            "accountId": "aojgsdy",
             "period": {
               "from": 1731,
               "to": 1731,
@@ -317,6 +323,7 @@
             ]
           },
           {
+            "accountId": "aos035t",
             "period": {
               "from": 1670,
               "to": 1670,
@@ -338,6 +345,7 @@
             ]
           },
           {
+            "accountId": "aplhktp",
             "period": {
               "from": null,
               "to": null,
@@ -357,6 +365,7 @@
             ]
           },
           {
+            "accountId": "a5b2fz6",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -391,6 +400,7 @@
         "periodLabel": "Écrit dès 1791",
         "accounts": [
           {
+            "accountId": "aga9yab",
             "period": {
               "from": null,
               "to": null,
@@ -420,6 +430,7 @@
             ]
           },
           {
+            "accountId": "ad056tk",
             "period": {
               "from": 1866,
               "to": 1866,
@@ -439,6 +450,7 @@
             ]
           },
           {
+            "accountId": "azqchm8",
             "period": {
               "from": 1791,
               "to": 1791,
@@ -472,6 +484,7 @@
         "periodLabel": "Écrit dès 1677",
         "accounts": [
           {
+            "accountId": "a4t4xd8",
             "period": {
               "from": null,
               "to": null,
@@ -492,6 +505,7 @@
             ]
           },
           {
+            "accountId": "awsy4k3",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -513,6 +527,7 @@
             ]
           },
           {
+            "accountId": "a82t9rv",
             "period": {
               "from": 1731,
               "to": 1731,
@@ -533,6 +548,7 @@
             ]
           },
           {
+            "accountId": "ayqbyil",
             "period": {
               "from": 1677,
               "to": 1677,
@@ -554,6 +570,7 @@
             ]
           },
           {
+            "accountId": "anqdm85",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -584,6 +601,7 @@
             ]
           },
           {
+            "accountId": "a7csigp",
             "period": {
               "from": 1696,
               "to": 1696,
@@ -605,6 +623,7 @@
             ]
           },
           {
+            "accountId": "atr8hh6",
             "period": {
               "from": 1917,
               "to": 1917,

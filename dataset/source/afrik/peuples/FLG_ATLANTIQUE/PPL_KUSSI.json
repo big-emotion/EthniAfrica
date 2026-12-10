@@ -119,6 +119,7 @@
         "periodLabel": "Écrit dès 1594 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adtycdo",
             "period": {
               "from": null,
               "to": null,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "ans36fh",
             "period": {
               "from": 1841,
               "to": 1841,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "alq2mri",
             "period": {
               "from": 1594,
               "to": 1594,

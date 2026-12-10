@@ -120,6 +120,7 @@
         "periodLabel": "Forme proche écrite dès 2008 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "axk65yf",
             "period": {
               "from": null,
               "to": null,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "a1ppiez",
             "period": {
               "from": null,
               "to": null,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "adw0jhu",
             "period": {
               "from": null,
               "to": null,
@@ -196,6 +199,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "auui31k",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -218,6 +222,7 @@
             ]
           },
           {
+            "accountId": "attkyd7",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -241,6 +246,7 @@
             ]
           },
           {
+            "accountId": "agq18s6",
             "period": {
               "from": null,
               "to": null,
@@ -274,6 +280,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "awb0rol",
             "period": {
               "from": 2008,
               "to": 2008,

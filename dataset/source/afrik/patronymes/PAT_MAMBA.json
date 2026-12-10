@@ -166,6 +166,7 @@
         "periodLabel": "Écrit dès 1935 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ae234ee",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -188,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a8m3ugz",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -210,6 +212,7 @@
             ]
           },
           {
+            "accountId": "amas9f9",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -243,6 +246,7 @@
             ]
           },
           {
+            "accountId": "aihopaa",
             "period": {
               "from": 1935,
               "to": 2002,
@@ -273,6 +277,7 @@
             ]
           },
           {
+            "accountId": "aep4g5h",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -296,6 +301,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "anky6cx",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -316,6 +322,7 @@
             ]
           },
           {
+            "accountId": "a54b8jb",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -336,6 +343,7 @@
             ]
           },
           {
+            "accountId": "a9r1i2a",
             "period": {
               "from": null,
               "to": null,

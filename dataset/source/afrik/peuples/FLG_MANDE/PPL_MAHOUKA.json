@@ -107,6 +107,7 @@
         "periodLabel": "Cité dès 1901 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aer0yx4",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "aztzjan",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -151,6 +153,7 @@
             ]
           },
           {
+            "accountId": "ajaf8qc",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -172,6 +175,7 @@
             ]
           },
           {
+            "accountId": "alatu5e",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -193,6 +197,7 @@
             ]
           },
           {
+            "accountId": "agtdghk",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -226,6 +231,7 @@
         "periodLabel": "Cité dès 1901 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akui8q8",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -247,6 +253,7 @@
             ]
           },
           {
+            "accountId": "a4q1gwb",
             "period": {
               "from": 1901,
               "to": 1901,

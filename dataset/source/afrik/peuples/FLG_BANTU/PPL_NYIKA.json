@@ -136,6 +136,7 @@
         "periodLabel": "Écrit A-nyika en 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axphjpm",
             "period": {
               "from": 2008,
               "to": null,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "al50z9u",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "atifp58",
             "period": {
               "from": 1897,
               "to": 1897,

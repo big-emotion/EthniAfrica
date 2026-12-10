@@ -233,6 +233,7 @@
         "periodLabel": "Écrit depuis 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "accbkjq",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -265,6 +266,7 @@
             ]
           },
           {
+            "accountId": "aatjr4t",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -297,6 +299,7 @@
             ]
           },
           {
+            "accountId": "ayrhq1e",
             "period": {
               "from": 1933,
               "to": 1933,
@@ -336,6 +339,7 @@
             ]
           },
           {
+            "accountId": "asduc72",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -399,6 +403,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "afwix1k",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -431,6 +436,7 @@
             ]
           },
           {
+            "accountId": "ansx9xg",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -463,6 +469,7 @@
         "periodLabel": "Écrit depuis 1594 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a94sgqo",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -495,6 +502,7 @@
             ]
           },
           {
+            "accountId": "ajipkv6",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -518,6 +526,7 @@
             ]
           },
           {
+            "accountId": "azkyexn",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -541,6 +550,7 @@
             ]
           },
           {
+            "accountId": "agp3t20",
             "period": {
               "from": 1456,
               "to": 1456,
@@ -594,6 +604,7 @@
         "periodLabel": "Fin du XVIIe siècle à aujourd'hui",
         "accounts": [
           {
+            "accountId": "a77nhkj",
             "period": {
               "from": 1933,
               "to": 1933,
@@ -617,6 +628,7 @@
             ]
           },
           {
+            "accountId": "aa2spl7",
             "period": {
               "from": 1853,
               "to": 1853,
@@ -646,6 +658,7 @@
             ]
           },
           {
+            "accountId": "awdhnu5",
             "period": {
               "from": null,
               "to": 1700,

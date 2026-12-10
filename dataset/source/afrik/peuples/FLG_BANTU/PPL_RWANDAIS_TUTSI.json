@@ -201,6 +201,7 @@
         "periodLabel": "Écrit dès 1859 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awdqny5",
             "period": {
               "from": null,
               "to": null,
@@ -222,6 +223,7 @@
             ]
           },
           {
+            "accountId": "aj0wbxc",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -243,6 +245,7 @@
             ]
           },
           {
+            "accountId": "a9u221m",
             "period": {
               "from": 1930,
               "to": 1939,
@@ -263,6 +266,7 @@
             ]
           },
           {
+            "accountId": "a7k11sb",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -284,6 +288,7 @@
             ]
           },
           {
+            "accountId": "anlpi01",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -306,6 +311,7 @@
             ]
           },
           {
+            "accountId": "afo7f5t",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -338,6 +344,7 @@
             ]
           },
           {
+            "accountId": "a3487mp",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -372,6 +379,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "av2dwoj",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -393,6 +401,7 @@
             ]
           },
           {
+            "accountId": "af19ydf",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -425,6 +434,7 @@
         "periodLabel": "Du milieu du XIXe siècle aux années 1950",
         "accounts": [
           {
+            "accountId": "aqenhum",
             "period": {
               "from": 1890,
               "to": 1914,
@@ -446,6 +456,7 @@
             ]
           },
           {
+            "accountId": "acus4uj",
             "period": {
               "from": 1957,
               "to": 1957,

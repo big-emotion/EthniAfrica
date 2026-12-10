@@ -117,6 +117,7 @@
         "periodLabel": "Écrit dès 1986 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayx4rhe",
             "period": {
               "from": null,
               "to": null,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "apsodcv",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "amue0vz",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -208,6 +211,7 @@
             ]
           },
           {
+            "accountId": "a32di32",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -231,6 +235,7 @@
             ]
           },
           {
+            "accountId": "atjpqll",
             "period": {
               "from": null,
               "to": null,

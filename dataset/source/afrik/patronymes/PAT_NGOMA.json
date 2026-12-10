@@ -118,6 +118,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "arxlms3",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "asdug4o",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "apsbiyy",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -183,6 +186,7 @@
             ]
           },
           {
+            "accountId": "ay4i09c",
             "period": {
               "from": null,
               "to": null,
@@ -204,6 +208,7 @@
             ]
           },
           {
+            "accountId": "af26eri",
             "period": {
               "from": null,
               "to": null,

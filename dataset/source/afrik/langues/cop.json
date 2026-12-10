@@ -32,6 +32,7 @@
         "periodLabel": "Écrit dès le IIe siècle ; nom de langue en Europe dès 1636",
         "accounts": [
           {
+            "accountId": "a6zcfm0",
             "period": {
               "from": null,
               "to": null,
@@ -73,6 +74,7 @@
             ]
           },
           {
+            "accountId": "a7ygfwg",
             "period": {
               "from": null,
               "to": null,
@@ -93,6 +95,7 @@
             ]
           },
           {
+            "accountId": "acb0y8u",
             "period": {
               "from": 1636,
               "to": 1636,
@@ -114,6 +117,7 @@
             ]
           },
           {
+            "accountId": "axlt5nw",
             "period": {
               "from": 100,
               "to": 199,
@@ -145,6 +149,7 @@
             ]
           },
           {
+            "accountId": "a1r7kme",
             "period": {
               "from": null,
               "to": null,
@@ -185,6 +190,7 @@
             ]
           },
           {
+            "accountId": "ak8sagy",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +212,7 @@
             ]
           },
           {
+            "accountId": "adzrzz9",
             "period": {
               "from": null,
               "to": null,
@@ -238,6 +245,7 @@
         "periodLabel": "Écrit dans les textes coptes sahidiques",
         "accounts": [
           {
+            "accountId": "aj2zoza",
             "period": {
               "from": null,
               "to": null,
@@ -280,6 +288,7 @@
             ]
           },
           {
+            "accountId": "ar1yx81",
             "period": {
               "from": null,
               "to": null,

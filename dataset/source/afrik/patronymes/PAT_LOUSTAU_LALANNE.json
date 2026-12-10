@@ -107,6 +107,7 @@
         "periodLabel": "Écrit à Mahé dès 1901 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a59cfy9",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "ah187ef",
             "period": {
               "from": 1925,
               "to": 2022,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "aosb11d",
             "period": {
               "from": 1901,
               "to": 1901,

@@ -266,6 +266,7 @@
         "periodLabel": "Écrit depuis 1901 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "absuma1",
             "period": {
               "from": null,
               "to": null,
@@ -288,6 +289,7 @@
             ]
           },
           {
+            "accountId": "atkjho3",
             "period": {
               "from": 1969,
               "to": 1982,
@@ -309,6 +311,7 @@
             ]
           },
           {
+            "accountId": "aw3aeic",
             "period": {
               "from": 1925,
               "to": 1935,
@@ -330,6 +333,7 @@
             ]
           },
           {
+            "accountId": "ad1lycn",
             "period": {
               "from": 1907,
               "to": 1912,
@@ -361,6 +365,7 @@
             ]
           },
           {
+            "accountId": "ajya8cr",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -389,6 +394,7 @@
             ]
           },
           {
+            "accountId": "a2khder",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -417,6 +423,7 @@
             ]
           },
           {
+            "accountId": "akerba0",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -439,6 +446,7 @@
             ]
           },
           {
+            "accountId": "a2ntoxy",
             "period": {
               "from": 1901,
               "to": 1903,
@@ -478,6 +486,7 @@
             ]
           },
           {
+            "accountId": "akb8qc0",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -500,6 +509,7 @@
             ]
           },
           {
+            "accountId": "au8rt91",
             "period": {
               "from": null,
               "to": 1900,
@@ -532,6 +542,7 @@
             ]
           },
           {
+            "accountId": "ae6izny",
             "period": {
               "from": 1905,
               "to": 1913,
@@ -564,6 +575,7 @@
             ]
           },
           {
+            "accountId": "as6vh1u",
             "period": {
               "from": 1905,
               "to": 1913,
@@ -586,6 +598,7 @@
             ]
           },
           {
+            "accountId": "am1xqd0",
             "period": {
               "from": 1901,
               "to": 1904,
@@ -608,6 +621,7 @@
             ]
           },
           {
+            "accountId": "ae4k1j6",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -641,6 +655,7 @@
         "periodLabel": "Début de la période coloniale",
         "accounts": [
           {
+            "accountId": "ag0t5wh",
             "period": {
               "from": null,
               "to": null,
@@ -673,6 +688,7 @@
             ]
           },
           {
+            "accountId": "akf6ewe",
             "period": {
               "from": null,
               "to": null,
@@ -693,6 +709,7 @@
             ]
           },
           {
+            "accountId": "a39qjqo",
             "period": {
               "from": null,
               "to": null,

@@ -119,6 +119,7 @@
         "shortLine": "Le nom de ce peuple dans sa propre langue, le kikongo ; on dit aussi Bisi Manianga.",
         "accounts": [
           {
+            "accountId": "ax8teak",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -153,6 +154,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1877 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "at1pyih",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -174,6 +176,7 @@
             ]
           },
           {
+            "accountId": "aikd08q",
             "period": {
               "from": 1877,
               "to": 1878,
@@ -197,6 +200,7 @@
             ]
           },
           {
+            "accountId": "aurmdbm",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -219,6 +223,7 @@
             ]
           },
           {
+            "accountId": "a2m7jpm",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -252,6 +257,7 @@
         "periodLabel": "Écrit dès 1877",
         "accounts": [
           {
+            "accountId": "a55hm5v",
             "period": {
               "from": 1948,
               "to": 1948,
@@ -274,6 +280,7 @@
             ]
           },
           {
+            "accountId": "a6v8rts",
             "period": {
               "from": 1877,
               "to": 1878,
@@ -296,6 +303,7 @@
             ]
           },
           {
+            "accountId": "a7ytbxv",
             "period": {
               "from": 1816,
               "to": 1816,

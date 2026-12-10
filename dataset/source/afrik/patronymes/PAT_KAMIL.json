@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 1842 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqhz163",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -117,6 +118,7 @@
             ]
           },
           {
+            "accountId": "ayx9ntw",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -140,6 +142,7 @@
             ]
           },
           {
+            "accountId": "alh5uev",
             "period": {
               "from": null,
               "to": null,

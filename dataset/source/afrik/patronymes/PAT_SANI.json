@@ -129,6 +129,7 @@
         "periodLabel": "Écrit dès 1981 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "avt6315",
             "period": {
               "from": null,
               "to": null,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "a6qqa1w",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -174,6 +176,7 @@
             ]
           },
           {
+            "accountId": "abao7hn",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -195,6 +198,7 @@
             ]
           },
           {
+            "accountId": "ajz5vgt",
             "period": {
               "from": null,
               "to": null,
@@ -225,6 +229,7 @@
             ]
           },
           {
+            "accountId": "aw7ldia",
             "period": {
               "from": null,
               "to": null,

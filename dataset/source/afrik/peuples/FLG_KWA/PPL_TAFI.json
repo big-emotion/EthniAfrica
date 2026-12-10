@@ -123,6 +123,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "an1ctgi",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -157,6 +158,7 @@
         "periodLabel": "Écrit dès 1898 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aomjyl5",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "a3s3dvf",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -201,6 +204,7 @@
             ]
           },
           {
+            "accountId": "a69rmbs",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -224,6 +228,7 @@
             ]
           },
           {
+            "accountId": "akupgp8",
             "period": {
               "from": null,
               "to": null,

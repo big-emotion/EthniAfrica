@@ -110,6 +110,7 @@
         "periodLabel": "Écrit en 2019 ; Majangir depuis 1971",
         "accounts": [
           {
+            "accountId": "a4g5suw",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "abbtd56",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +167,7 @@
         "periodLabel": "Écrit depuis 1971",
         "accounts": [
           {
+            "accountId": "a0rukhg",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -207,6 +210,7 @@
         "periodLabel": "Écrit en 2007 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1tm8iw",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -242,6 +246,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aobvg6k",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -276,6 +281,7 @@
         "periodLabel": "Rapporté en 2019",
         "accounts": [
           {
+            "accountId": "aqqrha4",
             "period": {
               "from": 1998,
               "to": 1998,

@@ -40,6 +40,7 @@
         "periodLabel": "Écrit dès 1906 sous la forme Ciluba ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az7b9le",
             "period": {
               "from": 2006,
               "to": null,
@@ -62,6 +63,7 @@
             ]
           },
           {
+            "accountId": "ad04q5g",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -84,6 +86,7 @@
             ]
           },
           {
+            "accountId": "a4o84f7",
             "period": {
               "from": null,
               "to": null,
@@ -115,6 +118,7 @@
             ]
           },
           {
+            "accountId": "a5uarnu",
             "period": {
               "from": null,
               "to": 1913,
@@ -136,6 +140,7 @@
             ]
           },
           {
+            "accountId": "aohqlke",
             "period": {
               "from": 1801,
               "to": 1993,
@@ -157,6 +162,7 @@
             ]
           },
           {
+            "accountId": "ajmjdq0",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -180,6 +186,7 @@
             ]
           },
           {
+            "accountId": "ag9yf7z",
             "period": {
               "from": 1974,
               "to": 1974,
@@ -202,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a6l5el7",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -235,6 +243,7 @@
         "periodLabel": "Depuis 1906",
         "accounts": [
           {
+            "accountId": "ahj4dff",
             "period": {
               "from": null,
               "to": null,
@@ -265,6 +274,7 @@
             ]
           },
           {
+            "accountId": "acs4713",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -293,6 +303,7 @@
             ]
           },
           {
+            "accountId": "a55cgvk",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -314,6 +325,7 @@
             ]
           },
           {
+            "accountId": "ac7bfmb",
             "period": {
               "from": 1881,
               "to": 1895,
@@ -336,6 +348,7 @@
             ]
           },
           {
+            "accountId": "a9jouu5",
             "period": {
               "from": null,
               "to": 1913,

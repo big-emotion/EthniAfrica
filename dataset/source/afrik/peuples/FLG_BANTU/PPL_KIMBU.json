@@ -110,6 +110,7 @@
         "periodLabel": "Écrit Wakimbu dès 1859 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avmw0hv",
             "period": {
               "from": null,
               "to": null,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "anfh0zc",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "a6blxwx",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "akuccdz",
             "period": {
               "from": 1859,
               "to": 1859,

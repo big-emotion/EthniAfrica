@@ -106,6 +106,7 @@
         "periodLabel": "Écrit Qabeena en 2014",
         "accounts": [
           {
+            "accountId": "acwp55f",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "a97id8y",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -173,6 +175,7 @@
         "periodLabel": "Cité dès 1890",
         "accounts": [
           {
+            "accountId": "a4ia4fw",
             "period": {
               "from": 1890,
               "to": 1890,

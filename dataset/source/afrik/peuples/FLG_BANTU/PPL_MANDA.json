@@ -114,6 +114,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akmly9w",
             "period": {
               "from": null,
               "to": null,
@@ -145,6 +146,7 @@
             ]
           },
           {
+            "accountId": "ag0ya4w",
             "period": {
               "from": 2017,
               "to": 2017,

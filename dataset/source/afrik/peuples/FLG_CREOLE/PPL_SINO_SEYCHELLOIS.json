@@ -123,6 +123,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aei0qos",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -144,6 +145,7 @@
             ]
           },
           {
+            "accountId": "afomdi5",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -177,6 +179,7 @@
         "periodLabel": "Depuis 1943 dans le nom de l'association ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9apqm4",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "aj3ye1z",
             "period": {
               "from": 1943,
               "to": 1943,
@@ -231,6 +235,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5f94rk",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -252,6 +257,7 @@
             ]
           },
           {
+            "accountId": "azpz1ke",
             "period": {
               "from": 1863,
               "to": 1863,

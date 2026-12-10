@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1904 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "akvs9ww",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "aedwz7m",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -167,6 +169,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a8x97ho",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -196,6 +199,7 @@
             ]
           },
           {
+            "accountId": "aqe8e1r",
             "period": {
               "from": null,
               "to": null,
@@ -226,6 +230,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aiuuklu",
             "period": {
               "from": 1904,
               "to": 1904,

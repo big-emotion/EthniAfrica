@@ -128,6 +128,7 @@
         "periodLabel": "Écrit depuis 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9xhdbb",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "a34ic0y",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "amer4tn",
             "period": {
               "from": null,
               "to": null,
@@ -209,6 +212,7 @@
         "periodLabel": "Écrit depuis 1668",
         "accounts": [
           {
+            "accountId": "a1b00yw",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -249,6 +253,7 @@
         "periodLabel": "Écrit en 1705",
         "accounts": [
           {
+            "accountId": "a2jl44t",
             "period": {
               "from": 1705,
               "to": 1705,
@@ -289,6 +294,7 @@
         "periodLabel": "Écrit en 1819",
         "accounts": [
           {
+            "accountId": "ahu7xbl",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -329,6 +335,7 @@
         "periodLabel": "Date inconnue",
         "accounts": [
           {
+            "accountId": "ae3sqg8",
             "period": {
               "from": null,
               "to": null,

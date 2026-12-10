@@ -209,6 +209,7 @@
         "periodLabel": "Écrit dès 1861 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5b6yic",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -231,6 +232,7 @@
             ]
           },
           {
+            "accountId": "a5usksm",
             "period": {
               "from": 1878,
               "to": 1878,
@@ -259,6 +261,7 @@
             ]
           },
           {
+            "accountId": "a9ibso0",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -309,6 +312,7 @@
         "periodLabel": "Mentionné dès 1819 sous une forme proche",
         "accounts": [
           {
+            "accountId": "ad8jijj",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -331,6 +335,7 @@
             ]
           },
           {
+            "accountId": "a3nznrp",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -359,6 +364,7 @@
             ]
           },
           {
+            "accountId": "aqke76n",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -398,6 +404,7 @@
             ]
           },
           {
+            "accountId": "aohnhm7",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -420,6 +427,7 @@
             ]
           },
           {
+            "accountId": "ax2d9ct",
             "period": {
               "from": null,
               "to": null,
@@ -441,6 +449,7 @@
             ]
           },
           {
+            "accountId": "ak5k6w1",
             "period": {
               "from": null,
               "to": null,
@@ -473,6 +482,7 @@
         "periodLabel": "XIXe-XXe siècle",
         "accounts": [
           {
+            "accountId": "apfstm7",
             "period": {
               "from": 1840,
               "to": 1850,
@@ -494,6 +504,7 @@
             ]
           },
           {
+            "accountId": "adrrm6a",
             "period": {
               "from": 1878,
               "to": 1878,
@@ -522,6 +533,7 @@
             ]
           },
           {
+            "accountId": "aj9g36h",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -543,6 +555,7 @@
             ]
           },
           {
+            "accountId": "ai9dhki",
             "period": {
               "from": 1947,
               "to": 1947,
@@ -564,6 +577,7 @@
             ]
           },
           {
+            "accountId": "amtsd09",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -597,6 +611,7 @@
         "periodLabel": "XIXe-XXe siècle",
         "accounts": [
           {
+            "accountId": "atb0ubf",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -620,6 +635,7 @@
             ]
           },
           {
+            "accountId": "ap1aq2d",
             "period": {
               "from": 1965,
               "to": 1965,

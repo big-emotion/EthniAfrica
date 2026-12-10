@@ -103,6 +103,7 @@
         "periodLabel": "Écrit dès 1947 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao3zzez",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "ausugjz",
             "period": {
               "from": 1947,
               "to": 1947,
@@ -164,6 +166,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "azg8vm8",
             "period": {
               "from": 1874,
               "to": 1874,

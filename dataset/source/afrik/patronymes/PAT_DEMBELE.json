@@ -247,6 +247,7 @@
         "periodLabel": "Écrit dès 1892 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atcyc2g",
             "period": {
               "from": null,
               "to": null,
@@ -278,6 +279,7 @@
             ]
           },
           {
+            "accountId": "aepj7b1",
             "period": {
               "from": null,
               "to": null,
@@ -299,6 +301,7 @@
             ]
           },
           {
+            "accountId": "ajwif1q",
             "period": {
               "from": 2002,
               "to": 2007,
@@ -324,6 +327,7 @@
             "collector": "R. Jones, qui cite l'ouvrage de Doumbia et l'a confronté à ses entretiens à Bamako"
           },
           {
+            "accountId": "awor8gm",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -352,6 +356,7 @@
             ]
           },
           {
+            "accountId": "a8yicd7",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -374,6 +379,7 @@
             ]
           },
           {
+            "accountId": "ac44384",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -396,6 +402,7 @@
             ]
           },
           {
+            "accountId": "a2j1do2",
             "period": {
               "from": 1888,
               "to": 1892,
@@ -424,6 +431,7 @@
             ]
           },
           {
+            "accountId": "affs1q2",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -453,6 +461,7 @@
             ]
           },
           {
+            "accountId": "a297u0v",
             "period": {
               "from": 1230,
               "to": 1230,
@@ -474,6 +483,7 @@
             ]
           },
           {
+            "accountId": "azyhk2r",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -496,6 +506,7 @@
             ]
           },
           {
+            "accountId": "ajajeyh",
             "period": {
               "from": 1959,
               "to": 2017,
@@ -518,6 +529,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a74yxz2",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -541,6 +553,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a4llf1q",
             "period": {
               "from": null,
               "to": null,
@@ -583,6 +596,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a484618",
             "period": {
               "from": null,
               "to": null,

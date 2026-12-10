@@ -284,6 +284,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "afvih00",
             "period": {
               "from": null,
               "to": null,
@@ -305,6 +306,7 @@
             ]
           },
           {
+            "accountId": "amcrbyu",
             "period": {
               "from": null,
               "to": null,
@@ -326,6 +328,7 @@
             ]
           },
           {
+            "accountId": "ag37gr2",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -347,6 +350,7 @@
             ]
           },
           {
+            "accountId": "aobxlzx",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -386,6 +390,7 @@
         "periodLabel": "Écrit dès 1594",
         "accounts": [
           {
+            "accountId": "a70ygci",
             "period": {
               "from": 1992,
               "to": 1992,
@@ -408,6 +413,7 @@
             ]
           },
           {
+            "accountId": "a3zmqqy",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -437,6 +443,7 @@
             ]
           },
           {
+            "accountId": "aas2tny",
             "period": {
               "from": 1570,
               "to": 1594,
@@ -477,6 +484,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "avdh1c3",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -505,6 +513,7 @@
             ]
           },
           {
+            "accountId": "am7t7tr",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -526,6 +535,7 @@
             ]
           },
           {
+            "accountId": "a2787lr",
             "period": {
               "from": 1853,
               "to": 1853,
@@ -554,6 +564,7 @@
             ]
           },
           {
+            "accountId": "a6bmkch",
             "period": {
               "from": 1680,
               "to": 1699,
@@ -594,6 +605,7 @@
         "periodLabel": "En usage chez des chercheurs aujourd'hui",
         "accounts": [
           {
+            "accountId": "asmdwem",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -622,6 +634,7 @@
             ]
           },
           {
+            "accountId": "akdk9gh",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -665,6 +678,7 @@
         "periodLabel": "Écrit en 1980",
         "accounts": [
           {
+            "accountId": "ape7ph2",
             "period": {
               "from": null,
               "to": null,
@@ -686,6 +700,7 @@
             ]
           },
           {
+            "accountId": "ah93fbb",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -725,6 +740,7 @@
         "periodLabel": "Rapporté en 2017",
         "accounts": [
           {
+            "accountId": "auefv0b",
             "period": {
               "from": 2017,
               "to": 2017,

@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 2009 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aaysc2b",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "anx59qk",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "auukkqk",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -168,6 +171,7 @@
             ]
           },
           {
+            "accountId": "asunq1y",
             "period": {
               "from": 2005,
               "to": 2005,

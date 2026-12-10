@@ -148,6 +148,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac78map",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -169,6 +170,7 @@
             ]
           },
           {
+            "accountId": "ag1wlmb",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -201,6 +203,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ae8g18c",
             "period": {
               "from": 1875,
               "to": 1881,
@@ -224,6 +227,7 @@
             ]
           },
           {
+            "accountId": "axyfve9",
             "period": {
               "from": 1857,
               "to": 1857,

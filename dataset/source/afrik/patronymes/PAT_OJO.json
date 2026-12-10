@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 1921 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "alj049w",
             "period": {
               "from": null,
               "to": null,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "a1c76jp",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "atyy77k",
             "period": {
               "from": null,
               "to": null,
@@ -185,6 +188,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "akavrn9",
             "period": {
               "from": null,
               "to": null,

@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1861 ; nom de l'État depuis 1962",
         "accounts": [
           {
+            "accountId": "acfiple",
             "period": {
               "from": 1962,
               "to": null,
@@ -60,6 +61,7 @@
             ]
           },
           {
+            "accountId": "a9nj2d0",
             "period": {
               "from": null,
               "to": null,
@@ -101,6 +103,7 @@
             ]
           },
           {
+            "accountId": "ai5dlnd",
             "period": {
               "from": null,
               "to": null,
@@ -121,6 +124,7 @@
             ]
           },
           {
+            "accountId": "aswnucj",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -144,6 +148,7 @@
             ]
           },
           {
+            "accountId": "awoiaf7",
             "period": {
               "from": null,
               "to": null,
@@ -164,6 +169,7 @@
             ]
           },
           {
+            "accountId": "aupa380",
             "period": {
               "from": null,
               "to": null,
@@ -184,6 +190,7 @@
             ]
           },
           {
+            "accountId": "agum6ul",
             "period": {
               "from": null,
               "to": null,
@@ -204,6 +211,7 @@
             ]
           },
           {
+            "accountId": "audr9bp",
             "period": {
               "from": null,
               "to": null,
@@ -235,6 +243,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aezbo9i",
             "period": {
               "from": 1919,
               "to": 1962,
@@ -257,6 +266,7 @@
             ]
           },
           {
+            "accountId": "ag4d54m",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -290,6 +300,7 @@
         "periodLabel": "Écrit dès 1934 ; jusqu'en 1962",
         "accounts": [
           {
+            "accountId": "adgv4id",
             "period": {
               "from": 1946,
               "to": 1962,
@@ -322,6 +333,7 @@
             ]
           },
           {
+            "accountId": "aflnn68",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -345,6 +357,7 @@
             ]
           },
           {
+            "accountId": "aitzlvs",
             "period": {
               "from": 1922,
               "to": 1922,

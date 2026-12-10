@@ -129,6 +129,7 @@
         "shortLine": "Le nom que se donnaient les Kreda, selon un voyageur allemand en 1881.",
         "accounts": [
           {
+            "accountId": "audapgh",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -163,6 +164,7 @@
         "periodLabel": "Écrit depuis 1851 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7odv86",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a9z474o",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a0vmtqd",
             "period": {
               "from": 1851,
               "to": 1851,
@@ -246,6 +250,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a3s9vc4",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -289,6 +294,7 @@
         "periodLabel": "Écrit depuis le VIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axkk28p",
             "period": {
               "from": null,
               "to": null,
@@ -310,6 +316,7 @@
             ]
           },
           {
+            "accountId": "ahvwuqi",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -331,6 +338,7 @@
             ]
           },
           {
+            "accountId": "acwgy57",
             "period": {
               "from": null,
               "to": 728,

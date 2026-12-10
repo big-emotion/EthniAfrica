@@ -194,6 +194,7 @@
         "periodLabel": "Écrit dès 1591 sous la forme Jaga ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ata56ba",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -216,6 +217,7 @@
             ]
           },
           {
+            "accountId": "axbatrz",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -238,6 +240,7 @@
             ]
           },
           {
+            "accountId": "a184d3z",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -259,6 +262,7 @@
             ]
           },
           {
+            "accountId": "a0o5dx8",
             "period": {
               "from": 1963,
               "to": 1981,
@@ -290,6 +294,7 @@
             ]
           },
           {
+            "accountId": "ap3r81s",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -312,6 +317,7 @@
             ]
           },
           {
+            "accountId": "ahsbtme",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -334,6 +340,7 @@
             ]
           },
           {
+            "accountId": "ahk21nx",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -356,6 +363,7 @@
             ]
           },
           {
+            "accountId": "a382y8q",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -378,6 +386,7 @@
             ]
           },
           {
+            "accountId": "aihl5yo",
             "period": {
               "from": 1901,
               "to": 1929,
@@ -400,6 +409,7 @@
             ]
           },
           {
+            "accountId": "agkuiqu",
             "period": {
               "from": 1740,
               "to": 1760,
@@ -431,6 +441,7 @@
             ]
           },
           {
+            "accountId": "abx7ezl",
             "period": {
               "from": 1687,
               "to": 1687,
@@ -459,6 +470,7 @@
             ]
           },
           {
+            "accountId": "aok8rsq",
             "period": {
               "from": 1618,
               "to": 1618,
@@ -486,6 +498,7 @@
             ]
           },
           {
+            "accountId": "afcaj5h",
             "period": {
               "from": 1591,
               "to": 1591,
@@ -541,6 +554,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ammbyuo",
             "period": {
               "from": null,
               "to": null,
@@ -571,6 +585,7 @@
             ]
           },
           {
+            "accountId": "adotmk5",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -599,6 +614,7 @@
             ]
           },
           {
+            "accountId": "aw2nk02",
             "period": {
               "from": 1922,
               "to": 1922,

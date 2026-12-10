@@ -156,6 +156,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab23c6i",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -180,6 +181,7 @@
             ]
           },
           {
+            "accountId": "al36aww",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "ag0b7ef",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -225,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a7vj4yb",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -260,6 +264,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aq4ydy5",
             "period": {
               "from": null,
               "to": null,
@@ -282,6 +287,7 @@
             ]
           },
           {
+            "accountId": "a27lkbx",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -302,6 +308,7 @@
             ]
           },
           {
+            "accountId": "as17u6n",
             "period": {
               "from": 1712,
               "to": 1760,
@@ -324,6 +331,7 @@
             ]
           },
           {
+            "accountId": "aa96jga",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -359,6 +367,7 @@
         "periodLabel": "Écrit depuis 1861 au moins ; encore employé",
         "accounts": [
           {
+            "accountId": "a3wggzy",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -379,6 +388,7 @@
             ]
           },
           {
+            "accountId": "asjm7j6",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -412,6 +422,7 @@
         "periodLabel": "Époque coloniale ; encore rencontré",
         "accounts": [
           {
+            "accountId": "aggjrcq",
             "period": {
               "from": null,
               "to": null,
@@ -434,6 +445,7 @@
             ]
           },
           {
+            "accountId": "afzvl9q",
             "period": {
               "from": 1861,
               "to": 1861,

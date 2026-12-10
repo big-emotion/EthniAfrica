@@ -110,6 +110,7 @@
         "periodLabel": "Écrit dès 1887 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "arbbypq",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a215lg6",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "a2uxvex",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -176,6 +179,7 @@
             ]
           },
           {
+            "accountId": "abaqtoo",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -204,6 +208,7 @@
             ]
           },
           {
+            "accountId": "aiy1156",
             "period": {
               "from": null,
               "to": null,

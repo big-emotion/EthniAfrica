@@ -41,6 +41,7 @@
         "periodLabel": "Écrit dès 1888 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anzmtwe",
             "period": {
               "from": null,
               "to": null,
@@ -63,6 +64,7 @@
             ]
           },
           {
+            "accountId": "afw4281",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -85,6 +87,7 @@
             ]
           },
           {
+            "accountId": "axhkmo8",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -119,6 +122,7 @@
         "periodLabel": "Écrit pour des faits du XIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "at2856y",
             "period": {
               "from": null,
               "to": null,
@@ -140,6 +144,7 @@
             ]
           },
           {
+            "accountId": "ad4z20u",
             "period": {
               "from": null,
               "to": null,
@@ -172,6 +177,7 @@
             ]
           },
           {
+            "accountId": "ahl68y4",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -193,6 +199,7 @@
             ]
           },
           {
+            "accountId": "a32ibyb",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -213,6 +220,7 @@
             ]
           },
           {
+            "accountId": "aigoyda",
             "period": {
               "from": 1250,
               "to": 1250,
@@ -235,6 +243,7 @@
             ]
           },
           {
+            "accountId": "ae2r48k",
             "period": {
               "from": 1929,
               "to": 1929,

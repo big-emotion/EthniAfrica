@@ -109,6 +109,7 @@
         "periodLabel": "Écrit à Mahé dès 1840",
         "accounts": [
           {
+            "accountId": "a2pd49p",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "apeomco",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ac3wvi5",
             "period": {
               "from": 1840,
               "to": 1840,
@@ -170,6 +173,7 @@
             ]
           },
           {
+            "accountId": "af0nsx7",
             "period": {
               "from": null,
               "to": null,

@@ -341,6 +341,7 @@
         "periodLabel": "Écrit dès 1899 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1jydfq",
             "period": {
               "from": null,
               "to": null,
@@ -383,6 +384,7 @@
             ]
           },
           {
+            "accountId": "aqflj22",
             "period": {
               "from": null,
               "to": null,
@@ -415,6 +417,7 @@
             ]
           },
           {
+            "accountId": "ax16bzz",
             "period": {
               "from": 1899,
               "to": 1899,
@@ -443,6 +446,7 @@
             ]
           },
           {
+            "accountId": "axzsb2h",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -471,6 +475,7 @@
             ]
           },
           {
+            "accountId": "asif1rh",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -501,6 +506,7 @@
             ]
           },
           {
+            "accountId": "ajcp5n5",
             "period": {
               "from": null,
               "to": null,
@@ -542,6 +548,7 @@
             ]
           },
           {
+            "accountId": "aqopyu8",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -587,6 +594,7 @@
             "collector": "E. A. Bogacheva, lors d'entretiens menés en 2017"
           },
           {
+            "accountId": "auvilzv",
             "period": {
               "from": null,
               "to": null,
@@ -609,6 +617,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "am45e7y",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -633,6 +642,7 @@
             "collector": "Molinie, officier de la marine française, en 1959"
           },
           {
+            "accountId": "a9j2kya",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -656,6 +666,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aqxhyvs",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -678,6 +689,7 @@
             ]
           },
           {
+            "accountId": "a300tox",
             "period": {
               "from": null,
               "to": null,
@@ -703,6 +715,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "aclreh2",
             "period": {
               "from": null,
               "to": null,
@@ -726,6 +739,7 @@
             "collector": "Jan Jansen, Esger Duintjer et Boubacar Tamboura"
           },
           {
+            "accountId": "awf04r2",
             "period": {
               "from": null,
               "to": null,
@@ -748,6 +762,7 @@
             "collector": "Djibril Tamsir Niane et Youssouf Tata Cissé, d'après les écoles de tradition orale du Manding"
           },
           {
+            "accountId": "a61nzye",
             "period": {
               "from": null,
               "to": null,
@@ -772,6 +787,7 @@
             "collector": "Djibril Tamsir Niane"
           },
           {
+            "accountId": "avcjvwz",
             "period": {
               "from": null,
               "to": null,
@@ -795,6 +811,7 @@
             "collector": "Yves Person, qui rapporte la tradition sans en nommer les porteurs"
           },
           {
+            "accountId": "aqs8i49",
             "period": {
               "from": null,
               "to": null,
@@ -836,6 +853,7 @@
             ]
           },
           {
+            "accountId": "aegwdw8",
             "period": {
               "from": null,
               "to": null,
@@ -867,6 +885,7 @@
             ]
           },
           {
+            "accountId": "aas15zb",
             "period": {
               "from": null,
               "to": null,
@@ -888,6 +907,7 @@
             ]
           },
           {
+            "accountId": "a6auqyv",
             "period": {
               "from": null,
               "to": null,
@@ -909,6 +929,7 @@
             ]
           },
           {
+            "accountId": "awyvw4g",
             "period": {
               "from": null,
               "to": null,
@@ -940,6 +961,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a0xwrmf",
             "period": {
               "from": null,
               "to": null,
@@ -972,6 +994,7 @@
         "periodLabel": "Écrit dès 1899",
         "accounts": [
           {
+            "accountId": "aumqm77",
             "period": {
               "from": 1899,
               "to": 1899,

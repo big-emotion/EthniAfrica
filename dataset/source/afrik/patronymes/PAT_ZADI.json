@@ -135,6 +135,7 @@
         "periodLabel": "Écrit dès 1982 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ai7sz9v",
             "period": {
               "from": null,
               "to": null,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "ax5a2gl",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -188,6 +190,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "adnp0xu",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -217,6 +220,7 @@
             ]
           },
           {
+            "accountId": "af2u2lp",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "adl2nxw",
             "period": {
               "from": null,
               "to": null,

@@ -122,6 +122,7 @@
         "periodLabel": "Écrit dès 1857 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3c2tdu",
             "period": {
               "from": null,
               "to": null,
@@ -153,6 +154,7 @@
             ]
           },
           {
+            "accountId": "aca1kw0",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "a8gvpcg",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -212,6 +215,7 @@
             ]
           },
           {
+            "accountId": "aqw4xk6",
             "period": {
               "from": null,
               "to": null,

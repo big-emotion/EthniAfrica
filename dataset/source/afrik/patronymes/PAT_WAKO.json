@@ -93,6 +93,7 @@
         "periodLabel": "Écrit en 2023 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8kvxvq",
             "period": {
               "from": 2023,
               "to": 2023,

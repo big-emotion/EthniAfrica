@@ -145,6 +145,7 @@
         "periodLabel": "Écrit ǂHṑã dès 1973 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adjyva5",
             "period": {
               "from": null,
               "to": null,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "azrp79x",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "ac6q864",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a2j5t2a",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -245,6 +249,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aamtmhr",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -279,6 +284,7 @@
         "periodLabel": "En usage chez les linguistes aujourd'hui",
         "accounts": [
           {
+            "accountId": "akm5fyw",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -301,6 +307,7 @@
             ]
           },
           {
+            "accountId": "ad45i3a",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -322,6 +329,7 @@
             ]
           },
           {
+            "accountId": "ac50o3b",
             "period": {
               "from": 2021,
               "to": 2021,

@@ -117,6 +117,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acvko2h",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -150,6 +151,7 @@
         "periodLabel": "Écrit Wassi dès 1898 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "an7dryr",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -172,6 +174,7 @@
             ]
           },
           {
+            "accountId": "axe7pwm",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -194,6 +197,7 @@
             ]
           },
           {
+            "accountId": "aomm7oy",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -216,6 +220,7 @@
             ]
           },
           {
+            "accountId": "a9mhxju",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -249,6 +254,7 @@
         "periodLabel": "Écrit en 1925 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "alkwc6l",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -271,6 +277,7 @@
             ]
           },
           {
+            "accountId": "ad6ddzi",
             "period": {
               "from": 1925,
               "to": 1925,

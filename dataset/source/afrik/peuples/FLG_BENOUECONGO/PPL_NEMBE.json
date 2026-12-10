@@ -129,6 +129,7 @@
         "periodLabel": "Écrit dès 1903 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "altekre",
             "period": {
               "from": null,
               "to": null,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "aq6nvfq",
             "period": {
               "from": null,
               "to": null,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "ah181vi",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -204,6 +207,7 @@
             ]
           },
           {
+            "accountId": "al6f9x1",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -239,6 +243,7 @@
         "periodLabel": "Écrit dès 1823",
         "accounts": [
           {
+            "accountId": "aoo5shp",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -261,6 +266,7 @@
             ]
           },
           {
+            "accountId": "ae1lx48",
             "period": {
               "from": 1823,
               "to": 1823,
@@ -284,6 +290,7 @@
             ]
           },
           {
+            "accountId": "armm32a",
             "period": {
               "from": 1823,
               "to": 1823,

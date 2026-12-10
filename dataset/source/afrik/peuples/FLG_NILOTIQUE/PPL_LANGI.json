@@ -162,6 +162,7 @@
         "periodLabel": "Écrit dès 1866 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "asbhmka",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -184,6 +185,7 @@
             ]
           },
           {
+            "accountId": "a6zbo29",
             "period": {
               "from": 1866,
               "to": 1866,
@@ -213,6 +215,7 @@
             ]
           },
           {
+            "accountId": "ahlw2vy",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -235,6 +238,7 @@
             ]
           },
           {
+            "accountId": "agbud4d",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -257,6 +261,7 @@
             ]
           },
           {
+            "accountId": "annq0qx",
             "period": {
               "from": 1800,
               "to": 1880,
@@ -278,6 +283,7 @@
             ]
           },
           {
+            "accountId": "acp93e3",
             "period": {
               "from": null,
               "to": 1830,
@@ -310,6 +316,7 @@
         "periodLabel": "Écrit dès 1866 ; aujourd'hui un surnom",
         "accounts": [
           {
+            "accountId": "aydhots",
             "period": {
               "from": 1866,
               "to": 1866,
@@ -333,6 +340,7 @@
             ]
           },
           {
+            "accountId": "ah13xab",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -366,6 +374,7 @@
         "periodLabel": "Écrit dès 1863",
         "accounts": [
           {
+            "accountId": "aoaqjr4",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -399,6 +408,7 @@
             ]
           },
           {
+            "accountId": "at5s57f",
             "period": {
               "from": 1902,
               "to": 1915,
@@ -441,6 +451,7 @@
             ]
           },
           {
+            "accountId": "awzhp56",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -473,6 +484,7 @@
             ]
           },
           {
+            "accountId": "a7pu7vj",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -495,6 +507,7 @@
             ]
           },
           {
+            "accountId": "apx1vw3",
             "period": {
               "from": 1923,
               "to": 1923,

@@ -89,6 +89,7 @@
         "periodLabel": "Porté aujourd'hui ; un clan Mutua écrit en 1910",
         "accounts": [
           {
+            "accountId": "au5pwny",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "aaer5mg",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "anc2iui",
             "period": {
               "from": 1910,
               "to": 1910,

@@ -95,6 +95,7 @@
         "periodLabel": "Écrit dès 1942 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahyy3rl",
             "period": {
               "from": null,
               "to": null,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "ajgcnt3",
             "period": {
               "from": 1942,
               "to": 1942,

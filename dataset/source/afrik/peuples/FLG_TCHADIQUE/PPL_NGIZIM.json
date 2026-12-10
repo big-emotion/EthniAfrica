@@ -143,6 +143,7 @@
         "periodLabel": "XVIe siècle à aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5y565a",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "avyskg6",
             "period": {
               "from": null,
               "to": null,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a2ef3mz",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -207,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a22cdnf",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -237,6 +241,7 @@
             ]
           },
           {
+            "accountId": "at4x8qh",
             "period": {
               "from": 1571,
               "to": 1583,

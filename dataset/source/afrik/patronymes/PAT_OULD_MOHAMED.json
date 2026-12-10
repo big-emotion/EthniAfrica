@@ -87,6 +87,7 @@
         "periodLabel": "Écrit Ould-Mohammed dès 1867 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5tcc8q",
             "period": {
               "from": null,
               "to": null,
@@ -118,6 +119,7 @@
             ]
           },
           {
+            "accountId": "auxr7pb",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -139,6 +141,7 @@
             ]
           },
           {
+            "accountId": "asejf1b",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "a6e3jbg",
             "period": {
               "from": 1867,
               "to": 1867,

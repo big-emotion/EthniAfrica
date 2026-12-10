@@ -118,6 +118,7 @@
         "periodLabel": "Écrit dès 1819 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "asbfz57",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "asl9bfj",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "al8fj04",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -190,6 +193,7 @@
             ]
           },
           {
+            "accountId": "a8ppf56",
             "period": {
               "from": null,
               "to": null,

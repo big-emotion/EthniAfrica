@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1921 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7y9wd1",
             "period": {
               "from": 1989,
               "to": 1989,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "aszm1m2",
             "period": {
               "from": 1989,
               "to": 1989,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "axxg1df",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "amk4dyw",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -198,6 +202,7 @@
             ]
           },
           {
+            "accountId": "azvipvw",
             "period": {
               "from": 1898,
               "to": 1898,

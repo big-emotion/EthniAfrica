@@ -133,6 +133,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "azk7n1c",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +166,7 @@
         "periodLabel": "Écrit sous une forme proche vers 1506 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "actnk03",
             "period": {
               "from": null,
               "to": null,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "ad6xns9",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -215,6 +218,7 @@
             ]
           },
           {
+            "accountId": "a7nrtmj",
             "period": {
               "from": 1506,
               "to": 1508,
@@ -266,6 +270,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ap7kkyh",
             "period": {
               "from": null,
               "to": null,
