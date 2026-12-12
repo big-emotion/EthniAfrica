@@ -11,31 +11,9 @@ export type PageType =
   | "about"
   | "approach"
   | "sources"
-  | "anecdotes"
-  | "proverbs"
-  | "discoveries"
-  | "names"
   | "patronymes"
-  | "compare"
-  | "migrations"
-  | "quiz"
-  | "colonization"
-  | "nommer"
-  // The Réalités vertical. One PageType per dossier, the way `nommer` has
-  // one: the corpus holds what a dossier says, and this table holds where it
-  // lives — a menu cannot resolve an address out of a JSON body.
-  | "dossierProportions"
-  | "dossierPopulations"
-  | "dossierRessources"
-  | "dossierKongo"
-  | "dossierLuba"
-  | "dossierLunda"
-  | "dossierSpiritualitesKongo"
   | "glossary"
-  | "wallpapers"
-  | "atlasHub"
-  | "dossiersHub"
-  | "jeuxHub";
+  | "atlasHub";
 
 // Mapping des slugs par langue.
 //
@@ -54,7 +32,7 @@ export type PageType =
 // and no such file has ever existed — so a module filed under one verb in
 // the registry and another here is caught by review, not by the build.
 //
-// `about`, `doctrine`, `sources` and `compare` carry no prefix, for one
+// `about`, `doctrine` and `sources` carry no prefix, for one
 // reason: no axis lists them, so nesting them would invent an ancestor the
 // menu never offers. The first three describe the project rather than the
 // corpus and left the access-mode taxonomy for the footer (REQ-132).
@@ -77,57 +55,20 @@ const SLUGS: Record<Language, Record<PageType, string>> = {
     about: "about",
     approach: "notre-demarche",
     sources: "sources",
-    anecdotes: "dossiers/anecdotes",
-    proverbs: "dossiers/proverbes",
-    discoveries: "decouvertes",
-    names: "atlas/appellations",
     // DEC-038 separates the two objects the corpus calls "name": an
     // *appellation* is how a people is called (an ethnonym, an access point
     // onto the people fiche), a *patronyme* is the naming system a person is
-    // named under — an entity with its own fiche. They shared the
-    // `atlas/appellations` prefix, so the second was addressed as a detail of
-    // the first while nothing ever linked the two, and the public label
-    // "Nom" appeared in no URL. `atlas/noms` is that label.
+    // named under — an entity with its own fiche. `atlas/noms` is the public
+    // label "Nom".
     patronymes: "atlas/noms",
-    compare: "comparer",
-    migrations: "dossiers/migrations",
-    quiz: "jeux/quiz",
-    // Epic 13 (Gazes), FR90.
-    colonization: "dossiers/regards/colonisation-et-resistances",
-    // The founding dossier. Its five chapters sit under this slug but are not
-    // page types of their own — see NOMMER_CHAPTER_SLUGS below.
-    //
-    // One character keeps this route from being rewritten: `middleware.ts`
-    // retired `dossiers/noms` to `atlas/appellations`, and the prefix match
-    // there requires a trailing slash, so `dossiers/nommer` misses it. Do not
-    // "simplify" that guard.
-    nommer: "dossiers/nommer",
-    // The Réalités vertical, served by one dynamic segment rather than three
-    // directories — src/app/[lang]/dossiers/[dossier]/page.tsx. The slug here
-    // must equal the `slug` the fiche declares, which is what the corpus test
-    // asserts rather than trusting to memory.
-    dossierProportions: "dossiers/proportions",
-    dossierPopulations: "dossiers/populations",
-    dossierRessources: "dossiers/ressources",
-    dossierKongo: "dossiers/royaume-kongo",
-    dossierLuba: "dossiers/empire-luba",
-    dossierLunda: "dossiers/empire-lunda",
-    dossierSpiritualitesKongo: "dossiers/spiritualites-kongo",
     // No axis lists the glossary, so it carries no prefix — the same reason
-    // `about`, `doctrine` and `sources` carry none. It serves the atlas and
-    // the games as much as the dossiers, and it is reached from the footer's
-    // "Le projet" rubric.
+    // `about`, `doctrine` and `sources` carry none. It is reached from the
+    // footer's "Le projet" rubric.
     glossary: "glossaire",
-    // The scale ladder's download surface. No axis lists it either, and
-    // it describes the project rather than the corpus, so it joins
-    // `about`, `doctrine` and `sources` in carrying no prefix.
-    wallpapers: "fonds-decran",
-    // REQ-114/REQ-138: one hub route per access mode. The slug is the verb
-    // the reader arrived with, which is what keeps it from colliding with
-    // the resource pages (peuples/pays/familles) it now holds.
+    // REQ-114/REQ-138: the one remaining access mode's hub. The discoveries,
+    // dossiers and games sections were removed by ETNI-2205; their addresses
+    // are a frozen redirect table in `retiredSectionPaths.ts`.
     atlasHub: "atlas",
-    dossiersHub: "dossiers",
-    jeuxHub: "jeux",
   },
 };
 
@@ -279,57 +220,6 @@ export const getNameAnswerRoute = (language: Language, form: string): string =>
   `${getLocalizedRoute(language, "search")}/${encodeURIComponent(nameAnswerSegment(form))}`;
 
 // ---------------------------------------------------------------------------
-// Chapters of the Nommer dossier
-// ---------------------------------------------------------------------------
-
-/**
- * The five chapters of `/fr/dossiers/nommer`, keyed by their own slug.
- *
- * They are a standalone slug map rather than five `PageType` members, for the
- * same reason `PERSON_SLUG` is — but the deciding argument here is the trail.
- * `deriveTrail` builds the axis crumb through `getAxisForPage`, which reads
- * `moduleRegistry`, and a chapter cannot be a module there: the shelf
- * mechanism is locked to Jouer, and five registry entries would mean five
- * menu rows and five maturities to declare for what is one dossier.
- *
- * As page types the chapters would therefore trail `Accueil › Le peuple`,
- * losing both the axis and the pillar. Left as segments, the existing segment
- * loop renders `Accueil › Les dossiers › Qui a donné ce nom ? › Le peuple`
- * with nothing to write — `getPageFromRoute` already answers `nommer` for a
- * chapter URL, because it sorts by slug length.
- *
- * Declaration order is reading order: the pillar's tile grid and each
- * chapter's previous/next are derived from it rather than declared twice.
- */
-export type NommerChapterKey =
-  "le-peuple" | "le-pays" | "la-personne" | "la-langue" | "la-chose";
-
-const NOMMER_CHAPTER_SLUG_TABLE = {
-  fr: {
-    "le-peuple": "le-peuple",
-    "le-pays": "le-pays",
-    "la-personne": "la-personne",
-    "la-langue": "la-langue",
-    "la-chose": "la-chose",
-  },
-} satisfies Record<Language, Record<NommerChapterKey, string>>;
-
-// @req REQ-091
-export const NOMMER_CHAPTER_SLUGS = NOMMER_CHAPTER_SLUG_TABLE;
-
-// @req REQ-091
-export const NOMMER_CHAPTER_KEYS = Object.keys(
-  NOMMER_CHAPTER_SLUG_TABLE.fr
-) as NommerChapterKey[];
-
-// @req REQ-091
-export const getNommerChapterRoute = (
-  language: Language,
-  chapter: NommerChapterKey
-): string =>
-  `${getLocalizedRoute(language, "nommer")}/${NOMMER_CHAPTER_SLUGS[language][chapter]}`;
-
-// ---------------------------------------------------------------------------
 // Retired directory deep links
 // ---------------------------------------------------------------------------
 
@@ -453,7 +343,7 @@ export const getPeopleLinksRoute = (language: Language, id: string): string =>
   `${getPeopleRoute(language, id)}/${LIENS_SLUG[language]}`;
 
 // ---------------------------------------------------------------------------
-// Pages that are not page types, and the comparer's entity segment
+// Pages that are not page types
 // ---------------------------------------------------------------------------
 
 /**
@@ -506,18 +396,3 @@ export const getStaticPageRoute = (
   language: Language,
   key: StaticPageKey
 ): string => `/${language}/${STATIC_PAGE_SLUGS[language][key]}`;
-
-/**
- * The segment that names what a comparison compares —
- * `/fr/comparer/peuples/PPL_A/PPL_B` — keyed by the entity the API calls it.
- */
-// @req REQ-141
-export type CompareEntityKey = "peoples" | "countries" | "families";
-
-// @req REQ-141
-export const COMPARE_ENTITY_SEGMENTS: Record<
-  Language,
-  Record<CompareEntityKey, string>
-> = {
-  fr: { peoples: "peuples", countries: "pays", families: "familles" },
-};

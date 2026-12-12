@@ -25,6 +25,22 @@ vi.mock("next/image", () => ({
 
 const { footer } = getTranslation("fr");
 
+// The sections ETNI-2205 removed. Spelled out rather than read from the
+// redirect table, so emptying that table cannot also empty this check.
+const REMOVED_SECTION_PATHS = [
+  "/fr/decouvertes",
+  "/fr/dossiers",
+  "/fr/jeux",
+  "/fr/comparer",
+  "/fr/atlas/appellations",
+  "/fr/fonds-decran",
+];
+
+const isRemovedSection = (href: string) =>
+  REMOVED_SECTION_PATHS.some(
+    (removed) => href === removed || href.startsWith(`${removed}/`)
+  );
+
 /**
  * The footer held nothing but the legal line. A reader who reached the bottom
  * of a fiche — which is where a reader who read the whole thing ends up — was
@@ -47,17 +63,12 @@ describe("the footer directory — the site's rubrics under the fiche (REQ-046)"
   });
 
   /**
-   * The Explorer column is the three axes, and only the three.
-   *
-   * It listed the six corpus indexes — pays, peuples, familles, langues,
-   * patronymes and the unlisted appellations — for as long as ETNI-1555 left
-   * the axes without addresses of their own. The hubs came back on
-   * 7 September 2026 (brand charter §8.6) and the column names them, so the
-   * bar at the top of a page and the column at the foot of it now offer the
-   * reader the same three doors instead of two different navigations.
+   * The Explorer column is the axes, and only the axes, so the bar at the top
+   * of a page and the column at the foot of it offer the reader the same
+   * doors instead of two different navigations.
    */
   // @req REQ-046
-  it("opens the three axis hubs, and nothing beside them", () => {
+  it("opens the axis hubs, and nothing beside them", () => {
     render(<SiteFooter language="fr" />);
 
     const explorer = screen.getByRole("navigation", {
@@ -78,15 +89,9 @@ describe("the footer directory — the site's rubrics under the fiche (REQ-046)"
   });
 
   /**
-   * The corpus indexes did not become unreachable; they became one click
-   * further on. Each is offered inside its own hub, and the plan du site keeps
-   * naming every one of them — which is the guarantee the assertion this
-   * replaces was actually protecting.
-   *
-   * Appellations is the case that matters, because it is `unlisted`: the
-   * header withholds its row deliberately (atlas-charter §3), so the plan is
-   * now the one surface that names it. Delete it from there and `unlisted`
-   * becomes the feature flag the module charter forbids, wearing a new word.
+   * The corpus indexes are not in the footer; they are one click further on.
+   * Each is offered inside its own hub, and the plan du site keeps naming
+   * every one of them.
    */
   // @req REQ-114
   it("keeps every index it stopped listing named by the plan du site", () => {
@@ -100,10 +105,26 @@ describe("the footer directory — the site's rubrics under the fiche (REQ-046)"
       "families",
       "languages",
       "patronymes",
-      "names",
     ] as const) {
       expect(planned, page).toContain(getLocalizedRoute("fr", page));
     }
+  });
+
+  /**
+   * ETNI-2205 removed the discoveries, the articles, the games, the
+   * comparator, the appellations index and the wallpapers. A footer link to
+   * any of them would only land on a redirect.
+   */
+  // @req REQ-046
+  it("links to none of the removed sections", () => {
+    render(<SiteFooter language="fr" />);
+
+    const hrefs = screen
+      .getAllByRole("link")
+      .map((link) => link.getAttribute("href") ?? "");
+
+    expect(hrefs.length).toBeGreaterThan(0);
+    expect(hrefs.filter(isRemovedSection)).toEqual([]);
   });
 
   /**

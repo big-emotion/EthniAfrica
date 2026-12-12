@@ -1,10 +1,7 @@
 import { PageLayout } from "@/components/layout/PageLayout";
 import { ChapterHeading } from "@/components/pages/ChapterHeading";
-import { ActionLink } from "@/components/ui/ActionLink";
 import { GLOSSARY_ENTRIES } from "@/lib/glossaire/entries";
-import { getLocalizedNommerChapters } from "@/lib/dossiers/nommer/localizeChapter";
 import { glossaryPageCopy } from "@/lib/i18n/copy/glossaryPage";
-import { getNommerChapterRoute } from "@/lib/routing";
 import type { Language } from "@/types/shared";
 
 // @req REQ-144
@@ -12,7 +9,7 @@ import type { Language } from "@/types/shared";
  * The glossary, as an index.
  *
  * Neither a filter nor a set of disclosures, and the reason is the incoming
- * anchor. A chapter links `#terme-endonyme`; if the entry were collapsed, the
+ * anchor. A fiche links `#terme-endonyme`; if the entry were collapsed, the
  * reader would land on a heading and have to click again for the thing they
  * were promised, and if the families were filtered the anchor could point at
  * a term filtered out of the DOM entirely. A filter would break `Ctrl+F` too.
@@ -30,12 +27,6 @@ import type { Language } from "@/types/shared";
 // @req REQ-144
 export const GlossaryPage = ({ language }: { language: Language }) => {
   const copy = glossaryPageCopy[language];
-  const chapterLabels = Object.fromEntries(
-    getLocalizedNommerChapters(language).map((chapter) => [
-      chapter.key,
-      `${chapter.ordinal} · ${chapter.title}`,
-    ])
-  );
 
   return (
     <PageLayout
@@ -100,13 +91,6 @@ export const GlossaryPage = ({ language }: { language: Language }) => {
                         ? entry.corpusExample
                         : entry.absenceReason}
                     </p>
-                    {entry.chapterRef ? (
-                      <ActionLink
-                        href={getNommerChapterRoute(language, entry.chapterRef)}
-                      >
-                        {`${copy.seenIn}: ${chapterLabels[entry.chapterRef]}`}
-                      </ActionLink>
-                    ) : null}
                   </article>
                 ))}
               </div>

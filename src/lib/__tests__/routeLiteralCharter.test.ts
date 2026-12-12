@@ -105,6 +105,14 @@ const EXEMPT = new Set([
   // composes `/fr/ethnies` any more, which is exactly why it needs a redirect.
   "src/__tests__/redirectCharter.test.ts",
   "src/__tests__/nextConfigRedirects.test.ts",
+  "src/__tests__/retiredSections.test.ts",
+  // The ticket criterion for ETNI-2205 names the removed sections' addresses;
+  // the sitemap suite asserts their absence on those exact strings.
+  "src/app/__tests__/sitemap.test.ts",
+  // The header and footer suites assert no link reaches a removed section,
+  // on the same exact strings.
+  "src/components/layout/__tests__/SiteHeader.test.tsx",
+  "src/components/layout/__tests__/siteFooterDirectory.test.tsx",
   // The retired English addresses and the French page each one now answers
   // with: both sides are frozen strings by design, like the redirect suites.
   "src/lib/__tests__/legacyEnglishPaths.test.ts",

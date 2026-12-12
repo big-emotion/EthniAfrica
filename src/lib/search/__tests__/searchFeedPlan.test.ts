@@ -53,13 +53,11 @@ describe("search-feed plan", () => {
     expect(plan.closing).toEqual(["owed"]);
   });
 
-  // The page asks which name the reader meant, so it draws no shelf: the
-  // pieces it holds are about a nearest name, which the Shorts filter keeps,
-  // and an empty one would only say it is empty. The filters stay where every
+  // The page asks which name the reader meant. The filters stay where every
   // approved board draws them, first in the column, so the choices are not
   // read as one more filter (brief 16, proposed: Main's « konana » frame).
   // @req REQ-178
-  it("opens on the filters, then the verdict and the choices, when no answer can be given, and draws no shelf", () => {
+  it("opens on the filters, then the verdict and the choices, when no answer can be given", () => {
     const plan = buildSearchFeedPlan("typo", {
       appellations: true,
       fiches: true,
@@ -70,26 +68,14 @@ describe("search-feed plan", () => {
     expect(plan.closing).toEqual(["further"]);
   });
 
-  // A page that admits it does not know the name draws no empty shelf under
-  // its confession (brief 12, part A, approved 2026-10-17); its closing keeps
-  // what is owed, then a way out.
+  // A page that admits it does not know the name keeps, after its confession,
+  // what is owed, then a way out (brief 12, part A, approved 2026-10-17).
   // @req REQ-178
-  it("opens an unknown name on the verdict with no shelf, and keeps its closing", () => {
+  it("opens an unknown name on the verdict, and keeps its closing", () => {
     const plan = buildSearchFeedPlan("unknown", {});
 
     expect(plan.first).toEqual(["verdict", "lenses"]);
     expect(plan.closing).toEqual(["owed", "further"]);
-  });
-
-  // The shelf comes back only for a piece found by the reader's own word,
-  // never for the recent shorts the companions carry around any query.
-  // @req REQ-178
-  it("keeps the shelf of an unknown name when a piece matches the reader's word", () => {
-    expect(buildSearchFeedPlan("unknown", { shorts: true }).first).toEqual([
-      "verdict",
-      "lenses",
-      "shorts",
-    ]);
   });
 
   // @req REQ-180
@@ -244,26 +230,45 @@ describe("search-feed plan", () => {
     expect(classifySearchFeed(unknown.production)).toBe("unknown");
   });
 
-  // A near name is offered to a reader whose spelling missed. A reader who typed
-  // a word we made a piece on did not miss: the piece answers it.
-  // @req REQ-180
-  it("does not treat a word we have a piece on as a misspelling", () => {
+  // The site shows no video any more (ETNI-2205): a short the companions
+  // match on the reader's word answers nothing on the page, so a near name is
+  // still offered, with or without related fiches.
+  // @req REQ-125
+  it("still asks for a spelling when a short matches the reader's word", () => {
     const typo = FEED_CASES.find(({ id }) => id === "introuvable")!;
+    const widened = FEED_CASES.find(({ id }) => id === "mande")!;
     const [short] = FEED_CASES.find(({ id }) => id === "inconnu")!.production
       .companions.shorts.items;
+    const wordShorts = {
+      count: 1,
+      items: [
+        { ...short, match: { relation: "word" as const, word: "zombie" } },
+      ],
+    };
 
     expect(
       classifySearchFeed({
         ...typo.production,
-        companions: {
-          ...typo.production.companions,
-          shorts: {
-            count: 1,
-            items: [{ ...short, match: { relation: "word", word: "zombie" } }],
-          },
-        },
+        companions: { ...typo.production.companions, shorts: wordShorts },
       })
-    ).toBe("unknown");
+    ).toBe("typo");
+    expect(
+      classifySearchFeed({
+        search: {
+          results: widened.production.search.results,
+          leads: [
+            {
+              type: "patronyme",
+              id: "PAT_TCHICAYA",
+              name: "Tchicaya",
+              similarity: 0.5,
+            },
+          ],
+        },
+        companions: { ...widened.production.companions, shorts: wordShorts },
+        subjects: [],
+      })
+    ).toBe("typo");
   });
 
   // @req REQ-180
@@ -337,38 +342,6 @@ describe("search-feed plan", () => {
         },
         subjects: [],
         relation: { kind: "country", id: "COG" },
-      })
-    ).toBe("widened");
-  });
-
-  // A piece found by the reader's own word answers it: no spelling is asked.
-  // @req REQ-125
-  it("does not ask for a spelling when a piece answers the reader's word", () => {
-    const widened = FEED_CASES.find(({ id }) => id === "mande")!;
-    const [short] = FEED_CASES.find(({ id }) => id === "inconnu")!.production
-      .companions.shorts.items;
-
-    expect(
-      classifySearchFeed({
-        search: {
-          results: widened.production.search.results,
-          leads: [
-            {
-              type: "patronyme",
-              id: "PAT_TCHICAYA",
-              name: "Tchicaya",
-              similarity: 0.5,
-            },
-          ],
-        },
-        companions: {
-          ...widened.production.companions,
-          shorts: {
-            count: 1,
-            items: [{ ...short, match: { relation: "word", word: "zombie" } }],
-          },
-        },
-        subjects: [],
       })
     ).toBe("widened");
   });

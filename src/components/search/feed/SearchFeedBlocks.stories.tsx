@@ -6,13 +6,7 @@ import { FichesBlock } from "@/components/search/feed/FichesBlock";
 import { FurtherBlock } from "@/components/search/feed/FurtherBlock";
 import { LensesBlock } from "@/components/search/feed/LensesBlock";
 import { OwedBlock } from "@/components/search/feed/OwedBlock";
-import {
-  PlatesBlock,
-  type FeedPlateItem,
-} from "@/components/search/feed/PlatesBlock";
-import { QuizBlock } from "@/components/search/feed/QuizBlock";
 import { SearchFeedSectionHeading } from "@/components/search/feed/SearchFeedSectionHeading";
-import { ShortsBlock } from "@/components/search/feed/ShortsBlock";
 import { VerdictBlock } from "@/components/search/feed/VerdictBlock";
 import {
   FEED_CASES,
@@ -41,42 +35,10 @@ function fixture(id: FeedCaseId) {
 
 const mande = fixture("mande");
 const peul = fixture("peul");
-const ekpeye = fixture("ekpeye");
 const introuvable = fixture("introuvable");
 const inconnu = fixture("inconnu");
 
-// The fixtures point at board mock-up files that Storybook does not serve;
-// these are real files under `public/`, so the blocks show an image.
-const POSTER_SRC = "/images/discoveries/videos/mande-nest-pas-un-peuple.jpg";
-const ILLUSTRATION_SRC = "/images/anecdotes/bambara-refus.jpg";
-
-const mandeCompanions = mande.production.companions;
 const mandePresentation = mande.board.presentation;
-
-const shortItems = mandeCompanions.shorts.items.map((item) => ({
-  ...item,
-  poster: { ...item.poster, src: POSTER_SRC },
-}));
-
-const plateItems: FeedPlateItem[] =
-  mandePresentation.plates.order.flatMap<FeedPlateItem>((id) => {
-    const anecdote = mandeCompanions.anecdotes.items.find(
-      (item) => item.id === id
-    );
-    if (anecdote) {
-      return [
-        {
-          type: "anecdote" as const,
-          ...anecdote,
-          illustration: { ...anecdote.illustration, src: ILLUSTRATION_SRC },
-        },
-      ];
-    }
-    const proverb = mandeCompanions.proverbs.items.find(
-      (item) => item.id === id
-    );
-    return proverb ? [{ type: "proverb" as const, ...proverb }] : [];
-  });
 
 const contributionTarget = {
   type: "languageFamily",
@@ -85,8 +47,6 @@ const contributionTarget = {
   fieldPath: "naming",
   fieldLabel: "Les noms",
 };
-
-const noop = () => {};
 
 // Same wrapper classes as `SearchFeedFrame`'s inner shell, so a block sits on
 // the page ground with the page's accent and gutters. `dark` goes on that same
@@ -177,10 +137,8 @@ function LensesDemo() {
       active={active}
       onChange={setActive}
       lenses={[
+        { id: "timeline", label: "Histoire du nom" },
         { id: "all", label: "Tout" },
-        { id: "shorts", label: "Shorts", count: 6 },
-        { id: "stories", label: "Récits", count: 3 },
-        { id: "quiz", label: "Jeux", count: 1 },
         { id: "fiches", label: "Fiches", count: 4 },
       ]}
     />
@@ -213,77 +171,6 @@ export const AppellationsMarked: Story = {
     <AppellationsBlock reviewed {...peul.board.presentation.appellations} />
   ),
 };
-
-// @req REQ-180
-export const Shorts: Story = {
-  render: () => (
-    <ShortsBlock
-      reviewed
-      items={shortItems}
-      title={mandePresentation.shorts.title}
-      subtitle={mandePresentation.shorts.subtitle}
-    />
-  ),
-};
-
-// @req REQ-180
-export const ShortsDesktop: Story = atDesktop(Shorts);
-
-// @req REQ-180
-export const ShortsNight: Story = atNight(Shorts);
-
-/** Ekpeye — no short exists yet, so the shelf says so and invites one. */
-// @req REQ-180
-export const ShortsEmptySlot: Story = {
-  render: () => (
-    <ShortsBlock
-      reviewed
-      items={ekpeye.production.companions.shorts.items.map((item) => ({
-        ...item,
-        poster: { ...item.poster, src: POSTER_SRC },
-      }))}
-      {...ekpeye.board.presentation.shorts}
-      emptySlot={ekpeye.board.presentation.shorts.emptySlot}
-      contributionTarget={{ ...contributionTarget, id: "ekpeye" }}
-    />
-  ),
-};
-
-// @req REQ-180
-export const Plates: Story = {
-  render: () => (
-    <PlatesBlock
-      reviewed
-      items={plateItems}
-      title={mandePresentation.plates.title}
-    />
-  ),
-};
-
-// @req REQ-180
-export const PlatesDesktop: Story = atDesktop(Plates);
-
-// @req REQ-180
-export const PlatesNight: Story = atNight(Plates);
-
-// @req REQ-180
-export const Quiz: Story = {
-  render: () => (
-    <QuizBlock
-      reviewed
-      question={mandeCompanions.quiz.item}
-      selectedOption={null}
-      onSelectOption={noop}
-      onValidate={noop}
-      language="fr"
-      questionCountLabel={mandePresentation.quiz.questionCountLabel}
-      allHref="#quiz"
-    />
-  ),
-};
-
-// @req REQ-180
-export const QuizNight: Story = atNight(Quiz);
 
 // @req REQ-180
 export const Fiches: Story = {
@@ -395,9 +282,8 @@ export const FurtherNight: Story = atNight(Further);
 export const SectionHeading: Story = {
   render: () => (
     <SearchFeedSectionHeading
-      title="Les shorts"
-      subtitle="Chacun répond à « D'où vient le nom… ? » en moins d'une minute."
-      action={<a href="#tout">Tout voir →</a>}
+      title="Les fiches trouvées"
+      action={<a href="#fiches">Fiches →</a>}
     />
   ),
 };

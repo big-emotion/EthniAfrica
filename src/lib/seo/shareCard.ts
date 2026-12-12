@@ -54,14 +54,14 @@ export const SHARE_CARD_SIZE = { width: 1200, height: 630 } as const;
  * is how the site card ended up in a generic grotesque while every page of
  * the site is set in Fraunces.
  *
- * They live under the comparison route because that is the route that first
- * needed them. Left there on purpose: moving a subset means re-checking its
- * glyph coverage, and the coverage is the thing that is easy to break
- * silently — the subsets carry 222 and 230 glyphs, enough for French
- * including the typographic apostrophe and the guillemets, and not obviously
- * enough for anything else.
+ * They lived under the comparison route, the first that needed them, and
+ * moved here byte for byte when ETNI-2205 removed it. Copied, never
+ * re-subset: a new subset means re-checking its glyph coverage, which is the
+ * thing that is easy to break silently — the subsets carry 222 and 230
+ * glyphs, enough for French including the typographic apostrophe and the
+ * guillemets, and not obviously enough for anything else.
  */
-const FONT_DIR = "src/app/[lang]/comparer/_fonts";
+const FONT_DIR = "src/lib/seo/_fonts";
 
 function readFontFile(fileName: string): Buffer {
   return fs.readFileSync(path.join(process.cwd(), FONT_DIR, fileName));

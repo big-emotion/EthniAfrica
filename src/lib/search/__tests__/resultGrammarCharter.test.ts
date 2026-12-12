@@ -19,7 +19,6 @@ const MANIFEST_PATH = path.join(MOCKUP_DIR, "manifest.json");
 
 const SCREENS = [
   "peul",
-  "peul-shorts",
   "lingala",
   "bantou",
   "congo",
@@ -31,7 +30,7 @@ interface ManifestEntry {
   case: (typeof SCREENS)[number];
   file: string;
   query: string;
-  lens: "all" | "shorts";
+  lens: "all";
   blocks: FeedBlockId[];
 }
 
@@ -59,7 +58,7 @@ describe("the generated answer-page charter", () => {
   // The manifest is the structural authority, so its matrix is exact: a new or
   // missing screen is a contract change rather than an incidental file.
   // @req REQ-178
-  it("holds exactly the seven validated screens, each backed by a file", () => {
+  it("holds exactly the six validated screens, each backed by a file", () => {
     const manifest = loadManifest();
 
     expect(manifest.schemaVersion).toBe(2);
@@ -141,13 +140,5 @@ describe("the generated answer-page charter", () => {
 
     expect(word).not.toContain("fiche-link");
     expect(word).not.toContain("answer-where");
-  });
-
-  // The filters replace the answer rather than add to it.
-  // @req REQ-178
-  it("shows a filter as the filters and its shelf, with no answer block", () => {
-    const shorts = entry("peul-shorts").blocks;
-
-    expect(shorts).toEqual(["lenses", "shorts"]);
   });
 });

@@ -13,14 +13,11 @@ import { ThemeProvider } from "next-themes";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { HEADER_RETRACTED_ATTRIBUTE } from "@/hooks/use-header-reveal";
 import { ModuleAvailabilityProvider } from "@/components/hubs/ModuleAvailabilityProvider";
-import { DossierMenuProvider } from "@/components/dossiers/DossierMenuProvider";
-import { getDossierMenuEntries } from "@/lib/dossiers/menu";
 import { PRODUCT_NAME } from "@/lib/brand";
 import { getTranslation } from "@/lib/translations";
 import {
   ACCESS_MODE_LABELS,
   ACCESS_MODES,
-  RUBRIC_FILED_AXES,
   getNavModules,
 } from "@/lib/hubs/moduleRegistry";
 import {
@@ -37,7 +34,7 @@ vi.mock("next/navigation", () => ({
   useRouter: () => ({ push: vi.fn() }),
 }));
 
-// Set the browser width to the desktop branch so the three axis triggers are painted and
+// Set the browser width to the desktop branch so the axis triggers are painted and
 // the burger is not. The burger is therefore reached by test id — an
 // element behind `display: none` computes an empty accessible name, so a
 // role+name query cannot see it. Which branch a real width paints is
@@ -49,17 +46,6 @@ const t = getTranslation("fr");
 // Most cases render with no resolved availability, which is the state
 // Storybook and any tree without the server layout are in: the header falls
 // back to the declared half. The cases that care pass a map.
-/**
- * The real corpus, not a fixture.
- *
- * The dossiers reach the header through a provider the `[lang]` layout fills
- * from disk, so a header rendered without one shows the axis's three surfaces
- * and no dossier — which is a legitimate state (Storybook sits in it) but not
- * the one the panel assertions are about. Reading the corpus keeps these tests
- * describing what a reader meets rather than what a fixture invented.
- */
-const dossierMenu = getDossierMenuEntries("fr");
-
 const renderHeader = (
   props: Partial<React.ComponentProps<typeof SiteHeader>> = {},
   availability: ModuleAvailabilityMap | null = null
@@ -67,9 +53,7 @@ const renderHeader = (
   render(
     <ThemeProvider attribute="class">
       <ModuleAvailabilityProvider value={availability}>
-        <DossierMenuProvider value={dossierMenu}>
-          <SiteHeader language="fr" {...props} />
-        </DossierMenuProvider>
+        <SiteHeader language="fr" {...props} />
       </ModuleAvailabilityProvider>
     </ThemeProvider>
   );
@@ -128,54 +112,70 @@ describe("SiteHeader — the way back to the top", () => {
   });
 });
 
-describe("SiteHeader — Découvertes destination", () => {
-  // @req REQ-156
-  it("provides the standalone route in both the wide bar and the narrow tray", () => {
+// The sections ETNI-2205 removed. Spelled out rather than read from the
+// redirect table, so emptying that table cannot also empty this check.
+const REMOVED_SECTION_PATHS = [
+  "/fr/decouvertes",
+  "/fr/dossiers",
+  "/fr/jeux",
+  "/fr/comparer",
+  "/fr/atlas/appellations",
+  "/fr/fonds-decran",
+];
+
+const removedSectionLinksIn = (scope: HTMLElement) =>
+  within(scope)
+    .queryAllByRole("link")
+    .map((link) => link.getAttribute("href") ?? "")
+    .filter((href) =>
+      REMOVED_SECTION_PATHS.some(
+        (removed) => href === removed || href.startsWith(`${removed}/`)
+      )
+    );
+
+/**
+ * The discoveries, the articles, the games, the comparator, the appellations
+ * index and the wallpapers are gone (ETNI-2205). A header entry to any of
+ * them would only land the reader on a redirect.
+ */
+describe("SiteHeader — no way into a removed section", () => {
+  // @req REQ-114
+  it("links to none of them from the bar or any open panel", () => {
     renderHeader();
-    expect(screen.getByTestId("site-discoveries-link")).toHaveAttribute(
-      "href",
-      "/fr/decouvertes"
+
+    expect(screen.getAllByRole("link").length).toBeGreaterThan(0);
+    expect(removedSectionLinksIn(screen.getByTestId("site-header"))).toEqual(
+      []
     );
-    fireEvent.click(screen.getByTestId(BURGER));
-    expect(screen.getByTestId("site-discoveries-tray-link")).toHaveAttribute(
-      "href",
-      "/fr/decouvertes"
-    );
-    const css = headerStyleSheet();
-    expect(css).toContain("@media (min-width: 1200px)");
+    for (const axis of ACCESS_MODES) {
+      fireEvent.click(trigger(ACCESS_MODE_LABELS[axis]));
+      expect(within(panel()).getAllByRole("link").length).toBeGreaterThan(0);
+      expect(removedSectionLinksIn(panel())).toEqual([]);
+    }
   });
 
-  // It used to be a bold underlined word parked beside the search and theme
-  // discs, so it read as a utility rather than as a place. It takes the axes'
-  // pill; its seed is neutral because a hue in this row teaches an axis, and it
-  // has no caret because it opens nothing.
-  // @req REQ-156
-  it("draws Découvertes in the axes' own pill without claiming a fourth axis", () => {
+  // @req REQ-114
+  it("links to none of them from the tray, every fold open", () => {
     renderHeader();
-    const entries = screen.getByRole("group", { name: "Points d'entrée" });
-    const link = within(entries).getByTestId("site-discoveries-link");
-
-    expect(link.querySelector(".sh-axis-pill .sh-seed")).toBeInTheDocument();
-    expect(link.querySelector(".sh-caret")).toBeNull();
-    expect(link.className).not.toMatch(/afh-accent-/);
-    expect(within(entries).getAllByRole("button")).toHaveLength(3);
-    expect(
-      declarationsFor(
-        '\\.sh-axis-link\\[aria-current="page"\\] \\.sh-axis-pill'
-      )
-    ).toMatch(/border-color/);
 
     fireEvent.click(screen.getByTestId(BURGER));
-    const row = screen.getByTestId("site-discoveries-tray-link");
-    expect(row).toHaveClass("sh-fold-trigger");
-    expect(row.querySelector(".sh-seed")).toBeInTheDocument();
-    expect(declarationsFor("\\.sh-dest-row")).not.toMatch(/background/);
+    const tray = screen.getByRole("dialog");
+    for (const axis of ACCESS_MODES) {
+      fireEvent.click(
+        within(tray).getByRole("button", {
+          name: new RegExp(ACCESS_MODE_LABELS[axis]),
+        })
+      );
+    }
+
+    expect(within(tray).getAllByRole("link").length).toBeGreaterThan(0);
+    expect(removedSectionLinksIn(tray)).toEqual([]);
   });
 });
 
-describe("SiteHeader — three intentions, not ten modules (atlas charter §3)", () => {
+describe("SiteHeader — intentions, not modules (atlas charter §3)", () => {
   // @req REQ-114
-  it("offers exactly the three access modes as entry points", () => {
+  it("offers exactly the access modes as entry points", () => {
     renderHeader();
 
     const entries = within(
@@ -184,8 +184,6 @@ describe("SiteHeader — three intentions, not ten modules (atlas charter §3)",
 
     expect(entries.map((button) => button.textContent)).toEqual([
       ACCESS_MODE_LABELS.atlas,
-      ACCESS_MODE_LABELS.dossiers,
-      ACCESS_MODE_LABELS.jeux,
     ]);
   });
 
@@ -274,10 +272,9 @@ describe("SiteHeader — the panel behind the click (REQ-114)", () => {
     // destination, full name and availability contract under the access mode.
     //
     // A module in preparation is listed and named like the rest and carries
-    // no destination at all — the Bientôt row. Explorer holds one since
-    // Appellations moved onto it, so the destination is asserted against the
-    // same predicate the header itself renders from rather than against the
-    // assumption that every module on this axis is offered.
+    // no destination at all — the Bientôt row. The destination is asserted
+    // against the same predicate the header itself renders from rather than
+    // against the assumption that every module on this axis is offered.
     for (const navModule of getNavModules("atlas")) {
       const entry = within(panel()).getByTestId(
         `site-nav-module-${navModule.id}`
@@ -328,24 +325,6 @@ describe("SiteHeader — the panel behind the click (REQ-114)", () => {
       "false"
     );
     expect(screen.queryByTestId("site-megapanel")).not.toBeInTheDocument();
-  });
-
-  // @req REQ-114
-  it("swaps to another axis without closing first", () => {
-    renderHeader();
-
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.dossiers));
-
-    expect(trigger(ACCESS_MODE_LABELS.atlas)).toHaveAttribute(
-      "aria-expanded",
-      "false"
-    );
-    expect(trigger(ACCESS_MODE_LABELS.dossiers)).toHaveAttribute(
-      "aria-expanded",
-      "true"
-    );
-    expect(panel()).toHaveTextContent(t.hubs.dossiers.menuBlurb);
   });
 
   // The mockup has no router; in a SPA the panel would otherwise survive the
@@ -403,7 +382,7 @@ describe("SiteHeader — the panel behind the click (REQ-114)", () => {
 });
 
 /**
- * About and the doctrine were listed under Comprendre, which promised a way
+ * About and the doctrine were once listed under an axis, which promised a way
  * into the corpus and delivered two pages about the project. An access mode
  * is a reading intention, so neither is filed on one any more and the header
  * — which is generated from the registry — stops naming them. The footer's
@@ -411,10 +390,10 @@ describe("SiteHeader — the panel behind the click (REQ-114)", () => {
  */
 describe("SiteHeader — the project pages are not an axis (REQ-132)", () => {
   // @req REQ-132
-  it("names neither About nor the doctrine under Comprendre", () => {
+  it("names neither About nor the doctrine in an axis panel", () => {
     renderHeader();
 
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.dossiers));
+    fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
 
     expect(
       within(panel()).queryByTestId("site-nav-module-about")
@@ -432,7 +411,7 @@ describe("SiteHeader — the project pages are not an axis (REQ-132)", () => {
     const tray = screen.getByRole("dialog");
     fireEvent.click(
       within(tray).getByRole("button", {
-        name: new RegExp(ACCESS_MODE_LABELS.dossiers),
+        name: new RegExp(ACCESS_MODE_LABELS.atlas),
       })
     );
 
@@ -450,50 +429,11 @@ describe("SiteHeader — keyboard contract (atlas charter §3)", () => {
   it("closes on Escape and hands the focus back to the trigger", () => {
     renderHeader();
 
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.jeux));
+    fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
     fireEvent.keyDown(document, { key: "Escape" });
 
     expect(screen.queryByTestId("site-megapanel")).not.toBeInTheDocument();
-    expect(trigger(ACCESS_MODE_LABELS.jeux)).toHaveFocus();
-  });
-
-  // @req REQ-114
-  it("moves between axes with the arrow keys, wrapping at both ends", () => {
-    renderHeader();
-
-    trigger(ACCESS_MODE_LABELS.atlas).focus();
-    fireEvent.keyDown(trigger(ACCESS_MODE_LABELS.atlas), {
-      key: "ArrowRight",
-    });
-    expect(trigger(ACCESS_MODE_LABELS.dossiers)).toHaveFocus();
-
-    fireEvent.keyDown(trigger(ACCESS_MODE_LABELS.dossiers), {
-      key: "ArrowLeft",
-    });
     expect(trigger(ACCESS_MODE_LABELS.atlas)).toHaveFocus();
-
-    fireEvent.keyDown(trigger(ACCESS_MODE_LABELS.atlas), {
-      key: "ArrowLeft",
-    });
-    expect(trigger(ACCESS_MODE_LABELS.jeux)).toHaveFocus();
-  });
-
-  // An open panel follows the focus, so arrowing along the bar reads the
-  // axes rather than making the reader re-open each one.
-  // @req REQ-114
-  it("carries an open panel along with the arrow keys", () => {
-    renderHeader();
-
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
-    fireEvent.keyDown(trigger(ACCESS_MODE_LABELS.atlas), {
-      key: "ArrowRight",
-    });
-
-    expect(trigger(ACCESS_MODE_LABELS.dossiers)).toHaveAttribute(
-      "aria-expanded",
-      "true"
-    );
-    expect(panel()).toHaveTextContent(t.hubs.dossiers.menuBlurb);
   });
 });
 
@@ -507,24 +447,6 @@ describe("SiteHeader — what the corpus does not have (REQ-106)", () => {
       for (const link of within(panel()).getAllByRole("link")) {
         expect(link.getAttribute("href")).toMatch(/^\/fr\//);
       }
-    }
-  });
-
-  // @req REQ-106
-  it("renders an unbuilt module as an unfocusable Bientôt entry", () => {
-    renderHeader();
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.jeux));
-
-    const unbuilt = getNavModules("jeux").filter(
-      (navModule) => getModuleHref(navModule, "fr") === null
-    );
-
-    for (const navModule of unbuilt) {
-      const entry = screen.getByTestId(`site-nav-module-${navModule.id}`);
-      expect(entry).toHaveTextContent(t.hubs.unavailableLabel);
-      expect(entry).toHaveAttribute("aria-disabled", "true");
-      expect(entry).toHaveAttribute("tabindex", "-1");
-      expect(entry.tagName).not.toBe("A");
     }
   });
 });
@@ -546,136 +468,57 @@ describe("SiteHeader — reachable and mature are two questions (atlas charter �
     expect(entry.tagName).not.toBe("A");
   };
 
-  /**
-   * The Articles axis lists three destinations and promises nothing else: the
-   * listing, then the two retained collections, every one of them a link.
-   * The old dossier surfaces are withdrawn from the menu, so no row reads
-   * Bientôt here.
-   */
-  // @req REQ-106
-  it("lists the three Articles destinations as links, none of them inert", () => {
-    renderHeader();
-
-    fireEvent.click(screen.getByTestId(BURGER));
-    const tray = screen.getByRole("dialog");
-    fireEvent.click(
-      within(tray).getByRole("button", {
-        name: new RegExp(ACCESS_MODE_LABELS.dossiers),
-      })
-    );
-
-    const entries = within(tray).getAllByTestId(/^site-nav-module-/);
-    expect(entries.map((entry) => entry.getAttribute("data-testid"))).toEqual([
-      "site-nav-module-articles",
-      "site-nav-module-anecdotes",
-      "site-nav-module-proverbes",
-    ]);
-    for (const entry of entries) {
-      expect(entry.tagName).toBe("A");
-      expect(entry).not.toHaveTextContent(t.hubs.unavailableLabel);
-    }
-    expect(
-      within(tray).getByTestId("site-nav-module-articles")
-    ).toHaveAttribute("href", getLocalizedRoute("fr", "dossiersHub"));
-  });
-
-  // The panel's own title is the way to the hub, whatever the rubrics below
-  // it happen to be showing.
+  // The panel is flat: cards only, no rubric headings above them.
   // @req REQ-114
-  it("opens the dossiers hub from the panel title", () => {
+  it("draws the atlas panel flat", () => {
     renderHeader();
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.dossiers));
 
-    expect(
-      within(panel()).getByRole("link", { name: "Articles" })
-    ).toHaveAttribute("href", getLocalizedRoute("fr", "dossiersHub"));
-  });
-
-  // The panel is flat like its neighbours: three cards, no rubric headings.
-  // @req REQ-114
-  it("draws the Articles panel flat, with the three destinations and no rubric headings", () => {
-    renderHeader();
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.dossiers));
-
+    fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
     expect(
       within(panel()).queryAllByRole("heading", { level: 3 })
     ).toHaveLength(0);
-    expect(within(panel()).getAllByTestId(/^site-nav-module-/)).toHaveLength(3);
-    expect(panel()).not.toHaveTextContent(t.hubs.unavailableLabel);
-  });
-
-  // The tray badge counts the three destinations the fold opens onto.
-  // @req REQ-114
-  it("counts the three destinations in the tray badge", () => {
-    renderHeader();
-    fireEvent.click(screen.getByTestId(BURGER));
-    const tray = screen.getByRole("dialog");
-    const fold = within(tray).getByRole("button", {
-      name: new RegExp(ACCESS_MODE_LABELS.dossiers),
-    });
-    fireEvent.click(fold);
-
-    expect(fold).toHaveTextContent("3");
-    expect(within(tray).getAllByTestId(/^site-nav-module-/)).toHaveLength(3);
-  });
-
-  // Jouer and the atlas are untouched: both declare no rubric filing, so the
-  // panel that shipped for them is the panel they keep.
-  // @req REQ-120
-  it("leaves the atlas and jouer panels flat", () => {
-    renderHeader();
-
-    for (const axis of ["atlas", "jeux"] as const) {
-      fireEvent.click(trigger(ACCESS_MODE_LABELS[axis]));
-      expect(
-        within(panel()).queryAllByRole("heading", { level: 3 })
-      ).toHaveLength(0);
-    }
   });
 
   /**
    * The half the header could not reach on its own — only the resolved map
-   * knows whether a table answered. Exercised on `quiz`, the one module that
-   * is both declared ready and backed by a table: every Comprendre module
-   * that reads one is now `draft`, and a draft module would short-circuit
-   * before the map was ever consulted, proving nothing about it.
+   * knows whether a table answered. Exercised on `pays`, a module declared
+   * ready and backed by a table, so the map is what decides.
    */
   // @req REQ-106
   it("withholds it from a ready module whose corpus came back empty", () => {
-    renderHeader({}, { quiz: false });
+    renderHeader({}, { pays: false });
 
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.jeux));
-    expectInert(entryFor("quiz"));
+    fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
+    expectInert(entryFor("pays"));
   });
 
   // @req REQ-106
   it("offers that same module once its corpus fills", () => {
-    renderHeader({}, { quiz: true });
+    renderHeader({}, { pays: true });
 
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.jeux));
-    const entry = entryFor("quiz");
+    fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
+    const entry = entryFor("pays");
     expect(entry.tagName).toBe("A");
-    expect(entry).toHaveAttribute("href", getLocalizedRoute("fr", "quiz"));
+    expect(entry).toHaveAttribute("href", getLocalizedRoute("fr", "countries"));
     expect(entry).not.toHaveTextContent(t.hubs.unavailableLabel);
   });
 
-  // The tray is the only navigation below 760px, so an invitation the panel
-  // withholds and the tray extends is the same disagreement on a phone.
+  // The tray is the only navigation below the breakpoint, so an invitation
+  // the panel withholds and the tray extends is the same disagreement on a
+  // phone.
   // @req REQ-106
   it("withholds it in the tray as well as in the panel", () => {
-    renderHeader({}, { noms: false });
+    renderHeader({}, { pays: false });
 
     fireEvent.click(screen.getByTestId(BURGER));
     const tray = screen.getByRole("dialog");
     fireEvent.click(
       within(tray).getByRole("button", {
-        name: new RegExp(ACCESS_MODE_LABELS.dossiers),
+        name: new RegExp(ACCESS_MODE_LABELS.atlas),
       })
     );
 
-    expect(
-      within(tray).queryByRole("link", { name: /Appellations/ })
-    ).not.toBeInTheDocument();
+    expectInert(within(tray).getByTestId("site-nav-module-pays"));
   });
 });
 
@@ -754,7 +597,7 @@ describe("SiteHeader — no language switch (REQ-140)", () => {
 
 describe("SiteHeader — the mobile tray (atlas charter §3)", () => {
   // @req REQ-114
-  it("opens a tray holding the same three axes", () => {
+  it("opens a tray holding the same axes", () => {
     renderHeader();
 
     fireEvent.click(screen.getByTestId(BURGER));
@@ -822,37 +665,16 @@ describe("SiteHeader — the mobile tray (atlas charter §3)", () => {
         })
       ).not.toHaveAttribute("href");
       const contracts = contractsFor(panel());
-      // Compared as a set: reading order is no longer the registry's on an
-      // axis filed under rubrics (REQ-120), and it is pinned there, by rubric,
-      // rather than smuggled into this assertion about destinations.
-      //
-      // Two things fill the dossiers axis — the four surfaces the registry
-      // declares, and the corpus the provider carries — so the expectation
-      // names both. It named only the registry until the dossiers left it.
-      //
-      // A subset on a filed axis, and the whole of it everywhere else: the
-      // panel shows one reading per rubric, so what it must never do is offer
-      // an entry the axis does not hold. That it shows the *right* one is the
-      // rubric suite's assertion, not this one.
-      const declared = new Set([
-        ...getNavModules(axis).map(
-          (navModule) => `site-nav-module-${navModule.id}`
-        ),
-        // The corpus dossiers ride only on an axis filed under rubrics; the
-        // Articles axis is flat since the old dossier surfaces were withdrawn.
-        ...(RUBRIC_FILED_AXES.includes(axis)
-          ? dossierMenu.map((entry) => `site-nav-module-${entry.id}`)
-          : []),
-      ]);
       const shown = contracts.map(({ testId }) => testId!);
       expect(shown.length).toBeGreaterThan(0);
-      for (const testId of shown) expect(declared).toContain(testId);
-      if (!RUBRIC_FILED_AXES.includes(axis)) {
-        expect(shown.sort()).toEqual([...declared].sort());
-      }
+      expect(shown.sort()).toEqual(
+        getNavModules(axis)
+          .map((navModule) => `site-nav-module-${navModule.id}`)
+          .sort()
+      );
       panelContracts.set(axis, contracts);
+      fireEvent.keyDown(document, { key: "Escape" });
     }
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.jeux));
 
     fireEvent.click(screen.getByTestId(BURGER));
     const tray = screen.getByRole("dialog");
@@ -902,27 +724,6 @@ describe("SiteHeader — the panel opens over the page, not through it", () => {
     fireEvent.click(trigger(ACCESS_MODE_LABELS.atlas));
 
     expect(declarationsFor("\\.sh-panel")).toMatch(/position:\s*absolute/);
-  });
-
-  /**
-   * The rubrics sit abreast, across the width of the bar.
-   *
-   * They were laid out as flowed CSS columns, which is what put Territoires
-   * and Économie under Organisation instead of beside it: a flowed column
-   * fills to its own height before starting the next, so the panel grew as
-   * tall as its tallest rubric and the last two rubrics fell below the first
-   * four. A grid of equal tracks has no such order — six rubrics, six tracks,
-   * one row — and now that a rubric is one card tall the rows it would wrap
-   * into on a narrow desktop cost a card-height each, not four.
-   */
-  // @req REQ-120
-  it("lays the rubrics out as one row of equal tracks", () => {
-    renderHeader();
-    fireEvent.click(trigger(ACCESS_MODE_LABELS.dossiers));
-
-    const filed = declarationsFor("\\.sh-grid-filed");
-    expect(filed).toMatch(/grid-template-columns:\s*repeat\(auto-fit,/);
-    expect(filed).not.toMatch(/column-width/);
   });
 });
 

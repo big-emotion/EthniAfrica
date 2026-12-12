@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 
-import { DossierLinks } from "@/components/dossiers/DossierLinks";
 import { FlagTarget } from "@/components/flags/FlagTarget";
 import { CountryParchment } from "@/components/country/CountryParchment";
 import { FicheTileChapter } from "@/components/fiche/FicheTileChapter";
@@ -103,12 +102,6 @@ export function CountryRecordView({
         <Section title={copy.sections.culture}>
           <FicheTileChapter
             tiles={countryCultureTiles(country.culture, language)}
-            language={language}
-          />
-          <DossierLinks
-            kind="country"
-            id={country.id}
-            section="culture"
             language={language}
           />
           <div data-testid="section-flag-target-culture" className="mt-3">

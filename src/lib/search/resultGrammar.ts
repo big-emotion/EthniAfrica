@@ -23,11 +23,9 @@ export type AnswerBlockId = (typeof ANSWER_BLOCKS)[number];
  * Canonical top-level order. « Tout » draws the filters, the six answer blocks
  * per subject, the fiche button and the invitation; `verdict` and
  * `appellations` open the pages that have no answer to give (unknown name,
- * misspelling, a relation browse). `shorts`, `plates`, `quiz` and `fiches`
- * are what the filters show — they left « Tout » when the answer became the
- * page. One exception, outside « Tout »: « Histoire du nom » shows one piece
- * made on the name as a row after the open name's end line (charter « What
- * left Tout », amended 2026-10-17); the shelf stays in the Shorts filter.
+ * misspelling, a relation browse). `fiches` is what the « Fiches » filter
+ * shows. The shorts, the stories and the quiz left with the discoveries and
+ * the games (ETNI-2205): the videos live on the networks only.
  */
 // @req REQ-180
 export const FEED_BLOCKS = [
@@ -36,9 +34,6 @@ export const FEED_BLOCKS = [
   "appellations",
   ...ANSWER_BLOCKS,
   "fiche-link",
-  "shorts",
-  "plates",
-  "quiz",
   "fiches",
   "owed",
   "further",

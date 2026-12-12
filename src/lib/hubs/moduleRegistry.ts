@@ -16,40 +16,33 @@ import type { PageType } from "@/lib/routing";
 // and returns an explanation crossing several fiches, Jouer takes nothing
 // and returns a result the machine produced.
 //
-// Two consequences of that rule are worth stating, because both were once
-// filed the other way:
+// One consequence of that rule is worth stating:
 //
-//   · "Appellations" sits under Explorer. It was moved out on the reading
-//     that it answers *why does this people carry this name* — a question.
-//     ETNI-1453 (DEC-038) settles it the other way: the name becomes a
-//     corpus entity with its own fiche, its own search-result kind and its
-//     own endpoint, so Appellations takes a name and returns a fiche,
-//     exactly like pays, peuples and familles.
 //   · Doctrine and À propos are on no axis at all. An access mode is a way
 //     into the *corpus*; those two pages describe the *project*, so filing
 //     them behind a reading intention promised a fiche and delivered a
 //     colophon. They are reached from the footer's "Le projet" rubric.
-export type AccessMode = "atlas" | "dossiers" | "jeux";
+//
+// ETNI-2205 removed the two other axes, Articles (`dossiers`) and Jouer
+// (`jeux`), with the discoveries: the site keeps only the pages that answer
+// « where does this name come from » (page value audit of 2026-12-01). The
+// type stays a union of one so the header, the footer and the hub keep
+// reading the axes from here rather than assuming there is only one.
+export type AccessMode = "atlas";
 
 // @req REQ-114
-export const ACCESS_MODES: AccessMode[] = ["atlas", "dossiers", "jeux"];
+export const ACCESS_MODES: AccessMode[] = ["atlas"];
 
 // @req REQ-114
 export const ACCESS_MODE_LABELS = {
   atlas: "Parcourir",
-  dossiers: "Articles",
-  jeux: "Jouer",
 } satisfies Record<AccessMode, string>;
 
 // One categorical accent per mode, from the CVD-validated four (color.css
-// §"Categorical accents"). Terre stays out: it is the fiche-level accent
-// for families, and reusing it for an axis would make the axis and the
-// entity read as the same scope.
+// §"Categorical accents").
 // @req REQ-114
 export const ACCENT_BY_ACCESS_MODE: Record<AccessMode, string> = {
   atlas: "afh-accent-ocre",
-  dossiers: "afh-accent-teal",
-  jeux: "afh-accent-perv",
 };
 
 // The Supabase table whose row count decides whether a "data" module is
@@ -60,124 +53,14 @@ export type ModuleDataSource =
   | "afrik_language_families"
   | "afrik_languages"
   | "afrik_patronymes"
-  | "afrik_people_names"
-  | "migration_events"
-  | "afrik_people_relations"
-  | "quiz_questions";
-
-// REQ-120 gave Jouer 11 games, and that many peers is past what a radial
-// layout can lay out and past what a reader takes in as a set. A shelf is
-// the intermediate level: the reader picks the corpus entity a game
-// questions, then the game. Two scope cuts since (games-charter.md §1) have
-// left two modules, `quiz` and `mercator`, each alone on its shelf — the
-// mechanism is kept because a returning game lands on a shelf without a
-// redesign.
-//
-// The filing criterion is the entity the question is *about*, not the table
-// the query reads. The two agree everywhere but one — "Range-le dans sa
-// famille" asks about a people and reads afrik_language_families — which is
-// why the shelf is declared rather than derived from `dataSource`. A
-// taxonomy the reader sees should not move because a query changed table.
-// `jeux-peuples` went with « Eux, ou les autres ? », the only game that ever
-// stood on it (charter §1). An empty shelf is a heading with nothing under
-// it, so the shelf is removed rather than left declared.
-//
-// The dossiers axis then grew from three modules to eleven without ever being
-// filed, and the header panel drew all eleven as one flat row — ten of them
-// wearing **Bientôt**, four of them about one country. A reader met the Congo
-// as the shape of the axis rather than as four of its readings.
-//
-// Its rubrics are the domain vocabulary the fiches already use on the reader —
-// `country.ts`'s culture block says Religions · Économie · Organisation ·
-// Relations — because a reader who has read one country fiche has already been
-// taught these words. The eight entries in `dossiers/themes.ts` are a
-// different organ and stay one: pairs of words (« Pouvoirs et territoires »)
-// that work as a filter on the hub and read as prose in a menu heading.
-export type ModuleGroupId =
-  | "dossiers-noms"
-  | "dossiers-organisation"
-  | "dossiers-religions"
-  | "dossiers-territoires"
-  | "dossiers-populations"
-  | "dossiers-economie"
-  | "jeux-pays"
-  | "jeux-quiz";
-
-/**
- * The order the shelves appear, and the whole of what the registry declares
- * about them.
- *
- * A shelf carries no label here. It used to, and the labels were French
- * literals in a file `check:copy-literals` does not exempt — tolerated only
- * because they predate the gate. Rubric names are reader-facing copy, so they
- * live where reader-facing copy lives, `i18n/copy/hubs.ts`.
- * Modules keep a registry `name` *and* a dictionary entry because theirs
- * predates the i18n move; a rubric is new, so it starts with one home and
- * cannot drift between two.
- */
-// @req REQ-120
-export const MODULE_GROUP_ORDER: readonly ModuleGroupId[] = [
-  "dossiers-noms",
-  "dossiers-organisation",
-  "dossiers-religions",
-  "dossiers-territoires",
-  "dossiers-populations",
-  "dossiers-economie",
-  "jeux-pays",
-  // The quiz questions the reader rather than the corpus, so it sits on no
-  // entity's shelf.
-  "jeux-quiz",
-];
-
-/**
- * The axes whose panel is filed under rubric headings.
- *
- * Declared rather than inferred from "does this axis have shelves", because
- * Jouer's two shelves hold one module each since the charter's scope cuts and
- * filing them would put a heading over a single card on a surface nobody asked
- * to change. Declared rather than written as `axis === "dossiers"` in the
- * header, because special-casing that axis in that file is exactly what left
- * it drawing a different navigation from its two neighbours.
- */
-// @req REQ-120
-export const RUBRIC_FILED_AXES: readonly AccessMode[] = [];
-
-/**
- * How many readings a rubric lists in the tray before it starts counting.
- *
- * A menu is not an index. The corpus behind a rubric is expected to reach the
- * hundreds — the atlas already holds 804 peoples behind one menu row — and a
- * tray that printed every record would put that list into the markup of every
- * page on the site.
- *
- * Four rather than three or five because four is what the tallest rubric holds
- * today, so the cap is armed and tested without changing what a reader
- * currently sees.
- */
-// @req REQ-120
-export const RUBRIC_MENU_LIMIT = 4;
-
-/**
- * How many readings a rubric lists in the panel.
- *
- * One, because the panel's constraint is height, not length: it hangs off a
- * pinned bar and every card it adds is a card the reader has to scroll a menu
- * to pass. At four it stood five card-heights tall and the six rubrics could
- * not sit abreast — the last two fell under the first four.
- *
- * A rubric is therefore a heading and a single reading, and the panel is one
- * row of them. What a rubric holds beyond that is the hub's to list; the tray,
- * which scrolls and is the phone's whole navigation, keeps `RUBRIC_MENU_LIMIT`.
- */
-// @req REQ-120
-export const RUBRIC_PANEL_LIMIT = 1;
+  | "afrik_people_relations";
 
 // Every module the registry declares is listed and linked. What a module
 // waits on is its corpus, never a switch:
 //
 // - "data": live once its backing table (dataSource) holds >= 1 row.
-// - "static": a page that exists whatever the corpus holds — search and the
-//   anecdotes render from code, so probing a table for them would only
+// - "static": a page that exists whatever the corpus holds — search renders
+//   from code, so probing a table for it would only
 //   invent a way for a working route to disappear.
 //
 // "flagged" and "unavailable" are gone. The first hid a built route behind
@@ -259,46 +142,7 @@ export interface HubModuleDefinition {
    * one machine and serve on another.
    */
   unlisted?: boolean;
-  /** A game under the Jouer hub, addressed as /fr/jeux/<gameSlug> rather than by PageType. Keeps PageType a closed union instead of growing a variant per game. */
-  gameSlug?: string;
-  /** Which shelf or rubric the module sits under — see ModuleGroupId. */
-  group?: ModuleGroupId;
-  /**
-   * How this module fills the home's hero slot, or absent if it cannot
-   * (REQ-115). See HeroPreviewKind.
-   *
-   * It names a shape and never holds a component, because this file is
-   * imported by server code — moduleAvailability's probe, and the home page
-   * itself — while a preview is a `dynamic(..., { ssr: false })` island,
-   * which Next permits only inside a Client Component. Two switches read
-   * this: loadHeroPreview resolves the data, HeroModuleStage renders it.
-   *
-   * It declares the shape a module *can* render, not that the home band
-   * will open on it: which of those shapes the band accepts is
-   * `HERO_SLOT_KINDS` (heroRotation.ts), and games are deliberately not
-   * among them.
-   */
-  heroable?: HeroPreviewKind;
 }
-
-/**
- * The shapes a hero preview comes in (REQ-115).
- *
- * - "globe": the textured globe, self-contained, no corpus behind it.
- * - "game": the play loop itself, rounds built server-side exactly as
- *   /fr/jeux/[jeu] builds them. One branch covers every game the registry
- *   declares.
- * - "migration-paths": the sourced events drawn on the Africa basemap.
- * - "family-crown": the linguistic families laid out in a radial crown,
- *   each weighted by the peoples it holds.
- *
- * With strictNullChecks off a switch missing a case returns undefined and
- * compiles clean, so exhaustiveness over this union is a test's job, not
- * the compiler's — see HeroModuleStage's own suite.
- */
-// @req REQ-115
-export type HeroPreviewKind =
-  "globe" | "game" | "migration-paths" | "family-crown";
 
 // @req REQ-114
 export const MODULE_DEFINITIONS: HubModuleDefinition[] = [
@@ -340,7 +184,6 @@ export const MODULE_DEFINITIONS: HubModuleDefinition[] = [
     editorialReadiness: "ready",
     dataSource: "afrik_language_families",
     corpusNoun: "Familles linguistiques",
-    heroable: "family-crown",
   },
   // Filed directly after familles: a language is the next rung down the
   // AFRIK hierarchy (famille → langue → peuple → pays), and a reader who
@@ -358,7 +201,7 @@ export const MODULE_DEFINITIONS: HubModuleDefinition[] = [
   },
   // The fifth nominal entry point: a patronyme is the naming *system* a person
   // is named under, distinct from the autonyms and exonyms a people carries
-  // (the `noms` module below). Filed on the same axis because both take a name
+  // (the appellations). Filed on the same axis because both take a name
   // and return a fiche, which is the atlas's rule, but kept on a separate id so
   // neither shadows the other (ETNI-1801).
   //
@@ -396,212 +239,6 @@ export const MODULE_DEFINITIONS: HubModuleDefinition[] = [
     name: "Recherche libre",
     accessMode: "atlas",
     page: "search",
-    availability: "static",
-    editorialReadiness: "ready",
-  },
-  // Last, and out of the menu — see `unlisted` on HubModuleDefinition for the
-  // measurement that put it there.
-  //
-  // A reader does not arrive wanting to browse three thousand attested name
-  // forms; they arrive holding one form and wanting the people behind it. That
-  // is a lookup, and the organ for a lookup is the search field, not a menu row
-  // — except that the search does not index name records either
-  // (`SEARCH_RESULT_GROUPS`), which is the ticket this entry is waiting on and
-  // the thing that would make it useful. Until then it is reached from the plan
-  // du site and from the footer directory, as the glossary is.
-  //
-  // Its position is after `recherche` rather than beside the other name module
-  // because declaration order is also the accent walk: mid-list, it would leave
-  // a gap in a colour sequence no reader can see it leaving.
-  {
-    id: "noms",
-    name: "Appellations",
-    accessMode: "atlas",
-    page: "names",
-    availability: "data",
-    // The published people fiches feed the index directly: their autonyms,
-    // exonyms and attested variants give this route corpus-wide coverage, while
-    // ambiguous prose remains refused rather than guessed.
-    editorialReadiness: "ready",
-    dataSource: "afrik_people_names",
-    corpusNoun: "Appellations",
-    unlisted: true,
-  },
-  // ── THE DOSSIERS FREEZE ────────────────────────────────────────────────
-  //
-  // Every module on this axis but `anecdotes` is `draft`, and none of them is
-  // half-written: they are withdrawn while their editorial is reworked. What
-  // was reviewed and rejected is the *shape* of the reading — pages that
-  // arrive at a subject through a uniform scaffold of headings rather than
-  // through the subject itself, which is a structure no reader asked for.
-  //
-  // Two things follow, and they are one decision, not two:
-  //
-  //   · the hub and the menu list each module as the inert **Bientôt** card;
-  //   · the route behind it serves nothing (`isModulePublished`, moduleOffer).
-  //
-  // The second half is the one that did not exist before. `draft` used to dim
-  // an entry and leave its page readable by URL, so a dossier its editor had
-  // withdrawn was still served in full, indexed, and linkable from a fiche.
-  // A chip that says "Bientôt" over a page that answers 200 is a chip that
-  // lies, so readiness now governs the route as well as the row.
-  //
-  // Unfreezing a dossier is one word here — "draft" back to "ready" — and
-  // nothing else: the routes, the sitemap, the fiche cross-links and the two
-  // menus all read this field rather than a list of their own.
-  //
-  // ───────────────────────────────────────────────────────────────────────
-  //
-  // The anecdotes are the only module on this axis whose corpus is the repo
-  // rather than the database: the bank is a TypeScript constant, so there is
-  // no table for the availability probe to count and "static" is the honest
-  // answer. They stay `ready` through the freeze — short, sourced, and
-  // structurally unlike the long dossiers being reworked.
-  // First of the rubric, and not by seniority: it is the question the other
-  // three presuppose. The anecdotes bank is already onomastic by contract —
-  // "every fact here is about a *name*: who gave it, when, and what it was
-  // hiding" — and the colonial gaze is one answer to the same question. This
-  // dossier is where that question is put, so it opens the axis.
-  //
-  // `static` for the same reason the anecdotes are: the corpus behind it is
-  // the repository, not a table, so there is nothing for the availability
-  // probe to count and "static" is the honest answer.
-  {
-    // The Articles listing, first in the axis: the reader's direct way to the
-    // publications the site develops in text. It shares the /dossiers address
-    // with the old hub so no URL moves.
-    id: "articles",
-    group: "dossiers-noms",
-    name: "Tous les articles",
-    accessMode: "dossiers",
-    page: "dossiersHub",
-    availability: "static",
-    editorialReadiness: "ready",
-  },
-  {
-    id: "nommer",
-    group: "dossiers-noms",
-    name: "Qui a donné ce nom ?",
-    accessMode: "dossiers",
-    page: "nommer",
-    availability: "static",
-    // Withdrawn with the rest of the axis — see THE DOSSIERS FREEZE above.
-    // The five chapters are written and cited; what is being reworked is the
-    // shape of the reading, not its sourcing. Out of the Articles menu; the
-    // route stays withheld, not revived.
-    editorialReadiness: "draft",
-    unlisted: true,
-  },
-  {
-    id: "anecdotes",
-    group: "dossiers-noms",
-    name: "Anecdotes",
-    accessMode: "dossiers",
-    page: "anecdotes",
-    availability: "static",
-    editorialReadiness: "ready",
-  },
-  // The seven Realites dossiers are NOT here, and that is the point.
-  //
-  // Each used to be a module: an entry in this list, a PageType, two slugs, a
-  // glyph, two menu labels and two catalogue entries — nine edits across five
-  // files to publish one reading, and a menu that grew a row per dossier. A
-  // module is a *surface* of the axis; a dossier is a record of the corpus,
-  // like a people or a country. The atlas already draws that line: one menu row
-  // for `peuples`, and 804 peoples behind it.
-  //
-  // They now live only in dataset/source/afrik/dossiers, declare their own
-  // rubric and readiness, and reach the menu through `getDossierMenuEntries`.
-  // What stays declared outside the corpus is the fr/en slug pair in
-  // routing.ts, because middleware runs on the edge and cannot read the corpus
-  // off disk to translate an address.
-  //
-  // The four entries around this comment are the axis's real surfaces: a
-  // pillar with five routes of its own, a bank rendered from code, a map of
-  // sourced events, and a static page.
-  {
-    // Named for what the corpus actually holds — six sourced events, not a
-    // three-millennia timeline (ETNI-1198).
-    id: "frise",
-    group: "dossiers-populations",
-    name: "Premiers repères de migrations",
-    accessMode: "dossiers",
-    page: "migrations",
-    availability: "data",
-    // Six sourced events. The table is not empty, so no row count was ever
-    // going to hold this back — and six pins do not answer "d'où
-    // viennent-ils". Readiness is the only field that can say so.
-    editorialReadiness: "draft",
-    // Withdrawn from the Articles menu with the rest of the old dossier
-    // surfaces; the route and the hero preview stay.
-    unlisted: true,
-    dataSource: "migration_events",
-    heroable: "migration-paths",
-  },
-  {
-    // Reached only from the header's flat link list before the three axes
-    // replaced it. It answers "where does what I am reading come from",
-    // which is Comprendre's filing rule, so it belongs on the axis rather
-    // than in a utility row beside it.
-    id: "regards-colonisation",
-    group: "dossiers-organisation",
-    name: "Regards : colonisation et résistances",
-    accessMode: "dossiers",
-    page: "colonization",
-    availability: "static",
-    // Static, so it has no table whose emptiness could have spoken for it:
-    // before this field the page was structurally incapable of being marked
-    // in preparation, whatever state its sections were in.
-    editorialReadiness: "draft",
-    unlisted: true,
-  },
-  // Jouer: the quiz keeps its own route; every other entry is a game the
-  // hub reaches by slug. comparer and liens keep the ids they shipped with
-  // as "Bientôt" placeholders — the surfaces they stood in for now exist,
-  // so absorbing them beats leaving two dead entries beside the live ones.
-  {
-    id: "quiz",
-    group: "jeux-quiz",
-    name: "Le quiz",
-    accessMode: "jeux",
-    page: "quiz",
-    // Read from its own bank, like every other data module reads its table.
-    // It used to hang from `NEXT_PUBLIC_FEATURE_QUIZ`, which meant a built
-    // route no reader could reach and a hub entry that quietly vanished.
-    availability: "data",
-    editorialReadiness: "ready",
-    dataSource: "quiz_questions",
-  },
-  {
-    id: "mercator",
-    group: "jeux-pays",
-    name: "La projection de Mercator",
-    accessMode: "jeux",
-    page: null,
-    gameSlug: "mercator",
-    availability: "data",
-    editorialReadiness: "ready",
-    dataSource: "afrik_countries",
-    // The one game whose hero preview is not its play loop. The home globe
-    // *is* this game's lesson stated without a question — "chaque pastille
-    // retrouve sa surface réelle" — and it is the band the home has always
-    // opened on. The chip still sends a reader to the game itself.
-    heroable: "globe",
-  },
-  // A second bank rendered from code, `static` and `ready` for the anecdotes'
-  // reasons, and filed beside them under names: every entry is attributed to
-  // the people or language that says it, or states that no source names one.
-  //
-  // Declared last rather than after `anecdotes` because accents are walked by
-  // position (`accentForModule`): an insertion mid-list would repaint the four
-  // modules after it. Shelves are filtered by group, so it still sits second
-  // in the Noms rubric.
-  {
-    id: "proverbes",
-    group: "dossiers-noms",
-    name: "Proverbes",
-    accessMode: "dossiers",
-    page: "proverbs",
     availability: "static",
     editorialReadiness: "ready",
   },

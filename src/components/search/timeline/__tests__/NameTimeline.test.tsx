@@ -557,35 +557,6 @@ describe("NameTimeline — from the searched name to the self-name (brief 11)", 
     expect(handOff()).not.toBeInTheDocument();
   });
 
-  // The video row belongs to the subject: it follows the hand-off, and stays
-  // after the end line when another name is open (approval record, decision 2).
-  // @req REQ-180
-  it("sets the subject's video after the hand-off, whichever name is open", () => {
-    render(
-      <NameTimeline
-        history={FULA}
-        searched="peul"
-        subjectType="people"
-        language="fr"
-        video={<p>Une vidéo</p>}
-      />
-    );
-    const video = () => screen.getByText("Une vidéo");
-
-    expect(
-      handOff()!.compareDocumentPosition(video()) &
-        Node.DOCUMENT_POSITION_FOLLOWING
-    ).toBeTruthy();
-
-    fireEvent.click(screen.getByRole("button", { name: "Fulɓe" }));
-    const end = screen.getByText(
-      "Fin de ce que nos recherches retracent pour le nom Fulɓe."
-    );
-    expect(
-      end.compareDocumentPosition(video()) & Node.DOCUMENT_POSITION_FOLLOWING
-    ).toBeTruthy();
-  });
-
   // @req REQ-198
   it("reports the open name, so the closing band can speak of it", () => {
     const onOpenNameChange = vi.fn();

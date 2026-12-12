@@ -13,8 +13,8 @@ import {
   getStaticPageRoute,
 } from "@/lib/routing";
 import { LOCALES } from "@/lib/locale";
-import { isModulePublished } from "@/lib/hubs/moduleOffer";
 import { resolveRelocatedPath, resolveRenamedModulePath } from "@/proxy";
+import { resolveRetiredSectionPath } from "@/lib/retiredSectionPaths";
 import { LIVE_ROUTES } from "../a11yRoutes";
 
 const require = createRequire(import.meta.url);
@@ -114,20 +114,20 @@ describe("browser quality-gate routes", () => {
   });
 
   /**
-   * `lhci collect` aborts the whole run on the first URL that fails to load,
-   * so one dead address does not cost one measurement — it costs every
-   * measurement after it. ETNI-1555 deleted the three axis landing pages
-   * while `/fr/atlas` was still first in the list.
+   * ETNI-2205 removed the side sections, whose addresses now answer with a
+   * 308. A gate following that redirect would attribute its budget to a page
+   * it does not name, so neither gate may keep one.
    */
-  // @req REQ-114
-  it("audits no retired axis landing page in either browser gate, in any locale", () => {
-    for (const locale of LOCALES) {
-      for (const page of ["atlasHub", "dossiersHub", "jeuxHub"] as const) {
-        const route = getLocalizedRoute(locale, page);
-
-        expect(lighthouseUrls, route).not.toContain(lighthouseUrl(route));
-        expect(axeRoutes, route).not.toContain(route);
-      }
+  // @req REQ-091
+  it("audits no address in a removed section in either browser gate", () => {
+    for (const url of lighthouseUrls) {
+      expect(resolveRetiredSectionPath(new URL(url).pathname), url).toBeNull();
+    }
+    for (const route of axeRoutes) {
+      expect(
+        resolveRetiredSectionPath(new URL(route, LIGHTHOUSE_ORIGIN).pathname),
+        route
+      ).toBeNull();
     }
   });
 
@@ -311,85 +311,17 @@ describe("browser quality-gate routes", () => {
     }
   });
 
-  /**
-   * The assertMatrix scopes its tighter budgets by URL pattern; a pattern
-   * that stops matching would hold the comparator to the looser site-wide
-   * budget in silence.
-   */
-  // @req REQ-141
-  it("gives the comparator routes their layout-shift and responsiveness budgets", () => {
-    for (const locale of LOCALES) {
-      const route = getLocalizedRoute(locale, "compare");
-      for (const url of [
-        lighthouseUrl(route),
-        lighthouseUrl(`${route}/peuples/PPL_A/PPL_B`),
-      ]) {
-        const scoped = entriesFor(url).filter(
-          (entry) => "max-potential-fid" in entry.assertions
-        );
-
-        expect(
-          scoped,
-          `${url} must fall under the comparator budget`
-        ).toHaveLength(1);
-        expect(scoped[0].assertions["cumulative-layout-shift"]).toEqual([
-          "error",
-          { maxNumericValue: 0.1 },
-        ]);
-        expect(scoped[0].assertions["max-potential-fid"]).toEqual([
-          "error",
-          { maxNumericValue: 250 },
-        ]);
-      }
-    }
-  });
-
   // @req REQ-141
   it("audits only French routes with axe, at the recorded count", () => {
     expect(
       axeRoutes.every((route) => route === "/fr" || route.startsWith("/fr/"))
     ).toBe(true);
-    // Nineteen while the dossiers are withdrawn; twenty-three when they
-    // return. Sixteen plus the two search-feed states added in ETNI-1966
-    // (an exact match and an unknown name — the bare search route audited
-    // only the empty state) plus Découvertes, where a production is played
-    // and which the Lighthouse gate now visits (ETNI-1970, REQ-181). The
-    // number is the wall clock of the one required check, and it is written
-    // out rather than derived so that adding a route is a decision taken
-    // here — a count computed from the list under test would agree with
-    // whatever that list happened to say.
-    const expectedRoutes =
-      19 +
-      (isModulePublished("nommer") ? 2 : 0) +
-      (isModulePublished("frise") ? 1 : 0) +
-      (isModulePublished("regards-colonisation") ? 1 : 0);
-
-    expect(axeRoutes.length).toBe(expectedRoutes);
-  });
-
-  // @req REQ-103 FR71 (Epic 10, Story 10.11 · ETNI-500)
-  it("audits the quiz journey in both browser gates with a blocking mobile Performance gate", () => {
-    for (const locale of LOCALES) {
-      const quiz = getLocalizedRoute(locale, "quiz");
-
-      expect(lighthouseUrls, `Lighthouse must audit ${quiz}`).toContain(
-        lighthouseUrl(quiz)
-      );
-      expect(axeRoutes, `axe must audit ${quiz}`).toContain(quiz);
-    }
-
-    for (const locale of LOCALES) {
-      const quiz = lighthouseUrl(getLocalizedRoute(locale, "quiz"));
-      const performance = entriesFor(quiz)
-        .map((entry) => entry.assertions["categories:performance"])
-        .filter(Boolean);
-
-      expect(
-        performance,
-        `${quiz} must carry a performance floor`
-      ).toHaveLength(1);
-      expect(performance[0][0], `${quiz} performance must block`).toBe("error");
-    }
+    // Thirteen since ETNI-2205 removed the appellations, comparer, quiz,
+    // anecdotes and discovery routes. The number is the wall clock of the one
+    // required check, and it is written out rather than derived so that
+    // adding a route is a decision taken here — a count computed from the
+    // list under test would agree with whatever that list happened to say.
+    expect(axeRoutes.length).toBe(13);
   });
 
   // The browser gates used to opt their test server into a bilingual mode;

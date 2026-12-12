@@ -1,7 +1,8 @@
 import type { SearchFeedCopy } from "@/lib/i18n/copy/searchFeed";
 
-export type FeedLensId =
-  "timeline" | "all" | "shorts" | "stories" | "quiz" | "fiches";
+// « Shorts », « Récits » and « Jeux » went with the discoveries and the games
+// (ETNI-2205). Whether « Fiches » stays alone is ETNI-2214's to decide.
+export type FeedLensId = "timeline" | "all" | "fiches";
 
 export interface FeedLens {
   id: FeedLensId;
@@ -16,7 +17,7 @@ export type FeedLensCounts = Record<CountedLensId, number> & {
   timeline?: number;
 };
 
-const LENS_ORDER = ["shorts", "stories", "quiz", "fiches"] as const;
+const LENS_ORDER = ["fiches"] as const;
 
 /**
  * The filters under the search field. « Tout » is the answer and is always

@@ -292,11 +292,12 @@ describe("middleware", () => {
         "/en/atlas/peoples/PPL_YORUBA/links",
         "/fr/atlas/peuples/PPL_YORUBA/liens",
       ],
-      ["/en/dossiers/naming/the-people", "/fr/dossiers/nommer/le-peuple"],
-      ["/en/games/mercator", "/fr/jeux/mercator"],
+      // A removed section (ETNI-2205) still costs one hop, not two.
+      ["/en/dossiers/naming/the-people", "/fr"],
+      ["/en/games/mercator", "/fr"],
       ["/en/legal-notice", "/fr/mentions-legales"],
       ["/en/atlas/persons/PER_X", "/fr/atlas/personnes/PER_X"],
-      ["/en/compare/peoples/PPL_A/PPL_B", "/fr/comparer/peuples/PPL_A/PPL_B"],
+      ["/en/compare/peoples/PPL_A/PPL_B", "/fr"],
       ["/en/about", "/fr/about"],
       ["/en/admin/dashboard", "/fr/admin/dashboard"],
     ])("redirects %s to %s permanently, in one hop", async (source, target) => {
@@ -338,14 +339,12 @@ describe("middleware", () => {
         ["/en/pays/zaf", "/fr/atlas/pays/zaf"],
         ["/es/pays/zaf", "/fr/atlas/pays/zaf"],
         ["/en/explorer/peuples/PPL_YORUBA", "/fr/atlas/peuples/PPL_YORUBA"],
-        ["/en/jouer/quiz", "/fr/jeux/quiz"],
+        // A removed section (ETNI-2205) still costs one hop, not two.
+        ["/en/jouer/quiz", "/fr"],
         ["/en/peuples-hub", "/fr/atlas/peuples"],
-        ["/en/dossiers/noms/PPL_YORUBA", "/fr/atlas/appellations/PPL_YORUBA"],
+        ["/en/dossiers/noms/PPL_YORUBA", "/fr"],
         ["/en/compte/inscription", "/fr/compte/connexion"],
-        [
-          "/en/regards/colonisation-et-resistances",
-          "/fr/dossiers/regards/colonisation-et-resistances",
-        ],
+        ["/en/regards/colonisation-et-resistances", "/fr"],
       ];
       for (const [legacy, current] of cases) {
         const response = await middleware(

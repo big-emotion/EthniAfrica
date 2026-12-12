@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 
-import { DossierLinks } from "@/components/dossiers/DossierLinks";
 import { FlagTarget } from "@/components/flags/FlagTarget";
 import type { PeopleDetail } from "@/types/afrik-frontend";
 import {
@@ -274,12 +273,6 @@ export function PeopleDetailViewV2({
               language={language}
             />
           </div>
-          <DossierLinks
-            language={language}
-            kind="people"
-            id={people.id}
-            section="appellations"
-          />
         </FicheSection>
       )}
 
@@ -416,12 +409,6 @@ export function PeopleDetailViewV2({
             language={language}
           />
         )}
-        <DossierLinks
-          kind="people"
-          id={people.id}
-          section="history"
-          language={language}
-        />
       </FicheSection>
 
       <FicheNamesChapter
@@ -440,12 +427,6 @@ export function PeopleDetailViewV2({
           peopleId={data.hero.peopleId}
           language={language}
           embedded
-        />
-        <DossierLinks
-          kind="people"
-          id={people.id}
-          section="culture"
-          language={language}
         />
         <div data-testid="section-flag-target-culture" className="mt-3">
           <FlagTarget

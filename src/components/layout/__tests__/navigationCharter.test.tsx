@@ -9,12 +9,11 @@ import {
   MODULE_DEFINITIONS,
   getNavModules,
 } from "@/lib/hubs/moduleRegistry";
-import { getAxisHubRoute } from "@/lib/hubs/axisRoutes";
 import { getModuleHref } from "@/lib/hubs/moduleHref";
 
 /**
- * The atlas charter §3 describes the header as three intentions with the
- * modules behind the click. What a rendered header does is asserted in
+ * The atlas charter §3 describes the header as intentions with the modules
+ * behind the click. What a rendered header does is asserted in
  * SiteHeader.test.tsx; what is asserted here is the part a behavioural test
  * cannot see — that the menu is *generated* rather than transcribed, and
  * that the component still agrees with the document it implements.
@@ -84,10 +83,11 @@ function mediaBlock(css: string, condition: string): string {
   return css.slice(start, cursor - 1);
 }
 
-describe("atlas charter §3 — three intentions, not ten modules", () => {
+describe("atlas charter §3 — intentions, not modules", () => {
+  // ETNI-2205 left the atlas as the one access mode.
   // @req REQ-114
-  it("gives the header exactly the three access modes", () => {
-    expect(ACCESS_MODES).toHaveLength(3);
+  it("gives the header only the access modes the charter names", () => {
+    expect(ACCESS_MODES).toEqual(["atlas"]);
     for (const mode of ACCESS_MODES) {
       expect(charter()).toMatch(new RegExp(`_?${mode}_?`, "i"));
     }
@@ -99,29 +99,7 @@ describe("atlas charter §3 — three intentions, not ten modules", () => {
   it("keeps the axis accents off the fiche-level accent", () => {
     const accents = ACCESS_MODES.map((mode) => ACCENT_BY_ACCESS_MODE[mode]);
 
-    expect(accents).toEqual([
-      "afh-accent-ocre",
-      "afh-accent-teal",
-      "afh-accent-perv",
-    ]);
-  });
-
-  // @req REQ-114
-  it("keeps axis disclosures while dossiers offers published themes", () => {
-    const text = charter();
-
-    expect(text).toMatch(/access-mode labels remain disclosures/i);
-    expect(text).toMatch(
-      /Atlas and games offer\s+individual modules directly/i
-    );
-    expect(text).toMatch(/Dossiers instead offers published themes/i);
-    expect(text).toMatch(/at most eight editorial themes/i);
-    expect(text).toMatch(/unavailable\s+entries stay inert/i);
-    for (const mode of ACCESS_MODES) {
-      expect(text).toContain(`${getAxisHubRoute("fr", mode)}/`);
-    }
-    expect(text).not.toMatch(/hub needs an entry of its own inside the panel/i);
-    expect(text).not.toMatch(/axis leads with its own hub/i);
+    expect(accents).not.toContain("afh-accent-terre");
   });
 });
 
@@ -193,19 +171,17 @@ describe("atlas charter §2 — the bar reads on both surfaces", () => {
 
 describe("atlas charter §3 — the menu never offers an unresolved route", () => {
   // @req REQ-106
-  it("resolves a route for every module it may list, or calls it unbuilt", () => {
+  it("resolves a route for every module it may list", () => {
     for (const mode of ACCESS_MODES) {
       for (const def of getNavModules(mode)) {
-        if (getModuleHref(def, "fr") === null) {
-          expect(def.availability).toBe("unavailable");
-        }
+        expect(getModuleHref(def, "fr"), def.id).not.toBeNull();
       }
     }
   });
 });
 
 describe("atlas charter §3 — compact navigation breakpoint", () => {
-  // @req REQ-156
+  // @req REQ-114
   it("keeps the drawer through tablet widths and switches at 1200px", () => {
     expect(charter()).toContain("Below 1200 px the header uses a drawer");
     expect(source()).toContain("NAV_BREAKPOINT_PX = 1200");

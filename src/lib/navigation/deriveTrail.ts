@@ -6,8 +6,6 @@ import {
 import { AXIS_HUB_PAGE, getAxisForPage } from "@/lib/hubs/axisRoutes";
 import { translations } from "@/lib/translations";
 import type { Language } from "@/types/shared";
-import { getDossierThemes, getDossierThemeHref } from "@/lib/dossiers/themes";
-import { getDossiers, getPublishedThemes } from "@/lib/dossiers/catalog";
 
 /**
  * One crumb. Structurally the `BreadcrumbItem` `AfrikBreadcrumbs` renders,
@@ -54,20 +52,6 @@ export function deriveTrail(
 
   const t = translations[language].trail;
   const page = getPageFromRoute(pathname);
-  const themePrefix = `${getLocalizedRoute(language, "dossiersHub")}/themes/`;
-  if (pathname.startsWith(themePrefix)) {
-    const theme = getDossierThemes(language).find(
-      (candidate) => candidate.id === pathname.slice(themePrefix.length)
-    );
-    return [
-      { label: t.home, href: `/${language}` },
-      {
-        label: t.pages.dossiersHub,
-        href: getLocalizedRoute(language, "dossiersHub"),
-      },
-      ...(theme || entityLabel ? [{ label: theme?.label ?? entityLabel }] : []),
-    ];
-  }
 
   /**
    * The trail opens on the home and, where there is one, on the axis that
@@ -109,47 +93,16 @@ export function deriveTrail(
     const isAxisHub = axis !== null && AXIS_HUB_PAGE[axis] === page;
 
     if (axis && !isAxisHub) {
-      // Every axis crumb leads somewhere now. Dossiers was the special case
-      // only because it was the one axis ETNI-1555 left an address; the two
-      // others came back on 7 September 2026, and a crumb that names a page
-      // the site serves and refuses to open it is a worse escape hatch than
-      // no crumb at all.
+      // Every axis crumb leads somewhere: a crumb that names a page the site
+      // serves and refuses to open it is a worse escape hatch than none.
       crumbs.push({
         label: t.pages[AXIS_HUB_PAGE[axis]],
         href: getLocalizedRoute(language, AXIS_HUB_PAGE[axis]),
       });
-      if (axis === "dossiers") {
-        const dossier = [
-          ...getDossiers({ language }),
-          ...getDossiers({ format: "anecdote", language }),
-          ...getDossiers({ format: "proverb", language }),
-        ].find(
-          (candidate) =>
-            pathname === candidate.href ||
-            pathname.startsWith(`${candidate.href}/`)
-        );
-        // Published themes, not declared ones. A theme with every dossier
-        // under it withdrawn has no page left to open, and a crumb linking
-        // to it would send a reader off a live page into a 404.
-        const theme = getPublishedThemes(undefined, language).find(
-          (candidate) => candidate.id === dossier?.primaryTheme
-        );
-        if (theme)
-          crumbs.push({
-            label: theme.label,
-            href: getDossierThemeHref(theme.id, language),
-          });
-      }
     }
 
     base = getLocalizedRoute(language, page);
 
-    // A game — `/fr/jeux/mercator` — has no `PageType` of its own, so the slug
-    // table answers with the axis hub and the axis arrives here as the page
-    // rather than above it. It used to be silenced along with the hub itself,
-    // which meant the one crumb between the home and a game led nowhere. Both
-    // now carry the address; the hub *page* still ends up hrefless, because
-    // the rule below strips the last crumb's, and on that route this is it.
     crumbs.push({ label: t.pages[page], href: base });
   }
 

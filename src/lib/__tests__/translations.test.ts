@@ -3,11 +3,8 @@ import { describe, expect, it } from "vitest";
 import { LOCALES } from "@/lib/locale";
 import { ACCESS_MODE_LABELS } from "@/lib/hubs/moduleRegistry";
 import {
-  COMPARE_ENTITY_SEGMENTS,
-  NOMMER_CHAPTER_KEYS,
   PAGE_TYPES,
   STATIC_PAGE_SLUGS,
-  getNommerChapterRoute,
   getPeopleLinksRoute,
 } from "@/lib/routing";
 import {
@@ -53,15 +50,8 @@ describe("the trail's words follow the URLs (REQ-141)", () => {
     const linksTail = getPeopleLinksRoute("fr", "PPL_X").split("/").pop();
     expect(segments[linksTail], linksTail).toBeTruthy();
 
-    for (const chapter of NOMMER_CHAPTER_KEYS) {
-      const tail = getNommerChapterRoute("fr", chapter).split("/").pop();
-      expect(segments[tail], tail).toBeTruthy();
-    }
     for (const slug of Object.values(STATIC_PAGE_SLUGS.fr)) {
       expect(segments[slug], slug).toBeTruthy();
-    }
-    for (const segment of Object.values(COMPARE_ENTITY_SEGMENTS.fr)) {
-      expect(segments[segment], segment).toBeTruthy();
     }
     expect(translations.fr.trail.segments.liens).toBe("Liens");
   });
