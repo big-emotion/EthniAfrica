@@ -148,6 +148,7 @@
         "periodLabel": "Écrit depuis 1919 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axl3yki",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -170,6 +171,7 @@
             ]
           },
           {
+            "accountId": "afb6q4p",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -191,6 +193,7 @@
             ]
           },
           {
+            "accountId": "airrm68",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "auquk02",
             "period": {
               "from": 1919,
               "to": 1919,

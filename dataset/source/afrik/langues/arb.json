@@ -33,6 +33,7 @@
         "periodLabel": "Écrit dès le début du XIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axs8b5d",
             "period": {
               "from": null,
               "to": null,
@@ -54,6 +55,7 @@
             ]
           },
           {
+            "accountId": "a4a2xp2",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -75,6 +77,7 @@
             ]
           },
           {
+            "accountId": "afcid9n",
             "period": {
               "from": null,
               "to": 1002,
@@ -96,6 +99,7 @@
             ]
           },
           {
+            "accountId": "agypn6e",
             "period": {
               "from": null,
               "to": null,
@@ -128,6 +132,7 @@
         "periodLabel": "Nom de la langue dès le VIIe siècle",
         "accounts": [
           {
+            "accountId": "ad6ckji",
             "period": {
               "from": 600,
               "to": 699,
@@ -160,6 +165,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a766ix4",
             "period": {
               "from": null,
               "to": null,
@@ -201,6 +207,7 @@
             ]
           },
           {
+            "accountId": "arrqa24",
             "period": {
               "from": 1828,
               "to": 1835,

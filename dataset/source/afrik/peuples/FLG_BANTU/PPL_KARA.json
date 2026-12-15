@@ -102,6 +102,7 @@
         "periodLabel": "Écrit dès 1875 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aq75qf0",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "a73aqon",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "aklrtu5",
             "period": {
               "from": 1875,
               "to": 1875,
@@ -180,6 +183,7 @@
         "periodLabel": "Écrit dès 1875 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a23zi3c",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -202,6 +206,7 @@
             ]
           },
           {
+            "accountId": "aoyi9n5",
             "period": {
               "from": 1875,
               "to": 1875,
@@ -236,6 +241,7 @@
         "periodLabel": "Écrit dès 2016 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0d9eqj",
             "period": {
               "from": 2016,
               "to": 2016,

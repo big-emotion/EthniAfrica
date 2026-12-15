@@ -111,6 +111,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0s7b6n",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "a91cyw9",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "ap3m7gf",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -188,6 +191,7 @@
         "periodLabel": "Écrit Mienka depuis 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adeo2ob",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -210,6 +214,7 @@
             ]
           },
           {
+            "accountId": "at7yvts",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -232,6 +237,7 @@
             ]
           },
           {
+            "accountId": "av8e919",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -266,6 +272,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a508q5y",
             "period": {
               "from": null,
               "to": null,

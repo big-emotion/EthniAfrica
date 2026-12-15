@@ -117,6 +117,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5vwsux",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
         "periodLabel": "Écrit depuis 1881",
         "accounts": [
           {
+            "accountId": "accf13f",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "ab0rt8o",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -211,6 +214,7 @@
         "periodLabel": "Écrit depuis 1881",
         "accounts": [
           {
+            "accountId": "akpu6cu",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -245,6 +249,7 @@
         "periodLabel": "Écrit depuis 1881",
         "accounts": [
           {
+            "accountId": "awt8kmk",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -268,6 +273,7 @@
             ]
           },
           {
+            "accountId": "am9jppf",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -300,6 +306,7 @@
         "periodLabel": "Écrit depuis 1881",
         "accounts": [
           {
+            "accountId": "aw3v2rm",
             "period": {
               "from": 1881,
               "to": 1881,

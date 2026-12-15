@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1959 ; nom de l'État depuis 1968",
         "accounts": [
           {
+            "accountId": "azuuhei",
             "period": {
               "from": 1968,
               "to": null,
@@ -99,6 +100,7 @@
             ]
           },
           {
+            "accountId": "a0sm0eo",
             "period": {
               "from": null,
               "to": null,
@@ -131,6 +133,7 @@
             ]
           },
           {
+            "accountId": "adk4eaf",
             "period": {
               "from": 1963,
               "to": 1963,
@@ -163,6 +166,7 @@
             ]
           },
           {
+            "accountId": "amb8o7b",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -195,6 +199,7 @@
             ]
           },
           {
+            "accountId": "avhy02x",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -217,6 +222,7 @@
             ]
           },
           {
+            "accountId": "adk12w3",
             "period": {
               "from": null,
               "to": null,
@@ -257,6 +263,7 @@
         "periodLabel": "Appellation courante de l'époque coloniale ; remplacée dans les textes officiels en 1959",
         "accounts": [
           {
+            "accountId": "a5xb0qs",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -295,6 +302,7 @@
             ]
           },
           {
+            "accountId": "aetdwha",
             "period": {
               "from": null,
               "to": 1968,
@@ -327,6 +335,7 @@
             ]
           },
           {
+            "accountId": "agbltu0",
             "period": {
               "from": 1880,
               "to": 1899,
@@ -347,6 +356,7 @@
             ]
           },
           {
+            "accountId": "a7o1cxv",
             "period": {
               "from": 1959,
               "to": 1963,
@@ -379,6 +389,7 @@
         "periodLabel": "Nom officiel de 1904 à 1959",
         "accounts": [
           {
+            "accountId": "af7j66l",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -408,6 +419,7 @@
             ]
           },
           {
+            "accountId": "ai1ajkk",
             "period": {
               "from": 1904,
               "to": 1959,

@@ -127,6 +127,7 @@
         "periodLabel": "Écrit dès 1883 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "at411vr",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "azfuc47",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -202,6 +204,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "afcwux3",
             "period": {
               "from": 1883,
               "to": 1883,
@@ -231,6 +234,7 @@
             ]
           },
           {
+            "accountId": "aay5jq5",
             "period": {
               "from": null,
               "to": null,

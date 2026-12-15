@@ -115,6 +115,7 @@
         "periodLabel": "Écrit depuis 1955 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acg50k2",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "az09h69",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a0xzd83",
             "period": {
               "from": 1955,
               "to": 1955,
@@ -182,6 +185,7 @@
             ]
           },
           {
+            "accountId": "ajdelz6",
             "period": {
               "from": 1613,
               "to": 1614,
@@ -215,6 +219,7 @@
         "periodLabel": "Écrit depuis 1613 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av3xatb",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -237,6 +242,7 @@
             ]
           },
           {
+            "accountId": "aliuvmh",
             "period": {
               "from": 1997,
               "to": 1997,
@@ -259,6 +265,7 @@
             ]
           },
           {
+            "accountId": "adnnlf0",
             "period": {
               "from": 1613,
               "to": 1614,
@@ -281,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a9ihfm7",
             "period": {
               "from": null,
               "to": null,
@@ -302,6 +310,7 @@
             ]
           },
           {
+            "accountId": "aus8mfg",
             "period": {
               "from": 1613,
               "to": 1614,
@@ -336,6 +345,7 @@
         "periodLabel": "Écrit depuis 1955",
         "accounts": [
           {
+            "accountId": "ac6r25x",
             "period": {
               "from": 1955,
               "to": 1955,

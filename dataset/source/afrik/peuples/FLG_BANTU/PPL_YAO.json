@@ -212,6 +212,7 @@
         "periodLabel": "Écrit dès 1798, sous une forme proche",
         "accounts": [
           {
+            "accountId": "aqkg43f",
             "period": {
               "from": null,
               "to": null,
@@ -233,6 +234,7 @@
             ]
           },
           {
+            "accountId": "arvm2jt",
             "period": {
               "from": 1680,
               "to": 1720,
@@ -255,6 +257,7 @@
             ]
           },
           {
+            "accountId": "azrj3h2",
             "period": {
               "from": 1798,
               "to": 1798,
@@ -295,6 +298,7 @@
         "periodLabel": "Écrit dès 1919",
         "accounts": [
           {
+            "accountId": "azlhan8",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -335,6 +339,7 @@
         "periodLabel": "Écrit dès 1865",
         "accounts": [
           {
+            "accountId": "awdv43z",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -368,6 +373,7 @@
             ]
           },
           {
+            "accountId": "a6t259u",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -400,6 +406,7 @@
         "periodLabel": "Écrit dès 1873",
         "accounts": [
           {
+            "accountId": "ar1pj2h",
             "period": {
               "from": 1873,
               "to": 1873,

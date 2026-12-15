@@ -151,6 +151,7 @@
         "periodLabel": "Écrit dès 1872 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4qv8f1",
             "period": {
               "from": null,
               "to": null,
@@ -173,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a36je0b",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "a6d7cka",
             "period": {
               "from": null,
               "to": null,
@@ -229,6 +232,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "au6hqki",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -264,6 +268,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a95bi4m",
             "period": {
               "from": 2019,
               "to": 2020,

@@ -168,6 +168,7 @@
         "periodLabel": "Écrit Pika dès 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a76mqer",
             "period": {
               "from": null,
               "to": null,
@@ -189,6 +190,7 @@
             ]
           },
           {
+            "accountId": "at2n9ni",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -240,6 +242,7 @@
         "periodLabel": "Écrit dès 1919 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "altum4u",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +264,7 @@
             ]
           },
           {
+            "accountId": "atflkwp",
             "period": {
               "from": null,
               "to": null,
@@ -281,6 +285,7 @@
             ]
           },
           {
+            "accountId": "anr5x9f",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -302,6 +307,7 @@
             ]
           },
           {
+            "accountId": "aohueg5",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -336,6 +342,7 @@
         "periodLabel": "Écrit dès 1912 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5u5pt8",
             "period": {
               "from": null,
               "to": null,
@@ -357,6 +364,7 @@
             ]
           },
           {
+            "accountId": "a2bt2t9",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -379,6 +387,7 @@
             ]
           },
           {
+            "accountId": "a9lhj5a",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -402,6 +411,7 @@
             ]
           },
           {
+            "accountId": "a82vooj",
             "period": {
               "from": 1919,
               "to": 1919,

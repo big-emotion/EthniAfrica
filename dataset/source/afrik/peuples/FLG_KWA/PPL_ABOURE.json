@@ -127,6 +127,7 @@
         "periodLabel": "Écrit Abure depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3kij49",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "ake7xl0",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -172,6 +174,7 @@
             ]
           },
           {
+            "accountId": "adcqufl",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -205,6 +208,7 @@
         "periodLabel": "Écrit depuis 1892",
         "accounts": [
           {
+            "accountId": "a56ymsy",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -233,6 +237,7 @@
             ]
           },
           {
+            "accountId": "aijxwut",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -255,6 +260,7 @@
             ]
           },
           {
+            "accountId": "aty3lk6",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -276,6 +282,7 @@
             ]
           },
           {
+            "accountId": "ai4uner",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -309,6 +316,7 @@
         "periodLabel": "Écrit en 1904",
         "accounts": [
           {
+            "accountId": "adwa3ol",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -343,6 +351,7 @@
         "periodLabel": "Écrit en 2021",
         "accounts": [
           {
+            "accountId": "aqepw1f",
             "period": {
               "from": 2021,
               "to": 2021,

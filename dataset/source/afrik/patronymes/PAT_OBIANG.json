@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1913 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa1i0al",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "a93kacl",
             "period": {
               "from": null,
               "to": null,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "azrv00j",
             "period": {
               "from": 1904,
               "to": 1913,

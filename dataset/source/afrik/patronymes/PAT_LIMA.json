@@ -87,6 +87,7 @@
         "periodLabel": "Écrit dès le XIIIe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahsig12",
             "period": {
               "from": null,
               "to": null,
@@ -108,6 +109,7 @@
             ]
           },
           {
+            "accountId": "a2ljy53",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -129,6 +131,7 @@
             ]
           },
           {
+            "accountId": "as45at8",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -150,6 +153,7 @@
             ]
           },
           {
+            "accountId": "amvispy",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -171,6 +175,7 @@
             ]
           },
           {
+            "accountId": "a1vgts4",
             "period": {
               "from": 1201,
               "to": 1300,

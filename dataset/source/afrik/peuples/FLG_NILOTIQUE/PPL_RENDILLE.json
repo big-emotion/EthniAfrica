@@ -163,6 +163,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1888 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acbambm",
             "period": {
               "from": 1969,
               "to": 1978,
@@ -185,6 +186,7 @@
             ]
           },
           {
+            "accountId": "am3g6op",
             "period": {
               "from": 1892,
               "to": 1896,
@@ -207,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a9ridw0",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -241,6 +244,7 @@
         "periodLabel": "Écrit depuis 1978",
         "accounts": [
           {
+            "accountId": "arv3jlf",
             "period": {
               "from": 1978,
               "to": 1978,

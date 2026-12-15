@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1922 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a35w5i4",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "afec0ng",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "arf2zry",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "atgpyfn",
             "period": {
               "from": 1922,
               "to": 1922,

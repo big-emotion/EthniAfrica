@@ -235,6 +235,7 @@
         "periodLabel": "Écrit dès 1900 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac9wvrh",
             "period": {
               "from": null,
               "to": null,
@@ -287,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a281mgk",
             "period": {
               "from": null,
               "to": null,
@@ -359,6 +361,7 @@
             ]
           },
           {
+            "accountId": "agapyc0",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -382,6 +385,7 @@
             ]
           },
           {
+            "accountId": "a8pewqt",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -403,6 +407,7 @@
             ]
           },
           {
+            "accountId": "a3xa9z6",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -455,6 +460,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "aygznht",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -493,6 +499,7 @@
             ]
           },
           {
+            "accountId": "aou79q7",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -514,6 +521,7 @@
             ]
           },
           {
+            "accountId": "ax5qsln",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -543,6 +551,7 @@
             ]
           },
           {
+            "accountId": "anxxjhs",
             "period": {
               "from": null,
               "to": null,
@@ -595,6 +604,7 @@
         "periodLabel": "Écrit dès 1881 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj1nuvp",
             "period": {
               "from": null,
               "to": null,
@@ -627,6 +637,7 @@
             ]
           },
           {
+            "accountId": "adgsv39",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -647,6 +658,7 @@
             ]
           },
           {
+            "accountId": "ab1aq7l",
             "period": {
               "from": 1881,
               "to": 1881,

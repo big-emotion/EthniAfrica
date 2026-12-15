@@ -148,6 +148,7 @@
         "periodLabel": "Écrit depuis 1997 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3cr3vk",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "azspaek",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -189,6 +191,7 @@
             ]
           },
           {
+            "accountId": "ab9u99e",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +213,7 @@
             ]
           },
           {
+            "accountId": "avog471",
             "period": {
               "from": 1997,
               "to": 1997,

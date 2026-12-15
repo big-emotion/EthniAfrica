@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1906 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajoltum",
             "period": {
               "from": null,
               "to": null,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "a4tkr6m",
             "period": {
               "from": 1906,
               "to": 1906,

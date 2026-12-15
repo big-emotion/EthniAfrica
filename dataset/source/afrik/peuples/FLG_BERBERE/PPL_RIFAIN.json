@@ -150,6 +150,7 @@
         "periodLabel": "Décrit en 1976 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ay3tja8",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -183,6 +184,7 @@
         "periodLabel": "Décrit en 1976",
         "accounts": [
           {
+            "accountId": "a6blmot",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -216,6 +218,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a36bpss",
             "period": {
               "from": null,
               "to": null,
@@ -250,6 +253,7 @@
         "periodLabel": "Écrit dès le début du XIVe siècle",
         "accounts": [
           {
+            "accountId": "af96i7d",
             "period": {
               "from": null,
               "to": null,
@@ -272,6 +276,7 @@
             ]
           },
           {
+            "accountId": "atb1lji",
             "period": {
               "from": 1920,
               "to": 1927,
@@ -293,6 +298,7 @@
             ]
           },
           {
+            "accountId": "ake27ut",
             "period": {
               "from": 1300,
               "to": 1330,
@@ -315,6 +321,7 @@
             ]
           },
           {
+            "accountId": "a6c2day",
             "period": {
               "from": 1000,
               "to": 1099,
@@ -337,6 +344,7 @@
             ]
           },
           {
+            "accountId": "a1zs361",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -369,6 +377,7 @@
             ]
           },
           {
+            "accountId": "a1ysy1e",
             "period": {
               "from": 1926,
               "to": 1926,
@@ -391,6 +400,7 @@
             ]
           },
           {
+            "accountId": "a3lt2h4",
             "period": {
               "from": 2014,
               "to": 2014,

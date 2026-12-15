@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 2000 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahgv9ci",
             "period": {
               "from": 2000,
               "to": 2000,

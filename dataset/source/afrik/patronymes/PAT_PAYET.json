@@ -101,6 +101,7 @@
         "periodLabel": "Porté à Bourbon vers 1674 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa84byf",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "an3n75c",
             "period": {
               "from": 1798,
               "to": 1825,
@@ -142,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a08mh62",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -162,6 +165,7 @@
             ]
           },
           {
+            "accountId": "aeb87iz",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -182,6 +186,7 @@
             ]
           },
           {
+            "accountId": "abkerni",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -202,6 +207,7 @@
             ]
           },
           {
+            "accountId": "a48qfju",
             "period": {
               "from": 1674,
               "to": 1674,
@@ -229,6 +235,7 @@
             ]
           },
           {
+            "accountId": "aodqjos",
             "period": {
               "from": null,
               "to": null,

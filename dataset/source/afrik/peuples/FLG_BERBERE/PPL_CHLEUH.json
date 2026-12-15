@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aiwxgfk",
             "period": {
               "from": 1942,
               "to": 1942,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "au21qxp",
             "period": {
               "from": null,
               "to": null,
@@ -82,6 +84,7 @@
         "periodLabel": "Écrit dès 1573",
         "accounts": [
           {
+            "accountId": "axf0c3z",
             "period": {
               "from": null,
               "to": null,
@@ -104,6 +107,7 @@
             ]
           },
           {
+            "accountId": "a76ihgf",
             "period": {
               "from": 1573,
               "to": 1573,
@@ -127,6 +131,7 @@
             ]
           },
           {
+            "accountId": "adlauqn",
             "period": {
               "from": 1501,
               "to": 1600,
@@ -148,6 +153,7 @@
             ]
           },
           {
+            "accountId": "aty7u6s",
             "period": {
               "from": 1939,
               "to": 1945,
@@ -169,6 +175,7 @@
             ]
           },
           {
+            "accountId": "awi6xzq",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -191,6 +198,7 @@
             ]
           },
           {
+            "accountId": "azj75ou",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -213,6 +221,7 @@
             ]
           },
           {
+            "accountId": "azi111p",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -235,6 +244,7 @@
             ]
           },
           {
+            "accountId": "axx2ogl",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -257,6 +267,7 @@
             ]
           },
           {
+            "accountId": "ag7j7c7",
             "period": {
               "from": null,
               "to": null,
@@ -278,6 +289,7 @@
             ]
           },
           {
+            "accountId": "agp4wpz",
             "period": {
               "from": 2012,
               "to": 2012,

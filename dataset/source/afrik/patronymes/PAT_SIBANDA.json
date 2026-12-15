@@ -101,6 +101,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "agdsdit",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "a09wbhg",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "aupa821",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -164,6 +167,7 @@
             ]
           },
           {
+            "accountId": "avgbhy0",
             "period": {
               "from": null,
               "to": null,
@@ -184,6 +188,7 @@
             ]
           },
           {
+            "accountId": "a2fgc3e",
             "period": {
               "from": null,
               "to": null,

@@ -115,6 +115,7 @@
         "periodLabel": "Écrit dès 1975",
         "accounts": [
           {
+            "accountId": "as5wk7y",
             "period": {
               "from": null,
               "to": null,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a5l8c0k",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aqqexm7",
             "period": {
               "from": 1975,
               "to": 1975,

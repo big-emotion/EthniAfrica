@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1983 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a29eygb",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "auakn58",
             "period": {
               "from": 1983,
               "to": 1983,

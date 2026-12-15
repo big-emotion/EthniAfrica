@@ -16,6 +16,7 @@
         "periodLabel": "Nom d'une famille depuis 1900",
         "accounts": [
           {
+            "accountId": "al20tts",
             "period": {
               "from": null,
               "to": null,
@@ -37,6 +38,7 @@
             ]
           },
           {
+            "accountId": "ae1u9j8",
             "period": {
               "from": 1963,
               "to": 1990,
@@ -69,6 +71,7 @@
             ]
           },
           {
+            "accountId": "ayctcb8",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -89,6 +92,7 @@
             ]
           },
           {
+            "accountId": "a2pk11o",
             "period": {
               "from": null,
               "to": null,
@@ -110,6 +114,7 @@
             ]
           },
           {
+            "accountId": "al6czvd",
             "period": {
               "from": null,
               "to": null,
@@ -141,6 +146,7 @@
             ]
           },
           {
+            "accountId": "avn7sgm",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +168,7 @@
             ]
           },
           {
+            "accountId": "ap4fwvs",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -189,6 +196,7 @@
             ]
           },
           {
+            "accountId": "ameg8re",
             "period": {
               "from": null,
               "to": 1900,
@@ -210,6 +218,7 @@
             ]
           },
           {
+            "accountId": "aeuiwhv",
             "period": {
               "from": 1589,
               "to": 1589,
@@ -257,6 +266,7 @@
             ]
           },
           {
+            "accountId": "al77nhh",
             "period": {
               "from": 1600,
               "to": 1602,
@@ -296,6 +306,7 @@
         "periodLabel": "Années 1920",
         "accounts": [
           {
+            "accountId": "aw6y6j5",
             "period": {
               "from": 1924,
               "to": 1924,

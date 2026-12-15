@@ -97,6 +97,7 @@
         "periodLabel": "Porté par un roi de Bailundo",
         "accounts": [
           {
+            "accountId": "a1xh1vl",
             "period": {
               "from": null,
               "to": null,
@@ -118,6 +119,7 @@
             ]
           },
           {
+            "accountId": "adi4m0d",
             "period": {
               "from": 1903,
               "to": 1939,
@@ -141,6 +143,7 @@
             ]
           },
           {
+            "accountId": "adszvr4",
             "period": {
               "from": null,
               "to": null,

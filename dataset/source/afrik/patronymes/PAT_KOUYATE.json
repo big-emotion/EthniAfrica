@@ -189,6 +189,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ahq4968",
             "period": {
               "from": null,
               "to": null,
@@ -220,6 +221,7 @@
             ]
           },
           {
+            "accountId": "asb82q7",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -248,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a2rorwf",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -270,6 +273,7 @@
             ]
           },
           {
+            "accountId": "auv1vrm",
             "period": {
               "from": null,
               "to": null,
@@ -297,6 +301,7 @@
             ]
           },
           {
+            "accountId": "aqj1szo",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -336,6 +341,7 @@
             ]
           },
           {
+            "accountId": "akz88su",
             "period": {
               "from": null,
               "to": null,
@@ -357,6 +363,7 @@
             ]
           },
           {
+            "accountId": "aqwpreb",
             "period": {
               "from": null,
               "to": null,
@@ -379,6 +386,7 @@
             "carrier": "Djeli Mamadou Kouyaté (Djeliba Koro, Siguiri)"
           },
           {
+            "accountId": "aktgc3c",
             "period": {
               "from": null,
               "to": null,
@@ -399,6 +407,7 @@
             ]
           },
           {
+            "accountId": "aqbr8cx",
             "period": {
               "from": null,
               "to": null,

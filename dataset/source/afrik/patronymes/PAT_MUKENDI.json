@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1947 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "as3rhkg",
             "period": {
               "from": 1947,
               "to": 1947,

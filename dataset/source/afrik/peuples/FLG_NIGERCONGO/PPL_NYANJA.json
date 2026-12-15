@@ -17,6 +17,7 @@
         "periodLabel": "Usage décrit par les auteurs",
         "accounts": [
           {
+            "accountId": "a1r5f9b",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "ayge1ku",
             "period": {
               "from": null,
               "to": null,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "a796daj",
             "period": {
               "from": 1858,
               "to": 1865,
@@ -84,6 +87,7 @@
             ]
           },
           {
+            "accountId": "a3t8o9c",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -117,6 +121,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "azcv9t7",
             "period": {
               "from": 1918,
               "to": 1947,
@@ -139,6 +144,7 @@
             ]
           },
           {
+            "accountId": "azgerix",
             "period": {
               "from": null,
               "to": null,
@@ -161,6 +167,7 @@
             ]
           },
           {
+            "accountId": "aoji8b9",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -195,6 +202,7 @@
         "periodLabel": "Écrit dès 1865",
         "accounts": [
           {
+            "accountId": "a3tk7vm",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -217,6 +225,7 @@
             ]
           },
           {
+            "accountId": "agmzk3u",
             "period": {
               "from": 1858,
               "to": 1865,
@@ -251,6 +260,7 @@
         "periodLabel": "Écrit depuis 1865",
         "accounts": [
           {
+            "accountId": "a3hues8",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -272,6 +282,7 @@
             ]
           },
           {
+            "accountId": "a3bbewt",
             "period": {
               "from": 1865,
               "to": 1865,

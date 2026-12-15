@@ -131,6 +131,7 @@
         "periodLabel": "Écrit dès 1858",
         "accounts": [
           {
+            "accountId": "asy5kw3",
             "period": {
               "from": 2016,
               "to": 2022,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a6rsqj4",
             "period": {
               "from": 1858,
               "to": 1858,

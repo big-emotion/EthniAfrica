@@ -136,6 +136,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ak29vr6",
             "period": {
               "from": null,
               "to": null,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "a5k29nt",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -188,6 +190,7 @@
         "periodLabel": "Écrit depuis 1855",
         "accounts": [
           {
+            "accountId": "arx5v55",
             "period": {
               "from": 1232,
               "to": 1232,
@@ -210,6 +213,7 @@
             ]
           },
           {
+            "accountId": "atbq4f2",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -239,6 +243,7 @@
             ]
           },
           {
+            "accountId": "abzqq3f",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "aoqotmo",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -282,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a9c22p0",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -304,6 +311,7 @@
             ]
           },
           {
+            "accountId": "a8b04wy",
             "period": {
               "from": 1919,
               "to": 1919,

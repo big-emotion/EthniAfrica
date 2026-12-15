@@ -133,6 +133,7 @@
         "periodLabel": "Écrit dès 1799 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a94sqnr",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -155,6 +156,7 @@
             ]
           },
           {
+            "accountId": "a9flj3b",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "aaf4im3",
             "period": {
               "from": 1795,
               "to": 1797,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "auyiekq",
             "period": {
               "from": 1795,
               "to": 1797,
@@ -222,6 +226,7 @@
             ]
           },
           {
+            "accountId": "a3nw6uu",
             "period": {
               "from": null,
               "to": null,

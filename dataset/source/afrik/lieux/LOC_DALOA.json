@@ -92,6 +92,7 @@
         "periodLabel": "Connu depuis la création du poste colonial, en 1905",
         "accounts": [
           {
+            "accountId": "a4uzd3u",
             "period": {
               "from": null,
               "to": null,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "akypcyf",
             "period": {
               "from": null,
               "to": null,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "agws5ta",
             "period": {
               "from": 1916,
               "to": 1916,
@@ -182,6 +185,7 @@
             ]
           },
           {
+            "accountId": "afbz8cx",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -219,6 +223,7 @@
             ]
           },
           {
+            "accountId": "adf25ar",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +244,7 @@
             ]
           },
           {
+            "accountId": "aallaar",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +274,7 @@
             ]
           },
           {
+            "accountId": "aos8uff",
             "period": {
               "from": 1873,
               "to": 1873,

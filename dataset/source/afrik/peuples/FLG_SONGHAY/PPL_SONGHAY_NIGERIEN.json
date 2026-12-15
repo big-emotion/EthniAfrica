@@ -136,6 +136,7 @@
         "periodLabel": "Écrit dès 1526 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6ppvmy",
             "period": {
               "from": 1941,
               "to": 1949,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "ak2dhjf",
             "period": {
               "from": 1526,
               "to": 1550,
@@ -193,6 +195,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "akio2zv",
             "period": {
               "from": 1943,
               "to": 1943,

@@ -164,6 +164,7 @@
         "periodLabel": "Écrit depuis 1892",
         "accounts": [
           {
+            "accountId": "agentr6",
             "period": {
               "from": null,
               "to": null,
@@ -187,6 +188,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a1v49og",
             "period": {
               "from": null,
               "to": null,
@@ -209,6 +211,7 @@
             ]
           },
           {
+            "accountId": "a1x2ew3",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -237,6 +240,7 @@
             ]
           },
           {
+            "accountId": "akwo17c",
             "period": {
               "from": null,
               "to": null,
@@ -262,6 +266,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "apmrfe6",
             "period": {
               "from": null,
               "to": null,
@@ -283,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a8a63fg",
             "period": {
               "from": null,
               "to": null,
@@ -304,6 +310,7 @@
             ]
           },
           {
+            "accountId": "a3yi3vt",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -326,6 +333,7 @@
             ]
           },
           {
+            "accountId": "aq92eph",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -350,6 +358,7 @@
             "collector": "Molinie, officier de la marine française, en 1959"
           },
           {
+            "accountId": "akg5ily",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -371,6 +380,7 @@
             ]
           },
           {
+            "accountId": "as2k33z",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -393,6 +403,7 @@
             ]
           },
           {
+            "accountId": "a9hkvw3",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -415,6 +426,7 @@
             ]
           },
           {
+            "accountId": "anuyllu",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -437,6 +449,7 @@
             ]
           },
           {
+            "accountId": "abresou",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -459,6 +472,7 @@
             ]
           },
           {
+            "accountId": "aww4zzd",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -481,6 +495,7 @@
             ]
           },
           {
+            "accountId": "ajuphzg",
             "period": {
               "from": null,
               "to": null,
@@ -502,6 +517,7 @@
             ]
           },
           {
+            "accountId": "aqfsoez",
             "period": {
               "from": null,
               "to": null,
@@ -523,6 +539,7 @@
             ]
           },
           {
+            "accountId": "amkehu5",
             "period": {
               "from": null,
               "to": null,
@@ -554,6 +571,7 @@
             ]
           },
           {
+            "accountId": "avklw1n",
             "period": {
               "from": null,
               "to": null,
@@ -605,6 +623,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a5ezob9",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -634,6 +653,7 @@
             ]
           },
           {
+            "accountId": "a3q4uts",
             "period": {
               "from": null,
               "to": null,

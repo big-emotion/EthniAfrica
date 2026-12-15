@@ -153,6 +153,7 @@
         "periodLabel": "Écrit dès 1922 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7nz9us",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "ad6r3zf",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -215,6 +217,7 @@
         "periodLabel": "Écrit dès le VIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agy3kau",
             "period": {
               "from": null,
               "to": null,
@@ -237,6 +240,7 @@
             ]
           },
           {
+            "accountId": "aag7mn9",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -259,6 +263,7 @@
             ]
           },
           {
+            "accountId": "anku0vm",
             "period": {
               "from": 1873,
               "to": 1874,
@@ -286,6 +291,7 @@
             ]
           },
           {
+            "accountId": "a4fph1z",
             "period": {
               "from": 943,
               "to": 943,
@@ -307,6 +313,7 @@
             ]
           },
           {
+            "accountId": "au04tah",
             "period": {
               "from": 872,
               "to": 872,
@@ -328,6 +335,7 @@
             ]
           },
           {
+            "accountId": "auwlthd",
             "period": {
               "from": 700,
               "to": 730,
@@ -350,6 +358,7 @@
             ]
           },
           {
+            "accountId": "a2qz8fh",
             "period": {
               "from": 1912,
               "to": 1912,

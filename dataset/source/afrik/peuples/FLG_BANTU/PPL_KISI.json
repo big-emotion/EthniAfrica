@@ -124,6 +124,7 @@
         "periodLabel": "Écrit Wakisi dès 1900 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayiew7x",
             "period": {
               "from": null,
               "to": null,
@@ -145,6 +146,7 @@
             ]
           },
           {
+            "accountId": "a1te66s",
             "period": {
               "from": 1900,
               "to": 1900,

@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès Homère ; nom de l'État depuis 1922",
         "accounts": [
           {
+            "accountId": "a1vrmkv",
             "period": {
               "from": 2014,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "azro0bv",
             "period": {
               "from": null,
               "to": null,
@@ -73,6 +75,7 @@
             ]
           },
           {
+            "accountId": "a5pns2g",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -105,6 +108,7 @@
             ]
           },
           {
+            "accountId": "amflaur",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -146,6 +150,7 @@
             ]
           },
           {
+            "accountId": "afs9bvv",
             "period": {
               "from": null,
               "to": null,
@@ -167,6 +172,7 @@
             ]
           },
           {
+            "accountId": "aq67qdt",
             "period": {
               "from": -1399,
               "to": -1300,
@@ -210,6 +216,7 @@
             ]
           },
           {
+            "accountId": "acimcyz",
             "period": {
               "from": null,
               "to": null,
@@ -233,6 +240,7 @@
             ]
           },
           {
+            "accountId": "a8ze3py",
             "period": {
               "from": null,
               "to": null,
@@ -275,6 +283,7 @@
         "periodLabel": "Forme proche dès le XIVe siècle avant notre ère ; nom de l'État en arabe aujourd'hui",
         "accounts": [
           {
+            "accountId": "a623cd8",
             "period": {
               "from": null,
               "to": null,
@@ -297,6 +306,7 @@
             ]
           },
           {
+            "accountId": "asv1bkf",
             "period": {
               "from": null,
               "to": null,
@@ -328,6 +338,7 @@
             ]
           },
           {
+            "accountId": "accz9p9",
             "period": {
               "from": null,
               "to": null,
@@ -349,6 +360,7 @@
             ]
           },
           {
+            "accountId": "ak9poll",
             "period": {
               "from": -1399,
               "to": -1300,
@@ -382,6 +394,7 @@
             ]
           },
           {
+            "accountId": "ag8dwnc",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -414,6 +427,7 @@
         "periodLabel": "Du 1er février 1958 au 2 septembre 1971",
         "accounts": [
           {
+            "accountId": "agvzb41",
             "period": {
               "from": 1961,
               "to": 1971,
@@ -436,6 +450,7 @@
             ]
           },
           {
+            "accountId": "aaxl6kn",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -478,6 +493,7 @@
         "periodLabel": "Époque pharaonique",
         "accounts": [
           {
+            "accountId": "a8j3p32",
             "period": {
               "from": null,
               "to": null,
@@ -510,6 +526,7 @@
             ]
           },
           {
+            "accountId": "ayizjzt",
             "period": {
               "from": null,
               "to": null,
@@ -541,6 +558,7 @@
             ]
           },
           {
+            "accountId": "a8u6g3o",
             "period": {
               "from": null,
               "to": null,
@@ -562,6 +580,7 @@
             ]
           },
           {
+            "accountId": "a7rvi08",
             "period": {
               "from": null,
               "to": null,

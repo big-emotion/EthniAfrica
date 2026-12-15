@@ -109,6 +109,7 @@
         "periodLabel": "Forme proche connue dès le XIe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "axze5j4",
             "period": {
               "from": null,
               "to": null,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "am9xw0y",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ac53t5q",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "anvjfbf",
             "period": {
               "from": null,
               "to": null,

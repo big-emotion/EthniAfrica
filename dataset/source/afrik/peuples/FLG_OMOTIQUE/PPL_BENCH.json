@@ -127,6 +127,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1888 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atv0uq4",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "acf9cyk",
             "period": {
               "from": null,
               "to": null,
@@ -171,6 +173,7 @@
             ]
           },
           {
+            "accountId": "ajp849i",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -193,6 +196,7 @@
             ]
           },
           {
+            "accountId": "a3ildqt",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -233,6 +237,7 @@
         "periodLabel": "Écrit dès 1845 ; encore employé au XXe siècle",
         "accounts": [
           {
+            "accountId": "asb8w9a",
             "period": {
               "from": null,
               "to": null,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a2ou680",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -276,6 +282,7 @@
             ]
           },
           {
+            "accountId": "ahm3tq5",
             "period": {
               "from": 1845,
               "to": 1845,
@@ -316,6 +323,7 @@
         "periodLabel": "Écrit dès 1845 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "an1imsj",
             "period": {
               "from": null,
               "to": null,
@@ -338,6 +346,7 @@
             ]
           },
           {
+            "accountId": "al32e3m",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -360,6 +369,7 @@
             ]
           },
           {
+            "accountId": "an2orr9",
             "period": {
               "from": 1845,
               "to": 1845,

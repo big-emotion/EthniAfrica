@@ -128,6 +128,7 @@
         "periodLabel": "Écrit dès 1979 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adzj03o",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aihk8mc",
             "period": {
               "from": null,
               "to": null,
@@ -182,6 +184,7 @@
             ]
           },
           {
+            "accountId": "ayaavmn",
             "period": {
               "from": 1500,
               "to": 1500,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "afkux13",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "a6d3el2",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "adavev0",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -282,6 +288,7 @@
             ]
           },
           {
+            "accountId": "ajb98rw",
             "period": {
               "from": null,
               "to": null,
@@ -303,6 +310,7 @@
             ]
           },
           {
+            "accountId": "azuavkn",
             "period": {
               "from": null,
               "to": null,

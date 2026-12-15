@@ -130,6 +130,7 @@
         "periodLabel": "Écrit depuis 2011 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac6y9c7",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -164,6 +165,7 @@
         "periodLabel": "Écrit depuis 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agqt66l",
             "period": {
               "from": null,
               "to": null,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "adp9ee6",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -207,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a7rmw2u",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -241,6 +245,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abqgjny",
             "period": {
               "from": null,
               "to": null,
@@ -263,6 +268,7 @@
             ]
           },
           {
+            "accountId": "azlpvnc",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -295,6 +301,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "apwmv4p",
             "period": {
               "from": null,
               "to": null,
@@ -337,6 +344,7 @@
         "periodLabel": "Écrit depuis 1885 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aolvmev",
             "period": {
               "from": null,
               "to": null,
@@ -358,6 +366,7 @@
             ]
           },
           {
+            "accountId": "a8nes57",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -379,6 +388,7 @@
             ]
           },
           {
+            "accountId": "ab6oyut",
             "period": {
               "from": 1885,
               "to": 1885,

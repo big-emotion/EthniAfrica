@@ -209,6 +209,7 @@
         "periodLabel": "Une forme proche est écrite dès 1828",
         "accounts": [
           {
+            "accountId": "a5p53r3",
             "period": {
               "from": null,
               "to": null,
@@ -250,6 +251,7 @@
             ]
           },
           {
+            "accountId": "a77kmqc",
             "period": {
               "from": 1824,
               "to": 1840,
@@ -272,6 +274,7 @@
             ]
           },
           {
+            "accountId": "a5vs9fx",
             "period": {
               "from": 1828,
               "to": 1828,
@@ -295,6 +298,7 @@
             ]
           },
           {
+            "accountId": "akm5jrf",
             "period": {
               "from": null,
               "to": null,
@@ -325,6 +329,7 @@
             ]
           },
           {
+            "accountId": "af23w47",
             "period": {
               "from": null,
               "to": null,
@@ -354,6 +359,7 @@
             ]
           },
           {
+            "accountId": "aj8wa2d",
             "period": {
               "from": null,
               "to": null,
@@ -374,6 +380,7 @@
             ]
           },
           {
+            "accountId": "al4ad50",
             "period": {
               "from": null,
               "to": null,
@@ -394,6 +401,7 @@
             ]
           },
           {
+            "accountId": "a1untq8",
             "period": {
               "from": null,
               "to": null,
@@ -414,6 +422,7 @@
             ]
           },
           {
+            "accountId": "adgmfm0",
             "period": {
               "from": null,
               "to": null,
@@ -445,6 +454,7 @@
         "periodLabel": "Une forme proche est écrite dès 1827",
         "accounts": [
           {
+            "accountId": "aob40cl",
             "period": {
               "from": null,
               "to": null,
@@ -466,6 +476,7 @@
             ]
           },
           {
+            "accountId": "axzcz5w",
             "period": {
               "from": 1827,
               "to": 1827,
@@ -501,6 +512,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "af28oen",
             "period": {
               "from": 1868,
               "to": 1966,
@@ -532,6 +544,7 @@
             ]
           },
           {
+            "accountId": "akvfl6x",
             "period": {
               "from": 1835,
               "to": 1835,

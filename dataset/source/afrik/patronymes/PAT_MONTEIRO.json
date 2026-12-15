@@ -101,6 +101,7 @@
         "periodLabel": "Décrit au Portugal en 1928 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4g26nl",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "arwoyyi",
             "period": {
               "from": null,
               "to": null,

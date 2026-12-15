@@ -144,6 +144,7 @@
         "periodLabel": "Écrit dès 1857 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aroq8fy",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "amvkd7z",
             "period": {
               "from": 1854,
               "to": 1857,
@@ -199,6 +201,7 @@
             ]
           },
           {
+            "accountId": "akvg5tt",
             "period": {
               "from": 1886,
               "to": 1891,
@@ -226,6 +229,7 @@
             ]
           },
           {
+            "accountId": "aah1jee",
             "period": {
               "from": null,
               "to": null,

@@ -115,6 +115,7 @@
         "periodLabel": "Écrit Roblay dès 1856 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "akh2gl2",
             "period": {
               "from": null,
               "to": null,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "arutcu4",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -158,6 +160,7 @@
             ]
           },
           {
+            "accountId": "asduy40",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -179,6 +182,7 @@
             ]
           },
           {
+            "accountId": "a6n32eo",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -200,6 +204,7 @@
             ]
           },
           {
+            "accountId": "as8opl7",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -223,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a0gnpkc",
             "period": {
               "from": null,
               "to": null,

@@ -96,6 +96,7 @@
         "periodLabel": "Écrit dès 1265 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aectetu",
             "period": {
               "from": null,
               "to": null,
@@ -117,6 +118,7 @@
             ]
           },
           {
+            "accountId": "ajvi5ji",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -138,6 +140,7 @@
             ]
           },
           {
+            "accountId": "a69146g",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "aur5mwl",
             "period": {
               "from": 1265,
               "to": 1265,
@@ -193,6 +197,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "am3wegx",
             "period": {
               "from": 1928,
               "to": 1928,

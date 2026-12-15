@@ -17,6 +17,7 @@
         "periodLabel": "Généalogies",
         "accounts": [
           {
+            "accountId": "a3m9f23",
             "period": {
               "from": null,
               "to": null,
@@ -49,6 +50,7 @@
         "periodLabel": "Écrit dès 1799 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5uoby3",
             "period": {
               "from": null,
               "to": null,
@@ -71,6 +73,7 @@
             ]
           },
           {
+            "accountId": "a4ku93h",
             "period": {
               "from": 1821,
               "to": 1885,
@@ -92,6 +95,7 @@
             ]
           },
           {
+            "accountId": "axczj3g",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -115,6 +119,7 @@
             ]
           },
           {
+            "accountId": "a0mngqa",
             "period": {
               "from": 1799,
               "to": 1985,

@@ -132,6 +132,7 @@
         "periodLabel": "Écrit depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axwoknj",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "amrwlz7",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -175,6 +177,7 @@
             ]
           },
           {
+            "accountId": "afirx63",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -196,6 +199,7 @@
             ]
           },
           {
+            "accountId": "a6eq6wa",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -235,6 +239,7 @@
         "periodLabel": "Écrit depuis 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atu2tkq",
             "period": {
               "from": null,
               "to": null,
@@ -257,6 +262,7 @@
             ]
           },
           {
+            "accountId": "as39drs",
             "period": {
               "from": 2005,
               "to": 2021,
@@ -279,6 +285,7 @@
             ]
           },
           {
+            "accountId": "aavdb9y",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -300,6 +307,7 @@
             ]
           },
           {
+            "accountId": "aj7frmz",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -321,6 +329,7 @@
             ]
           },
           {
+            "accountId": "a1cyyy7",
             "period": {
               "from": 1900,
               "to": 1919,
@@ -342,6 +351,7 @@
             ]
           },
           {
+            "accountId": "a40qrmk",
             "period": {
               "from": 1897,
               "to": 1899,
@@ -382,6 +392,7 @@
         "periodLabel": "Écrit en 1904",
         "accounts": [
           {
+            "accountId": "a2v6iji",
             "period": {
               "from": 1904,
               "to": 1904,

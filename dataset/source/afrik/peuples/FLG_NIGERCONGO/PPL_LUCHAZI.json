@@ -147,6 +147,7 @@
         "periodLabel": "Écrit depuis 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akpnhx3",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "alnpucx",
             "period": {
               "from": 1877,
               "to": 1881,
@@ -208,6 +210,7 @@
         "periodLabel": "Écrit dès 1881",
         "accounts": [
           {
+            "accountId": "a55d205",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -228,6 +231,7 @@
             ]
           },
           {
+            "accountId": "akc2go6",
             "period": {
               "from": 1877,
               "to": 1881,

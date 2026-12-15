@@ -122,6 +122,7 @@
         "periodLabel": "Écrit depuis 1867 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1b1cx6",
             "period": {
               "from": null,
               "to": null,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a4pk1yo",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -166,6 +168,7 @@
             ]
           },
           {
+            "accountId": "a9u1ne1",
             "period": {
               "from": 1500,
               "to": 1800,
@@ -198,6 +201,7 @@
         "periodLabel": "Écrit depuis 1867 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0ujyvc",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -232,6 +236,7 @@
         "periodLabel": "Écrit depuis 1850 ; en usage aujourd'hui pour les montagnes",
         "accounts": [
           {
+            "accountId": "akv6gha",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "avxxg5m",
             "period": {
               "from": 1850,
               "to": 1850,

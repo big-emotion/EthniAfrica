@@ -127,6 +127,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajijegj",
             "period": {
               "from": 2023,
               "to": 2023,

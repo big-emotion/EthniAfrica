@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1982",
         "accounts": [
           {
+            "accountId": "axd1b8v",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "auqhctb",
             "period": {
               "from": 1982,
               "to": 1982,
@@ -170,6 +172,7 @@
             ]
           },
           {
+            "accountId": "axuozko",
             "period": {
               "from": 2017,
               "to": 2018,
@@ -191,6 +194,7 @@
             ]
           },
           {
+            "accountId": "a4p4wne",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -213,6 +217,7 @@
             ]
           },
           {
+            "accountId": "a5hwd8s",
             "period": {
               "from": null,
               "to": null,

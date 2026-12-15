@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 1856 chez les Somalis ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "agq9f7d",
             "period": {
               "from": null,
               "to": null,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "afclcyt",
             "period": {
               "from": null,
               "to": null,
@@ -150,6 +152,7 @@
             ]
           },
           {
+            "accountId": "a6afekr",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "aldkq06",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -204,6 +208,7 @@
             ]
           },
           {
+            "accountId": "af7fs7r",
             "period": {
               "from": null,
               "to": null,

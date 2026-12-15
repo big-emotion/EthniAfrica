@@ -118,6 +118,7 @@
         "periodLabel": "Écrit el Masri dès 1769 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a452phz",
             "period": {
               "from": 1985,
               "to": 2022,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "agzahoz",
             "period": {
               "from": 1769,
               "to": 1770,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "al39pll",
             "period": {
               "from": null,
               "to": null,
@@ -218,6 +221,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a7o7qaj",
             "period": {
               "from": 2022,
               "to": 2022,

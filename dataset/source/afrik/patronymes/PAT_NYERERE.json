@@ -99,6 +99,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aacpkwb",
             "period": {
               "from": null,
               "to": null,
@@ -120,6 +121,7 @@
             ]
           },
           {
+            "accountId": "ab15tvj",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -141,6 +143,7 @@
             ]
           },
           {
+            "accountId": "ajtrfgw",
             "period": {
               "from": 1860,
               "to": 1860,

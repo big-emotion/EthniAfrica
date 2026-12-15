@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès les XIIIe et XIVe siècles ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao2s5t9",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "aionjc2",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a94r90z",
             "period": {
               "from": 1201,
               "to": 1400,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "apr4gkp",
             "period": {
               "from": null,
               "to": null,

@@ -19,6 +19,7 @@
         "periodLabel": "Proclamé par les Nations unies en 1968 ; nom de l'État depuis 1990",
         "accounts": [
           {
+            "accountId": "ah4s2kz",
             "period": {
               "from": 1990,
               "to": null,
@@ -50,6 +51,7 @@
             ]
           },
           {
+            "accountId": "atapdd1",
             "period": {
               "from": null,
               "to": null,
@@ -71,6 +73,7 @@
             ]
           },
           {
+            "accountId": "aw7rdhf",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -114,6 +117,7 @@
             ]
           },
           {
+            "accountId": "ad6mhff",
             "period": {
               "from": 2014,
               "to": 2023,
@@ -150,6 +154,7 @@
             ]
           },
           {
+            "accountId": "ae1gqfm",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -171,6 +176,7 @@
             ]
           },
           {
+            "accountId": "aw73mai",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -202,6 +208,7 @@
         "periodLabel": "Jusqu'au 12 juin 1968",
         "accounts": [
           {
+            "accountId": "avy5e80",
             "period": {
               "from": 1915,
               "to": 1968,
@@ -245,6 +252,7 @@
             ]
           },
           {
+            "accountId": "abuxzu3",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -276,6 +284,7 @@
         "periodLabel": "De 1884 à 1915",
         "accounts": [
           {
+            "accountId": "a7d3dnx",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -297,6 +306,7 @@
             ]
           },
           {
+            "accountId": "a4kt3n0",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -325,6 +335,7 @@
             ]
           },
           {
+            "accountId": "arrfy99",
             "period": {
               "from": null,
               "to": 1915,

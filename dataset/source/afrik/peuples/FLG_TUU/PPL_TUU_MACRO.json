@@ -175,6 +175,7 @@
         "periodLabel": "Depuis 2005",
         "accounts": [
           {
+            "accountId": "adxyaeb",
             "period": {
               "from": null,
               "to": null,
@@ -196,6 +197,7 @@
             ]
           },
           {
+            "accountId": "anl4k0f",
             "period": {
               "from": 1971,
               "to": 2005,
@@ -217,6 +219,7 @@
             ]
           },
           {
+            "accountId": "adyhrhk",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -239,6 +242,7 @@
             ]
           },
           {
+            "accountId": "aqou1c5",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -272,6 +276,7 @@
         "periodLabel": "Écrit dès 1930 selon Güldemann ; ancien",
         "accounts": [
           {
+            "accountId": "ah6gq4d",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -293,6 +298,7 @@
             ]
           },
           {
+            "accountId": "adebj9c",
             "period": {
               "from": 1928,
               "to": 1930,
@@ -324,6 +330,7 @@
             ]
           },
           {
+            "accountId": "axqjgb3",
             "period": {
               "from": 1930,
               "to": 1963,
@@ -356,6 +363,7 @@
             ]
           },
           {
+            "accountId": "ak4p704",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -377,6 +385,7 @@
             ]
           },
           {
+            "accountId": "an7myxa",
             "period": {
               "from": 1927,
               "to": 1930,

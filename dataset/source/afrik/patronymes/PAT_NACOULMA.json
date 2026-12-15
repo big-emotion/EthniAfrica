@@ -97,6 +97,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aumsl9j",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "a340rpv",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -142,6 +144,7 @@
             "claimStatus": "contested"
           },
           {
+            "accountId": "arm9jrl",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -164,6 +167,7 @@
             ]
           },
           {
+            "accountId": "awru11a",
             "period": {
               "from": null,
               "to": null,

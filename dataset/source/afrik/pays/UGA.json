@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1860 ; nom du protectorat dès 1894 et de l'État depuis 1962",
         "accounts": [
           {
+            "accountId": "avsh02t",
             "period": {
               "from": 1962,
               "to": null,
@@ -52,6 +53,7 @@
             ]
           },
           {
+            "accountId": "a6ixiv5",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -83,6 +85,7 @@
             ]
           },
           {
+            "accountId": "awbsviy",
             "period": {
               "from": 1862,
               "to": 1863,
@@ -105,6 +108,7 @@
             ]
           },
           {
+            "accountId": "a7648ya",
             "period": {
               "from": 1858,
               "to": 1860,
@@ -128,6 +132,7 @@
             ]
           },
           {
+            "accountId": "axxzb9c",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +173,7 @@
             ]
           },
           {
+            "accountId": "agvwdzn",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -190,6 +196,7 @@
             ]
           },
           {
+            "accountId": "a51o7g3",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -211,6 +218,7 @@
             ]
           },
           {
+            "accountId": "avviibs",
             "period": {
               "from": null,
               "to": null,
@@ -243,6 +251,7 @@
         "periodLabel": "De 1894 au 9 octobre 1962",
         "accounts": [
           {
+            "accountId": "a86xi1l",
             "period": {
               "from": null,
               "to": 1962,
@@ -265,6 +274,7 @@
             ]
           },
           {
+            "accountId": "aknos1q",
             "period": {
               "from": 1894,
               "to": 1894,

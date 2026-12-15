@@ -99,6 +99,7 @@
         "periodLabel": "Écrit Sar dès 1865 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6j8xs5",
             "period": {
               "from": null,
               "to": null,
@@ -121,6 +122,7 @@
             ]
           },
           {
+            "accountId": "amszlfm",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a2zrnpf",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -164,6 +167,7 @@
             ]
           },
           {
+            "accountId": "asy6rcg",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -185,6 +189,7 @@
             ]
           },
           {
+            "accountId": "at570dp",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -218,6 +223,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ak7xhu6",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -249,6 +255,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "az1dnq5",
             "period": {
               "from": null,
               "to": null,

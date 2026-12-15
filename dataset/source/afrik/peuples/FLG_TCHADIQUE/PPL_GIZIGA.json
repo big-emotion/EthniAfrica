@@ -147,6 +147,7 @@
         "periodLabel": "Écrit depuis 1970 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "afln712",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "arkg5kg",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "agbp0us",
             "period": {
               "from": null,
               "to": null,
@@ -223,6 +226,7 @@
         "periodLabel": "Forme proche écrite en 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqwdlem",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -245,6 +249,7 @@
             ]
           },
           {
+            "accountId": "ax6lu1m",
             "period": {
               "from": 1938,
               "to": 1938,
@@ -267,6 +272,7 @@
             ]
           },
           {
+            "accountId": "a5q5d6i",
             "period": {
               "from": 1851,
               "to": 1857,
@@ -290,6 +296,7 @@
             ]
           },
           {
+            "accountId": "a4t9ww9",
             "period": {
               "from": 1938,
               "to": 1938,
@@ -312,6 +319,7 @@
             ]
           },
           {
+            "accountId": "a84p9p9",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -334,6 +342,7 @@
             ]
           },
           {
+            "accountId": "aem5nx4",
             "period": {
               "from": 1973,
               "to": 1973,

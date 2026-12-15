@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1955 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "advg8e5",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "a74a60u",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "aofxud3",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -157,6 +160,7 @@
             ]
           },
           {
+            "accountId": "at4mrj4",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -178,6 +182,7 @@
             ]
           },
           {
+            "accountId": "auct08v",
             "period": {
               "from": 1955,
               "to": 1955,
@@ -201,6 +206,7 @@
             ]
           },
           {
+            "accountId": "ahryh36",
             "period": {
               "from": null,
               "to": null,

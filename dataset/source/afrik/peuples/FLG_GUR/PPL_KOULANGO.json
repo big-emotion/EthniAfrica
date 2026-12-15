@@ -186,6 +186,7 @@
         "periodLabel": "Écrit depuis 1893 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4pteq8",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -208,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a3jikn1",
             "period": {
               "from": 1905,
               "to": 1908,
@@ -229,6 +231,7 @@
             ]
           },
           {
+            "accountId": "aywn1zh",
             "period": {
               "from": 1893,
               "to": 1893,
@@ -263,6 +266,7 @@
         "periodLabel": "Écrit depuis 1892 ; abandonné vers 1905-1908",
         "accounts": [
           {
+            "accountId": "a2zjea5",
             "period": {
               "from": null,
               "to": null,
@@ -284,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a7es8f5",
             "period": {
               "from": 1889,
               "to": 1892,
@@ -318,6 +323,7 @@
         "periodLabel": "Non daté",
         "accounts": [
           {
+            "accountId": "azeskpt",
             "period": {
               "from": null,
               "to": null,
@@ -350,6 +356,7 @@
         "periodLabel": "Non daté",
         "accounts": [
           {
+            "accountId": "ap4jvma",
             "period": {
               "from": 1912,
               "to": 1912,

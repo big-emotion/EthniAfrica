@@ -160,6 +160,7 @@
         "periodLabel": "Écrit dès le XIVe siècle sous une forme proche ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avpjjpp",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +182,7 @@
             ]
           },
           {
+            "accountId": "al1mpp6",
             "period": {
               "from": null,
               "to": null,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "ajdv3bi",
             "period": {
               "from": 1601,
               "to": 1700,
@@ -224,6 +227,7 @@
             ]
           },
           {
+            "accountId": "a6brwli",
             "period": {
               "from": 1375,
               "to": 1379,
@@ -253,6 +257,7 @@
             ]
           },
           {
+            "accountId": "a812y32",
             "period": {
               "from": null,
               "to": null,
@@ -274,6 +279,7 @@
             ]
           },
           {
+            "accountId": "ac2h69d",
             "period": {
               "from": null,
               "to": null,
@@ -295,6 +301,7 @@
             ]
           },
           {
+            "accountId": "ajdho52",
             "period": {
               "from": 1951,
               "to": 1951,
@@ -317,6 +324,7 @@
             ]
           },
           {
+            "accountId": "a0cjnhm",
             "period": {
               "from": 1953,
               "to": 1953,
@@ -339,6 +347,7 @@
             ]
           },
           {
+            "accountId": "ailsa6q",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -372,6 +381,7 @@
         "periodLabel": "Usage décrit en 2020",
         "accounts": [
           {
+            "accountId": "acrd4eg",
             "period": {
               "from": null,
               "to": null,
@@ -404,6 +414,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ak3niun",
             "period": {
               "from": null,
               "to": null,

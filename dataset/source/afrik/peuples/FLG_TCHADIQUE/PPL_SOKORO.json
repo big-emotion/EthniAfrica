@@ -128,6 +128,7 @@
         "periodLabel": "Écrit Sókoró en 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adb1cnl",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "alsepq3",
             "period": {
               "from": 1872,
               "to": 1881,
@@ -171,6 +173,7 @@
             ]
           },
           {
+            "accountId": "ahhxog8",
             "period": {
               "from": 1852,
               "to": 1857,

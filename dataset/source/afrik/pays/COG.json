@@ -19,6 +19,7 @@
         "periodLabel": "Écrit vers 1505-1508 ; nom de l'État depuis 1958",
         "accounts": [
           {
+            "accountId": "adkaai5",
             "period": {
               "from": 2015,
               "to": null,
@@ -41,6 +42,7 @@
             ]
           },
           {
+            "accountId": "axd3zr3",
             "period": {
               "from": null,
               "to": null,
@@ -72,6 +74,7 @@
             ]
           },
           {
+            "accountId": "a7b8e91",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -94,6 +97,7 @@
             ]
           },
           {
+            "accountId": "asf6rl4",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -124,6 +128,7 @@
             ]
           },
           {
+            "accountId": "agjrk8a",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -146,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ajw4j1s",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -185,6 +191,7 @@
             ]
           },
           {
+            "accountId": "a2rj1u8",
             "period": {
               "from": 1483,
               "to": 1484,
@@ -233,6 +240,7 @@
             ]
           },
           {
+            "accountId": "a73k4dw",
             "period": {
               "from": 1300,
               "to": 1400,
@@ -255,6 +263,7 @@
             ]
           },
           {
+            "accountId": "anjkq34",
             "period": {
               "from": 1886,
               "to": 1886,
@@ -287,6 +296,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "akb0j7a",
             "period": {
               "from": null,
               "to": null,
@@ -309,6 +319,7 @@
             ]
           },
           {
+            "accountId": "aeps5up",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -341,6 +352,7 @@
         "periodLabel": "De 1969 à 1991",
         "accounts": [
           {
+            "accountId": "ayxs2j5",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -362,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a738qz4",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -388,6 +401,7 @@
             ]
           },
           {
+            "accountId": "ajp37q1",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -421,6 +435,7 @@
         "periodLabel": "De 1903 à 1958",
         "accounts": [
           {
+            "accountId": "ag25d6n",
             "period": {
               "from": 1910,
               "to": 1958,
@@ -443,6 +458,7 @@
             ]
           },
           {
+            "accountId": "ai0essr",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -476,6 +492,7 @@
         "periodLabel": "De 1886 aux années 1900",
         "accounts": [
           {
+            "accountId": "a2wsiro",
             "period": {
               "from": 1886,
               "to": 1886,

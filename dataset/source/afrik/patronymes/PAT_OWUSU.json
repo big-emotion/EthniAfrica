@@ -89,6 +89,7 @@
         "periodLabel": "Écrit Owoosoo dès 1847 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aw2y4bc",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "abpfazb",
             "period": {
               "from": 1743,
               "to": 1770,
@@ -131,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a4n1nuq",
             "period": {
               "from": 1847,
               "to": 1847,

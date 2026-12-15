@@ -278,6 +278,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ab08mp9",
             "period": {
               "from": null,
               "to": null,
@@ -310,6 +311,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "ayviqxc",
             "period": {
               "from": null,
               "to": null,
@@ -333,6 +335,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "ar7vs17",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -361,6 +364,7 @@
             ]
           },
           {
+            "accountId": "axt2bu8",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -390,6 +394,7 @@
             ]
           },
           {
+            "accountId": "ad4l75q",
             "period": {
               "from": null,
               "to": null,
@@ -414,6 +419,7 @@
             "collector": "Djibril Tamsir Niane et Youssouf Tata Cissé, d'après les écoles de tradition orale du Manding"
           },
           {
+            "accountId": "a0fm11d",
             "period": {
               "from": null,
               "to": null,
@@ -453,6 +459,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "a9wwoc7",
             "period": {
               "from": null,
               "to": null,
@@ -486,6 +493,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "adein31",
             "period": {
               "from": null,
               "to": null,
@@ -519,6 +527,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "aqxiwe9",
             "period": {
               "from": null,
               "to": null,
@@ -560,6 +569,7 @@
             "collector": "Le colloque sur les traditions orales du Kaabu de la Fondation Léopold-Sédar-Senghor, notamment M. Cissoko et Madina Ly-Tall, dont Djibril Tamsir Niane reprend les résultats"
           },
           {
+            "accountId": "aq6chxa",
             "period": {
               "from": null,
               "to": null,
@@ -591,6 +601,7 @@
             "collector": "E. A. Bogacheva, lors d'entretiens menés en 2017"
           },
           {
+            "accountId": "a55vq74",
             "period": {
               "from": null,
               "to": null,
@@ -619,6 +630,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a28gaif",
             "period": {
               "from": null,
               "to": null,
@@ -639,6 +651,7 @@
             ]
           },
           {
+            "accountId": "axbyxwc",
             "period": {
               "from": null,
               "to": null,
@@ -682,6 +695,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ay4qpxw",
             "period": {
               "from": null,
               "to": null,
@@ -703,6 +717,7 @@
             ]
           },
           {
+            "accountId": "alf6mem",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -731,6 +746,7 @@
             ]
           },
           {
+            "accountId": "ah8kj9z",
             "period": {
               "from": 1906,
               "to": 1906,

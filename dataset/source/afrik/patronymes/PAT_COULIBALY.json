@@ -242,6 +242,7 @@
         "periodLabel": "Écrit depuis la fin du XVIIIe siècle",
         "accounts": [
           {
+            "accountId": "ac5db0i",
             "period": {
               "from": null,
               "to": null,
@@ -264,6 +265,7 @@
             ]
           },
           {
+            "accountId": "ay7inta",
             "period": {
               "from": null,
               "to": null,
@@ -296,6 +298,7 @@
             ]
           },
           {
+            "accountId": "abegivn",
             "period": {
               "from": 1796,
               "to": 1796,
@@ -349,6 +352,7 @@
             ]
           },
           {
+            "accountId": "a637ylk",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -381,6 +385,7 @@
             ]
           },
           {
+            "accountId": "aul5r3m",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -403,6 +408,7 @@
             ]
           },
           {
+            "accountId": "a01653k",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -426,6 +432,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a4sx3al",
             "period": {
               "from": null,
               "to": null,
@@ -449,6 +456,7 @@
             "collector": "Michel Izard et Joseph Ki-Zerbo"
           },
           {
+            "accountId": "a37ec78",
             "period": {
               "from": null,
               "to": null,
@@ -473,6 +481,7 @@
             "collector": "Molinie, officier de la marine française, en 1959"
           },
           {
+            "accountId": "atl17nz",
             "period": {
               "from": null,
               "to": null,
@@ -506,6 +515,7 @@
             "collector": "V. Vydrine et A. Davydov, dont les matériaux sont publiés dans le dictionnaire des noms de clan et dans un mémoire de 2017"
           },
           {
+            "accountId": "a60z5g7",
             "period": {
               "from": null,
               "to": null,
@@ -529,6 +539,7 @@
             "collector": "E. A. Bogacheva, qui les résume sans nommer de conteur"
           },
           {
+            "accountId": "a8zek03",
             "period": {
               "from": null,
               "to": null,
@@ -550,6 +561,7 @@
             ]
           },
           {
+            "accountId": "ae2jkf4",
             "period": {
               "from": null,
               "to": null,
@@ -581,6 +593,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ad61kla",
             "period": {
               "from": 2014,
               "to": 2014,

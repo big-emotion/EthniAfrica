@@ -180,6 +180,7 @@
         "periodLabel": "Écrit depuis 1705 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aojgfq9",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -202,6 +203,7 @@
             ]
           },
           {
+            "accountId": "a265ipk",
             "period": {
               "from": 1705,
               "to": 1705,
@@ -237,6 +239,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ao9knw4",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -259,6 +262,7 @@
             ]
           },
           {
+            "accountId": "aj90bp7",
             "period": {
               "from": 1812,
               "to": 1812,

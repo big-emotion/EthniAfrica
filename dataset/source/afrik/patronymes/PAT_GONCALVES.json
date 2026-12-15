@@ -96,6 +96,7 @@
         "periodLabel": "Écrit dès le Xe siècle sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "amd8d8a",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "apl7h04",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "amzi6m7",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "agbun3d",
             "period": {
               "from": 1415,
               "to": 1450,
@@ -189,6 +193,7 @@
             ]
           },
           {
+            "accountId": "aprsrk3",
             "period": {
               "from": 901,
               "to": 1000,
@@ -223,6 +228,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ayxj5ft",
             "period": {
               "from": null,
               "to": null,

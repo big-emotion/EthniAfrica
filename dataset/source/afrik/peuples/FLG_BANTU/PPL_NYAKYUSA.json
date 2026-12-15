@@ -181,6 +181,7 @@
         "periodLabel": "Écrit dès 1894 ; nom de tout le peuple depuis les années 1930",
         "accounts": [
           {
+            "accountId": "asd42r0",
             "period": {
               "from": null,
               "to": null,
@@ -213,6 +214,7 @@
             ]
           },
           {
+            "accountId": "afvdgko",
             "period": {
               "from": 1934,
               "to": 1938,
@@ -234,6 +236,7 @@
             ]
           },
           {
+            "accountId": "au2em9k",
             "period": {
               "from": 1936,
               "to": 1937,
@@ -255,6 +258,7 @@
             ]
           },
           {
+            "accountId": "aysjqth",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -283,6 +287,7 @@
             ]
           },
           {
+            "accountId": "a4ku5gz",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -311,6 +316,7 @@
             ]
           },
           {
+            "accountId": "azdo3du",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -339,6 +345,7 @@
             ]
           },
           {
+            "accountId": "anqx2ro",
             "period": {
               "from": null,
               "to": null,
@@ -359,6 +366,7 @@
             ]
           },
           {
+            "accountId": "azxsj8z",
             "period": {
               "from": 1870,
               "to": 1879,
@@ -394,6 +402,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "agg7o5x",
             "period": {
               "from": null,
               "to": null,
@@ -427,6 +436,7 @@
         "periodLabel": "Des années 1870 aux années 1940",
         "accounts": [
           {
+            "accountId": "aol7o2a",
             "period": {
               "from": null,
               "to": null,
@@ -448,6 +458,7 @@
             ]
           },
           {
+            "accountId": "a38wpy7",
             "period": {
               "from": 1933,
               "to": 1942,
@@ -469,6 +480,7 @@
             ]
           },
           {
+            "accountId": "agu3863",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -497,6 +509,7 @@
             ]
           },
           {
+            "accountId": "a3ph0j1",
             "period": {
               "from": 1877,
               "to": 1879,
@@ -526,6 +539,7 @@
             ]
           },
           {
+            "accountId": "a2hlem5",
             "period": {
               "from": 1870,
               "to": 1879,
@@ -559,6 +573,7 @@
         "periodLabel": "Écrit dès 1925, sans doute plus ancien",
         "accounts": [
           {
+            "accountId": "aojeuny",
             "period": {
               "from": null,
               "to": null,
@@ -581,6 +596,7 @@
             ]
           },
           {
+            "accountId": "avx67ow",
             "period": {
               "from": null,
               "to": null,
@@ -603,6 +619,7 @@
             ]
           },
           {
+            "accountId": "ajtj4my",
             "period": {
               "from": 1925,
               "to": 1925,

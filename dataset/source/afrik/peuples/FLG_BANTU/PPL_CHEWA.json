@@ -158,6 +158,7 @@
         "periodLabel": "Une forme proche est notée dès 1831",
         "accounts": [
           {
+            "accountId": "a2oidin",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +181,7 @@
             ]
           },
           {
+            "accountId": "as84vw2",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -202,6 +204,7 @@
             ]
           },
           {
+            "accountId": "av0jbqw",
             "period": {
               "from": 1831,
               "to": 1873,
@@ -235,6 +238,7 @@
             ]
           },
           {
+            "accountId": "aaullzd",
             "period": {
               "from": null,
               "to": 1500,
@@ -257,6 +261,7 @@
             ]
           },
           {
+            "accountId": "alfl0la",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -290,6 +295,7 @@
         "periodLabel": "Écrit dès 1624",
         "accounts": [
           {
+            "accountId": "ahv8tfz",
             "period": {
               "from": 1624,
               "to": 1624,
@@ -312,6 +318,7 @@
             ]
           },
           {
+            "accountId": "ayogxky",
             "period": {
               "from": 1798,
               "to": 1798,
@@ -334,6 +341,7 @@
             ]
           },
           {
+            "accountId": "ahv896x",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -356,6 +364,7 @@
             ]
           },
           {
+            "accountId": "aeufuij",
             "period": {
               "from": 1420,
               "to": 1480,
@@ -378,6 +387,7 @@
             ]
           },
           {
+            "accountId": "aq3k3t3",
             "period": {
               "from": null,
               "to": null,
@@ -399,6 +409,7 @@
             ]
           },
           {
+            "accountId": "azug3qr",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -432,6 +443,7 @@
         "periodLabel": "Écrit dès 1897 au sens d'un peuple",
         "accounts": [
           {
+            "accountId": "aid5b9o",
             "period": {
               "from": 1892,
               "to": 1897,

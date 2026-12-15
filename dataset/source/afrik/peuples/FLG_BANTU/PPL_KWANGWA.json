@@ -108,6 +108,7 @@
         "periodLabel": "Écrit dès 1887",
         "accounts": [
           {
+            "accountId": "anaa7z1",
             "period": {
               "from": null,
               "to": null,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "aui5z0r",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -151,6 +153,7 @@
             ]
           },
           {
+            "accountId": "a8mb3ue",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -173,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a11kgl3",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -201,6 +205,7 @@
             ]
           },
           {
+            "accountId": "acdotqp",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -229,6 +234,7 @@
             ]
           },
           {
+            "accountId": "a4naqlq",
             "period": {
               "from": 1887,
               "to": 1887,

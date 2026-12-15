@@ -118,6 +118,7 @@
         "periodLabel": "Écrit en français dès 1786 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6hoqzr",
             "period": {
               "from": null,
               "to": null,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "aj91c0k",
             "period": {
               "from": 1786,
               "to": 1786,
@@ -167,6 +169,7 @@
             ]
           },
           {
+            "accountId": "a88nyvc",
             "period": {
               "from": null,
               "to": null,

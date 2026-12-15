@@ -101,6 +101,7 @@
         "periodLabel": "Forme proche Ansã dès 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "anc7luk",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "atha2xh",
             "period": {
               "from": 1726,
               "to": 1733,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "ar0kbx9",
             "period": {
               "from": 1881,
               "to": 1881,

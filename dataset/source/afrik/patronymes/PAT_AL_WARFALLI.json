@@ -126,6 +126,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "am4nwoz",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a7ptqhj",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +193,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "apka69w",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -224,6 +227,7 @@
         "periodLabel": "Écrit dès 2016 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aavb2qd",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -246,6 +250,7 @@
             ]
           },
           {
+            "accountId": "acbjqri",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -268,6 +273,7 @@
             ]
           },
           {
+            "accountId": "akxn56z",
             "period": {
               "from": 2016,
               "to": 2016,

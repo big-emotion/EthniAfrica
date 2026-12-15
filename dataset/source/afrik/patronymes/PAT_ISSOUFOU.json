@@ -117,6 +117,7 @@
         "periodLabel": "Porté aujourd'hui ; première trace écrite inconnue",
         "accounts": [
           {
+            "accountId": "axk1j5t",
             "period": {
               "from": null,
               "to": null,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "ai1ltvf",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +162,7 @@
             ]
           },
           {
+            "accountId": "at2x2t6",
             "period": {
               "from": null,
               "to": null,
@@ -190,6 +193,7 @@
             ]
           },
           {
+            "accountId": "arzk6rn",
             "period": {
               "from": null,
               "to": null,

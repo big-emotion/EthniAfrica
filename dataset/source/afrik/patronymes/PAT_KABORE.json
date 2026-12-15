@@ -114,6 +114,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ao31kbv",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -136,6 +137,7 @@
             ]
           },
           {
+            "accountId": "acntla6",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -158,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a9kxxgz",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -180,6 +183,7 @@
             ]
           },
           {
+            "accountId": "an46ho4",
             "period": {
               "from": null,
               "to": null,
@@ -201,6 +205,7 @@
             ]
           },
           {
+            "accountId": "aaoocpw",
             "period": {
               "from": null,
               "to": null,

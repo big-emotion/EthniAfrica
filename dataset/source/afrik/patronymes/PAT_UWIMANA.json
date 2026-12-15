@@ -85,6 +85,7 @@
         "periodLabel": "Écrit dès 1950 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aysrh58",
             "period": {
               "from": 1974,
               "to": 1974,
@@ -107,6 +108,7 @@
             ]
           },
           {
+            "accountId": "apj2leq",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -129,6 +131,7 @@
             ]
           },
           {
+            "accountId": "a5lkpl4",
             "period": {
               "from": 1950,
               "to": 1950,

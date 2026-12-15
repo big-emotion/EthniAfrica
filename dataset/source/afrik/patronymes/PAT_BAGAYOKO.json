@@ -164,6 +164,7 @@
         "periodLabel": "Écrit dès 1652-1655 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ard11w8",
             "period": {
               "from": null,
               "to": null,
@@ -185,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a2am3mw",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +208,7 @@
             ]
           },
           {
+            "accountId": "ar5353u",
             "period": {
               "from": null,
               "to": null,
@@ -238,6 +241,7 @@
             ]
           },
           {
+            "accountId": "a2cbty6",
             "period": {
               "from": 1652,
               "to": 1655,
@@ -267,6 +271,7 @@
             ]
           },
           {
+            "accountId": "acrqb7z",
             "period": {
               "from": 1997,
               "to": 2004,
@@ -305,6 +310,7 @@
             "collector": "Andreas W. Massing, lors d'un entretien"
           },
           {
+            "accountId": "a4s5sq6",
             "period": {
               "from": null,
               "to": null,
@@ -340,6 +346,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "axsq2p8",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -373,6 +380,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ac7smww",
             "period": {
               "from": null,
               "to": null,
@@ -404,6 +412,7 @@
         "periodLabel": "Écrit en 1920 et 1922",
         "accounts": [
           {
+            "accountId": "au2g0wa",
             "period": {
               "from": 1920,
               "to": 1922,

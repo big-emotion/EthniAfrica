@@ -154,6 +154,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "at9c7dr",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +177,7 @@
             ]
           },
           {
+            "accountId": "avnhca8",
             "period": {
               "from": null,
               "to": null,
@@ -198,6 +200,7 @@
             ]
           },
           {
+            "accountId": "a1dzxyt",
             "period": {
               "from": 1200,
               "to": 1299,
@@ -231,6 +234,7 @@
         "periodLabel": "Écrit dès 1869",
         "accounts": [
           {
+            "accountId": "ary62fn",
             "period": {
               "from": null,
               "to": null,
@@ -252,6 +256,7 @@
             ]
           },
           {
+            "accountId": "a2qc772",
             "period": {
               "from": 1869,
               "to": 1874,

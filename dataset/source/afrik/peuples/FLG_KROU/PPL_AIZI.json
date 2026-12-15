@@ -125,6 +125,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6niniz",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -159,6 +160,7 @@
         "periodLabel": "Écrit dès 1902 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0rs52g",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "a0iwymn",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -217,6 +220,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ayt6zyj",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -252,6 +256,7 @@
         "periodLabel": "Cité dans une tradition orale du XIVe siècle",
         "accounts": [
           {
+            "accountId": "acvvpyx",
             "period": {
               "from": 2025,
               "to": 2025,

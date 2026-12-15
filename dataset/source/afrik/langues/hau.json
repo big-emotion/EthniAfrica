@@ -36,6 +36,7 @@
         "periodLabel": "Écrit dès le XIIIe siècle sous une forme proche",
         "accounts": [
           {
+            "accountId": "ajrgdsz",
             "period": {
               "from": null,
               "to": null,
@@ -57,6 +58,7 @@
             ]
           },
           {
+            "accountId": "agins7u",
             "period": {
               "from": 1843,
               "to": 1843,
@@ -79,6 +81,7 @@
             ]
           },
           {
+            "accountId": "al6gshz",
             "period": {
               "from": 1500,
               "to": 1530,
@@ -100,6 +103,7 @@
             ]
           },
           {
+            "accountId": "a7bwxmu",
             "period": {
               "from": 1445,
               "to": 1505,
@@ -121,6 +125,7 @@
             ]
           },
           {
+            "accountId": "abjel73",
             "period": {
               "from": 1201,
               "to": 1300,
@@ -143,6 +148,7 @@
             ]
           },
           {
+            "accountId": "ap0hkc8",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -165,6 +171,7 @@
             ]
           },
           {
+            "accountId": "a3jiyl2",
             "period": {
               "from": 1968,
               "to": 1968,

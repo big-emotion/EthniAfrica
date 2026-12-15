@@ -200,6 +200,7 @@
         "periodLabel": "Écrit dès 1594 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ak0vrn3",
             "period": {
               "from": null,
               "to": null,
@@ -230,6 +231,7 @@
             ]
           },
           {
+            "accountId": "acctdkp",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -252,6 +254,7 @@
             ]
           },
           {
+            "accountId": "a0m6l2j",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -274,6 +277,7 @@
             ]
           },
           {
+            "accountId": "amc98wj",
             "period": {
               "from": 1954,
               "to": 1957,
@@ -296,6 +300,7 @@
             ]
           },
           {
+            "accountId": "avxcoh0",
             "period": {
               "from": 1954,
               "to": 1957,
@@ -317,6 +322,7 @@
             ]
           },
           {
+            "accountId": "avewmrs",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -347,6 +353,7 @@
             ]
           },
           {
+            "accountId": "a5iqe3n",
             "period": {
               "from": 1594,
               "to": 1594,

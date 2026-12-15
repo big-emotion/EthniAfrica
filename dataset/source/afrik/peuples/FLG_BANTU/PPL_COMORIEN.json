@@ -137,6 +137,7 @@
         "periodLabel": "Écrit dès 1870 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aocegvn",
             "period": {
               "from": 2001,
               "to": null,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "apd1tmf",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +193,7 @@
             ]
           },
           {
+            "accountId": "ameld7q",
             "period": {
               "from": 1870,
               "to": 1870,

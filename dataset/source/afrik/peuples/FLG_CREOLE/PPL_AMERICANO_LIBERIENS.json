@@ -135,6 +135,7 @@
         "periodLabel": "Écrit depuis 1906 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akxwkeg",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "akzvkkv",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "anou6hd",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "aj6bcml",
             "period": {
               "from": 1822,
               "to": null,
@@ -232,6 +236,7 @@
         "periodLabel": "Écrit depuis 1984 au moins ; encore employé",
         "accounts": [
           {
+            "accountId": "a0u2474",
             "period": {
               "from": 1980,
               "to": 1989,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "aszks6k",
             "period": {
               "from": 1984,
               "to": 1984,

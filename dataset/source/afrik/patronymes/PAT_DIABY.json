@@ -265,6 +265,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "axl8nfv",
             "period": {
               "from": null,
               "to": null,
@@ -296,6 +297,7 @@
             ]
           },
           {
+            "accountId": "ag6an9d",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -324,6 +326,7 @@
             ]
           },
           {
+            "accountId": "aq30to7",
             "period": {
               "from": null,
               "to": null,
@@ -343,6 +346,7 @@
             ]
           },
           {
+            "accountId": "aaleex9",
             "period": {
               "from": null,
               "to": null,
@@ -370,6 +374,7 @@
             ]
           },
           {
+            "accountId": "axmet7m",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -397,6 +402,7 @@
             ]
           },
           {
+            "accountId": "apey51t",
             "period": {
               "from": null,
               "to": null,
@@ -417,6 +423,7 @@
             ]
           },
           {
+            "accountId": "aoei33q",
             "period": {
               "from": null,
               "to": null,
@@ -437,6 +444,7 @@
             ]
           },
           {
+            "accountId": "a85lkrt",
             "period": {
               "from": null,
               "to": null,

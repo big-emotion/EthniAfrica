@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1598 ; nom de l'État depuis 1968",
         "accounts": [
           {
+            "accountId": "aqzwk5s",
             "period": {
               "from": 1968,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "a4g26vz",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -74,6 +76,7 @@
             ]
           },
           {
+            "accountId": "ai51a4d",
             "period": {
               "from": null,
               "to": null,
@@ -96,6 +99,7 @@
             ]
           },
           {
+            "accountId": "a2hs6vs",
             "period": {
               "from": 1810,
               "to": 1968,
@@ -138,6 +142,7 @@
             ]
           },
           {
+            "accountId": "afzs67f",
             "period": {
               "from": 1638,
               "to": 1710,
@@ -179,6 +184,7 @@
             ]
           },
           {
+            "accountId": "ap2lsjo",
             "period": {
               "from": 1598,
               "to": 1598,
@@ -227,6 +233,7 @@
         "periodLabel": "De 1715 à 1810",
         "accounts": [
           {
+            "accountId": "a4u9fb5",
             "period": {
               "from": 1715,
               "to": 1810,
@@ -269,6 +276,7 @@
             ]
           },
           {
+            "accountId": "avw689g",
             "period": {
               "from": 1715,
               "to": 1715,
@@ -308,6 +316,7 @@
             ]
           },
           {
+            "accountId": "ap6k78t",
             "period": {
               "from": 1721,
               "to": 1721,
@@ -347,6 +356,7 @@
         "periodLabel": "XVIe siècle",
         "accounts": [
           {
+            "accountId": "aoiwz24",
             "period": {
               "from": 1505,
               "to": 1505,
@@ -375,6 +385,7 @@
             ]
           },
           {
+            "accountId": "aq3agz3",
             "period": {
               "from": 1500,
               "to": 1599,
@@ -396,6 +407,7 @@
             ]
           },
           {
+            "accountId": "az0z06z",
             "period": {
               "from": 1801,
               "to": 1801,
@@ -430,6 +442,7 @@
         "periodLabel": "Carte de 1502",
         "accounts": [
           {
+            "accountId": "ax1wrge",
             "period": {
               "from": 1502,
               "to": 1502,
@@ -452,6 +465,7 @@
             ]
           },
           {
+            "accountId": "axw3c14",
             "period": {
               "from": null,
               "to": 1500,

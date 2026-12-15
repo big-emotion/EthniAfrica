@@ -127,6 +127,7 @@
         "periodLabel": "Écrit dès 1935 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6luce9",
             "period": {
               "from": 1916,
               "to": 1935,
@@ -150,6 +151,7 @@
             ]
           },
           {
+            "accountId": "as47nf8",
             "period": {
               "from": null,
               "to": null,

@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1964",
         "accounts": [
           {
+            "accountId": "acopvil",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "aw7hjxp",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -158,6 +160,7 @@
             ]
           },
           {
+            "accountId": "am1nuo5",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -180,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aaerjxq",
             "period": {
               "from": 2017,
               "to": 2018,
@@ -201,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a57jyp6",
             "period": {
               "from": null,
               "to": null,

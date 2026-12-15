@@ -116,6 +116,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "atimm7l",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
         "periodLabel": "Écrit dès le milieu du XIXe siècle",
         "accounts": [
           {
+            "accountId": "a45r815",
             "period": {
               "from": null,
               "to": null,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "aavjy0d",
             "period": {
               "from": null,
               "to": 1860,
@@ -203,6 +206,7 @@
         "periodLabel": "Écrit depuis 1860",
         "accounts": [
           {
+            "accountId": "acr62wy",
             "period": {
               "from": 1858,
               "to": 1860,

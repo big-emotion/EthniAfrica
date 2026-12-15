@@ -145,6 +145,7 @@
         "periodLabel": "Écrit dès 1925-1926 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5l8pwa",
             "period": {
               "from": null,
               "to": null,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "acv66k5",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "ak297e4",
             "period": {
               "from": 1925,
               "to": 1926,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "aoep94w",
             "period": {
               "from": null,
               "to": null,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "a20gfa6",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -250,6 +255,7 @@
             ]
           },
           {
+            "accountId": "aexa5hi",
             "period": {
               "from": null,
               "to": null,
@@ -270,6 +276,7 @@
             ]
           },
           {
+            "accountId": "azdgdu8",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -306,6 +313,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1731",
         "accounts": [
           {
+            "accountId": "araq6eg",
             "period": {
               "from": 1966,
               "to": 1966,
@@ -326,6 +334,7 @@
             ]
           },
           {
+            "accountId": "ac55ydw",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -347,6 +356,7 @@
             ]
           },
           {
+            "accountId": "aakyi2k",
             "period": {
               "from": 1731,
               "to": 1731,
@@ -366,6 +376,7 @@
             ]
           },
           {
+            "accountId": "a78swlr",
             "period": {
               "from": null,
               "to": null,
@@ -396,6 +407,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a74l8uq",
             "period": {
               "from": null,
               "to": null,

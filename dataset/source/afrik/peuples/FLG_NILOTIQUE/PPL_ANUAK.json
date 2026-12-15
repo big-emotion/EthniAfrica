@@ -143,6 +143,7 @@
         "periodLabel": "Écrit depuis 1906 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al2bqtl",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "atuhlom",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "aeloa0b",
             "period": {
               "from": 1899,
               "to": 1901,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a0dx6mf",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -230,6 +234,7 @@
             ]
           },
           {
+            "accountId": "a5nvr4q",
             "period": {
               "from": 1910,
               "to": 1912,
@@ -261,6 +266,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "auxg048",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -283,6 +289,7 @@
             ]
           },
           {
+            "accountId": "a9qwlbh",
             "period": {
               "from": 1899,
               "to": 1901,
@@ -317,6 +324,7 @@
         "periodLabel": "Écrit depuis 1900 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "assc8wa",
             "period": {
               "from": null,
               "to": null,
@@ -339,6 +347,7 @@
             ]
           },
           {
+            "accountId": "abu8mwe",
             "period": {
               "from": 1897,
               "to": 1900,
@@ -362,6 +371,7 @@
             ]
           },
           {
+            "accountId": "a3z767e",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -394,6 +404,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6obosu",
             "period": {
               "from": null,
               "to": null,

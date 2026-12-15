@@ -141,6 +141,7 @@
         "periodLabel": "Écrit dès 1869",
         "accounts": [
           {
+            "accountId": "agox10d",
             "period": {
               "from": null,
               "to": null,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "atj6n3y",
             "period": {
               "from": null,
               "to": 1300,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a3gatvy",
             "period": {
               "from": 1869,
               "to": 1869,
@@ -225,6 +228,7 @@
         "periodLabel": "Usage des historiens",
         "accounts": [
           {
+            "accountId": "aics4sv",
             "period": {
               "from": null,
               "to": null,
@@ -258,6 +262,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "akyfzpy",
             "period": {
               "from": null,
               "to": null,

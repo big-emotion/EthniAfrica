@@ -218,6 +218,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aod82ve",
             "period": {
               "from": null,
               "to": null,
@@ -249,6 +250,7 @@
             ]
           },
           {
+            "accountId": "apjuvvj",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +270,7 @@
             ]
           },
           {
+            "accountId": "azk4djk",
             "period": {
               "from": 1849,
               "to": 1858,
@@ -297,6 +300,7 @@
             ]
           },
           {
+            "accountId": "avx054d",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -318,6 +322,7 @@
             ]
           },
           {
+            "accountId": "agld2ay",
             "period": {
               "from": null,
               "to": null,
@@ -345,6 +350,7 @@
             ]
           },
           {
+            "accountId": "a34u766",
             "period": {
               "from": null,
               "to": null,
@@ -366,6 +372,7 @@
             "carrier": "Récit transcrit en soninké et traduit par Doudou Sakho"
           },
           {
+            "accountId": "aqdtgnl",
             "period": {
               "from": null,
               "to": null,
@@ -386,6 +393,7 @@
             ]
           },
           {
+            "accountId": "afoz79f",
             "period": {
               "from": null,
               "to": null,
@@ -415,6 +423,7 @@
             ]
           },
           {
+            "accountId": "awgw7pe",
             "period": {
               "from": null,
               "to": null,

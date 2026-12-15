@@ -300,6 +300,7 @@
         "periodLabel": "Écrit dès 1854, sous une forme proche",
         "accounts": [
           {
+            "accountId": "ab2yifq",
             "period": {
               "from": null,
               "to": null,
@@ -322,6 +323,7 @@
             ]
           },
           {
+            "accountId": "aj8mt91",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -355,6 +357,7 @@
             ]
           },
           {
+            "accountId": "ago5lih",
             "period": {
               "from": 1700,
               "to": 1799,
@@ -377,6 +380,7 @@
             ]
           },
           {
+            "accountId": "asb6wm5",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -416,6 +420,7 @@
             ]
           },
           {
+            "accountId": "alz7ccj",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -459,6 +464,7 @@
         "periodLabel": "Écrit dès 1881",
         "accounts": [
           {
+            "accountId": "aoj6e40",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -502,6 +508,7 @@
             ]
           },
           {
+            "accountId": "a0qcsib",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -541,6 +548,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "as48udl",
             "period": {
               "from": 1875,
               "to": 1875,
@@ -570,6 +578,7 @@
             ]
           },
           {
+            "accountId": "a69f0hn",
             "period": {
               "from": 1883,
               "to": 1885,
@@ -590,6 +599,7 @@
             ]
           },
           {
+            "accountId": "aauerb5",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -622,6 +632,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aywb8qb",
             "period": {
               "from": null,
               "to": null,

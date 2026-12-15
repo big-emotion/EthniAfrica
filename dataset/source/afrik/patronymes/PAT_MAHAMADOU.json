@@ -125,6 +125,7 @@
         "periodLabel": "Écrit dès 1825 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajb9lnm",
             "period": {
               "from": null,
               "to": null,
@@ -146,6 +147,7 @@
             ]
           },
           {
+            "accountId": "a6pcojs",
             "period": {
               "from": null,
               "to": null,
@@ -178,6 +180,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "ap2hn05",
             "period": {
               "from": 1825,
               "to": 1825,
@@ -211,6 +214,7 @@
             ]
           },
           {
+            "accountId": "azngplm",
             "period": {
               "from": 1826,
               "to": 1826,
@@ -239,6 +243,7 @@
             ]
           },
           {
+            "accountId": "ae7aj7t",
             "period": {
               "from": null,
               "to": null,
@@ -259,6 +264,7 @@
             ]
           },
           {
+            "accountId": "abxktwk",
             "period": {
               "from": null,
               "to": null,

@@ -113,6 +113,7 @@
         "periodLabel": "Une forme proche écrite dès 1864 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "any7r5q",
             "period": {
               "from": null,
               "to": null,
@@ -144,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a8dwd1f",
             "period": {
               "from": 1708,
               "to": 1728,
@@ -165,6 +167,7 @@
             ]
           },
           {
+            "accountId": "avr886s",
             "period": {
               "from": 1864,
               "to": 1864,

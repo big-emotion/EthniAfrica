@@ -157,6 +157,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aunkj14",
             "period": {
               "from": null,
               "to": null,
@@ -179,6 +180,7 @@
             ]
           },
           {
+            "accountId": "ang0kpo",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +212,7 @@
         "shortLine": "Un autre nom du peuple et de sa langue, que relèvent encore les catalogues de langues.",
         "accounts": [
           {
+            "accountId": "a5kl1or",
             "period": {
               "from": null,
               "to": null,

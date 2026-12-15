@@ -19,6 +19,7 @@
         "periodLabel": "Nom officiel depuis le 19 avril 2018",
         "accounts": [
           {
+            "accountId": "azwq0fp",
             "period": {
               "from": 2018,
               "to": null,
@@ -55,6 +56,7 @@
             ]
           },
           {
+            "accountId": "acgvdbo",
             "period": {
               "from": null,
               "to": null,
@@ -76,6 +78,7 @@
             ]
           },
           {
+            "accountId": "a28e0m7",
             "period": {
               "from": 1840,
               "to": 1840,
@@ -97,6 +100,7 @@
             ]
           },
           {
+            "accountId": "aqj8a59",
             "period": {
               "from": 1800,
               "to": 1840,
@@ -130,6 +134,7 @@
         "periodLabel": "Écrit dès 1884 ; nom de l'État de 1968 à 2018",
         "accounts": [
           {
+            "accountId": "a26ggii",
             "period": {
               "from": 1968,
               "to": 2018,
@@ -162,6 +167,7 @@
             ]
           },
           {
+            "accountId": "am5nvsy",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -183,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a6vnntv",
             "period": {
               "from": 1894,
               "to": 1895,
@@ -204,6 +211,7 @@
             ]
           },
           {
+            "accountId": "ajeg8kf",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -238,6 +246,7 @@
         "periodLabel": "Nom d'un roi de la fin du XVIe siècle selon la tradition ; nom de la nation",
         "accounts": [
           {
+            "accountId": "aobe94x",
             "period": {
               "from": 1963,
               "to": 1963,
@@ -259,6 +268,7 @@
             ]
           },
           {
+            "accountId": "aat28ft",
             "period": {
               "from": 1800,
               "to": 1840,
@@ -280,6 +290,7 @@
             ]
           },
           {
+            "accountId": "arf60aj",
             "period": {
               "from": 1570,
               "to": 1599,

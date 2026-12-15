@@ -95,6 +95,7 @@
         "periodLabel": "Écrit dès 1972 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atc4fyr",
             "period": {
               "from": null,
               "to": null,
@@ -116,6 +117,7 @@
             ]
           },
           {
+            "accountId": "ajg7oa1",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "av44tz3",
             "period": {
               "from": 1972,
               "to": 1972,

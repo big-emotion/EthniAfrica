@@ -158,6 +158,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1950",
         "accounts": [
           {
+            "accountId": "aq7v2ez",
             "period": {
               "from": null,
               "to": null,
@@ -178,6 +179,7 @@
             ]
           },
           {
+            "accountId": "afghsd8",
             "period": {
               "from": 1950,
               "to": 1952,
@@ -205,6 +207,7 @@
             ]
           },
           {
+            "accountId": "ax45n0x",
             "period": {
               "from": null,
               "to": null,
@@ -224,6 +227,7 @@
             ]
           },
           {
+            "accountId": "a67dmmv",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -256,6 +260,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "alx5dk7",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -289,6 +294,7 @@
         "periodLabel": "Écrit depuis 1984",
         "accounts": [
           {
+            "accountId": "a9ttcj2",
             "period": {
               "from": 1984,
               "to": 1984,

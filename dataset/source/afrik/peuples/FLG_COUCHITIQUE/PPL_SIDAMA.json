@@ -18,6 +18,7 @@
         "periodLabel": "Écrit dès 1890 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a72zx73",
             "period": {
               "from": null,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "a27kh51",
             "period": {
               "from": null,
               "to": null,
@@ -59,6 +61,7 @@
             ]
           },
           {
+            "accountId": "avf6ukd",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -80,6 +83,7 @@
             ]
           },
           {
+            "accountId": "avj9hpz",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -101,6 +105,7 @@
             ]
           },
           {
+            "accountId": "awthiau",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -124,6 +129,7 @@
             ]
           },
           {
+            "accountId": "almkvqb",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -156,6 +162,7 @@
         "periodLabel": "Époque impériale",
         "accounts": [
           {
+            "accountId": "a72w42b",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aesnl32",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -197,6 +205,7 @@
             ]
           },
           {
+            "accountId": "akh78wr",
             "period": {
               "from": null,
               "to": null,
@@ -217,6 +226,7 @@
             ]
           },
           {
+            "accountId": "aixry91",
             "period": {
               "from": 2019,
               "to": 2019,

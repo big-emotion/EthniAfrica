@@ -131,6 +131,7 @@
         "periodLabel": "Écrit dès 1980 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a20wgvw",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "awmkqzr",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -184,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a2fl5io",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "apm7u2s",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -241,6 +245,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a45gi0i",
             "period": {
               "from": 2016,
               "to": 2016,

@@ -89,6 +89,7 @@
         "periodLabel": "Vers le milieu du XVIIIe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ashjk5p",
             "period": {
               "from": null,
               "to": 1740,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "axvobl3",
             "period": {
               "from": 1740,
               "to": 1760,

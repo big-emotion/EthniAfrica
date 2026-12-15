@@ -230,6 +230,7 @@
         "periodLabel": "Écrit depuis 1865 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa8gp8l",
             "period": {
               "from": 2013,
               "to": 2015,
@@ -252,6 +253,7 @@
             ]
           },
           {
+            "accountId": "a1dwcv2",
             "period": {
               "from": 1974,
               "to": 1974,
@@ -274,6 +276,7 @@
             ]
           },
           {
+            "accountId": "azvi6yj",
             "period": {
               "from": 1940,
               "to": 1940,
@@ -296,6 +299,7 @@
             ]
           },
           {
+            "accountId": "a9ao3lq",
             "period": {
               "from": null,
               "to": null,
@@ -318,6 +322,7 @@
             ]
           },
           {
+            "accountId": "avk7263",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -357,6 +362,7 @@
             ]
           },
           {
+            "accountId": "ak29nh3",
             "period": {
               "from": 1858,
               "to": 1858,

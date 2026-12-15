@@ -129,6 +129,7 @@
         "periodLabel": "Depuis le début du XXe siècle : 1904 ou 1909-1910 selon les récits",
         "accounts": [
           {
+            "accountId": "aw7z6mk",
             "period": {
               "from": null,
               "to": null,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "aqaswyk",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "a9erdbz",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "av6zurt",
             "period": {
               "from": null,
               "to": null,
@@ -248,6 +252,7 @@
             ]
           },
           {
+            "accountId": "a7ofdj4",
             "period": {
               "from": null,
               "to": null,
@@ -281,6 +286,7 @@
         "periodLabel": "De la fondation du village, en 1848 ou dans les années 1860 selon les récits, au début du XXe siècle",
         "accounts": [
           {
+            "accountId": "athnshl",
             "period": {
               "from": null,
               "to": null,
@@ -319,6 +325,7 @@
             ]
           },
           {
+            "accountId": "ae6n4pb",
             "period": {
               "from": null,
               "to": null,
@@ -358,6 +365,7 @@
             ]
           },
           {
+            "accountId": "a2aom3n",
             "period": {
               "from": 1848,
               "to": 1848,
@@ -378,6 +386,7 @@
             ]
           },
           {
+            "accountId": "aj7oz4g",
             "period": {
               "from": 1860,
               "to": 1869,

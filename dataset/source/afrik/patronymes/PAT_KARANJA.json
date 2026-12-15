@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1910 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ammnluh",
             "period": {
               "from": null,
               "to": null,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a5w715t",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "acfmm10",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -157,6 +160,7 @@
             ]
           },
           {
+            "accountId": "an7k04n",
             "period": {
               "from": 1910,
               "to": 1910,

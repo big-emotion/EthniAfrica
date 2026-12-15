@@ -159,6 +159,7 @@
         "periodLabel": "Écrit dès 1912",
         "accounts": [
           {
+            "accountId": "akam6z4",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +181,7 @@
             ]
           },
           {
+            "accountId": "aai0oqw",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a0fw9rc",
             "period": {
               "from": null,
               "to": null,
@@ -235,6 +238,7 @@
         "periodLabel": "Une forme proche est écrite dès 1852",
         "accounts": [
           {
+            "accountId": "at7wqkp",
             "period": {
               "from": 1815,
               "to": 1830,
@@ -257,6 +261,7 @@
             ]
           },
           {
+            "accountId": "a5qmfcv",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -280,6 +285,7 @@
             ]
           },
           {
+            "accountId": "ayjmcau",
             "period": {
               "from": null,
               "to": null,
@@ -301,6 +307,7 @@
             ]
           },
           {
+            "accountId": "a11best",
             "period": {
               "from": null,
               "to": null,
@@ -332,6 +339,7 @@
         "periodLabel": "Écrit dès 1884",
         "accounts": [
           {
+            "accountId": "ad397b3",
             "period": {
               "from": 1821,
               "to": 1895,
@@ -354,6 +362,7 @@
             ]
           },
           {
+            "accountId": "aklwtfs",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -375,6 +384,7 @@
             ]
           },
           {
+            "accountId": "a0hov39",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -398,6 +408,7 @@
             ]
           },
           {
+            "accountId": "apir6hd",
             "period": {
               "from": null,
               "to": null,
@@ -428,6 +439,7 @@
             ]
           },
           {
+            "accountId": "amenv2f",
             "period": {
               "from": null,
               "to": null,
@@ -449,6 +461,7 @@
             ]
           },
           {
+            "accountId": "aqag727",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -481,6 +494,7 @@
         "periodLabel": "Écrit dès 1892",
         "accounts": [
           {
+            "accountId": "a584sk7",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -503,6 +517,7 @@
             ]
           },
           {
+            "accountId": "ahkz26t",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -526,6 +541,7 @@
             ]
           },
           {
+            "accountId": "acvbcos",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -547,6 +563,7 @@
             ]
           },
           {
+            "accountId": "axgspsf",
             "period": {
               "from": 1900,
               "to": 1900,

@@ -31,6 +31,7 @@
         "periodLabel": "Écrit depuis 1947 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a50fyft",
             "period": {
               "from": null,
               "to": null,
@@ -53,6 +54,7 @@
             ]
           },
           {
+            "accountId": "azu5j8j",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -75,6 +77,7 @@
             ]
           },
           {
+            "accountId": "amjh4de",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -103,6 +106,7 @@
             ]
           },
           {
+            "accountId": "a41biwx",
             "period": {
               "from": 1947,
               "to": 1947,
@@ -143,6 +147,7 @@
         "periodLabel": "Noté depuis 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "af2qhbh",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -165,6 +170,7 @@
             ]
           },
           {
+            "accountId": "adlh4cl",
             "period": {
               "from": 1947,
               "to": 1947,
@@ -187,6 +193,7 @@
             ]
           },
           {
+            "accountId": "a48mv1h",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -230,6 +237,7 @@
         "periodLabel": "Écrit en français depuis 1899",
         "accounts": [
           {
+            "accountId": "a4xcsdi",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -251,6 +259,7 @@
             ]
           },
           {
+            "accountId": "aule92q",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -271,6 +280,7 @@
             ]
           },
           {
+            "accountId": "acx7p1g",
             "period": {
               "from": 1899,
               "to": 1899,
@@ -312,6 +322,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a9v0zfi",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -335,6 +346,7 @@
             ]
           },
           {
+            "accountId": "a5fxyc5",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -357,6 +369,7 @@
             ]
           },
           {
+            "accountId": "am0o28j",
             "period": {
               "from": 1947,
               "to": 1947,

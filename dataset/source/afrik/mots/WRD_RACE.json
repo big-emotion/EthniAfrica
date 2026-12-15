@@ -27,6 +27,7 @@
         "periodLabel": "Écrit en français vers 1480",
         "accounts": [
           {
+            "accountId": "a7sinfz",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -49,6 +50,7 @@
             ]
           },
           {
+            "accountId": "apb8zjx",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "agqki4x",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -91,6 +94,7 @@
             ]
           },
           {
+            "accountId": "atute6n",
             "period": {
               "from": 1684,
               "to": 1684,
@@ -110,6 +114,7 @@
             ]
           },
           {
+            "accountId": "aosgqr9",
             "period": {
               "from": 1495,
               "to": 1505,
@@ -129,6 +134,7 @@
             ]
           },
           {
+            "accountId": "as6gehi",
             "period": {
               "from": 1475,
               "to": 1485,
@@ -149,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ao88gta",
             "period": {
               "from": 1290,
               "to": 1475,
@@ -169,6 +176,7 @@
             ]
           },
           {
+            "accountId": "akmlz34",
             "period": {
               "from": null,
               "to": null,
@@ -198,6 +206,7 @@
             ]
           },
           {
+            "accountId": "ai9l34q",
             "period": {
               "from": null,
               "to": null,
@@ -227,6 +236,7 @@
             ]
           },
           {
+            "accountId": "aciae97",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +266,7 @@
             ]
           },
           {
+            "accountId": "aijk3vg",
             "period": {
               "from": null,
               "to": null,
@@ -276,6 +287,7 @@
             ]
           },
           {
+            "accountId": "ashf1fc",
             "period": {
               "from": 1959,
               "to": 1959,

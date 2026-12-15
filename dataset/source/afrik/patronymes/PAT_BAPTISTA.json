@@ -96,6 +96,7 @@
         "periodLabel": "Écrit au Portugal dès 1811 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0lmjie",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "apoq3v0",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "asq7ekg",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -170,6 +173,7 @@
             ]
           },
           {
+            "accountId": "armzi4l",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -190,6 +194,7 @@
             ]
           },
           {
+            "accountId": "als9bij",
             "period": {
               "from": 1811,
               "to": 1811,
@@ -224,6 +229,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "apq2xqq",
             "period": {
               "from": null,
               "to": null,

@@ -175,6 +175,7 @@
         "periodLabel": "Usage ancien et contemporain",
         "accounts": [
           {
+            "accountId": "absqk7u",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +207,7 @@
         "periodLabel": "Écrit depuis 1322 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5jrk2z",
             "period": {
               "from": null,
               "to": null,
@@ -226,6 +228,7 @@
             ]
           },
           {
+            "accountId": "aoka96o",
             "period": {
               "from": 1460,
               "to": 1460,
@@ -246,6 +249,7 @@
             ]
           },
           {
+            "accountId": "aqu6e2z",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -282,6 +286,7 @@
             ]
           },
           {
+            "accountId": "aped5p7",
             "period": {
               "from": 1322,
               "to": 1322,
@@ -303,6 +308,7 @@
             ]
           },
           {
+            "accountId": "ae106np",
             "period": {
               "from": 1270,
               "to": 1299,
@@ -324,6 +330,7 @@
             ]
           },
           {
+            "accountId": "aw2i9j5",
             "period": {
               "from": 1270,
               "to": 1270,
@@ -345,6 +352,7 @@
             ]
           },
           {
+            "accountId": "akkzdzm",
             "period": {
               "from": 800,
               "to": 850,
@@ -366,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a7n0yyx",
             "period": {
               "from": null,
               "to": null,

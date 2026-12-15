@@ -136,6 +136,7 @@
         "periodLabel": "Écrit depuis 1969 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayjfqqs",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "at2hgl3",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -192,6 +194,7 @@
         "periodLabel": "Écrit depuis 1920 ; ancien usage des études",
         "accounts": [
           {
+            "accountId": "ag10mkw",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "ad9gjz1",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -235,6 +239,7 @@
             ]
           },
           {
+            "accountId": "aq9stx0",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -258,6 +263,7 @@
             ]
           },
           {
+            "accountId": "agryi4o",
             "period": {
               "from": 1937,
               "to": 1937,

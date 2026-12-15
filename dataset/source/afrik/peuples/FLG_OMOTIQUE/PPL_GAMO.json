@@ -110,6 +110,7 @@
         "periodLabel": "Écrit depuis 1901 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axukrwb",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a8tpb4p",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "aacr3jd",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -183,6 +186,7 @@
             ]
           },
           {
+            "accountId": "aeq1tw6",
             "period": {
               "from": null,
               "to": null,
@@ -214,6 +218,7 @@
         "periodLabel": "Rapporté en 2006",
         "accounts": [
           {
+            "accountId": "afm5p14",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -236,6 +241,7 @@
             ]
           },
           {
+            "accountId": "a96bmwv",
             "period": {
               "from": 2006,
               "to": 2006,

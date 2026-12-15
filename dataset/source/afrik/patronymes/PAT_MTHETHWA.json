@@ -134,6 +134,7 @@
         "periodLabel": "Écrit dès 1836 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "asxp9yf",
             "period": {
               "from": 1808,
               "to": 1808,
@@ -157,6 +158,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "adlp6pz",
             "period": {
               "from": 1860,
               "to": 1929,
@@ -184,6 +186,7 @@
             ]
           },
           {
+            "accountId": "ajadmju",
             "period": {
               "from": 1720,
               "to": 1720,
@@ -206,6 +209,7 @@
             ]
           },
           {
+            "accountId": "akbqivi",
             "period": {
               "from": 1825,
               "to": 1836,
@@ -235,6 +239,7 @@
             ]
           },
           {
+            "accountId": "a54b5zt",
             "period": {
               "from": null,
               "to": null,
@@ -255,6 +260,7 @@
             ]
           },
           {
+            "accountId": "a5ilokf",
             "period": {
               "from": null,
               "to": null,
@@ -287,6 +293,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "awhbht5",
             "period": {
               "from": 1905,
               "to": 1905,

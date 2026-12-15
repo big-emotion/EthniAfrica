@@ -136,6 +136,7 @@
         "periodLabel": "Écrit dès 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aky3bwe",
             "period": {
               "from": null,
               "to": null,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "amevlqr",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -193,6 +195,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2kf0ne",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -226,6 +229,7 @@
         "periodLabel": "Écrit dès 1856 ; reculé après 1963",
         "accounts": [
           {
+            "accountId": "aowd8ek",
             "period": {
               "from": null,
               "to": 1963,
@@ -245,6 +249,7 @@
             ]
           },
           {
+            "accountId": "akxazq4",
             "period": {
               "from": 1854,
               "to": 1856,

@@ -240,6 +240,7 @@
         "periodLabel": "Écrit depuis 853 avant notre ère ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6ike49",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +262,7 @@
             ]
           },
           {
+            "accountId": "afdsi2u",
             "period": {
               "from": 640,
               "to": 1100,
@@ -283,6 +285,7 @@
             ]
           },
           {
+            "accountId": "api1uuu",
             "period": {
               "from": 328,
               "to": 328,
@@ -304,6 +307,7 @@
             ]
           },
           {
+            "accountId": "a7yrdmt",
             "period": {
               "from": -250,
               "to": -154,
@@ -327,6 +331,7 @@
             ]
           },
           {
+            "accountId": "achyk02",
             "period": {
               "from": -853,
               "to": -853,
@@ -349,6 +354,7 @@
             ]
           },
           {
+            "accountId": "aqst72c",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -370,6 +376,7 @@
             ]
           },
           {
+            "accountId": "aux37ce",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -392,6 +399,7 @@
             ]
           },
           {
+            "accountId": "a4o9euc",
             "period": {
               "from": 2009,
               "to": 2009,

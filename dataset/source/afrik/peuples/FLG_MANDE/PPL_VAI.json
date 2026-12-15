@@ -161,6 +161,7 @@
         "periodLabel": "Écrit depuis le XVIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az0s5xs",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -183,6 +184,7 @@
             ]
           },
           {
+            "accountId": "aaj8p5s",
             "period": {
               "from": 1820,
               "to": 1829,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "afvqlwy",
             "period": {
               "from": 1795,
               "to": 1805,
@@ -224,6 +227,7 @@
             ]
           },
           {
+            "accountId": "a41q7l2",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -245,6 +249,7 @@
             ]
           },
           {
+            "accountId": "af861g0",
             "period": {
               "from": 1600,
               "to": 1668,
@@ -278,6 +283,7 @@
             ]
           },
           {
+            "accountId": "aivxrpt",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -300,6 +306,7 @@
             ]
           },
           {
+            "accountId": "atlykjy",
             "period": {
               "from": 1851,
               "to": 1854,
@@ -332,6 +339,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a3x63k3",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -352,6 +360,7 @@
             ]
           },
           {
+            "accountId": "aho0b7u",
             "period": {
               "from": 1849,
               "to": 1849,
@@ -383,6 +392,7 @@
         "periodLabel": "Nom d'un royaume et de sa langue au XVIIe siècle",
         "accounts": [
           {
+            "accountId": "a5zp811",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -405,6 +415,7 @@
             ]
           },
           {
+            "accountId": "auecc7k",
             "period": {
               "from": 1668,
               "to": 1968,
@@ -435,6 +446,7 @@
         "periodLabel": "Nom de rivière et de région depuis le XVIIe siècle",
         "accounts": [
           {
+            "accountId": "a7cyjpu",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -457,6 +469,7 @@
             ]
           },
           {
+            "accountId": "am488jz",
             "period": {
               "from": 1851,
               "to": 1854,

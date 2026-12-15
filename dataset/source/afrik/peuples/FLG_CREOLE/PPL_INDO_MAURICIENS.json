@@ -18,6 +18,7 @@
         "periodLabel": "Écrit dès 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9926ta",
             "period": {
               "from": null,
               "to": null,
@@ -40,6 +41,7 @@
             ]
           },
           {
+            "accountId": "aan3fki",
             "period": {
               "from": 1835,
               "to": 1835,
@@ -62,6 +64,7 @@
             ]
           },
           {
+            "accountId": "ayepi9p",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -85,6 +88,7 @@
             ]
           },
           {
+            "accountId": "abbd4h5",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -119,6 +123,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "aomeaxq",
             "period": {
               "from": null,
               "to": null,
@@ -140,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a2n8ijv",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -162,6 +168,7 @@
             ]
           },
           {
+            "accountId": "apd93xa",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -183,6 +190,7 @@
             ]
           },
           {
+            "accountId": "ad3er0e",
             "period": {
               "from": 1903,
               "to": 1903,

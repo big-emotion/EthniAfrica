@@ -140,6 +140,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayu43yl",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "a32h3iw",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -194,6 +196,7 @@
         "periodLabel": "Écrit au XVIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a45bqpw",
             "period": {
               "from": null,
               "to": null,
@@ -216,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a6tn97y",
             "period": {
               "from": 1830,
               "to": null,
@@ -236,6 +240,7 @@
             ]
           },
           {
+            "accountId": "amt6fly",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -258,6 +263,7 @@
             ]
           },
           {
+            "accountId": "ah8qdfl",
             "period": {
               "from": 1760,
               "to": 1769,
@@ -291,6 +297,7 @@
         "periodLabel": "Du XVe siècle au XVIIIe siècle, selon les sources",
         "accounts": [
           {
+            "accountId": "a932arl",
             "period": {
               "from": null,
               "to": null,
@@ -312,6 +319,7 @@
             ]
           },
           {
+            "accountId": "ai5kc9t",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -345,6 +353,7 @@
         "periodLabel": "Écrit depuis 1854",
         "accounts": [
           {
+            "accountId": "aaujnky",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -368,6 +377,7 @@
             ]
           },
           {
+            "accountId": "auhttkb",
             "period": {
               "from": 1854,
               "to": 1854,

@@ -173,6 +173,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag9gblu",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +195,7 @@
             ]
           },
           {
+            "accountId": "atarvud",
             "period": {
               "from": 1840,
               "to": 1864,
@@ -215,6 +217,7 @@
             ]
           },
           {
+            "accountId": "akx44vq",
             "period": {
               "from": null,
               "to": 1835,
@@ -248,6 +251,7 @@
         "periodLabel": "Écrit depuis 1857 ; Barotseland aujourd'hui",
         "accounts": [
           {
+            "accountId": "alhxd2y",
             "period": {
               "from": 1851,
               "to": 1857,
@@ -277,6 +281,7 @@
             ]
           },
           {
+            "accountId": "a982mtk",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -299,6 +304,7 @@
             ]
           },
           {
+            "accountId": "akhqw9p",
             "period": {
               "from": 1910,
               "to": 1911,
@@ -321,6 +327,7 @@
             ]
           },
           {
+            "accountId": "azuub54",
             "period": {
               "from": 1910,
               "to": 1911,
@@ -353,6 +360,7 @@
         "periodLabel": "Écrit dès 1853",
         "accounts": [
           {
+            "accountId": "a5wrh1j",
             "period": {
               "from": 1853,
               "to": 1857,
@@ -382,6 +390,7 @@
             ]
           },
           {
+            "accountId": "a83b9c6",
             "period": {
               "from": 1884,
               "to": 1884,
@@ -404,6 +413,7 @@
             ]
           },
           {
+            "accountId": "ac2mxma",
             "period": {
               "from": 1910,
               "to": 1911,

@@ -149,6 +149,7 @@
         "periodLabel": "Écrit sous une forme proche dès le IIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az6ac3e",
             "period": {
               "from": null,
               "to": null,
@@ -170,6 +171,7 @@
             ]
           },
           {
+            "accountId": "aa7t38m",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +193,7 @@
             ]
           },
           {
+            "accountId": "aqcwoi8",
             "period": {
               "from": null,
               "to": null,
@@ -212,6 +215,7 @@
             ]
           },
           {
+            "accountId": "a51c8rc",
             "period": {
               "from": 1200,
               "to": 1600,
@@ -233,6 +237,7 @@
             ]
           },
           {
+            "accountId": "a1h88jh",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -252,6 +257,7 @@
             ]
           },
           {
+            "accountId": "axaeto9",
             "period": {
               "from": 100,
               "to": 199,
@@ -273,6 +279,7 @@
             ]
           },
           {
+            "accountId": "agi74rf",
             "period": {
               "from": null,
               "to": null,
@@ -313,6 +320,7 @@
             ]
           },
           {
+            "accountId": "aea9qik",
             "period": {
               "from": null,
               "to": null,
@@ -345,6 +353,7 @@
         "periodLabel": "Avant la conquête arabe",
         "accounts": [
           {
+            "accountId": "a1vkgev",
             "period": {
               "from": null,
               "to": null,

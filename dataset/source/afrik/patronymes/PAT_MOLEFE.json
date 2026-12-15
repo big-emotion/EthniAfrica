@@ -116,6 +116,7 @@
         "periodLabel": "Écrit dès 1880 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3mh9tq",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "a6jfdv4",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -179,6 +181,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "almhu37",
             "period": {
               "from": 1935,
               "to": 1935,

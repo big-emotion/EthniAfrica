@@ -18,6 +18,7 @@
         "periodLabel": "Écrit dès 1757 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azthzjs",
             "period": {
               "from": null,
               "to": null,
@@ -48,6 +49,7 @@
             ]
           },
           {
+            "accountId": "akn47b2",
             "period": {
               "from": 1757,
               "to": 1757,
@@ -77,6 +79,7 @@
             ]
           },
           {
+            "accountId": "a1shi18",
             "period": {
               "from": 1825,
               "to": 1825,
@@ -99,6 +102,7 @@
             ]
           },
           {
+            "accountId": "aod80b2",
             "period": {
               "from": 1825,
               "to": 1825,
@@ -134,6 +138,7 @@
         "periodLabel": "Écrit dès 1455 ; encore employé au XXe siècle",
         "accounts": [
           {
+            "accountId": "awktpe6",
             "period": {
               "from": 1360,
               "to": 1599,
@@ -156,6 +161,7 @@
             ]
           },
           {
+            "accountId": "ai7lv6d",
             "period": {
               "from": 1200,
               "to": 1299,
@@ -176,6 +182,7 @@
             ]
           },
           {
+            "accountId": "anaa8ac",
             "period": {
               "from": 1455,
               "to": 1455,
@@ -205,6 +212,7 @@
             ]
           },
           {
+            "accountId": "abrlnkk",
             "period": {
               "from": 1482,
               "to": 1508,
@@ -233,6 +241,7 @@
             ]
           },
           {
+            "accountId": "ayxn0tu",
             "period": {
               "from": 1825,
               "to": 1825,
@@ -255,6 +264,7 @@
             ]
           },
           {
+            "accountId": "aj2n7k5",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -283,6 +293,7 @@
             ]
           },
           {
+            "accountId": "a0gker6",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -305,6 +316,7 @@
             ]
           },
           {
+            "accountId": "az5m2v4",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -338,6 +350,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a6ei9wc",
             "period": {
               "from": 1825,
               "to": 1825,
@@ -372,6 +385,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aer27wn",
             "period": {
               "from": 1757,
               "to": 1757,
@@ -413,6 +427,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "azru5ew",
             "period": {
               "from": 2024,
               "to": 2024,

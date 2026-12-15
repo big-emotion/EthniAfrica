@@ -116,6 +116,7 @@
         "periodLabel": "Écrit Wa-Unga dès 1911 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adqdmik",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "ae0voa6",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a84q0uu",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "axitnvk",
             "period": {
               "from": 1911,
               "to": 1911,

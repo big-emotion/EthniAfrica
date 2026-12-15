@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le VIIIe siècle ; nom de l'État depuis 1957",
         "accounts": [
           {
+            "accountId": "azs12ok",
             "period": {
               "from": 1957,
               "to": null,
@@ -41,6 +42,7 @@
             ]
           },
           {
+            "accountId": "adrxe2z",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -62,6 +64,7 @@
             ]
           },
           {
+            "accountId": "atciuca",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -89,6 +92,7 @@
             ]
           },
           {
+            "accountId": "aopqp11",
             "period": {
               "from": null,
               "to": 1957,
@@ -137,6 +141,7 @@
             ]
           },
           {
+            "accountId": "a787zet",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +182,7 @@
             ]
           },
           {
+            "accountId": "agnkffo",
             "period": {
               "from": 1067,
               "to": 1068,
@@ -198,6 +204,7 @@
             ]
           },
           {
+            "accountId": "apbrftd",
             "period": {
               "from": 813,
               "to": 847,
@@ -219,6 +226,7 @@
             ]
           },
           {
+            "accountId": "atn0ewy",
             "period": {
               "from": 780,
               "to": 799,
@@ -251,6 +259,7 @@
             ]
           },
           {
+            "accountId": "atlt8yl",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -272,6 +281,7 @@
             ]
           },
           {
+            "accountId": "ab63nz2",
             "period": {
               "from": 1067,
               "to": 1068,
@@ -304,6 +314,7 @@
         "periodLabel": "Jusqu'au 6 mars 1957",
         "accounts": [
           {
+            "accountId": "atzf39w",
             "period": {
               "from": null,
               "to": 1957,
@@ -326,6 +337,7 @@
             ]
           },
           {
+            "accountId": "axs4hqo",
             "period": {
               "from": 1500,
               "to": 1599,

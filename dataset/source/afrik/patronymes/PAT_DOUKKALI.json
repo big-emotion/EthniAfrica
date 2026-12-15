@@ -118,6 +118,7 @@
         "periodLabel": "Écrit dès le XIIe ou le XIIIe siècle",
         "accounts": [
           {
+            "accountId": "aavarlj",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "aaaoz76",
             "period": {
               "from": null,
               "to": 1407,
@@ -171,6 +173,7 @@
             ]
           },
           {
+            "accountId": "a20mw2w",
             "period": {
               "from": 1155,
               "to": 1233,

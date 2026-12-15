@@ -133,6 +133,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1892 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqa67vt",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "acwrx9i",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -175,6 +177,7 @@
             ]
           },
           {
+            "accountId": "a63n2pj",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -196,6 +199,7 @@
             ]
           },
           {
+            "accountId": "a8t9jmd",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -218,6 +222,7 @@
             ]
           },
           {
+            "accountId": "ah0kuk5",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -257,6 +262,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "auvghon",
             "period": {
               "from": null,
               "to": null,

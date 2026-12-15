@@ -101,6 +101,7 @@
         "periodLabel": "Une forme proche écrite dès 1936 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ay08vsp",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "a0gpphk",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "af7ezex",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -174,6 +177,7 @@
             ]
           },
           {
+            "accountId": "ag8jpe6",
             "period": {
               "from": null,
               "to": null,

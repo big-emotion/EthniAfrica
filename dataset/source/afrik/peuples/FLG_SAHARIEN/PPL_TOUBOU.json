@@ -18,6 +18,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aeo8qad",
             "period": {
               "from": null,
               "to": null,
@@ -52,6 +53,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ays02z1",
             "period": {
               "from": null,
               "to": null,
@@ -85,6 +87,7 @@
         "periodLabel": "Mentionné dès le XIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aw2mhjh",
             "period": {
               "from": null,
               "to": null,
@@ -116,6 +119,7 @@
             ]
           },
           {
+            "accountId": "akd6h7a",
             "period": {
               "from": null,
               "to": null,
@@ -138,6 +142,7 @@
             ]
           },
           {
+            "accountId": "aztwko7",
             "period": {
               "from": 1201,
               "to": 1250,
@@ -159,6 +164,7 @@
             ]
           },
           {
+            "accountId": "aofb0wk",
             "period": {
               "from": 1086,
               "to": 1140,
@@ -181,6 +187,7 @@
             ]
           },
           {
+            "accountId": "acbkedh",
             "period": {
               "from": 701,
               "to": 1086,
@@ -203,6 +210,7 @@
             ]
           },
           {
+            "accountId": "atnzjr9",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -236,6 +244,7 @@
         "periodLabel": "Cité avant 728 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqgnyi0",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +277,7 @@
             ]
           },
           {
+            "accountId": "auvs0ab",
             "period": {
               "from": null,
               "to": 728,

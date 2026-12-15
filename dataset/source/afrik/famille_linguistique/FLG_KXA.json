@@ -16,6 +16,7 @@
         "periodLabel": "Depuis 2010",
         "accounts": [
           {
+            "accountId": "afmbb0a",
             "period": {
               "from": null,
               "to": null,
@@ -37,6 +38,7 @@
             ]
           },
           {
+            "accountId": "agggf66",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -68,6 +70,7 @@
             ]
           },
           {
+            "accountId": "ay778da",
             "period": {
               "from": null,
               "to": 2010,
@@ -99,6 +102,7 @@
         "shortLine": "L'ancien nom géographique d'une partie de ces langues.",
         "accounts": [
           {
+            "accountId": "aztixtv",
             "period": {
               "from": 1980,
               "to": 1980,

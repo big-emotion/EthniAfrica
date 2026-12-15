@@ -132,6 +132,7 @@
         "periodLabel": "Attesté depuis 1906 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a37v5ef",
             "period": {
               "from": null,
               "to": null,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "aaxvwij",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "aime43u",
             "period": {
               "from": null,
               "to": null,
@@ -217,6 +220,7 @@
             ]
           },
           {
+            "accountId": "a8ma6ue",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -239,6 +243,7 @@
             ]
           },
           {
+            "accountId": "azwpu98",
             "period": {
               "from": 1942,
               "to": 1942,
@@ -261,6 +266,7 @@
             ]
           },
           {
+            "accountId": "aovxi8i",
             "period": {
               "from": 1906,
               "to": 1906,

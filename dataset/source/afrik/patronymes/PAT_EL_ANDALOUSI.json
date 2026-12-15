@@ -122,6 +122,7 @@
         "periodLabel": "Une trace de 1996 pour l'Algérie ; décrit en 2013",
         "accounts": [
           {
+            "accountId": "a9uv1tw",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -153,6 +154,7 @@
             ]
           },
           {
+            "accountId": "afjpp2j",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "awzkeu8",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -198,6 +201,7 @@
             ]
           },
           {
+            "accountId": "ad0jpg9",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "atb45bf",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -242,6 +247,7 @@
             ]
           },
           {
+            "accountId": "aws4uj5",
             "period": {
               "from": null,
               "to": null,
@@ -272,6 +278,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "adomqpk",
             "period": {
               "from": 2026,
               "to": 2026,

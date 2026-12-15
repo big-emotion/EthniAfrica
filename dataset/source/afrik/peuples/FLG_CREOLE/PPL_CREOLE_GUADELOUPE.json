@@ -129,6 +129,7 @@
         "shortLine": "Le nom créole des habitants de la Guadeloupe, qui reprend Gwadloup, le nom créole de l'île.",
         "accounts": [
           {
+            "accountId": "a13ahob",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -160,6 +161,7 @@
         "shortLine": "Le nom français des habitants de la Guadeloupe, celui qu'emploie la statistique publique.",
         "accounts": [
           {
+            "accountId": "ai01zr8",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -191,6 +193,7 @@
         "periodLabel": "Écrit aux Antilles depuis 1667",
         "accounts": [
           {
+            "accountId": "ao35u23",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -212,6 +215,7 @@
             ]
           },
           {
+            "accountId": "a8duhyq",
             "period": {
               "from": 1667,
               "to": 1667,
@@ -250,6 +254,7 @@
             ]
           },
           {
+            "accountId": "a1acmm2",
             "period": {
               "from": null,
               "to": null,
@@ -271,6 +276,7 @@
             ]
           },
           {
+            "accountId": "a5xplzb",
             "period": {
               "from": null,
               "to": null,
@@ -292,6 +298,7 @@
             ]
           },
           {
+            "accountId": "afibri3",
             "period": {
               "from": null,
               "to": null,
@@ -313,6 +320,7 @@
             ]
           },
           {
+            "accountId": "a3uslhe",
             "period": {
               "from": 1704,
               "to": 1704,

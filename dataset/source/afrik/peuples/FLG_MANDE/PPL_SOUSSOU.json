@@ -207,6 +207,7 @@
         "periodLabel": "Écrit dès 1594 sous une forme proche ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ay6tlbr",
             "period": {
               "from": null,
               "to": null,
@@ -228,6 +229,7 @@
             ]
           },
           {
+            "accountId": "afscdup",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -250,6 +252,7 @@
             ]
           },
           {
+            "accountId": "ago5thr",
             "period": {
               "from": 1550,
               "to": 1594,
@@ -272,6 +275,7 @@
             ]
           },
           {
+            "accountId": "amsa75c",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -295,6 +299,7 @@
             ]
           },
           {
+            "accountId": "amier19",
             "period": {
               "from": 1170,
               "to": 1200,
@@ -316,6 +321,7 @@
             ]
           },
           {
+            "accountId": "a5nb10k",
             "period": {
               "from": 1376,
               "to": 1376,
@@ -337,6 +343,7 @@
             ]
           },
           {
+            "accountId": "a675fq4",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -359,6 +366,7 @@
             ]
           },
           {
+            "accountId": "a08gmsi",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -403,6 +411,7 @@
         "periodLabel": "Écrit dès 1905 au moins ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ainxi81",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -439,6 +448,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a3j9k6m",
             "period": {
               "from": 1803,
               "to": 1803,
@@ -461,6 +471,7 @@
             ]
           },
           {
+            "accountId": "allyy4r",
             "period": {
               "from": 1802,
               "to": 1802,
@@ -483,6 +494,7 @@
             ]
           },
           {
+            "accountId": "ay46ali",
             "period": {
               "from": 1791,
               "to": 1791,

@@ -110,6 +110,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8vx72x",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "a7egpuk",
             "period": {
               "from": 2013,
               "to": 2021,
@@ -163,6 +165,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ae94uwv",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -195,6 +198,7 @@
         "periodLabel": "Écrit dès 1878 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avu8q9k",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -215,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a2klysv",
             "period": {
               "from": 1875,
               "to": 1878,
@@ -236,6 +241,7 @@
             ]
           },
           {
+            "accountId": "a4wc2xj",
             "period": {
               "from": 1875,
               "to": 1878,

@@ -154,6 +154,7 @@
         "periodLabel": "Écrit depuis 1826 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abwpeht",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "ardyneo",
             "period": {
               "from": 1823,
               "to": 1826,
@@ -204,6 +206,7 @@
             ]
           },
           {
+            "accountId": "azrq67w",
             "period": {
               "from": 872,
               "to": 872,
@@ -237,6 +240,7 @@
         "periodLabel": "Usage ancien en pays haoussa",
         "accounts": [
           {
+            "accountId": "a5wtakp",
             "period": {
               "from": null,
               "to": null,

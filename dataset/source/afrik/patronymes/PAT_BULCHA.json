@@ -107,6 +107,7 @@
         "periodLabel": "Écrit dès 1996 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8aagjw",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "aog61a3",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -150,6 +152,7 @@
             ]
           },
           {
+            "accountId": "a1sx3q4",
             "period": {
               "from": 1996,
               "to": 1996,

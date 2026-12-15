@@ -152,6 +152,7 @@
         "periodLabel": "Écrit depuis 2006",
         "accounts": [
           {
+            "accountId": "aetnaaj",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "ajns7w0",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -197,6 +199,7 @@
             ]
           },
           {
+            "accountId": "a22i6bj",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -218,6 +221,7 @@
             ]
           },
           {
+            "accountId": "a0ux351",
             "period": {
               "from": null,
               "to": null,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "a2kateu",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +273,7 @@
             ]
           },
           {
+            "accountId": "a3byrk8",
             "period": {
               "from": null,
               "to": null,

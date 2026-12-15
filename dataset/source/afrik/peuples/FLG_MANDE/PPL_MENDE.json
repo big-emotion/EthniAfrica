@@ -153,6 +153,7 @@
         "periodLabel": "Écrit dès 1840 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aiq7dbj",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "atwcccx",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "are2gyo",
             "period": {
               "from": 1839,
               "to": 1840,
@@ -219,6 +222,7 @@
             ]
           },
           {
+            "accountId": "a51lysn",
             "period": {
               "from": 1680,
               "to": 1720,
@@ -241,6 +245,7 @@
             ]
           },
           {
+            "accountId": "a3co4pc",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -273,6 +278,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "aqvrfz4",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -295,6 +301,7 @@
             ]
           },
           {
+            "accountId": "avfp7gj",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -326,6 +333,7 @@
         "periodLabel": "Milieu du XIXe siècle",
         "accounts": [
           {
+            "accountId": "a8t31z0",
             "period": {
               "from": 1854,
               "to": 1854,

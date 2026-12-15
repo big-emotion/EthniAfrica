@@ -169,6 +169,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arl3yow",
             "period": {
               "from": null,
               "to": null,
@@ -202,6 +203,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a1noch6",
             "period": {
               "from": null,
               "to": null,

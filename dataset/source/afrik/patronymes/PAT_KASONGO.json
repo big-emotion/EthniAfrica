@@ -91,6 +91,7 @@
         "periodLabel": "Écrit dès 1874 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ay6s2f8",
             "period": {
               "from": 1960,
               "to": 1961,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "a91accb",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "ag2wqn3",
             "period": {
               "from": 1874,
               "to": 1874,

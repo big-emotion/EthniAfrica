@@ -157,6 +157,7 @@
         "periodLabel": "Noté dès 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az53bat",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -179,6 +180,7 @@
             ]
           },
           {
+            "accountId": "a9ckt5f",
             "period": {
               "from": 1995,
               "to": 2013,
@@ -201,6 +203,7 @@
             ]
           },
           {
+            "accountId": "a9ox0aa",
             "period": {
               "from": 1995,
               "to": 2013,
@@ -223,6 +226,7 @@
             ]
           },
           {
+            "accountId": "avef4tk",
             "period": {
               "from": 1975,
               "to": 2013,
@@ -245,6 +249,7 @@
             ]
           },
           {
+            "accountId": "arpjl5y",
             "period": {
               "from": 1887,
               "to": 1894,
@@ -266,6 +271,7 @@
             ]
           },
           {
+            "accountId": "afn085p",
             "period": {
               "from": 1883,
               "to": 1887,
@@ -287,6 +293,7 @@
             ]
           },
           {
+            "accountId": "a1v0875",
             "period": {
               "from": null,
               "to": 1860,
@@ -321,6 +328,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahq5t1f",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -343,6 +351,7 @@
             ]
           },
           {
+            "accountId": "az7geub",
             "period": {
               "from": 1977,
               "to": 2013,
@@ -365,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a1a6vci",
             "period": {
               "from": 1978,
               "to": 2013,
@@ -398,6 +408,7 @@
         "periodLabel": "Écrit en 1894",
         "accounts": [
           {
+            "accountId": "a3r4ku3",
             "period": {
               "from": 1887,
               "to": 1894,

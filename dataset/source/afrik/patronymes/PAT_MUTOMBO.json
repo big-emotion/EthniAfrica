@@ -107,6 +107,7 @@
         "periodLabel": "Écrit dès 1913, comme titre ; comme nom, décrit en 2021",
         "accounts": [
           {
+            "accountId": "apcb430",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "a8kuj70",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "arwle7h",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -174,6 +177,7 @@
             ]
           },
           {
+            "accountId": "ar7rlrh",
             "period": {
               "from": null,
               "to": null,

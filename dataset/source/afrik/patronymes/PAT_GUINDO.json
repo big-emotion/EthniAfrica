@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1907 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "afl5jrn",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "a6vm259",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "apwiffn",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -154,6 +157,7 @@
             ]
           },
           {
+            "accountId": "axhlaue",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -176,6 +180,7 @@
             ]
           },
           {
+            "accountId": "ag6oq99",
             "period": {
               "from": 1907,
               "to": 1907,

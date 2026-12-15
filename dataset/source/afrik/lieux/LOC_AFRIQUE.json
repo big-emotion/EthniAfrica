@@ -561,6 +561,7 @@
         "periodLabel": "Forme française du latin Africa, écrit avant 169 av. J.-C.",
         "accounts": [
           {
+            "accountId": "ave611s",
             "period": {
               "from": null,
               "to": null,
@@ -590,6 +591,7 @@
             ]
           },
           {
+            "accountId": "ae17nw1",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -610,6 +612,7 @@
             ]
           },
           {
+            "accountId": "a2ipzna",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -641,6 +644,7 @@
         "periodLabel": "Écrit en latin avant 169 av. J.-C., titre des cartes du continent au XVIe siècle",
         "accounts": [
           {
+            "accountId": "a19q06d",
             "period": {
               "from": -239,
               "to": -169,
@@ -691,6 +695,7 @@
             ]
           },
           {
+            "accountId": "a6vtktk",
             "period": {
               "from": null,
               "to": -146,
@@ -748,6 +753,7 @@
             ]
           },
           {
+            "accountId": "at5vtpb",
             "period": {
               "from": -146,
               "to": -146,
@@ -792,6 +798,7 @@
             ]
           },
           {
+            "accountId": "apkio2p",
             "period": {
               "from": -46,
               "to": -27,
@@ -848,6 +855,7 @@
             ]
           },
           {
+            "accountId": "ah9idu5",
             "period": {
               "from": -41,
               "to": -40,
@@ -878,6 +886,7 @@
             ]
           },
           {
+            "accountId": "a6pso3m",
             "period": {
               "from": 77,
               "to": 77,
@@ -908,6 +917,7 @@
             ]
           },
           {
+            "accountId": "a228lv8",
             "period": {
               "from": null,
               "to": 636,
@@ -945,6 +955,7 @@
             ]
           },
           {
+            "accountId": "aqedo7m",
             "period": {
               "from": 1406,
               "to": 1427,
@@ -965,6 +976,7 @@
             ]
           },
           {
+            "accountId": "acleub3",
             "period": {
               "from": 1570,
               "to": 1596,
@@ -1000,6 +1012,7 @@
             ]
           },
           {
+            "accountId": "alng59l",
             "period": {
               "from": null,
               "to": null,
@@ -1048,6 +1061,7 @@
             ]
           },
           {
+            "accountId": "a3nptru",
             "period": {
               "from": null,
               "to": null,
@@ -1096,6 +1110,7 @@
             ]
           },
           {
+            "accountId": "a7k6eh7",
             "period": {
               "from": null,
               "to": null,
@@ -1126,6 +1141,7 @@
             ]
           },
           {
+            "accountId": "a97u2wr",
             "period": {
               "from": null,
               "to": 636,
@@ -1156,6 +1172,7 @@
             ]
           },
           {
+            "accountId": "akgvelh",
             "period": {
               "from": null,
               "to": null,
@@ -1195,6 +1212,7 @@
             ]
           },
           {
+            "accountId": "a3qptvv",
             "period": {
               "from": 1550,
               "to": 1550,
@@ -1225,6 +1243,7 @@
             ]
           },
           {
+            "accountId": "abd6cql",
             "period": {
               "from": 1550,
               "to": 1550,
@@ -1264,6 +1283,7 @@
             ]
           },
           {
+            "accountId": "a5w41ax",
             "period": {
               "from": null,
               "to": 94,
@@ -1303,6 +1323,7 @@
             ]
           },
           {
+            "accountId": "axv6d8c",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -1345,6 +1366,7 @@
         "periodLabel": "Écrit en latin dès la fin du IIIe siècle av. J.-C.",
         "accounts": [
           {
+            "accountId": "aw2ytss",
             "period": {
               "from": -250,
               "to": -200,
@@ -1391,6 +1413,7 @@
             ]
           },
           {
+            "accountId": "aqysjyu",
             "period": {
               "from": null,
               "to": null,
@@ -1439,6 +1462,7 @@
             ]
           },
           {
+            "accountId": "a2gkaor",
             "period": {
               "from": null,
               "to": null,
@@ -1460,6 +1484,7 @@
             ]
           },
           {
+            "accountId": "arvresc",
             "period": {
               "from": null,
               "to": null,
@@ -1490,6 +1515,7 @@
             ]
           },
           {
+            "accountId": "a228q0l",
             "period": {
               "from": null,
               "to": null,
@@ -1539,6 +1565,7 @@
         "periodLabel": "En usage depuis la conquête arabe",
         "accounts": [
           {
+            "accountId": "akska1i",
             "period": {
               "from": null,
               "to": null,
@@ -1569,6 +1596,7 @@
             ]
           },
           {
+            "accountId": "alcmzij",
             "period": {
               "from": null,
               "to": null,
@@ -1590,6 +1618,7 @@
             ]
           },
           {
+            "accountId": "a26lse0",
             "period": {
               "from": 1001,
               "to": 1100,
@@ -1610,6 +1639,7 @@
             ]
           },
           {
+            "accountId": "a25ckeh",
             "period": {
               "from": null,
               "to": null,
@@ -1637,6 +1667,7 @@
             ]
           },
           {
+            "accountId": "ah1bjfp",
             "period": {
               "from": 1550,
               "to": 1600,
@@ -1687,6 +1718,7 @@
         "shortLine": "Le nom grec de cette terre, que les auteurs latins rendent par Africa.",
         "accounts": [
           {
+            "accountId": "amzidl3",
             "period": {
               "from": null,
               "to": 77,
@@ -1745,6 +1777,7 @@
         "periodLabel": "De l'Antiquité grecque au XVIIe siècle",
         "accounts": [
           {
+            "accountId": "asgioj5",
             "period": {
               "from": null,
               "to": null,
@@ -1794,6 +1827,7 @@
         "periodLabel": "Écrit depuis 1575, repris depuis 1970",
         "accounts": [
           {
+            "accountId": "azhio5k",
             "period": {
               "from": 1575,
               "to": 1575,
@@ -1821,6 +1855,7 @@
             ]
           },
           {
+            "accountId": "avevp4w",
             "period": {
               "from": 1668,
               "to": 1688,
@@ -1895,6 +1930,7 @@
             ]
           },
           {
+            "accountId": "acgv6tv",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -1930,6 +1966,7 @@
             ]
           },
           {
+            "accountId": "aj78jrq",
             "period": {
               "from": 1970,
               "to": 2016,

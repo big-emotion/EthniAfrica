@@ -150,6 +150,7 @@
         "periodLabel": "Écrit dès 1910 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aew65zd",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +182,7 @@
             ]
           },
           {
+            "accountId": "a4zpej0",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "af15tpx",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +235,7 @@
             ]
           },
           {
+            "accountId": "awmk8sq",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -255,6 +259,7 @@
             ]
           },
           {
+            "accountId": "ayf7pkp",
             "period": {
               "from": null,
               "to": null,
@@ -295,6 +300,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "anaenei",
             "period": {
               "from": null,
               "to": null,

@@ -114,6 +114,7 @@
         "periodLabel": "Avant 1805 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "apymtjj",
             "period": {
               "from": null,
               "to": null,
@@ -134,6 +135,7 @@
             ]
           },
           {
+            "accountId": "akiptxk",
             "period": {
               "from": null,
               "to": 1805,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "aho9icf",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +177,7 @@
             ]
           },
           {
+            "accountId": "asqsdk6",
             "period": {
               "from": null,
               "to": null,
@@ -201,6 +205,7 @@
             ]
           },
           {
+            "accountId": "af3u8o1",
             "period": {
               "from": null,
               "to": null,

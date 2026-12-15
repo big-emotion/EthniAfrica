@@ -19,6 +19,7 @@
         "periodLabel": "Attesté depuis 1968 ; nom de l'État proclamé en 1973",
         "accounts": [
           {
+            "accountId": "ax1f17x",
             "period": {
               "from": 1974,
               "to": null,
@@ -60,6 +61,7 @@
             ]
           },
           {
+            "accountId": "aybirns",
             "period": {
               "from": null,
               "to": null,
@@ -101,6 +103,7 @@
             ]
           },
           {
+            "accountId": "adpnqah",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -139,6 +142,7 @@
             ]
           },
           {
+            "accountId": "a122xpi",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -179,6 +183,7 @@
             ]
           },
           {
+            "accountId": "ar2wmky",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -207,6 +212,7 @@
             ]
           },
           {
+            "accountId": "awtm9nz",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -240,6 +246,7 @@
             ]
           },
           {
+            "accountId": "asrzuj0",
             "period": {
               "from": 1453,
               "to": 1453,
@@ -263,6 +270,7 @@
             ]
           },
           {
+            "accountId": "aro5la3",
             "period": {
               "from": null,
               "to": null,
@@ -293,6 +301,7 @@
             ]
           },
           {
+            "accountId": "apiuf2j",
             "period": {
               "from": null,
               "to": null,
@@ -324,6 +333,7 @@
         "periodLabel": "Jusqu'en 1974",
         "accounts": [
           {
+            "accountId": "a8kcpy1",
             "period": {
               "from": null,
               "to": 1974,
@@ -347,6 +357,7 @@
             ]
           },
           {
+            "accountId": "akv0ku3",
             "period": {
               "from": 1968,
               "to": 1969,
@@ -375,6 +386,7 @@
             ]
           },
           {
+            "accountId": "a8jy8an",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -413,6 +425,7 @@
             ]
           },
           {
+            "accountId": "alq7fhi",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -441,6 +454,7 @@
             ]
           },
           {
+            "accountId": "a9vx8fl",
             "period": {
               "from": 1879,
               "to": 1951,
@@ -461,6 +475,7 @@
             ]
           },
           {
+            "accountId": "a1ipshj",
             "period": {
               "from": 1880,
               "to": 1899,

@@ -152,6 +152,7 @@
         "periodLabel": "Écrit depuis 1972",
         "accounts": [
           {
+            "accountId": "an1atqt",
             "period": {
               "from": 1970,
               "to": 1972,
@@ -186,6 +187,7 @@
         "periodLabel": "Écrit depuis 1912",
         "accounts": [
           {
+            "accountId": "awglm5d",
             "period": {
               "from": 1970,
               "to": 1972,
@@ -208,6 +210,7 @@
             ]
           },
           {
+            "accountId": "aj1r6ws",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -230,6 +233,7 @@
             ]
           },
           {
+            "accountId": "al5wwcs",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -252,6 +256,7 @@
             ]
           },
           {
+            "accountId": "aifgh4g",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -285,6 +290,7 @@
         "periodLabel": "Écrit depuis 1972",
         "accounts": [
           {
+            "accountId": "aa50te5",
             "period": {
               "from": 1970,
               "to": 1972,
@@ -318,6 +324,7 @@
         "periodLabel": "Écrit depuis 1972",
         "accounts": [
           {
+            "accountId": "adkvhwj",
             "period": {
               "from": 1970,
               "to": 1972,

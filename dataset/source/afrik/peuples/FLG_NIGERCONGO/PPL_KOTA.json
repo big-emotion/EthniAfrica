@@ -134,6 +134,7 @@
         "periodLabel": "Forme proche écrite en 1874 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa0ywmy",
             "period": {
               "from": 1965,
               "to": 1970,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "ad2xwl6",
             "period": {
               "from": 1965,
               "to": 1970,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "agiveie",
             "period": {
               "from": 1874,
               "to": 1875,
@@ -228,6 +231,7 @@
         "periodLabel": "Écrit depuis 1968",
         "accounts": [
           {
+            "accountId": "a51cuwh",
             "period": {
               "from": 1965,
               "to": 1968,
@@ -260,6 +264,7 @@
             ]
           },
           {
+            "accountId": "a5x3wnz",
             "period": {
               "from": 1968,
               "to": 1968,

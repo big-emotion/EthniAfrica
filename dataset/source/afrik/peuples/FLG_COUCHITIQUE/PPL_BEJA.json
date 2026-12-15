@@ -18,6 +18,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "afdzmvr",
             "period": {
               "from": null,
               "to": null,
@@ -51,6 +52,7 @@
         "periodLabel": "Écrit dès le IIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adcqhyl",
             "period": {
               "from": null,
               "to": null,
@@ -73,6 +75,7 @@
             ]
           },
           {
+            "accountId": "am2i6hr",
             "period": {
               "from": 801,
               "to": 1100,
@@ -94,6 +97,7 @@
             ]
           },
           {
+            "accountId": "as17ogc",
             "period": {
               "from": 301,
               "to": 400,
@@ -115,6 +119,7 @@
             ]
           },
           {
+            "accountId": "abdsld8",
             "period": {
               "from": 201,
               "to": 300,
@@ -137,6 +142,7 @@
             ]
           },
           {
+            "accountId": "ax1g1gp",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -158,6 +164,7 @@
             ]
           },
           {
+            "accountId": "ako0axs",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -191,6 +198,7 @@
         "periodLabel": "De la fin du VIIe siècle avant notre ère à l'Antiquité tardive",
         "accounts": [
           {
+            "accountId": "agtmrx7",
             "period": {
               "from": null,
               "to": null,
@@ -212,6 +220,7 @@
             ]
           },
           {
+            "accountId": "aj4k2iv",
             "period": {
               "from": 450,
               "to": 450,
@@ -243,6 +252,7 @@
             ]
           },
           {
+            "accountId": "abbeqic",
             "period": {
               "from": -700,
               "to": -601,
@@ -276,6 +286,7 @@
         "periodLabel": "Égypte ancienne",
         "accounts": [
           {
+            "accountId": "aqs2qs0",
             "period": {
               "from": null,
               "to": null,
@@ -297,6 +308,7 @@
             ]
           },
           {
+            "accountId": "auvzomq",
             "period": {
               "from": -2150,
               "to": -1780,
@@ -328,6 +340,7 @@
             ]
           },
           {
+            "accountId": "agtwuzm",
             "period": {
               "from": null,
               "to": -2200,

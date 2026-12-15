@@ -134,6 +134,7 @@
         "periodLabel": "Écrit Kabbashi en 1922",
         "accounts": [
           {
+            "accountId": "ap46qmi",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "aebonuq",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "asa832c",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -201,6 +204,7 @@
             ]
           },
           {
+            "accountId": "an3nk2e",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -223,6 +227,7 @@
             ]
           },
           {
+            "accountId": "aex9o4h",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -245,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a7fuvyc",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -277,6 +283,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ahyt543",
             "period": {
               "from": 1922,
               "to": 1922,

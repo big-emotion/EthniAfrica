@@ -197,6 +197,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1984 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a99sr09",
             "period": {
               "from": 1998,
               "to": 2026,
@@ -219,6 +220,7 @@
             ]
           },
           {
+            "accountId": "auiu765",
             "period": {
               "from": null,
               "to": null,
@@ -240,6 +242,7 @@
             ]
           },
           {
+            "accountId": "ay6m77u",
             "period": {
               "from": 1989,
               "to": 1992,
@@ -266,6 +269,7 @@
             ]
           },
           {
+            "accountId": "a6723qg",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -289,6 +293,7 @@
             ]
           },
           {
+            "accountId": "ai8kz1i",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -322,6 +327,7 @@
         "periodLabel": "Écrit dès 1906",
         "accounts": [
           {
+            "accountId": "atxq7ou",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -344,6 +350,7 @@
             ]
           },
           {
+            "accountId": "al64luv",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -367,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a9ehpw4",
             "period": {
               "from": 1930,
               "to": 1930,

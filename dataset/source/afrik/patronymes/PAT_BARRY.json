@@ -170,6 +170,7 @@
         "periodLabel": "Écrit dès 1939 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "agb44ks",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +192,7 @@
             ]
           },
           {
+            "accountId": "ama5xrk",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -213,6 +215,7 @@
             ]
           },
           {
+            "accountId": "a3kcdac",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -235,6 +238,7 @@
             ]
           },
           {
+            "accountId": "a4fif8t",
             "period": {
               "from": 1939,
               "to": 1939,
@@ -257,6 +261,7 @@
             ]
           },
           {
+            "accountId": "alcd3qf",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -279,6 +284,7 @@
             ]
           },
           {
+            "accountId": "a1xhzuc",
             "period": {
               "from": 1939,
               "to": 1939,
@@ -308,6 +314,7 @@
             ]
           },
           {
+            "accountId": "av2xuk8",
             "period": {
               "from": null,
               "to": null,
@@ -351,6 +358,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "atvc9dp",
             "period": {
               "from": 1939,
               "to": 1939,
@@ -373,6 +381,7 @@
             ]
           },
           {
+            "accountId": "ape8o38",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -413,6 +422,7 @@
         "periodLabel": "Écrit dès 1912",
         "accounts": [
           {
+            "accountId": "axaj8ct",
             "period": {
               "from": 1939,
               "to": 1939,
@@ -435,6 +445,7 @@
             ]
           },
           {
+            "accountId": "aagrev9",
             "period": {
               "from": 1912,
               "to": 1912,

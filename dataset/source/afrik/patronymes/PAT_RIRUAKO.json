@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 1976 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a87cjq7",
             "period": {
               "from": null,
               "to": null,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "aubtamd",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -140,6 +142,7 @@
             ]
           },
           {
+            "accountId": "aaxmy0x",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +163,7 @@
             ]
           },
           {
+            "accountId": "ajlgzpg",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -182,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a7pslq6",
             "period": {
               "from": null,
               "to": null,

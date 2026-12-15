@@ -134,6 +134,7 @@
         "periodLabel": "Écrit dès le début du XIXe siècle",
         "accounts": [
           {
+            "accountId": "a7s8uol",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "a34gbvx",
             "period": {
               "from": 1802,
               "to": null,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "av96lzs",
             "period": {
               "from": 1831,
               "to": 1832,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "acdhglk",
             "period": {
               "from": null,
               "to": 1873,
@@ -232,6 +236,7 @@
         "periodLabel": "Écrit dès 1798",
         "accounts": [
           {
+            "accountId": "ak9ssng",
             "period": {
               "from": 1750,
               "to": 1799,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "aqhu915",
             "period": {
               "from": 1793,
               "to": 1798,
@@ -277,6 +283,7 @@
             ]
           },
           {
+            "accountId": "anof0zf",
             "period": {
               "from": 1798,
               "to": 1799,

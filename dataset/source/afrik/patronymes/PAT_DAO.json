@@ -199,6 +199,7 @@
         "periodLabel": "Écrit depuis 1892",
         "accounts": [
           {
+            "accountId": "aq17tbh",
             "period": {
               "from": null,
               "to": null,
@@ -221,6 +222,7 @@
             ]
           },
           {
+            "accountId": "a10b642",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -243,6 +245,7 @@
             ]
           },
           {
+            "accountId": "axk2u7h",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -274,6 +277,7 @@
             ]
           },
           {
+            "accountId": "a2y04jm",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -296,6 +300,7 @@
             ]
           },
           {
+            "accountId": "af78bty",
             "period": {
               "from": null,
               "to": null,
@@ -319,6 +324,7 @@
             "collector": "Louis-Gustave Binger, officier et explorateur français, arrivé à Kong en février 1888"
           },
           {
+            "accountId": "aszou81",
             "period": {
               "from": null,
               "to": null,
@@ -342,6 +348,7 @@
             "collector": "Louis-Gustave Binger, officier et explorateur français"
           },
           {
+            "accountId": "atoxn9g",
             "period": {
               "from": null,
               "to": null,
@@ -373,6 +380,7 @@
             ]
           },
           {
+            "accountId": "aayysly",
             "period": {
               "from": null,
               "to": null,
@@ -414,6 +422,7 @@
             ]
           },
           {
+            "accountId": "aa2okn3",
             "period": {
               "from": null,
               "to": null,
@@ -445,6 +454,7 @@
             ]
           },
           {
+            "accountId": "atloykl",
             "period": {
               "from": null,
               "to": null,
@@ -477,6 +487,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ajvi3yd",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -510,6 +521,7 @@
             ]
           },
           {
+            "accountId": "ansplyn",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -532,6 +544,7 @@
             ]
           },
           {
+            "accountId": "ax40j0y",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -554,6 +567,7 @@
             ]
           },
           {
+            "accountId": "a0lqr17",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -576,6 +590,7 @@
             ]
           },
           {
+            "accountId": "aqlh3kf",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -608,6 +623,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "af9tdt6",
             "period": {
               "from": null,
               "to": null,

@@ -16,6 +16,7 @@
         "periodLabel": "Depuis 1880",
         "accounts": [
           {
+            "accountId": "a5go5ms",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "a1dw28y",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -60,6 +62,7 @@
             ]
           },
           {
+            "accountId": "ayel7nr",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -82,6 +85,7 @@
             ]
           },
           {
+            "accountId": "akjc1l4",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -103,6 +107,7 @@
             ]
           },
           {
+            "accountId": "aihzevd",
             "period": {
               "from": 1915,
               "to": 1915,
@@ -124,6 +129,7 @@
             ]
           },
           {
+            "accountId": "ac3eqam",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -154,6 +160,7 @@
             ]
           },
           {
+            "accountId": "ajbi8uy",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -182,6 +189,7 @@
             ]
           },
           {
+            "accountId": "adz0c77",
             "period": {
               "from": 1876,
               "to": 1876,

@@ -102,6 +102,7 @@
         "periodLabel": "Écrit dès 1911 sous la forme Semakula ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adib32l",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "a1nof5p",
             "period": {
               "from": 1911,
               "to": 1911,

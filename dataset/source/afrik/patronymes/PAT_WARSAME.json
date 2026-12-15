@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1897 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "agtyoiz",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "azwcdqw",
             "period": {
               "from": 1991,
               "to": 2022,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ab48w24",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -181,6 +184,7 @@
             ]
           },
           {
+            "accountId": "aha7ute",
             "period": {
               "from": null,
               "to": null,

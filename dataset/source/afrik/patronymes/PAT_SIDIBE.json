@@ -166,6 +166,7 @@
         "periodLabel": "Écrit depuis 1892",
         "accounts": [
           {
+            "accountId": "adhuug5",
             "period": {
               "from": null,
               "to": null,
@@ -198,6 +199,7 @@
             ]
           },
           {
+            "accountId": "axr6nv5",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -220,6 +222,7 @@
             ]
           },
           {
+            "accountId": "avj9kan",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -242,6 +245,7 @@
             ]
           },
           {
+            "accountId": "ay404us",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -275,6 +279,7 @@
             ]
           },
           {
+            "accountId": "a8ix9sk",
             "period": {
               "from": 1887,
               "to": 1887,
@@ -297,6 +302,7 @@
             ]
           },
           {
+            "accountId": "ai08gxd",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -318,6 +324,7 @@
             ]
           },
           {
+            "accountId": "ady2bup",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -339,6 +346,7 @@
             ]
           },
           {
+            "accountId": "akmxn0s",
             "period": {
               "from": null,
               "to": null,

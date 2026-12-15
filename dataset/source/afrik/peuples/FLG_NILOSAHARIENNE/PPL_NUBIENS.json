@@ -18,6 +18,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "akxezd8",
             "period": {
               "from": null,
               "to": null,
@@ -51,6 +52,7 @@
         "periodLabel": "Cité dès 200 avant notre ère ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acrpf4t",
             "period": {
               "from": null,
               "to": null,
@@ -73,6 +75,7 @@
             ]
           },
           {
+            "accountId": "a3bnl0g",
             "period": {
               "from": null,
               "to": null,
@@ -104,6 +107,7 @@
             ]
           },
           {
+            "accountId": "am8gomj",
             "period": {
               "from": null,
               "to": null,
@@ -135,6 +139,7 @@
             ]
           },
           {
+            "accountId": "aa38wad",
             "period": {
               "from": 330,
               "to": 330,
@@ -156,6 +161,7 @@
             ]
           },
           {
+            "accountId": "auat0ve",
             "period": {
               "from": -200,
               "to": -200,
@@ -189,6 +195,7 @@
         "periodLabel": "Décrit en 2010",
         "accounts": [
           {
+            "accountId": "ashjej2",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +217,7 @@
             ]
           },
           {
+            "accountId": "aib7o7w",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -232,6 +240,7 @@
             ]
           },
           {
+            "accountId": "arb6edp",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -265,6 +274,7 @@
         "periodLabel": "Égypte ancienne",
         "accounts": [
           {
+            "accountId": "aq0m40l",
             "period": {
               "from": null,
               "to": null,
@@ -287,6 +297,7 @@
             ]
           },
           {
+            "accountId": "aia7knx",
             "period": {
               "from": null,
               "to": null,
@@ -308,6 +319,7 @@
             ]
           },
           {
+            "accountId": "as76hb5",
             "period": {
               "from": null,
               "to": -2200,

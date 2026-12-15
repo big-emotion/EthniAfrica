@@ -121,6 +121,7 @@
         "periodLabel": "Écrit dès 1932 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahydhug",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a72al0c",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -177,6 +179,7 @@
         "periodLabel": "Rapporté en 2020",
         "accounts": [
           {
+            "accountId": "a0enwks",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -210,6 +213,7 @@
         "periodLabel": "Date non précisée",
         "accounts": [
           {
+            "accountId": "awuu00t",
             "period": {
               "from": null,
               "to": null,

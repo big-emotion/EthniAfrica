@@ -223,6 +223,7 @@
         "periodLabel": "Écrit au moins depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2mgp1h",
             "period": {
               "from": null,
               "to": null,
@@ -245,6 +246,7 @@
             ]
           },
           {
+            "accountId": "alz74pn",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -267,6 +269,7 @@
             ]
           },
           {
+            "accountId": "ayeaj0p",
             "period": {
               "from": null,
               "to": null,
@@ -291,6 +294,7 @@
             ]
           },
           {
+            "accountId": "auq309e",
             "period": {
               "from": 2013,
               "to": 2013,

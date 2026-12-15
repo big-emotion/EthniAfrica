@@ -141,6 +141,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqayj1u",
             "period": {
               "from": null,
               "to": null,
@@ -163,6 +164,7 @@
             ]
           },
           {
+            "accountId": "ay8eevs",
             "period": {
               "from": null,
               "to": null,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "am48yg6",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -218,6 +221,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azep41n",
             "period": {
               "from": null,
               "to": null,
@@ -240,6 +244,7 @@
             ]
           },
           {
+            "accountId": "ax57ql6",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -262,6 +267,7 @@
             ]
           },
           {
+            "accountId": "aer5mnq",
             "period": {
               "from": 1895,
               "to": 1897,
@@ -301,6 +307,7 @@
             ]
           },
           {
+            "accountId": "acz4mbx",
             "period": {
               "from": 1899,
               "to": 1899,
@@ -323,6 +330,7 @@
             ]
           },
           {
+            "accountId": "agdelex",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -356,6 +364,7 @@
         "periodLabel": "Écrit dès 1899 ; encore cité par les catalogues de langues",
         "accounts": [
           {
+            "accountId": "a19wahy",
             "period": {
               "from": null,
               "to": null,
@@ -378,6 +387,7 @@
             ]
           },
           {
+            "accountId": "aeq3st5",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -400,6 +410,7 @@
             ]
           },
           {
+            "accountId": "ad6am8a",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -434,6 +445,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1899 ; en usage chez les linguistes",
         "accounts": [
           {
+            "accountId": "aqdn7le",
             "period": {
               "from": null,
               "to": null,
@@ -465,6 +477,7 @@
             ]
           },
           {
+            "accountId": "a25gtfj",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -499,6 +512,7 @@
         "periodLabel": "Écrit en 1899",
         "accounts": [
           {
+            "accountId": "a6xjsht",
             "period": {
               "from": 1896,
               "to": 1899,

@@ -101,6 +101,7 @@
         "periodLabel": "Écrit au Cap-Vert dès 1650 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "arba780",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "a59wtkd",
             "period": {
               "from": 1650,
               "to": 1650,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "a01ddvg",
             "period": {
               "from": null,
               "to": null,

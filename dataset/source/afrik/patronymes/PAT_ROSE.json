@@ -101,6 +101,7 @@
         "periodLabel": "Écrit à Mahé dès 1840 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aclv46e",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "anzqdle",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -142,6 +144,7 @@
             ]
           },
           {
+            "accountId": "a9pf1bo",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -162,6 +165,7 @@
             ]
           },
           {
+            "accountId": "aphev9i",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -182,6 +186,7 @@
             ]
           },
           {
+            "accountId": "acu5x29",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -202,6 +207,7 @@
             ]
           },
           {
+            "accountId": "anegb3s",
             "period": {
               "from": 1840,
               "to": 1840,
@@ -223,6 +229,7 @@
             ]
           },
           {
+            "accountId": "akaoa0a",
             "period": {
               "from": null,
               "to": null,

@@ -97,8 +97,22 @@ const CLAIM_STATUSES = ["claimed", "contested", "established"] as const;
 export const NAME_HISTORY_ERAS = ["polity", "colonial", "modern"] as const;
 export type NameHistoryEra = (typeof NAME_HISTORY_ERAS)[number];
 
+// An account's identity, independent of its text and position, so a reader
+// discussion keyed on it survives the corrections it causes (REQ-220). It is
+// assigned once and never changed or reused, even after the account is
+// deleted. Optional here so a fixture can omit it; validateAfrikData refuses
+// a corpus account without one.
+// @req REQ-220
+export const ACCOUNT_ID_PATTERN = /^a[0-9a-z]{6}$/;
+
 const accountSchema = z
   .object({
+    accountId: z
+      .string()
+      .regex(ACCOUNT_ID_PATTERN, {
+        message: "accountId is « a » followed by 6 lowercase base36 characters",
+      })
+      .optional(),
     period: periodSchema,
     era: z
       .enum(NAME_HISTORY_ERAS, {

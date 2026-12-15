@@ -134,6 +134,7 @@
         "periodLabel": "Attesté dès le XVe siècle dans des sources hawsa",
         "accounts": [
           {
+            "accountId": "a27gjgn",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "ahhhjgp",
             "period": {
               "from": null,
               "to": 1854,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a5uk9dc",
             "period": {
               "from": 1400,
               "to": 1499,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a7520v4",
             "period": {
               "from": null,
               "to": null,
@@ -241,6 +245,7 @@
         "periodLabel": "Écrit dès 1829",
         "accounts": [
           {
+            "accountId": "a62g42m",
             "period": {
               "from": 1500,
               "to": 1799,
@@ -263,6 +268,7 @@
             ]
           },
           {
+            "accountId": "a78ashs",
             "period": {
               "from": 1829,
               "to": 1829,
@@ -286,6 +292,7 @@
             ]
           },
           {
+            "accountId": "aoymeu8",
             "period": {
               "from": null,
               "to": 1854,
@@ -318,6 +325,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "aig6wgk",
             "period": {
               "from": 1823,
               "to": 1826,
@@ -341,6 +349,7 @@
             ]
           },
           {
+            "accountId": "aoo5fan",
             "period": {
               "from": 1829,
               "to": 1829,
@@ -363,6 +372,7 @@
             ]
           },
           {
+            "accountId": "alcvcbb",
             "period": {
               "from": 1841,
               "to": 1848,

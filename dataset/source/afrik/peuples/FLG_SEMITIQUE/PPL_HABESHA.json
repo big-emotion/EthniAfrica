@@ -154,6 +154,7 @@
         "periodLabel": "Écrit dès le IVe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acz8rc6",
             "period": {
               "from": 300,
               "to": 399,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "ajvo0ro",
             "period": {
               "from": 300,
               "to": 399,
@@ -204,6 +206,7 @@
             ]
           },
           {
+            "accountId": "a6b21nz",
             "period": {
               "from": 175,
               "to": 230,
@@ -235,6 +238,7 @@
         "periodLabel": "Écrit dès le VIIIe siècle",
         "accounts": [
           {
+            "accountId": "a1hgl3f",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +260,7 @@
             ]
           },
           {
+            "accountId": "alsiw1a",
             "period": {
               "from": null,
               "to": null,
@@ -277,6 +282,7 @@
             ]
           },
           {
+            "accountId": "ak0ns8r",
             "period": {
               "from": null,
               "to": null,
@@ -297,6 +303,7 @@
             ]
           },
           {
+            "accountId": "awut458",
             "period": {
               "from": null,
               "to": 730,
@@ -329,6 +336,7 @@
         "periodLabel": "Usage européen ancien",
         "accounts": [
           {
+            "accountId": "a7l5639",
             "period": {
               "from": null,
               "to": null,

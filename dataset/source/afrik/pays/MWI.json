@@ -19,6 +19,7 @@
         "periodLabel": "Nom de l'État depuis 1964",
         "accounts": [
           {
+            "accountId": "az6zbna",
             "period": {
               "from": 1964,
               "to": null,
@@ -60,6 +61,7 @@
             ]
           },
           {
+            "accountId": "akfjz94",
             "period": {
               "from": null,
               "to": null,
@@ -82,6 +84,7 @@
             ]
           },
           {
+            "accountId": "aeowtqq",
             "period": {
               "from": null,
               "to": 1964,
@@ -109,6 +112,7 @@
             ]
           },
           {
+            "accountId": "aa355xx",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -132,6 +136,7 @@
             ]
           },
           {
+            "accountId": "acv3i8y",
             "period": {
               "from": null,
               "to": null,
@@ -165,6 +170,7 @@
         "periodLabel": "Écrit dès 1624",
         "accounts": [
           {
+            "accountId": "a3ge4ae",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -187,6 +193,7 @@
             ]
           },
           {
+            "accountId": "auqhwzu",
             "period": {
               "from": 1859,
               "to": 1865,
@@ -209,6 +216,7 @@
             ]
           },
           {
+            "accountId": "a07iwtj",
             "period": {
               "from": 1624,
               "to": 1624,
@@ -231,6 +239,7 @@
             ]
           },
           {
+            "accountId": "am84w1x",
             "period": {
               "from": null,
               "to": null,
@@ -252,6 +261,7 @@
             ]
           },
           {
+            "accountId": "asjo41n",
             "period": {
               "from": 1420,
               "to": 1480,
@@ -274,6 +284,7 @@
             ]
           },
           {
+            "accountId": "axwvrh4",
             "period": {
               "from": null,
               "to": null,
@@ -307,6 +318,7 @@
         "periodLabel": "Jusqu'au 6 juillet 1964",
         "accounts": [
           {
+            "accountId": "a3tziom",
             "period": {
               "from": null,
               "to": 1964,
@@ -348,6 +360,7 @@
             ]
           },
           {
+            "accountId": "aph6prm",
             "period": {
               "from": null,
               "to": null,
@@ -389,6 +402,7 @@
             ]
           },
           {
+            "accountId": "ahv5x4l",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -423,6 +437,7 @@
         "periodLabel": "Écrit dès 1890",
         "accounts": [
           {
+            "accountId": "al1k9vr",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -445,6 +460,7 @@
             ]
           },
           {
+            "accountId": "a0pvv8u",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -474,6 +490,7 @@
             ]
           },
           {
+            "accountId": "akyltc5",
             "period": {
               "from": 1889,
               "to": 1889,

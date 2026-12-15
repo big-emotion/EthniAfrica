@@ -32,6 +32,7 @@
         "periodLabel": "Écrit dès 1852 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awsakr5",
             "period": {
               "from": 2010,
               "to": null,
@@ -54,6 +55,7 @@
             ]
           },
           {
+            "accountId": "ah86u2g",
             "period": {
               "from": null,
               "to": null,
@@ -74,6 +76,7 @@
             ]
           },
           {
+            "accountId": "a2ltc9r",
             "period": {
               "from": 1852,
               "to": 1852,
@@ -95,6 +98,7 @@
             ]
           },
           {
+            "accountId": "a6hgl59",
             "period": {
               "from": 1658,
               "to": 1658,
@@ -128,6 +132,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0336vk",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +154,7 @@
             "era": "modern"
           },
           {
+            "accountId": "a1nf38v",
             "period": {
               "from": 1661,
               "to": 1661,
@@ -176,6 +182,7 @@
             ]
           },
           {
+            "accountId": "ajqmy17",
             "period": {
               "from": 1600,
               "to": 1650,
@@ -196,6 +203,7 @@
             ]
           },
           {
+            "accountId": "at8rkjc",
             "period": {
               "from": null,
               "to": null,
@@ -229,6 +237,7 @@
         "periodLabel": "Selon la tradition, depuis la fin du XVIe siècle",
         "accounts": [
           {
+            "accountId": "a74ibuh",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -251,6 +260,7 @@
             ]
           },
           {
+            "accountId": "ahpqxuf",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -273,6 +283,7 @@
             ]
           },
           {
+            "accountId": "a6dmna8",
             "period": {
               "from": 1590,
               "to": 1600,
@@ -295,6 +306,7 @@
             ]
           },
           {
+            "accountId": "ancobg8",
             "period": {
               "from": null,
               "to": null,

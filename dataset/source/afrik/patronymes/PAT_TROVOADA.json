@@ -104,6 +104,7 @@
         "periodLabel": "Écrit dès 1975 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0aklf5",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "a56677k",
             "period": {
               "from": 1975,
               "to": 1975,

@@ -197,6 +197,7 @@
         "periodLabel": "Écrit depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ara6h38",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -218,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a4ncdco",
             "period": {
               "from": 1981,
               "to": 1982,
@@ -240,6 +242,7 @@
             ]
           },
           {
+            "accountId": "ah377gg",
             "period": {
               "from": 1900,
               "to": 1910,
@@ -261,6 +264,7 @@
             ]
           },
           {
+            "accountId": "apr9rd7",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -296,6 +300,7 @@
         "periodLabel": "Écrit depuis 1910 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aetd6aq",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -318,6 +323,7 @@
             ]
           },
           {
+            "accountId": "ao7xeyg",
             "period": {
               "from": 1910,
               "to": 1910,

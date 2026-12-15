@@ -16,6 +16,7 @@
         "periodLabel": "Depuis les années 1970",
         "accounts": [
           {
+            "accountId": "aq3es4l",
             "period": {
               "from": null,
               "to": null,
@@ -47,6 +48,7 @@
             ]
           },
           {
+            "accountId": "acx5cb2",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -68,6 +70,7 @@
             ]
           },
           {
+            "accountId": "a155sr7",
             "period": {
               "from": 1971,
               "to": 1974,
@@ -109,6 +112,7 @@
         "shortLine": "L'ancien nom géographique de la famille, au centre des langues khoïsan.",
         "accounts": [
           {
+            "accountId": "a97fnga",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -131,6 +135,7 @@
             ]
           },
           {
+            "accountId": "a1o23k6",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -151,6 +156,7 @@
             ]
           },
           {
+            "accountId": "a63vmww",
             "period": {
               "from": 1927,
               "to": 1929,
@@ -191,6 +197,7 @@
         "shortLine": "Le nom que se donnent les Khoekhoe ; il a donné son nom à la famille.",
         "accounts": [
           {
+            "accountId": "aabdb8j",
             "period": {
               "from": 1930,
               "to": 1930,

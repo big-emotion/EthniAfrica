@@ -145,6 +145,7 @@
         "periodLabel": "Écrit dès 1881 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "agfgqud",
             "period": {
               "from": null,
               "to": null,
@@ -167,6 +168,7 @@
             ]
           },
           {
+            "accountId": "an6col3",
             "period": {
               "from": null,
               "to": null,
@@ -219,6 +221,7 @@
             ]
           },
           {
+            "accountId": "axtjly8",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -242,6 +245,7 @@
             ]
           },
           {
+            "accountId": "apoq4ck",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -271,6 +275,7 @@
             ]
           },
           {
+            "accountId": "a3uw0f3",
             "period": {
               "from": null,
               "to": null,

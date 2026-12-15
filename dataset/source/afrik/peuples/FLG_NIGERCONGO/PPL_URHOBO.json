@@ -145,6 +145,7 @@
         "periodLabel": "Écrit au XXe siècle",
         "accounts": [
           {
+            "accountId": "a3rucq7",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +177,7 @@
             ]
           },
           {
+            "accountId": "ayf81ag",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -209,6 +211,7 @@
         "periodLabel": "XIXe-XXe siècle",
         "accounts": [
           {
+            "accountId": "a5an7zj",
             "period": {
               "from": null,
               "to": 1854,
@@ -232,6 +235,7 @@
             ]
           },
           {
+            "accountId": "ayiqnas",
             "period": {
               "from": 1854,
               "to": 1856,
@@ -253,6 +257,7 @@
             ]
           },
           {
+            "accountId": "acuosal",
             "period": {
               "from": 1910,
               "to": 1910,

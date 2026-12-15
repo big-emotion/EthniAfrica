@@ -253,6 +253,7 @@
         "periodLabel": "Écrit dès 1906",
         "accounts": [
           {
+            "accountId": "apmbbni",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -275,6 +276,7 @@
             ]
           },
           {
+            "accountId": "ah00ap3",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -315,6 +317,7 @@
         "periodLabel": "Écrit dès 1906",
         "accounts": [
           {
+            "accountId": "a8kdxv9",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -344,6 +347,7 @@
             ]
           },
           {
+            "accountId": "as9je99",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -365,6 +369,7 @@
             ]
           },
           {
+            "accountId": "ahpf1zy",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -387,6 +392,7 @@
             ]
           },
           {
+            "accountId": "a918dml",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -419,6 +425,7 @@
         "periodLabel": "Écrit dès 1888",
         "accounts": [
           {
+            "accountId": "aqr605o",
             "period": {
               "from": 1883,
               "to": 1885,
@@ -447,6 +454,7 @@
             ]
           },
           {
+            "accountId": "a3w9hh0",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -469,6 +477,7 @@
             ]
           },
           {
+            "accountId": "al1rkrp",
             "period": {
               "from": 1883,
               "to": 1885,
@@ -489,6 +498,7 @@
             ]
           },
           {
+            "accountId": "al6lp07",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -520,6 +530,7 @@
         "periodLabel": "Écrit dès 1888",
         "accounts": [
           {
+            "accountId": "avko4j8",
             "period": {
               "from": 1883,
               "to": 1885,
@@ -569,6 +580,7 @@
         "shortLine": "Une autre graphie du nom Lulua, employée par plusieurs historiens.",
         "accounts": [
           {
+            "accountId": "a38meeo",
             "period": {
               "from": 1995,
               "to": 1995,

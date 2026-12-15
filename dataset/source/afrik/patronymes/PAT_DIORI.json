@@ -107,6 +107,7 @@
         "periodLabel": "Écrit dès 1946 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "amjmxfz",
             "period": {
               "from": 1959,
               "to": 1960,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "azicufx",
             "period": {
               "from": 1946,
               "to": 1946,

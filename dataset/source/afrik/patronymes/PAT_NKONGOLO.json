@@ -109,6 +109,7 @@
         "periodLabel": "Le mot écrit dès 1909 ; le nom écrit dès 1913",
         "accounts": [
           {
+            "accountId": "a8v7zgk",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "acse7rk",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "acww762",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -177,6 +180,7 @@
             ]
           },
           {
+            "accountId": "az1wuox",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -199,6 +203,7 @@
             ]
           },
           {
+            "accountId": "azs4ufn",
             "period": {
               "from": null,
               "to": null,
@@ -222,6 +227,7 @@
             ]
           },
           {
+            "accountId": "at5xvyt",
             "period": {
               "from": null,
               "to": null,
@@ -243,6 +249,7 @@
             ]
           },
           {
+            "accountId": "adel4ej",
             "period": {
               "from": null,
               "to": null,
@@ -276,6 +283,7 @@
         "periodLabel": "Écrit en 1913",
         "accounts": [
           {
+            "accountId": "ar0za3w",
             "period": {
               "from": 1913,
               "to": 1913,

@@ -101,6 +101,7 @@
         "periodLabel": "Relevé en 2019",
         "accounts": [
           {
+            "accountId": "acgdf6o",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "am8okhf",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "a1k0byu",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "aawy2jd",
             "period": {
               "from": null,
               "to": null,

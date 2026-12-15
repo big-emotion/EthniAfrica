@@ -246,6 +246,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a21cexy",
             "period": {
               "from": null,
               "to": null,
@@ -277,6 +278,7 @@
             ]
           },
           {
+            "accountId": "an46w0n",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -298,6 +300,7 @@
             ]
           },
           {
+            "accountId": "a6dot1f",
             "period": {
               "from": 1849,
               "to": 1858,
@@ -327,6 +330,7 @@
             ]
           },
           {
+            "accountId": "aiqv3ep",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -354,6 +358,7 @@
             ]
           },
           {
+            "accountId": "amoetbs",
             "period": {
               "from": 1652,
               "to": 1655,
@@ -376,6 +381,7 @@
             ]
           },
           {
+            "accountId": "ai7h26u",
             "period": {
               "from": null,
               "to": null,
@@ -397,6 +403,7 @@
             ]
           },
           {
+            "accountId": "as4x8vt",
             "period": {
               "from": null,
               "to": null,
@@ -420,6 +427,7 @@
             "collector": "Claude-Daniel Ardouin"
           },
           {
+            "accountId": "a0iocj7",
             "period": {
               "from": null,
               "to": null,
@@ -441,6 +449,7 @@
             ]
           },
           {
+            "accountId": "a1igwrj",
             "period": {
               "from": null,
               "to": null,
@@ -471,6 +480,7 @@
             ]
           },
           {
+            "accountId": "aynm8ts",
             "period": {
               "from": null,
               "to": null,
@@ -509,6 +519,7 @@
             ]
           },
           {
+            "accountId": "aje24iv",
             "period": {
               "from": null,
               "to": null,
@@ -539,6 +550,7 @@
             ]
           },
           {
+            "accountId": "akdwpsz",
             "period": {
               "from": null,
               "to": null,
@@ -568,6 +580,7 @@
             ]
           },
           {
+            "accountId": "a0coi5q",
             "period": {
               "from": null,
               "to": null,
@@ -588,6 +601,7 @@
             ]
           },
           {
+            "accountId": "akwxha6",
             "period": {
               "from": null,
               "to": null,
@@ -637,6 +651,7 @@
         "shortLine": "L'écriture du nom Dabo dans le dictionnaire des noms de clan.",
         "accounts": [
           {
+            "accountId": "aaotb44",
             "period": {
               "from": null,
               "to": null,

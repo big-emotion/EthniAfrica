@@ -102,6 +102,7 @@
         "periodLabel": "Écrit dès 1911 sous la forme Sentongo ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aau0g0d",
             "period": {
               "from": 1911,
               "to": 1911,

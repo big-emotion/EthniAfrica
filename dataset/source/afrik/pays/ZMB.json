@@ -19,6 +19,7 @@
         "periodLabel": "Forgé en 1958 selon un récit de presse ; nom de l'État depuis 1964",
         "accounts": [
           {
+            "accountId": "apgfwby",
             "period": {
               "from": 1964,
               "to": null,
@@ -52,6 +53,7 @@
             ]
           },
           {
+            "accountId": "aiir247",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -73,6 +75,7 @@
             ]
           },
           {
+            "accountId": "a9ntftd",
             "period": {
               "from": null,
               "to": null,
@@ -94,6 +97,7 @@
             ]
           },
           {
+            "accountId": "a2dyspq",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -115,6 +119,7 @@
             ]
           },
           {
+            "accountId": "a8bjuh7",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -142,6 +147,7 @@
             ]
           },
           {
+            "accountId": "ahm7zqf",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -164,6 +170,7 @@
             ]
           },
           {
+            "accountId": "ayfaegk",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -186,6 +193,7 @@
             ]
           },
           {
+            "accountId": "aypuolt",
             "period": {
               "from": 1552,
               "to": 1552,
@@ -218,6 +226,7 @@
         "periodLabel": "Du 17 août 1911 au 24 octobre 1964",
         "accounts": [
           {
+            "accountId": "a9wmxgm",
             "period": {
               "from": 1911,
               "to": 1964,
@@ -251,6 +260,7 @@
             ]
           },
           {
+            "accountId": "a1j8mmt",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -272,6 +282,7 @@
             ]
           },
           {
+            "accountId": "aczuul3",
             "period": {
               "from": null,
               "to": null,
@@ -299,6 +310,7 @@
             ]
           },
           {
+            "accountId": "ah5sknu",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -341,6 +353,7 @@
         "periodLabel": "Jusqu'au 17 août 1911",
         "accounts": [
           {
+            "accountId": "a4tnes9",
             "period": {
               "from": null,
               "to": 1911,
@@ -382,6 +395,7 @@
         "periodLabel": "Jusqu'au 17 août 1911",
         "accounts": [
           {
+            "accountId": "anliono",
             "period": {
               "from": null,
               "to": 1911,

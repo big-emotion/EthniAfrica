@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1914 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adwyet2",
             "period": {
               "from": null,
               "to": null,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "au4d4d8",
             "period": {
               "from": 1910,
               "to": 1914,
@@ -155,6 +157,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aurd3xd",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -176,6 +179,7 @@
             ]
           },
           {
+            "accountId": "a4sp655",
             "period": {
               "from": 1928,
               "to": 1928,

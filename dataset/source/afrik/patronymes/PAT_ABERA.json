@@ -91,6 +91,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "astinda",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -113,6 +114,7 @@
             ]
           },
           {
+            "accountId": "auym0lk",
             "period": {
               "from": null,
               "to": null,

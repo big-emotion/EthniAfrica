@@ -281,6 +281,7 @@
         "periodLabel": "Écrit depuis 1903 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3zt3xq",
             "period": {
               "from": null,
               "to": null,
@@ -303,6 +304,7 @@
             ]
           },
           {
+            "accountId": "aan5qng",
             "period": {
               "from": null,
               "to": null,
@@ -325,6 +327,7 @@
             ]
           },
           {
+            "accountId": "aggf4ab",
             "period": {
               "from": 1999,
               "to": 2000,
@@ -347,6 +350,7 @@
             ]
           },
           {
+            "accountId": "ays87m7",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -370,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a0zmk9d",
             "period": {
               "from": 1896,
               "to": 1903,
@@ -392,6 +397,7 @@
             ]
           },
           {
+            "accountId": "aeofp87",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -425,6 +431,7 @@
         "periodLabel": "Pour ce peuple, écrit depuis 1903",
         "accounts": [
           {
+            "accountId": "abgr2pv",
             "period": {
               "from": null,
               "to": null,
@@ -456,6 +463,7 @@
             ]
           },
           {
+            "accountId": "a93u1qk",
             "period": {
               "from": -499,
               "to": -400,
@@ -477,6 +485,7 @@
             ]
           },
           {
+            "accountId": "arh40e4",
             "period": {
               "from": null,
               "to": null,
@@ -507,6 +516,7 @@
             "aspect": "meaning"
           },
           {
+            "accountId": "au9btim",
             "period": {
               "from": 1694,
               "to": 1694,
@@ -528,6 +538,7 @@
             ]
           },
           {
+            "accountId": "amlb904",
             "period": {
               "from": 1870,
               "to": 1900,
@@ -568,6 +579,7 @@
             ]
           },
           {
+            "accountId": "aublm9n",
             "period": {
               "from": 1891,
               "to": 1894,
@@ -591,6 +603,7 @@
             ]
           },
           {
+            "accountId": "a9k4rxv",
             "period": {
               "from": 1896,
               "to": 1903,
@@ -613,6 +626,7 @@
             ]
           },
           {
+            "accountId": "ax4phkq",
             "period": {
               "from": null,
               "to": null,
@@ -635,6 +649,7 @@
             ]
           },
           {
+            "accountId": "aqxmrpo",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -668,6 +683,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anaqow3",
             "period": {
               "from": null,
               "to": null,
@@ -690,6 +706,7 @@
             ]
           },
           {
+            "accountId": "ayg82py",
             "period": {
               "from": null,
               "to": null,
@@ -722,6 +739,7 @@
         "periodLabel": "En usage depuis 1994",
         "accounts": [
           {
+            "accountId": "a5vzbv0",
             "period": {
               "from": 1994,
               "to": 2000,
@@ -744,6 +762,7 @@
             ]
           },
           {
+            "accountId": "aanjiii",
             "period": {
               "from": 2003,
               "to": 2006,
@@ -777,6 +796,7 @@
         "periodLabel": "Écrit depuis 2008 ; en usage au Rwanda",
         "accounts": [
           {
+            "accountId": "a7dgztw",
             "period": {
               "from": 2008,
               "to": 2008,

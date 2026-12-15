@@ -19,6 +19,7 @@
         "periodLabel": "Une forme proche écrite dès le Ier siècle ; nom de l'État depuis 1958",
         "accounts": [
           {
+            "accountId": "a29zzpb",
             "period": {
               "from": null,
               "to": null,
@@ -41,6 +42,7 @@
             ]
           },
           {
+            "accountId": "a4ae8tx",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -62,6 +64,7 @@
             ]
           },
           {
+            "accountId": "a44rax3",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -84,6 +87,7 @@
             ]
           },
           {
+            "accountId": "and8d1h",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +128,7 @@
             ]
           },
           {
+            "accountId": "alxb11l",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -145,6 +150,7 @@
             ]
           },
           {
+            "accountId": "agi5bvn",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -166,6 +172,7 @@
             ]
           },
           {
+            "accountId": "awfdwxt",
             "period": {
               "from": 1796,
               "to": 1796,
@@ -193,6 +200,7 @@
             ]
           },
           {
+            "accountId": "aqehkde",
             "period": {
               "from": null,
               "to": null,
@@ -213,6 +221,7 @@
             ]
           },
           {
+            "accountId": "ak2jock",
             "period": {
               "from": 1526,
               "to": 1526,
@@ -234,6 +243,7 @@
             ]
           },
           {
+            "accountId": "ai7kqv3",
             "period": {
               "from": 1,
               "to": 100,
@@ -255,6 +265,7 @@
             ]
           },
           {
+            "accountId": "ay38mdh",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -277,6 +288,7 @@
             ]
           },
           {
+            "accountId": "ax0a5iv",
             "period": {
               "from": 1526,
               "to": 1526,
@@ -299,6 +311,7 @@
             ]
           },
           {
+            "accountId": "axot3rf",
             "period": {
               "from": null,
               "to": null,
@@ -329,6 +342,7 @@
         "periodLabel": "De 1922 à 1958",
         "accounts": [
           {
+            "accountId": "ah7jlm4",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -362,6 +376,7 @@
         "periodLabel": "1921-1922",
         "accounts": [
           {
+            "accountId": "az2slxe",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -405,6 +420,7 @@
         "periodLabel": "De 1900 à 1920",
         "accounts": [
           {
+            "accountId": "ahekopb",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -426,6 +442,7 @@
             ]
           },
           {
+            "accountId": "a5bi5ps",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -447,6 +464,7 @@
             ]
           },
           {
+            "accountId": "a32r0hh",
             "period": {
               "from": 1900,
               "to": 1900,

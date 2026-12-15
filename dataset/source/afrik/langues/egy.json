@@ -27,6 +27,7 @@
         "periodLabel": "Écrit dès l'Antiquité grecque",
         "accounts": [
           {
+            "accountId": "ai3z1oq",
             "period": {
               "from": null,
               "to": null,
@@ -49,6 +50,7 @@
             "era": "modern"
           },
           {
+            "accountId": "aolrnih",
             "period": {
               "from": null,
               "to": null,
@@ -70,6 +72,7 @@
             "era": "polity"
           },
           {
+            "accountId": "a9z6o4r",
             "period": {
               "from": null,
               "to": null,
@@ -102,6 +105,7 @@
             "era": "polity"
           },
           {
+            "accountId": "agsn8sq",
             "period": {
               "from": null,
               "to": null,
@@ -125,6 +129,7 @@
             ]
           },
           {
+            "accountId": "aq5g1p0",
             "period": {
               "from": null,
               "to": null,
@@ -167,6 +172,7 @@
             "era": "polity"
           },
           {
+            "accountId": "ap4ym8p",
             "period": {
               "from": null,
               "to": null,
@@ -189,6 +195,7 @@
             ]
           },
           {
+            "accountId": "apbfrxj",
             "period": {
               "from": -2575,
               "to": 1400,
@@ -252,6 +259,7 @@
         "periodLabel": "Écrit dès le Moyen Empire",
         "accounts": [
           {
+            "accountId": "a648dcg",
             "period": {
               "from": null,
               "to": null,
@@ -274,6 +282,7 @@
             ]
           },
           {
+            "accountId": "avomg4r",
             "period": {
               "from": null,
               "to": null,
@@ -318,6 +327,7 @@
         "periodLabel": "Néo-égyptien",
         "accounts": [
           {
+            "accountId": "alxhcbo",
             "period": {
               "from": -1450,
               "to": -600,
@@ -361,6 +371,7 @@
         "periodLabel": "Copte",
         "accounts": [
           {
+            "accountId": "a724k23",
             "period": {
               "from": 300,
               "to": 1400,

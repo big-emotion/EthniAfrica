@@ -131,6 +131,7 @@
         "periodLabel": "Écrit depuis 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a67a1jz",
             "period": {
               "from": 1963,
               "to": 1963,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "aozpjma",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -173,6 +175,7 @@
             ]
           },
           {
+            "accountId": "aswwxho",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -194,6 +197,7 @@
             ]
           },
           {
+            "accountId": "a55rd0q",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -217,6 +221,7 @@
             ]
           },
           {
+            "accountId": "amhwrb9",
             "period": {
               "from": 1851,
               "to": 1857,

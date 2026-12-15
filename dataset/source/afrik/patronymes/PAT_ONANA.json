@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1919 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ai96g60",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a8pga7t",
             "period": {
               "from": 1919,
               "to": 1919,

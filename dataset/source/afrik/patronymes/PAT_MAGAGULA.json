@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1935 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "avjtv6a",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "a3as8wi",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "af52ilr",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -178,6 +181,7 @@
             ]
           },
           {
+            "accountId": "ai0qcfb",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -211,6 +215,7 @@
             ]
           },
           {
+            "accountId": "aazqhpl",
             "period": {
               "from": 1935,
               "to": 1935,

@@ -101,6 +101,7 @@
         "periodLabel": "Une forme proche écrite dès 1892 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aocy5h2",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "adg6c6h",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -155,6 +157,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a5u8sjn",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -176,6 +179,7 @@
             ]
           },
           {
+            "accountId": "a12byqj",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -199,6 +203,7 @@
             ]
           },
           {
+            "accountId": "ah5e0xl",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -221,6 +226,7 @@
             ]
           },
           {
+            "accountId": "av4pdp3",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -243,6 +249,7 @@
             ]
           },
           {
+            "accountId": "azw8tu0",
             "period": {
               "from": null,
               "to": null,
@@ -274,6 +281,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a59has5",
             "period": {
               "from": 1754,
               "to": 1774,
@@ -295,6 +303,7 @@
             ]
           },
           {
+            "accountId": "ardp414",
             "period": {
               "from": 1892,
               "to": 1892,

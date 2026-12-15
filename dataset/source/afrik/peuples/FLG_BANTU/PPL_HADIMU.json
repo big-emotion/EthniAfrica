@@ -120,6 +120,7 @@
         "periodLabel": "Écrit depuis 1872 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8uvi0x",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "az93960",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -164,6 +166,7 @@
             ]
           },
           {
+            "accountId": "anh4y8l",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -186,6 +189,7 @@
             ]
           },
           {
+            "accountId": "aquyfnt",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -209,6 +213,7 @@
             ]
           },
           {
+            "accountId": "aeht7gn",
             "period": {
               "from": null,
               "to": null,

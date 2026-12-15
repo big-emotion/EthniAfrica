@@ -118,6 +118,7 @@
         "periodLabel": "Écrit dès 1141 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azt695l",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "a0trg9u",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "a90owcd",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -184,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a723ulh",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -206,6 +210,7 @@
             ]
           },
           {
+            "accountId": "apx9bnr",
             "period": {
               "from": 1141,
               "to": 1141,
@@ -238,6 +243,7 @@
             ]
           },
           {
+            "accountId": "ayechn5",
             "period": {
               "from": null,
               "to": null,
@@ -270,6 +276,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "asaixim",
             "period": {
               "from": 2004,
               "to": 2004,

@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès 1896",
         "accounts": [
           {
+            "accountId": "a003w4d",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "antz6ws",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "aes1u0q",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -83,6 +86,7 @@
             ]
           },
           {
+            "accountId": "a0nb3kh",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -105,6 +109,7 @@
             ]
           },
           {
+            "accountId": "az5rweb",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -126,6 +131,7 @@
             ]
           },
           {
+            "accountId": "a4ylfvt",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -159,6 +165,7 @@
         "periodLabel": "Fin du XVIIe siècle, selon un historien",
         "accounts": [
           {
+            "accountId": "aa1rmp1",
             "period": {
               "from": 1670,
               "to": 1699,
@@ -181,6 +188,7 @@
             ]
           },
           {
+            "accountId": "ai37o9x",
             "period": {
               "from": null,
               "to": 1700,
@@ -201,6 +209,7 @@
             ]
           },
           {
+            "accountId": "ay5aufd",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -223,6 +232,7 @@
             ]
           },
           {
+            "accountId": "adfjbe7",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -244,6 +254,7 @@
             ]
           },
           {
+            "accountId": "akh5kqw",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -266,6 +277,7 @@
             ]
           },
           {
+            "accountId": "aqfqgzw",
             "period": {
               "from": 2014,
               "to": 2020,
@@ -308,6 +320,7 @@
         "periodLabel": "Courant dès le début du XVIIIe siècle",
         "accounts": [
           {
+            "accountId": "asskq9k",
             "period": {
               "from": 1700,
               "to": 1725,
@@ -330,6 +343,7 @@
             ]
           },
           {
+            "accountId": "aobsrkd",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -352,6 +366,7 @@
             ]
           },
           {
+            "accountId": "aip9tse",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -374,6 +389,7 @@
             ]
           },
           {
+            "accountId": "ae3upq5",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -396,6 +412,7 @@
             ]
           },
           {
+            "accountId": "a2k71ta",
             "period": {
               "from": 1910,
               "to": 1910,

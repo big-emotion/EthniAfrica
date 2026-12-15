@@ -134,6 +134,7 @@
         "periodLabel": "Écrit dès 1826 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "awndar6",
             "period": {
               "from": null,
               "to": null,
@@ -155,6 +156,7 @@
             ]
           },
           {
+            "accountId": "aw1cyaw",
             "period": {
               "from": 1869,
               "to": 1874,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "ak3yux9",
             "period": {
               "from": 1821,
               "to": 1826,
@@ -209,6 +212,7 @@
         "periodLabel": "Écrit avant 1874 ; nom officiel depuis 2022",
         "accounts": [
           {
+            "accountId": "a0ouwpm",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -230,6 +234,7 @@
             ]
           },
           {
+            "accountId": "aotfkb1",
             "period": {
               "from": null,
               "to": 1874,
@@ -263,6 +268,7 @@
         "periodLabel": "Écrit dès 1874",
         "accounts": [
           {
+            "accountId": "am4mu5q",
             "period": {
               "from": 1869,
               "to": 1874,
@@ -285,6 +291,7 @@
             ]
           },
           {
+            "accountId": "abhcvgk",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -317,6 +324,7 @@
         "periodLabel": "Écrit dès 1874",
         "accounts": [
           {
+            "accountId": "a9wjf4u",
             "period": {
               "from": 1869,
               "to": 1874,

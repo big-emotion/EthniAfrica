@@ -137,6 +137,7 @@
         "periodLabel": "Écrit dès 1907 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atvb558",
             "period": {
               "from": null,
               "to": null,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "acrwfrf",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -193,6 +195,7 @@
         "periodLabel": "Écrit depuis 1854 ; en usage aujourd'hui en Guinée",
         "accounts": [
           {
+            "accountId": "a0c7ynr",
             "period": {
               "from": null,
               "to": null,
@@ -215,6 +218,7 @@
             ]
           },
           {
+            "accountId": "aqwkzl9",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -237,6 +241,7 @@
             ]
           },
           {
+            "accountId": "avqptrg",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -258,6 +263,7 @@
             ]
           },
           {
+            "accountId": "a4jkb47",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -289,6 +295,7 @@
         "periodLabel": "Écrit depuis 1854 ; employé jusqu'au début du XXe siècle au moins",
         "accounts": [
           {
+            "accountId": "ap0unsr",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -310,6 +317,7 @@
             ]
           },
           {
+            "accountId": "adl517t",
             "period": {
               "from": 1868,
               "to": 1870,
@@ -332,6 +340,7 @@
             ]
           },
           {
+            "accountId": "aap8hxk",
             "period": {
               "from": 1854,
               "to": 1854,

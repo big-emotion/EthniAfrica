@@ -16,6 +16,7 @@
         "periodLabel": "Écrit depuis 1704 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avd8ed1",
             "period": {
               "from": 2012,
               "to": null,
@@ -48,6 +49,7 @@
             ]
           },
           {
+            "accountId": "amxftd6",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -76,6 +78,7 @@
             ]
           },
           {
+            "accountId": "at81si3",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -104,6 +107,7 @@
             ]
           },
           {
+            "accountId": "a638g22",
             "period": {
               "from": 1817,
               "to": 1819,
@@ -132,6 +136,7 @@
             ]
           },
           {
+            "accountId": "an6o546",
             "period": {
               "from": 1704,
               "to": 1705,
@@ -172,6 +177,7 @@
         "periodLabel": "Écrit de 1900 à 1947 ; repris aujourd'hui par un catalogue de langues",
         "accounts": [
           {
+            "accountId": "aanviq4",
             "period": {
               "from": null,
               "to": null,
@@ -193,6 +199,7 @@
             ]
           },
           {
+            "accountId": "axhw6rc",
             "period": {
               "from": 1947,
               "to": 1948,
@@ -221,6 +228,7 @@
             ]
           },
           {
+            "accountId": "awzxitm",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -259,6 +267,7 @@
             ]
           },
           {
+            "accountId": "ae0oewm",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -299,6 +308,7 @@
         "periodLabel": "Usage des historiens aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqdrtp9",
             "period": {
               "from": 1992,
               "to": 1992,
@@ -331,6 +341,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a7ydbj1",
             "period": {
               "from": 1904,
               "to": 1904,

@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aa6x9pf",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "ami3szx",
             "period": {
               "from": null,
               "to": null,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "am9dz2t",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -95,6 +98,7 @@
         "periodLabel": "De 1859 au début du XXe siècle",
         "accounts": [
           {
+            "accountId": "avx24l3",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -118,6 +122,7 @@
             ]
           },
           {
+            "accountId": "ak84u2x",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -149,6 +154,7 @@
             ]
           },
           {
+            "accountId": "aoo97gz",
             "period": {
               "from": 1903,
               "to": 1903,

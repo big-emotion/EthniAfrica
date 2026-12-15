@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 2020 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "an8z7ur",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "az4nx5w",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "asuwhb2",
             "period": {
               "from": 2020,
               "to": 2020,

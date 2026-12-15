@@ -127,6 +127,7 @@
         "periodLabel": "Écrit Hhámara dès 1846 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "asy0wyz",
             "period": {
               "from": 1883,
               "to": 1883,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "ajmzyrt",
             "period": {
               "from": 1846,
               "to": 1846,
@@ -183,6 +185,7 @@
         "periodLabel": "Écrit Kamtönga dès 1841 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a90dgvl",
             "period": {
               "from": 1841,
               "to": 1841,
@@ -205,6 +208,7 @@
             ]
           },
           {
+            "accountId": "alio6xj",
             "period": {
               "from": 1841,
               "to": 1841,
@@ -240,6 +244,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aherqks",
             "period": {
               "from": null,
               "to": null,

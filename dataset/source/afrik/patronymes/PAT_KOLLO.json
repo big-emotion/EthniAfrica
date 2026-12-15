@@ -153,6 +153,7 @@
         "periodLabel": "Porté aujourd’hui",
         "accounts": [
           {
+            "accountId": "ah6i0ja",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "a6fvmsp",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +208,7 @@
         "periodLabel": "Rapporté en 2026",
         "accounts": [
           {
+            "accountId": "afmpcvx",
             "period": {
               "from": 2026,
               "to": 2026,

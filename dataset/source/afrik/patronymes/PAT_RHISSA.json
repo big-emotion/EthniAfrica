@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 2012 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqxn8pn",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "apyoz33",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "am7dix9",
             "period": {
               "from": null,
               "to": null,

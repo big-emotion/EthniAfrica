@@ -24,6 +24,7 @@
         "periodLabel": "Nom d'un groupe de langues depuis 1867",
         "accounts": [
           {
+            "accountId": "al450ar",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -46,6 +47,7 @@
             ]
           },
           {
+            "accountId": "av33zej",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -67,6 +69,7 @@
             ]
           },
           {
+            "accountId": "agi7b7t",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -88,6 +91,7 @@
             ]
           },
           {
+            "accountId": "a6fx997",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -110,6 +114,7 @@
             ]
           },
           {
+            "accountId": "ay7r2ss",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -142,6 +147,7 @@
         "periodLabel": "Écrit dès la fin du XVIe siècle",
         "accounts": [
           {
+            "accountId": "a8gyh03",
             "period": {
               "from": null,
               "to": null,
@@ -164,6 +170,7 @@
             ]
           },
           {
+            "accountId": "atz8bc5",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -186,6 +193,7 @@
             ]
           },
           {
+            "accountId": "atosk7p",
             "period": {
               "from": null,
               "to": 1235,
@@ -215,6 +223,7 @@
             ]
           },
           {
+            "accountId": "aoup2e3",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -235,6 +244,7 @@
             ]
           },
           {
+            "accountId": "avlk0fu",
             "period": {
               "from": 1795,
               "to": 1799,
@@ -257,6 +267,7 @@
             ]
           },
           {
+            "accountId": "ac85521",
             "period": {
               "from": 1592,
               "to": 1596,
@@ -290,6 +301,7 @@
         "periodLabel": "Écrit dès 1854",
         "accounts": [
           {
+            "accountId": "aohduf7",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -312,6 +324,7 @@
             ]
           },
           {
+            "accountId": "abfrjaa",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -344,6 +357,7 @@
         "periodLabel": "XIXe et XXe siècles",
         "accounts": [
           {
+            "accountId": "absopvz",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -364,6 +378,7 @@
             ]
           },
           {
+            "accountId": "aols3vf",
             "period": {
               "from": 1856,
               "to": 1856,

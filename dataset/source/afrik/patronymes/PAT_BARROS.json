@@ -118,6 +118,7 @@
         "periodLabel": "Origine portugaise",
         "accounts": [
           {
+            "accountId": "a5lb2g9",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "a635vi6",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -168,6 +170,7 @@
             ]
           },
           {
+            "accountId": "as1mrrh",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -189,6 +192,7 @@
             ]
           },
           {
+            "accountId": "ak1s0bj",
             "period": {
               "from": null,
               "to": null,

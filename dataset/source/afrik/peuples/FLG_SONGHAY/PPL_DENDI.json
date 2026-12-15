@@ -149,6 +149,7 @@
         "periodLabel": "Écrit dès 1652 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avs0qec",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -171,6 +172,7 @@
             ]
           },
           {
+            "accountId": "a6qqp7n",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -193,6 +195,7 @@
             ]
           },
           {
+            "accountId": "a4iw6y2",
             "period": {
               "from": null,
               "to": 1857,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "a58sbl4",
             "period": {
               "from": 1591,
               "to": 1591,
@@ -235,6 +239,7 @@
             ]
           },
           {
+            "accountId": "awwoyes",
             "period": {
               "from": 1652,
               "to": 1655,
@@ -268,6 +273,7 @@
         "periodLabel": "Écrit en 1857",
         "accounts": [
           {
+            "accountId": "ai4qkxb",
             "period": {
               "from": null,
               "to": 1857,
@@ -301,6 +307,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abbhxl3",
             "period": {
               "from": null,
               "to": null,

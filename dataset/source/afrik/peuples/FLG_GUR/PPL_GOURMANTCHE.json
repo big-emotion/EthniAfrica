@@ -228,6 +228,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8an6mm",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -249,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a4qqccd",
             "period": {
               "from": 1992,
               "to": 1992,
@@ -271,6 +273,7 @@
             ]
           },
           {
+            "accountId": "av6sv9q",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -293,6 +296,7 @@
             ]
           },
           {
+            "accountId": "apzld1b",
             "period": {
               "from": 1984,
               "to": 2021,
@@ -324,6 +328,7 @@
         "periodLabel": "Écrit depuis 1912 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4leefl",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -346,6 +351,7 @@
             ]
           },
           {
+            "accountId": "aj3fgo2",
             "period": {
               "from": 1984,
               "to": 2021,
@@ -376,6 +382,7 @@
             ]
           },
           {
+            "accountId": "agmhw3n",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -410,6 +417,7 @@
         "periodLabel": "Écrit depuis 1819 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axn561d",
             "period": {
               "from": 1984,
               "to": 2021,
@@ -431,6 +439,7 @@
             ]
           },
           {
+            "accountId": "a8xhvz2",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -452,6 +461,7 @@
             ]
           },
           {
+            "accountId": "aj9c5xp",
             "period": {
               "from": 1888,
               "to": 1892,
@@ -474,6 +484,7 @@
             ]
           },
           {
+            "accountId": "afbg5hj",
             "period": {
               "from": 1853,
               "to": 1858,
@@ -507,6 +518,7 @@
             ]
           },
           {
+            "accountId": "am9a5no",
             "period": {
               "from": 1853,
               "to": 1858,
@@ -530,6 +542,7 @@
             ]
           },
           {
+            "accountId": "ai2aedu",
             "period": {
               "from": 1817,
               "to": 1819,
@@ -564,6 +577,7 @@
         "periodLabel": "Écrit en 1858 et vers 1892",
         "accounts": [
           {
+            "accountId": "awjj7az",
             "period": {
               "from": 1984,
               "to": 2021,
@@ -584,6 +598,7 @@
             ]
           },
           {
+            "accountId": "a7x281s",
             "period": {
               "from": 1888,
               "to": 1892,
@@ -606,6 +621,7 @@
             ]
           },
           {
+            "accountId": "afsh8r8",
             "period": {
               "from": 1853,
               "to": 1858,

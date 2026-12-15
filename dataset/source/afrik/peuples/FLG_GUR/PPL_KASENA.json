@@ -216,6 +216,7 @@
         "periodLabel": "Écrit depuis 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a710pe6",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -238,6 +239,7 @@
             ]
           },
           {
+            "accountId": "axe3xca",
             "period": {
               "from": null,
               "to": null,
@@ -258,6 +260,7 @@
             ]
           },
           {
+            "accountId": "ac8n27m",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -290,6 +293,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ao7fn68",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -320,6 +324,7 @@
         "periodLabel": "Employé par les voisins et l'administration coloniale",
         "accounts": [
           {
+            "accountId": "at7nf3n",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -341,6 +346,7 @@
             ]
           },
           {
+            "accountId": "at8xp00",
             "period": {
               "from": 1912,
               "to": 1912,

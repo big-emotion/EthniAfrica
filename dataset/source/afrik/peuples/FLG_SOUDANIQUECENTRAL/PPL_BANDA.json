@@ -149,6 +149,7 @@
         "periodLabel": "Écrit depuis 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al52lel",
             "period": {
               "from": null,
               "to": null,
@@ -171,6 +172,7 @@
             ]
           },
           {
+            "accountId": "afssx5l",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -193,6 +195,7 @@
             ]
           },
           {
+            "accountId": "aao1enz",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -216,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a8re5x8",
             "period": {
               "from": 1800,
               "to": 1800,
@@ -237,6 +241,7 @@
             ]
           },
           {
+            "accountId": "asahbgd",
             "period": {
               "from": 1601,
               "to": 1900,
@@ -268,6 +273,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "a3hczfq",
             "period": {
               "from": 1889,
               "to": 1889,

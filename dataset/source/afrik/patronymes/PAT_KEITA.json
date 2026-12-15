@@ -317,6 +317,7 @@
         "periodLabel": "Écrit depuis 1885",
         "accounts": [
           {
+            "accountId": "asqbiut",
             "period": {
               "from": null,
               "to": null,
@@ -349,6 +350,7 @@
             ]
           },
           {
+            "accountId": "a6xuir3",
             "period": {
               "from": 1885,
               "to": 1885,
@@ -376,6 +378,7 @@
             ]
           },
           {
+            "accountId": "azgdkpc",
             "period": {
               "from": 1879,
               "to": 1885,
@@ -408,6 +411,7 @@
             ]
           },
           {
+            "accountId": "aj6s9ho",
             "period": {
               "from": null,
               "to": null,
@@ -429,6 +433,7 @@
             ]
           },
           {
+            "accountId": "aqkefzg",
             "period": {
               "from": null,
               "to": null,
@@ -450,6 +455,7 @@
             ]
           },
           {
+            "accountId": "aj8umea",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -472,6 +478,7 @@
             ]
           },
           {
+            "accountId": "aad8ogg",
             "period": {
               "from": null,
               "to": null,
@@ -504,6 +511,7 @@
             "collector": "V. Vydrine et A. Davydov, dont les matériaux sont publiés par E. A. Bogacheva"
           },
           {
+            "accountId": "ap3nnoy",
             "period": {
               "from": null,
               "to": null,
@@ -547,6 +555,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "az7vvtw",
             "period": {
               "from": null,
               "to": null,
@@ -571,6 +580,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "abyck9r",
             "period": {
               "from": null,
               "to": null,
@@ -593,6 +603,7 @@
             "collector": "Djibril Tamsir Niane, d'après les écoles de tradition orale du Manding"
           },
           {
+            "accountId": "aj5u7ln",
             "period": {
               "from": null,
               "to": null,
@@ -616,6 +627,7 @@
             "collector": "Charles Monteil, auteur de l'époque coloniale, d'après des informateurs qu'il ne nomme pas"
           },
           {
+            "accountId": "atohwl7",
             "period": {
               "from": null,
               "to": null,
@@ -636,6 +648,7 @@
             ]
           },
           {
+            "accountId": "a0o4o8d",
             "period": {
               "from": null,
               "to": null,
@@ -656,6 +669,7 @@
             ]
           },
           {
+            "accountId": "apdo5wz",
             "period": {
               "from": null,
               "to": null,
@@ -676,6 +690,7 @@
             ]
           },
           {
+            "accountId": "aca3b11",
             "period": {
               "from": null,
               "to": null,
@@ -697,6 +712,7 @@
             ]
           },
           {
+            "accountId": "a6z90ji",
             "period": {
               "from": null,
               "to": null,

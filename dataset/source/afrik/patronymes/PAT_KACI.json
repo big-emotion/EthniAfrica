@@ -106,6 +106,7 @@
         "periodLabel": "Écrit Kassi dès 1872 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a38qj5l",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "aq5rbyy",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "afxof0g",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -171,6 +174,7 @@
             ]
           },
           {
+            "accountId": "atd5lrx",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -193,6 +197,7 @@
             ]
           },
           {
+            "accountId": "akd2txe",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -216,6 +221,7 @@
             ]
           },
           {
+            "accountId": "a5rnmbi",
             "period": {
               "from": null,
               "to": null,
@@ -248,6 +254,7 @@
         "periodLabel": "Écrit Aït Kassi dès 1872 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aeg1lr4",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -270,6 +277,7 @@
             ]
           },
           {
+            "accountId": "amhlc4c",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -305,6 +313,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "awjtvqg",
             "period": {
               "from": 2025,
               "to": 2025,

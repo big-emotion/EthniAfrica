@@ -276,6 +276,7 @@
         "periodLabel": "Écrit dès 1900 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "aiw3v8q",
             "period": {
               "from": null,
               "to": null,
@@ -317,6 +318,7 @@
             ]
           },
           {
+            "accountId": "aebej68",
             "period": {
               "from": null,
               "to": null,
@@ -389,6 +391,7 @@
             ]
           },
           {
+            "accountId": "a00ant5",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -412,6 +415,7 @@
             ]
           },
           {
+            "accountId": "anue74f",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -465,6 +469,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "ai9ytyv",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -503,6 +508,7 @@
             ]
           },
           {
+            "accountId": "awyn6ts",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -524,6 +530,7 @@
             ]
           },
           {
+            "accountId": "a36z535",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -564,6 +571,7 @@
         "periodLabel": "Écrit dès 1781 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqml287",
             "period": {
               "from": null,
               "to": null,
@@ -615,6 +623,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "axadr61",
             "period": {
               "from": null,
               "to": null,
@@ -647,6 +656,7 @@
             ]
           },
           {
+            "accountId": "a9ib04u",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -669,6 +679,7 @@
             ]
           },
           {
+            "accountId": "aaz9hd9",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -689,6 +700,7 @@
             ]
           },
           {
+            "accountId": "azqulmx",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -716,6 +728,7 @@
             ]
           },
           {
+            "accountId": "agpunae",
             "period": {
               "from": 1781,
               "to": 1781,

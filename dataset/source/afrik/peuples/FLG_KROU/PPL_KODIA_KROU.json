@@ -114,6 +114,7 @@
         "periodLabel": "Formes proches dès 1904 ; Kodia depuis 2006",
         "accounts": [
           {
+            "accountId": "ad7vmmq",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -136,6 +137,7 @@
             ]
           },
           {
+            "accountId": "a8lkxah",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "aae938q",
             "period": {
               "from": 1904,
               "to": 1904,

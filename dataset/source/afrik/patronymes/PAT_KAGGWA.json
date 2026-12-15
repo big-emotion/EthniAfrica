@@ -112,6 +112,7 @@
         "periodLabel": "Écrit dès 1889 sous la forme Kagwa ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "alp4e8i",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "amwxm0j",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "axwt3x7",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -192,6 +195,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "amw9qu4",
             "period": {
               "from": 1917,
               "to": 1917,

@@ -126,6 +126,7 @@
         "periodLabel": "Écrit dès 1826 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahzodwu",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "at3wla2",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "avjltn7",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "adm3dgz",
             "period": {
               "from": 1826,
               "to": 1826,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "ala3m1c",
             "period": {
               "from": null,
               "to": null,
@@ -258,6 +263,7 @@
             ]
           },
           {
+            "accountId": "ao3iqrp",
             "period": {
               "from": null,
               "to": null,

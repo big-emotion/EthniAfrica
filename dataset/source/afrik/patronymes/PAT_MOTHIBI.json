@@ -93,6 +93,7 @@
         "periodLabel": "Écrit Mateebe dès 1813",
         "accounts": [
           {
+            "accountId": "a5je3zf",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "awkv3kq",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "awjnu1x",
             "period": {
               "from": 1813,
               "to": 1813,
@@ -187,6 +190,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ajg82cw",
             "period": {
               "from": 1813,
               "to": 1813,
@@ -232,6 +236,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "axtynd1",
             "period": {
               "from": 1842,
               "to": 1842,

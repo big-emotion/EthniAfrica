@@ -46,6 +46,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "adpvfcy",
             "period": {
               "from": null,
               "to": null,
@@ -77,6 +78,7 @@
             ]
           },
           {
+            "accountId": "a98ptn8",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -99,6 +101,7 @@
             ]
           },
           {
+            "accountId": "a28cygm",
             "period": {
               "from": 2022,
               "to": 2025,
@@ -122,6 +125,7 @@
             ]
           },
           {
+            "accountId": "ajl7qpl",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -144,6 +148,7 @@
             ]
           },
           {
+            "accountId": "avalzfs",
             "period": {
               "from": 1700,
               "to": 1899,
@@ -175,6 +180,7 @@
         "periodLabel": "Écrit dès le XVIIe siècle ; nom de langue dès 1799",
         "accounts": [
           {
+            "accountId": "a4gfi5p",
             "period": {
               "from": null,
               "to": null,
@@ -196,6 +202,7 @@
             ]
           },
           {
+            "accountId": "aybi90m",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -219,6 +226,7 @@
             ]
           },
           {
+            "accountId": "aj7uqla",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -242,6 +250,7 @@
             ]
           },
           {
+            "accountId": "ak0xlm6",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -265,6 +274,7 @@
             ]
           },
           {
+            "accountId": "avsn2a7",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -288,6 +298,7 @@
             ]
           },
           {
+            "accountId": "allbx4s",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -311,6 +322,7 @@
             ]
           },
           {
+            "accountId": "agj8oia",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -333,6 +345,7 @@
             ]
           },
           {
+            "accountId": "af2dkdi",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -355,6 +368,7 @@
             ]
           },
           {
+            "accountId": "aohdhjo",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -376,6 +390,7 @@
             ]
           },
           {
+            "accountId": "a8p2365",
             "period": {
               "from": 1825,
               "to": 1825,
@@ -396,6 +411,7 @@
             ]
           },
           {
+            "accountId": "awg2z67",
             "period": {
               "from": 1795,
               "to": 1799,
@@ -418,6 +434,7 @@
             ]
           },
           {
+            "accountId": "afh84cp",
             "period": {
               "from": 1652,
               "to": 1655,

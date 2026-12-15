@@ -184,6 +184,7 @@
         "periodLabel": "Écrit depuis 1776 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "asutlv0",
             "period": {
               "from": null,
               "to": null,
@@ -205,6 +206,7 @@
             ]
           },
           {
+            "accountId": "a28bxe4",
             "period": {
               "from": 1963,
               "to": null,
@@ -224,6 +226,7 @@
             ]
           },
           {
+            "accountId": "ao9fg5k",
             "period": {
               "from": null,
               "to": 1975,
@@ -245,6 +248,7 @@
             ]
           },
           {
+            "accountId": "aedoxe3",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -266,6 +270,7 @@
             ]
           },
           {
+            "accountId": "aa0hgan",
             "period": {
               "from": 1775,
               "to": 1785,
@@ -297,6 +302,7 @@
             ]
           },
           {
+            "accountId": "a44id49",
             "period": {
               "from": 1776,
               "to": 1776,
@@ -331,6 +337,7 @@
         "periodLabel": "Royaume connu au XVIe siècle ; sorti de l'usage",
         "accounts": [
           {
+            "accountId": "aaq19ld",
             "period": {
               "from": 1776,
               "to": 1776,
@@ -354,6 +361,7 @@
             ]
           },
           {
+            "accountId": "a2dbm1a",
             "period": {
               "from": 1525,
               "to": 1535,
@@ -386,6 +394,7 @@
         "periodLabel": "Écrit depuis 1889",
         "accounts": [
           {
+            "accountId": "ajoss4m",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -408,6 +417,7 @@
             ]
           },
           {
+            "accountId": "au54do5",
             "period": {
               "from": 1889,
               "to": 1889,

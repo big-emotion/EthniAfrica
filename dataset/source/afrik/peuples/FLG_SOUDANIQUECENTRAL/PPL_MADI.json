@@ -138,6 +138,7 @@
         "periodLabel": "Écrit depuis 1863 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al16czg",
             "period": {
               "from": 1861,
               "to": 1863,

@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1918 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a358eqz",
             "period": {
               "from": 1915,
               "to": 1915,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a94l7vj",
             "period": {
               "from": null,
               "to": null,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "an1w3cm",
             "period": {
               "from": 1918,
               "to": 1918,
@@ -165,6 +168,7 @@
             ]
           },
           {
+            "accountId": "ahedqnv",
             "period": {
               "from": null,
               "to": null,

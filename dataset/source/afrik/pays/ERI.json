@@ -19,6 +19,7 @@
         "periodLabel": "Nom de la colonie dès 1890 ; nom de l'État depuis 1993",
         "accounts": [
           {
+            "accountId": "ag0ko21",
             "period": {
               "from": 1993,
               "to": null,
@@ -49,6 +50,7 @@
             ]
           },
           {
+            "accountId": "achbfiu",
             "period": {
               "from": null,
               "to": null,
@@ -80,6 +82,7 @@
             ]
           },
           {
+            "accountId": "ah90unz",
             "period": {
               "from": 1952,
               "to": 1962,
@@ -109,6 +112,7 @@
             ]
           },
           {
+            "accountId": "ajc04qi",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -138,6 +142,7 @@
             ]
           },
           {
+            "accountId": "a32hs1y",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -171,6 +176,7 @@
             ]
           },
           {
+            "accountId": "afwxx61",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +197,7 @@
             ]
           },
           {
+            "accountId": "a64socp",
             "period": {
               "from": null,
               "to": null,
@@ -211,6 +218,7 @@
             ]
           },
           {
+            "accountId": "ab7hivt",
             "period": {
               "from": null,
               "to": null,
@@ -231,6 +239,7 @@
             ]
           },
           {
+            "accountId": "asre2t8",
             "period": {
               "from": -499,
               "to": 99,
@@ -274,6 +283,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a7y5c07",
             "period": {
               "from": null,
               "to": null,
@@ -306,6 +316,7 @@
         "periodLabel": "De 1890 à 1941",
         "accounts": [
           {
+            "accountId": "a97yg9w",
             "period": {
               "from": 1890,
               "to": 1941,
@@ -327,6 +338,7 @@
             ]
           },
           {
+            "accountId": "ac5ts1k",
             "period": {
               "from": 1890,
               "to": 1890,

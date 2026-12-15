@@ -19,6 +19,7 @@
         "periodLabel": "Nom de l'État indépendant depuis 1956",
         "accounts": [
           {
+            "accountId": "aueutxc",
             "period": {
               "from": 1959,
               "to": null,
@@ -41,6 +42,7 @@
             ]
           },
           {
+            "accountId": "axgzfal",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "acrypog",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -91,6 +94,7 @@
             ]
           },
           {
+            "accountId": "a9kshkf",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -111,6 +115,7 @@
             ]
           },
           {
+            "accountId": "az1gq3i",
             "period": {
               "from": null,
               "to": null,
@@ -150,6 +155,7 @@
             ]
           },
           {
+            "accountId": "a4zvu1x",
             "period": {
               "from": 670,
               "to": 675,
@@ -203,6 +209,7 @@
         "periodLabel": "Attesté dès le IVe siècle av. J.-C.",
         "accounts": [
           {
+            "accountId": "abvicfg",
             "period": {
               "from": 702,
               "to": 702,
@@ -224,6 +231,7 @@
             ]
           },
           {
+            "accountId": "a1mwpm8",
             "period": {
               "from": null,
               "to": null,
@@ -244,6 +252,7 @@
             ]
           },
           {
+            "accountId": "a6nna8l",
             "period": {
               "from": -256,
               "to": -256,
@@ -285,6 +294,7 @@
             ]
           },
           {
+            "accountId": "a6ch5ax",
             "period": {
               "from": -310,
               "to": -310,
@@ -316,6 +326,7 @@
             ]
           },
           {
+            "accountId": "auy6k34",
             "period": {
               "from": -396,
               "to": -396,
@@ -349,6 +360,7 @@
             ]
           },
           {
+            "accountId": "ar1ig6p",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -371,6 +383,7 @@
             ]
           },
           {
+            "accountId": "adix9iu",
             "period": {
               "from": 2015,
               "to": 2022,
@@ -402,6 +415,7 @@
             ]
           },
           {
+            "accountId": "aegbzn2",
             "period": {
               "from": 1888,
               "to": 1888,
@@ -443,6 +457,7 @@
         "periodLabel": "Du XVIIe au XIXe siècle",
         "accounts": [
           {
+            "accountId": "ac7wpel",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -463,6 +478,7 @@
             ]
           },
           {
+            "accountId": "a5zwreb",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -483,6 +499,7 @@
             ]
           },
           {
+            "accountId": "av3l6xr",
             "period": {
               "from": 1656,
               "to": 1656,
@@ -515,6 +532,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "a7vs684",
             "period": {
               "from": null,
               "to": 1881,
@@ -536,6 +554,7 @@
             ]
           },
           {
+            "accountId": "acok466",
             "period": {
               "from": 1802,
               "to": 1802,

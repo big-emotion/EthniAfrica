@@ -111,6 +111,7 @@
         "periodLabel": "Écrit dès 1929 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "abiuic7",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "avwiqgp",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "as50dia",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +180,7 @@
             ]
           },
           {
+            "accountId": "agzukcb",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -199,6 +203,7 @@
             ]
           },
           {
+            "accountId": "adgku75",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -221,6 +226,7 @@
             ]
           },
           {
+            "accountId": "ain7jrg",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -250,6 +256,7 @@
             ]
           },
           {
+            "accountId": "aiuohd1",
             "period": {
               "from": null,
               "to": null,

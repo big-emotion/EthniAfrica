@@ -107,6 +107,7 @@
         "periodLabel": "Écrit dès 1913 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab4noxl",
             "period": {
               "from": null,
               "to": null,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "aynvsmb",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +170,7 @@
             ]
           },
           {
+            "accountId": "aruvwrq",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -201,6 +204,7 @@
             ]
           },
           {
+            "accountId": "al1ss8u",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -222,6 +226,7 @@
             ]
           },
           {
+            "accountId": "a3zq4oe",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -243,6 +248,7 @@
             ]
           },
           {
+            "accountId": "azkq7dc",
             "period": {
               "from": 1917,
               "to": 1917,
@@ -264,6 +270,7 @@
             ]
           },
           {
+            "accountId": "amyjmkf",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -294,6 +301,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a8ahjr5",
             "period": {
               "from": 1917,
               "to": 1917,

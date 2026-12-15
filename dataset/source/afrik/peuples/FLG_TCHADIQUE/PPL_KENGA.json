@@ -138,6 +138,7 @@
         "periodLabel": "Depuis au moins 1881",
         "accounts": [
           {
+            "accountId": "auefgwg",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -161,6 +162,7 @@
             ]
           },
           {
+            "accountId": "a7sx2kd",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -182,6 +184,7 @@
             ]
           },
           {
+            "accountId": "a7imx5n",
             "period": {
               "from": 1881,
               "to": 1881,

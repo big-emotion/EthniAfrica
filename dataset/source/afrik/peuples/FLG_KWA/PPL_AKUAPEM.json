@@ -125,6 +125,7 @@
         "periodLabel": "Écrit sous cette forme depuis 1875 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akoc46i",
             "period": {
               "from": null,
               "to": null,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "af9koxd",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -168,6 +170,7 @@
             ]
           },
           {
+            "accountId": "a5s54m0",
             "period": {
               "from": 1875,
               "to": 1875,
@@ -197,6 +200,7 @@
             ]
           },
           {
+            "accountId": "adhw7wu",
             "period": {
               "from": 1630,
               "to": 1670,
@@ -219,6 +223,7 @@
             ]
           },
           {
+            "accountId": "agecirt",
             "period": {
               "from": 1788,
               "to": 1788,
@@ -251,6 +256,7 @@
             ]
           },
           {
+            "accountId": "aaud7xy",
             "period": {
               "from": 2013,
               "to": 2014,
@@ -285,6 +291,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "afaqxuk",
             "period": {
               "from": 1788,
               "to": 1788,
@@ -314,6 +321,7 @@
             ]
           },
           {
+            "accountId": "akfgi2e",
             "period": {
               "from": null,
               "to": null,

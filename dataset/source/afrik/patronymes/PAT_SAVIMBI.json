@@ -89,6 +89,7 @@
         "periodLabel": "Porté dès 1902 selon un récit ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ax0v4x4",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "aso30ov",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -132,6 +134,7 @@
             ]
           },
           {
+            "accountId": "a8r6jzc",
             "period": {
               "from": 1902,
               "to": 1902,

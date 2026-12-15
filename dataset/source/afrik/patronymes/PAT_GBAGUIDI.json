@@ -105,6 +105,7 @@
         "periodLabel": "Une forme proche écrite dès 1893-1894 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "anxzldw",
             "period": {
               "from": 1893,
               "to": 1894,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "az18a43",
             "period": {
               "from": 1557,
               "to": 1618,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "a730z5f",
             "period": {
               "from": 1557,
               "to": 1901,
@@ -170,6 +173,7 @@
             ]
           },
           {
+            "accountId": "a34kk93",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -192,6 +196,7 @@
             ]
           },
           {
+            "accountId": "a4kqrcz",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -214,6 +219,7 @@
             ]
           },
           {
+            "accountId": "acaz11r",
             "period": {
               "from": null,
               "to": null,

@@ -93,6 +93,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac9rl6p",
             "period": {
               "from": 1978,
               "to": 1978,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "ag7i5sh",
             "period": {
               "from": 1978,
               "to": 1978,

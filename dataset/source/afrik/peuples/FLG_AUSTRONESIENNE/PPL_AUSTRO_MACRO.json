@@ -178,6 +178,7 @@
         "periodLabel": "Écrit dès 1838 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa3embi",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -200,6 +201,7 @@
             ]
           },
           {
+            "accountId": "avw56wm",
             "period": {
               "from": 1885,
               "to": 1885,
@@ -223,6 +225,7 @@
             ]
           },
           {
+            "accountId": "averr7b",
             "period": {
               "from": 1838,
               "to": 1838,
@@ -257,6 +260,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ar5v54b",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -290,6 +294,7 @@
         "periodLabel": "Pour des peuples depuis 1990 au moins",
         "accounts": [
           {
+            "accountId": "ai27qvv",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -312,6 +317,7 @@
             ]
           },
           {
+            "accountId": "ahqxll8",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -333,6 +339,7 @@
             ]
           },
           {
+            "accountId": "a8249w8",
             "period": {
               "from": null,
               "to": 1000,

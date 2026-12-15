@@ -157,6 +157,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao5mwqe",
             "period": {
               "from": null,
               "to": null,
@@ -198,6 +199,7 @@
         "periodLabel": "Écrit en 1867",
         "accounts": [
           {
+            "accountId": "a62iwzx",
             "period": {
               "from": 1867,
               "to": 1867,
@@ -221,6 +223,7 @@
             ]
           },
           {
+            "accountId": "a6v297h",
             "period": {
               "from": null,
               "to": null,

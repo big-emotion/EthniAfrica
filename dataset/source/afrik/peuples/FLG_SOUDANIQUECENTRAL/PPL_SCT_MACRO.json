@@ -184,6 +184,7 @@
         "periodLabel": "Écrit dès 1912 ; pour ce groupe depuis 1949-1950",
         "accounts": [
           {
+            "accountId": "as7lnfs",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -206,6 +207,7 @@
             ]
           },
           {
+            "accountId": "ata9kqj",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -228,6 +230,7 @@
             ]
           },
           {
+            "accountId": "a47gzp7",
             "period": {
               "from": null,
               "to": null,
@@ -249,6 +252,7 @@
             ]
           },
           {
+            "accountId": "a17vl9w",
             "period": {
               "from": 1949,
               "to": 1954,
@@ -271,6 +275,7 @@
             ]
           },
           {
+            "accountId": "anpdtqn",
             "period": {
               "from": 1912,
               "to": 1912,

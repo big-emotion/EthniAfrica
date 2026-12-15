@@ -103,6 +103,7 @@
         "periodLabel": "Chef thembu du XVIIIe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aele3bb",
             "period": {
               "from": 1700,
               "to": 1799,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a3cpeq4",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "a1wyuxm",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -172,6 +175,7 @@
             ]
           },
           {
+            "accountId": "au45fie",
             "period": {
               "from": null,
               "to": null,

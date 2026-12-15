@@ -130,6 +130,7 @@
         "periodLabel": "Écrit Abudulai dès 1921 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "akp1k4q",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "adx6wja",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -175,6 +177,7 @@
             ]
           },
           {
+            "accountId": "ad86qxp",
             "period": {
               "from": null,
               "to": null,
@@ -208,6 +211,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a7ijhvz",
             "period": {
               "from": 2000,
               "to": 2000,
@@ -231,6 +235,7 @@
             ]
           },
           {
+            "accountId": "aswxn6a",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -254,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a97r6hf",
             "period": {
               "from": 1921,
               "to": 1921,

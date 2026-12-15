@@ -117,6 +117,7 @@
         "periodLabel": "Écrit dès 1830 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "asttjpk",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "afcxibf",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "a3yfi8k",
             "period": {
               "from": 1868,
               "to": 1868,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a3qtmj0",
             "period": {
               "from": 1830,
               "to": 1830,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "ane9blq",
             "period": {
               "from": null,
               "to": null,
@@ -268,6 +273,7 @@
             ]
           },
           {
+            "accountId": "ad6rkb6",
             "period": {
               "from": null,
               "to": null,

@@ -156,6 +156,7 @@
         "periodLabel": "Écrit depuis 1793 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9ovtup",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +178,7 @@
             ]
           },
           {
+            "accountId": "age4oix",
             "period": {
               "from": null,
               "to": 1793,
@@ -198,6 +200,7 @@
             ]
           },
           {
+            "accountId": "a5haa78",
             "period": {
               "from": null,
               "to": 1793,
@@ -232,6 +235,7 @@
         "periodLabel": "Écrit depuis 1734",
         "accounts": [
           {
+            "accountId": "a88gbw0",
             "period": {
               "from": null,
               "to": 1854,
@@ -254,6 +258,7 @@
             ]
           },
           {
+            "accountId": "asjri4q",
             "period": {
               "from": 1734,
               "to": 1734,
@@ -277,6 +282,7 @@
             ]
           },
           {
+            "accountId": "avtyzat",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -298,6 +304,7 @@
             ]
           },
           {
+            "accountId": "a2eo5gl",
             "period": {
               "from": null,
               "to": 1793,

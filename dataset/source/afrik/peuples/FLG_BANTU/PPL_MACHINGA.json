@@ -108,6 +108,7 @@
         "periodLabel": "En usage aujourd'hui ; un mot déjà noté en 1866",
         "accounts": [
           {
+            "accountId": "am9ddwt",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "af7p4sh",
             "period": {
               "from": null,
               "to": null,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "avrtacg",
             "period": {
               "from": 1950,
               "to": 1950,
@@ -200,6 +203,7 @@
             ]
           },
           {
+            "accountId": "ajua72w",
             "period": {
               "from": 1866,
               "to": 1874,
@@ -222,6 +226,7 @@
             ]
           },
           {
+            "accountId": "anh4zdh",
             "period": {
               "from": 1866,
               "to": 1874,

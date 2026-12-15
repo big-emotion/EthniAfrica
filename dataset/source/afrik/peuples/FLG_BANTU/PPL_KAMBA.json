@@ -158,6 +158,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5lsf17",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -180,6 +181,7 @@
             ]
           },
           {
+            "accountId": "awvuzqe",
             "period": {
               "from": 1878,
               "to": 1878,
@@ -202,6 +204,7 @@
             ]
           },
           {
+            "accountId": "aa3l67e",
             "period": {
               "from": 1500,
               "to": 1800,
@@ -223,6 +226,7 @@
             ]
           },
           {
+            "accountId": "ag59paf",
             "period": {
               "from": 1840,
               "to": 1860,
@@ -255,6 +259,7 @@
         "periodLabel": "Écrit dès 1850",
         "accounts": [
           {
+            "accountId": "ai697ek",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -278,6 +283,7 @@
             ]
           },
           {
+            "accountId": "aaizr1g",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -311,6 +317,7 @@
         "periodLabel": "Écrit dès 1845",
         "accounts": [
           {
+            "accountId": "a9yyj3a",
             "period": {
               "from": 1845,
               "to": 1845,
@@ -344,6 +351,7 @@
             ]
           },
           {
+            "accountId": "a8lt2il",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -366,6 +374,7 @@
             ]
           },
           {
+            "accountId": "a9x99hx",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -388,6 +397,7 @@
             ]
           },
           {
+            "accountId": "a5tzhu8",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -421,6 +431,7 @@
         "periodLabel": "Rapporté en 1920",
         "accounts": [
           {
+            "accountId": "adlt7fa",
             "period": {
               "from": null,
               "to": 1920,

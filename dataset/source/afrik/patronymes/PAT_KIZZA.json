@@ -94,6 +94,7 @@
         "periodLabel": "Décrit en 1998 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "afaefkw",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -116,6 +117,7 @@
             ]
           },
           {
+            "accountId": "a6yyjra",
             "period": {
               "from": null,
               "to": null,

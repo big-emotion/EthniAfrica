@@ -161,6 +161,7 @@
         "periodLabel": "Écrit depuis 1932 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atwykib",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -183,6 +184,7 @@
             ]
           },
           {
+            "accountId": "a68vulv",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -215,6 +217,7 @@
         "shortLine": "Le nom que ce peuple se donnait, selon un ouvrage de 1932.",
         "accounts": [
           {
+            "accountId": "auoihyh",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -249,6 +252,7 @@
         "periodLabel": "Début du XXe siècle",
         "accounts": [
           {
+            "accountId": "aqzcb6v",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -270,6 +274,7 @@
             ]
           },
           {
+            "accountId": "agzol3w",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -309,6 +314,7 @@
         "shortLine": "Un autre nom de ce peuple, cité en 1932 ; nous ne savons pas qui le lui a donné.",
         "accounts": [
           {
+            "accountId": "abk2ysi",
             "period": {
               "from": 1932,
               "to": 1932,

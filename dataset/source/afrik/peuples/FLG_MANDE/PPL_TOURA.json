@@ -168,6 +168,7 @@
         "periodLabel": "Écrit en 1971",
         "accounts": [
           {
+            "accountId": "az985yd",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -190,6 +191,7 @@
             ]
           },
           {
+            "accountId": "aezevgw",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -212,6 +214,7 @@
             ]
           },
           {
+            "accountId": "au4ykgu",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -245,6 +248,7 @@
         "periodLabel": "Cité en 1953 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa6u4l7",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -267,6 +271,7 @@
             ]
           },
           {
+            "accountId": "aupgjs2",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -289,6 +294,7 @@
             ]
           },
           {
+            "accountId": "aw35dc1",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -311,6 +317,7 @@
             ]
           },
           {
+            "accountId": "a2v0kwp",
             "period": {
               "from": 1953,
               "to": 1953,

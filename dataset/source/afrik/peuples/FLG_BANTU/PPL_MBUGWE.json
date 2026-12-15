@@ -143,6 +143,7 @@
         "periodLabel": "Écrit Wambugwe dès 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "alwi711",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "az4rsvx",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -195,6 +197,7 @@
             ]
           },
           {
+            "accountId": "a5f0uvo",
             "period": {
               "from": 1892,
               "to": 1894,
@@ -217,6 +220,7 @@
             ]
           },
           {
+            "accountId": "apikjzj",
             "period": {
               "from": 1892,
               "to": 1894,
@@ -251,6 +255,7 @@
         "periodLabel": "Écrit depuis 1894",
         "accounts": [
           {
+            "accountId": "ade1f5e",
             "period": {
               "from": 1892,
               "to": 1894,

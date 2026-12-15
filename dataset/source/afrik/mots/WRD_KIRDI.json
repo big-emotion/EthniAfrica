@@ -38,6 +38,7 @@
         "periodLabel": "Écrit depuis 1826 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aeyqrn1",
             "period": {
               "from": 1990,
               "to": null,
@@ -60,6 +61,7 @@
             ]
           },
           {
+            "accountId": "afl5983",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -82,6 +84,7 @@
             ]
           },
           {
+            "accountId": "apm3w3q",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -104,6 +107,7 @@
             ]
           },
           {
+            "accountId": "ar7l99p",
             "period": {
               "from": 1914,
               "to": null,
@@ -125,6 +129,7 @@
             ]
           },
           {
+            "accountId": "amu9ryt",
             "period": {
               "from": 1823,
               "to": 1826,
@@ -153,6 +158,7 @@
             ]
           },
           {
+            "accountId": "a4xfurl",
             "period": {
               "from": 1822,
               "to": 1826,
@@ -176,6 +182,7 @@
             ]
           },
           {
+            "accountId": "agrvykf",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -198,6 +205,7 @@
             ]
           },
           {
+            "accountId": "ae4e6wa",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -220,6 +228,7 @@
             ]
           },
           {
+            "accountId": "aq4e19h",
             "period": {
               "from": null,
               "to": null,

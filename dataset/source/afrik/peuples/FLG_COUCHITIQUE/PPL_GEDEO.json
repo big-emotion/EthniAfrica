@@ -117,6 +117,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "abevccv",
             "period": {
               "from": null,
               "to": null,
@@ -149,6 +150,7 @@
         "periodLabel": "Écrit en 1938",
         "accounts": [
           {
+            "accountId": "aujvd5s",
             "period": {
               "from": 1938,
               "to": 1938,

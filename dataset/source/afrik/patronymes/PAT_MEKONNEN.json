@@ -101,6 +101,7 @@
         "periodLabel": "Écrit Mèkonen dès 1930 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag16oau",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a50qcsp",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "a34pu5g",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -176,6 +179,7 @@
             ]
           },
           {
+            "accountId": "ar010q6",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -209,6 +213,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aw2ssor",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -241,6 +246,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "abi4nuv",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -262,6 +268,7 @@
             ]
           },
           {
+            "accountId": "aefosi0",
             "period": {
               "from": 1899,
               "to": 1899,

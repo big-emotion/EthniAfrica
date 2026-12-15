@@ -18,6 +18,7 @@
         "periodLabel": "Écrit dès 1874 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adgch5l",
             "period": {
               "from": null,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "a4y933m",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -62,6 +64,7 @@
             ]
           },
           {
+            "accountId": "aguvz4p",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -84,6 +87,7 @@
             ]
           },
           {
+            "accountId": "abw3kfx",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -117,6 +121,7 @@
         "periodLabel": "Écrit dès 1845 ; sorti de l'usage",
         "accounts": [
           {
+            "accountId": "altf49a",
             "period": {
               "from": null,
               "to": null,
@@ -138,6 +143,7 @@
             ]
           },
           {
+            "accountId": "a559f5j",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -158,6 +164,7 @@
             ]
           },
           {
+            "accountId": "ayrxsb1",
             "period": {
               "from": 1845,
               "to": 1845,
@@ -181,6 +188,7 @@
             ]
           },
           {
+            "accountId": "acx36bf",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -202,6 +210,7 @@
             ]
           },
           {
+            "accountId": "af3plr2",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -235,6 +244,7 @@
         "periodLabel": "Écrit en 1874",
         "accounts": [
           {
+            "accountId": "ak0fucw",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -257,6 +267,7 @@
             ]
           },
           {
+            "accountId": "ak6wq77",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -278,6 +289,7 @@
             ]
           },
           {
+            "accountId": "aiy4xb4",
             "period": {
               "from": null,
               "to": null,

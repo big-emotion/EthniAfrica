@@ -157,6 +157,7 @@
         "periodLabel": "Écrit dès 1930, d'après des travaux de 1917",
         "accounts": [
           {
+            "accountId": "a7mqea1",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -179,6 +180,7 @@
             ]
           },
           {
+            "accountId": "akcqolb",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -202,6 +204,7 @@
             ]
           },
           {
+            "accountId": "a4434w3",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -246,6 +249,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av0b23o",
             "period": {
               "from": null,
               "to": null,
@@ -280,6 +284,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "adhnbxo",
             "period": {
               "from": null,
               "to": null,
@@ -313,6 +318,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ad9cple",
             "period": {
               "from": null,
               "to": null,
@@ -346,6 +352,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag2etx8",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -379,6 +386,7 @@
         "periodLabel": "Écrit dès 1871 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aebb2lw",
             "period": {
               "from": null,
               "to": null,
@@ -399,6 +407,7 @@
             ]
           },
           {
+            "accountId": "a3qn1lb",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -420,6 +429,7 @@
             ]
           },
           {
+            "accountId": "a90fxe3",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -441,6 +451,7 @@
             ]
           },
           {
+            "accountId": "alf1pjg",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -462,6 +473,7 @@
             ]
           },
           {
+            "accountId": "alpfp9l",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -483,6 +495,7 @@
             ]
           },
           {
+            "accountId": "akh917l",
             "period": {
               "from": 1928,
               "to": 1928,

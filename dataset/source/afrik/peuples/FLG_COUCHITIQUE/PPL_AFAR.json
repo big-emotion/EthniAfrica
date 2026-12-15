@@ -18,6 +18,7 @@
         "periodLabel": "Écrit dès 1890 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axxncmw",
             "period": {
               "from": null,
               "to": null,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "ajfv9bj",
             "period": {
               "from": 1800,
               "to": 1810,
@@ -60,6 +62,7 @@
             ]
           },
           {
+            "accountId": "aw8d47v",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -82,6 +85,7 @@
             ]
           },
           {
+            "accountId": "aimbjh4",
             "period": {
               "from": null,
               "to": null,
@@ -113,6 +117,7 @@
         "periodLabel": "Mentionné dès le XIIIe siècle",
         "accounts": [
           {
+            "accountId": "a58aedq",
             "period": {
               "from": null,
               "to": null,
@@ -134,6 +139,7 @@
             ]
           },
           {
+            "accountId": "apwazph",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -156,6 +162,7 @@
             ]
           },
           {
+            "accountId": "absl7et",
             "period": {
               "from": 1790,
               "to": 1790,
@@ -178,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aviyb23",
             "period": {
               "from": 1201,
               "to": 1300,
@@ -199,6 +207,7 @@
             ]
           },
           {
+            "accountId": "ahq3hq1",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -220,6 +229,7 @@
             ]
           },
           {
+            "accountId": "aegq64d",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -241,6 +251,7 @@
             ]
           },
           {
+            "accountId": "algr57u",
             "period": {
               "from": null,
               "to": null,
@@ -272,6 +283,7 @@
         "periodLabel": "Écrit en 1790",
         "accounts": [
           {
+            "accountId": "ayu0biy",
             "period": {
               "from": 1790,
               "to": 1790,
@@ -306,6 +318,7 @@
         "periodLabel": "Jusqu'au XVIe siècle, puis comme autre nom",
         "accounts": [
           {
+            "accountId": "a98n00g",
             "period": {
               "from": null,
               "to": null,
@@ -327,6 +340,7 @@
             ]
           },
           {
+            "accountId": "ablw96e",
             "period": {
               "from": null,
               "to": 1600,

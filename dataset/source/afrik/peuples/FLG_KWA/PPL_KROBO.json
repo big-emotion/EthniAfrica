@@ -136,6 +136,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arh8zld",
             "period": {
               "from": null,
               "to": null,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "aftecb8",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +182,7 @@
             ]
           },
           {
+            "accountId": "apwbomp",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -212,6 +215,7 @@
         "periodLabel": "Écrit depuis 1701 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al4ilgp",
             "period": {
               "from": null,
               "to": null,
@@ -234,6 +238,7 @@
             ]
           },
           {
+            "accountId": "arinipi",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -255,6 +260,7 @@
             ]
           },
           {
+            "accountId": "apry897",
             "period": {
               "from": 1786,
               "to": 1788,
@@ -293,6 +299,7 @@
             ]
           },
           {
+            "accountId": "a6fvcq9",
             "period": {
               "from": 1701,
               "to": 1701,
@@ -316,6 +323,7 @@
             ]
           },
           {
+            "accountId": "ab4locf",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -348,6 +356,7 @@
         "shortLine": "Le nom de l'un des deux États krobo, le Manya Krobo.",
         "accounts": [
           {
+            "accountId": "ab9lyps",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -371,6 +380,7 @@
             ]
           },
           {
+            "accountId": "a68tjjz",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -393,6 +403,7 @@
             ]
           },
           {
+            "accountId": "afai740",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -425,6 +436,7 @@
         "shortLine": "Le nom de l'autre État krobo, le Yilo Krobo.",
         "accounts": [
           {
+            "accountId": "a10gyi5",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -447,6 +459,7 @@
             ]
           },
           {
+            "accountId": "an9xjg6",
             "period": {
               "from": 1858,
               "to": 1858,

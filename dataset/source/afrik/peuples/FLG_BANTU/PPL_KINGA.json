@@ -128,6 +128,7 @@
         "periodLabel": "Écrit dès 1877 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajoltfk",
             "period": {
               "from": null,
               "to": null,
@@ -158,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a56xwm8",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -192,6 +194,7 @@
         "periodLabel": "Écrit dès 1879",
         "accounts": [
           {
+            "accountId": "al2lftt",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -232,6 +235,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "asncbwd",
             "period": {
               "from": 2025,
               "to": 2025,

@@ -15,6 +15,7 @@
         "periodLabel": "Écrit depuis 1526",
         "accounts": [
           {
+            "accountId": "afr4pvh",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -37,6 +38,7 @@
             ]
           },
           {
+            "accountId": "ah72k75",
             "period": {
               "from": 1963,
               "to": 1980,
@@ -69,6 +71,7 @@
             ]
           },
           {
+            "accountId": "atsctc4",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -101,6 +104,7 @@
             ]
           },
           {
+            "accountId": "ast5o7a",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +126,7 @@
             ]
           },
           {
+            "accountId": "adwlhgc",
             "period": {
               "from": 1924,
               "to": 1955,
@@ -144,6 +149,7 @@
             ]
           },
           {
+            "accountId": "ajizkms",
             "period": {
               "from": 1995,
               "to": 2001,
@@ -176,6 +182,7 @@
             ]
           },
           {
+            "accountId": "ae8xyx7",
             "period": {
               "from": 2003,
               "to": 2007,
@@ -198,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a6ksijj",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -220,6 +228,7 @@
             ]
           },
           {
+            "accountId": "avyfkd6",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -242,6 +251,7 @@
             ]
           },
           {
+            "accountId": "a608ody",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -262,6 +272,7 @@
             ]
           },
           {
+            "accountId": "amqt8qv",
             "period": {
               "from": 1526,
               "to": 1550,
@@ -322,6 +333,7 @@
         "periodLabel": "Écrit ainsi en 1978 et en 2010",
         "accounts": [
           {
+            "accountId": "acwf2zx",
             "period": {
               "from": 1978,
               "to": 2010,
@@ -357,6 +369,7 @@
         "periodLabel": "Recensement malien de 2022",
         "accounts": [
           {
+            "accountId": "aqc0p66",
             "period": {
               "from": 2022,
               "to": 2025,

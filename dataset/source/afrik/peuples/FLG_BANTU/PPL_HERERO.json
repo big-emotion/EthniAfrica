@@ -161,6 +161,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aal22db",
             "period": {
               "from": null,
               "to": null,
@@ -182,6 +183,7 @@
             ]
           },
           {
+            "accountId": "abq8vri",
             "period": {
               "from": null,
               "to": null,
@@ -213,6 +215,7 @@
         "periodLabel": "Usage international depuis le contact colonial du XIXe siècle",
         "accounts": [
           {
+            "accountId": "a3zxt4o",
             "period": {
               "from": null,
               "to": null,

@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1910",
         "accounts": [
           {
+            "accountId": "ao8rbtl",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "aduwqkw",
             "period": {
               "from": 1915,
               "to": 1915,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "awpqmb0",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -174,6 +177,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a61yeuy",
             "period": {
               "from": 1910,
               "to": 1910,

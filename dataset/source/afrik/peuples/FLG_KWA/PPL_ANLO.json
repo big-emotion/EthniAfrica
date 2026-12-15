@@ -144,6 +144,7 @@
         "periodLabel": "Écrit dès 1857",
         "accounts": [
           {
+            "accountId": "abviyay",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "av3c49s",
             "period": {
               "from": 1575,
               "to": 1650,
@@ -197,6 +199,7 @@
             ]
           },
           {
+            "accountId": "aox4d8k",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -232,6 +235,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a4shm49",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -255,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a4i92fj",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -288,6 +293,7 @@
         "periodLabel": "XVIIIe-XXe siècle",
         "accounts": [
           {
+            "accountId": "az53uoj",
             "period": {
               "from": 1769,
               "to": 1769,
@@ -311,6 +317,7 @@
             ]
           },
           {
+            "accountId": "aaeupus",
             "period": {
               "from": 1788,
               "to": 1788,
@@ -333,6 +340,7 @@
             ]
           },
           {
+            "accountId": "a1uib53",
             "period": {
               "from": 1890,
               "to": 1890,

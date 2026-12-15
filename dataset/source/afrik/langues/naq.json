@@ -65,6 +65,7 @@
         "periodLabel": "Noté dès 1653 ; remis en usage après 1990",
         "accounts": [
           {
+            "accountId": "ax5mjdj",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -87,6 +88,7 @@
             ]
           },
           {
+            "accountId": "ajy9tgf",
             "period": {
               "from": null,
               "to": null,
@@ -108,6 +110,7 @@
             ]
           },
           {
+            "accountId": "aak5kwy",
             "period": {
               "from": 1990,
               "to": 2002,
@@ -135,6 +138,7 @@
             ]
           },
           {
+            "accountId": "ayvq2k8",
             "period": {
               "from": 1653,
               "to": 1653,
@@ -157,6 +161,7 @@
             ]
           },
           {
+            "accountId": "akd867u",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -188,6 +193,7 @@
             ]
           },
           {
+            "accountId": "ay9u2gt",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -221,6 +227,7 @@
         "periodLabel": "Nom de langue dès 1862",
         "accounts": [
           {
+            "accountId": "a37u73f",
             "period": {
               "from": 1882,
               "to": 1883,
@@ -240,6 +247,7 @@
             ]
           },
           {
+            "accountId": "a6upfk2",
             "period": {
               "from": 1862,
               "to": 1862,
@@ -261,6 +269,7 @@
             ]
           },
           {
+            "accountId": "a786743",
             "period": {
               "from": null,
               "to": null,
@@ -292,6 +301,7 @@
         "periodLabel": "Écrit dès 1670",
         "accounts": [
           {
+            "accountId": "aqexclx",
             "period": {
               "from": 1670,
               "to": 1670,
@@ -313,6 +323,7 @@
             ]
           },
           {
+            "accountId": "alq3zdv",
             "period": {
               "from": null,
               "to": null,
@@ -344,6 +355,7 @@
         "periodLabel": "Écrit dès 1677",
         "accounts": [
           {
+            "accountId": "ai6t1yh",
             "period": {
               "from": null,
               "to": null,
@@ -374,6 +386,7 @@
             ]
           },
           {
+            "accountId": "a8tzz7t",
             "period": {
               "from": 1677,
               "to": 1677,
@@ -395,6 +408,7 @@
             ]
           },
           {
+            "accountId": "aet30y9",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -416,6 +430,7 @@
             ]
           },
           {
+            "accountId": "a63iwa7",
             "period": {
               "from": null,
               "to": null,

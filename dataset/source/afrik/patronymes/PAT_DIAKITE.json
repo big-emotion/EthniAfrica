@@ -306,6 +306,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "abepsgi",
             "period": {
               "from": null,
               "to": null,
@@ -328,6 +329,7 @@
             ]
           },
           {
+            "accountId": "atbrzqp",
             "period": {
               "from": 1864,
               "to": 1868,
@@ -357,6 +359,7 @@
             ]
           },
           {
+            "accountId": "a9eh54h",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -379,6 +382,7 @@
             ]
           },
           {
+            "accountId": "avcbssx",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -401,6 +405,7 @@
             ]
           },
           {
+            "accountId": "a5cr8o1",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -422,6 +427,7 @@
             ]
           },
           {
+            "accountId": "ad52rjw",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -443,6 +449,7 @@
             ]
           },
           {
+            "accountId": "a0hjh8s",
             "period": {
               "from": null,
               "to": null,
@@ -463,6 +470,7 @@
             ]
           },
           {
+            "accountId": "aj2er1s",
             "period": {
               "from": null,
               "to": null,
@@ -484,6 +492,7 @@
             "carrier": "Informateurs peuls de l'ouest du Burkina Faso, non nommés dans l'article"
           },
           {
+            "accountId": "az2i0m9",
             "period": {
               "from": null,
               "to": null,
@@ -504,6 +513,7 @@
             ]
           },
           {
+            "accountId": "a61s76c",
             "period": {
               "from": null,
               "to": null,
@@ -551,6 +561,7 @@
             ]
           },
           {
+            "accountId": "aqgix1n",
             "period": {
               "from": null,
               "to": null,
@@ -571,6 +582,7 @@
             ]
           },
           {
+            "accountId": "ar0841y",
             "period": {
               "from": null,
               "to": null,

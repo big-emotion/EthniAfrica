@@ -230,6 +230,7 @@
         "periodLabel": "Écrit dès 1881 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "atejcie",
             "period": {
               "from": null,
               "to": null,
@@ -263,6 +264,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "anl23dl",
             "period": {
               "from": null,
               "to": null,
@@ -335,6 +337,7 @@
             ]
           },
           {
+            "accountId": "artkpl5",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -358,6 +361,7 @@
             ]
           },
           {
+            "accountId": "a5rsjfh",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -390,6 +394,7 @@
             ]
           },
           {
+            "accountId": "a4di4as",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -422,6 +427,7 @@
             ]
           },
           {
+            "accountId": "a2ffrpv",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -444,6 +450,7 @@
             ]
           },
           {
+            "accountId": "abp2wi6",
             "period": {
               "from": 1881,
               "to": 1881,

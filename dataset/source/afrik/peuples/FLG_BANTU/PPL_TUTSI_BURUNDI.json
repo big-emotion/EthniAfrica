@@ -172,6 +172,7 @@
         "periodLabel": "Écrit dès 1859 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av4bxng",
             "period": {
               "from": null,
               "to": null,
@@ -193,6 +194,7 @@
             ]
           },
           {
+            "accountId": "aqa9ovm",
             "period": {
               "from": 1946,
               "to": 1962,
@@ -214,6 +216,7 @@
             ]
           },
           {
+            "accountId": "abw7i8z",
             "period": {
               "from": null,
               "to": null,
@@ -234,6 +237,7 @@
             ]
           },
           {
+            "accountId": "aqby764",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -255,6 +259,7 @@
             ]
           },
           {
+            "accountId": "ampirs7",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -277,6 +282,7 @@
             ]
           },
           {
+            "accountId": "arsot76",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -322,6 +328,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "afqxtpt",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -343,6 +350,7 @@
             ]
           },
           {
+            "accountId": "aq4owoi",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -375,6 +383,7 @@
         "periodLabel": "Du milieu du XIXe siècle aux années 1950",
         "accounts": [
           {
+            "accountId": "agzhm6a",
             "period": {
               "from": 1890,
               "to": 1914,

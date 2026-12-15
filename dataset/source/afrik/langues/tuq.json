@@ -45,6 +45,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "alcppye",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -78,6 +79,7 @@
         "periodLabel": "Écrit dès 1879",
         "accounts": [
           {
+            "accountId": "a12upds",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -100,6 +102,7 @@
             ]
           },
           {
+            "accountId": "ajiab0d",
             "period": {
               "from": 1869,
               "to": 1879,
@@ -133,6 +136,7 @@
         "periodLabel": "Écrit dès le XIe ou le XIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aykyzmm",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -155,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a5v9fk6",
             "period": {
               "from": 1869,
               "to": 1879,
@@ -176,6 +181,7 @@
             ]
           },
           {
+            "accountId": "alz2ra5",
             "period": {
               "from": 1086,
               "to": 1140,
@@ -198,6 +204,7 @@
             ]
           },
           {
+            "accountId": "abseguz",
             "period": {
               "from": 1879,
               "to": 1879,
@@ -220,6 +227,7 @@
             ]
           },
           {
+            "accountId": "ag3ogig",
             "period": {
               "from": 1985,
               "to": 1985,

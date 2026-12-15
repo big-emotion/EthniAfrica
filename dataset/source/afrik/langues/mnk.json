@@ -42,6 +42,7 @@
         "periodLabel": "Écrit dès 1854 sous la forme Mandénga ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ae8azsb",
             "period": {
               "from": 2001,
               "to": null,
@@ -64,6 +65,7 @@
             ]
           },
           {
+            "accountId": "af8h8hu",
             "period": {
               "from": null,
               "to": null,
@@ -85,6 +87,7 @@
             ]
           },
           {
+            "accountId": "aams85a",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -106,6 +109,7 @@
             ]
           },
           {
+            "accountId": "aj52lrj",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -127,6 +131,7 @@
             ]
           },
           {
+            "accountId": "ak4rfez",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +153,7 @@
             ]
           },
           {
+            "accountId": "atsc1ko",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -181,6 +187,7 @@
         "periodLabel": "Écrit dès la fin du XVIe siècle sous la forme Mandingas",
         "accounts": [
           {
+            "accountId": "abi5uqk",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -201,6 +208,7 @@
             ]
           },
           {
+            "accountId": "a0d0r1r",
             "period": {
               "from": 1795,
               "to": 1797,
@@ -222,6 +230,7 @@
             ]
           },
           {
+            "accountId": "aej6ant",
             "period": {
               "from": 1592,
               "to": 1596,
@@ -244,6 +253,7 @@
             ]
           },
           {
+            "accountId": "ayvtzgr",
             "period": {
               "from": 1625,
               "to": 1625,
@@ -266,6 +276,7 @@
             ]
           },
           {
+            "accountId": "ajdcb5r",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -288,6 +299,7 @@
             ]
           },
           {
+            "accountId": "axkkvps",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -310,6 +322,7 @@
             ]
           },
           {
+            "accountId": "akfs9h2",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -343,6 +356,7 @@
         "periodLabel": "Écrit dès 1901 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acqj8mh",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -365,6 +379,7 @@
             ]
           },
           {
+            "accountId": "a0rsg1i",
             "period": {
               "from": 1901,
               "to": 1901,

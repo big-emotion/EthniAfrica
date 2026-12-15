@@ -169,6 +169,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8ea70t",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -190,6 +191,7 @@
             ]
           },
           {
+            "accountId": "aqgkpb1",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -218,6 +220,7 @@
             ]
           },
           {
+            "accountId": "ah0f4gs",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +259,7 @@
         "periodLabel": "Écrit dès 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa7viup",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -278,6 +282,7 @@
             ]
           },
           {
+            "accountId": "acujc95",
             "period": {
               "from": 1907,
               "to": 1920,
@@ -300,6 +305,7 @@
             ]
           },
           {
+            "accountId": "avx8r6o",
             "period": {
               "from": 1915,
               "to": 1915,
@@ -321,6 +327,7 @@
             ]
           },
           {
+            "accountId": "a7c5nhh",
             "period": {
               "from": 1892,
               "to": 1894,
@@ -344,6 +351,7 @@
             ]
           },
           {
+            "accountId": "ajiggt6",
             "period": {
               "from": 1698,
               "to": 1728,

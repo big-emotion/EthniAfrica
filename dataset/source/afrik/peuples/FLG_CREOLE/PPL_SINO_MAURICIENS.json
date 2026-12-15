@@ -125,6 +125,7 @@
         "periodLabel": "Écrit dès 1952 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqbh1f7",
             "period": {
               "from": 1968,
               "to": null,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "ab5g243",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "a3tfmxh",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -192,6 +195,7 @@
             ]
           },
           {
+            "accountId": "ay8uz88",
             "period": {
               "from": 1950,
               "to": 1950,

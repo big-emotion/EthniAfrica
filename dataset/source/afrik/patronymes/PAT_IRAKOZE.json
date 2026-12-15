@@ -102,6 +102,7 @@
         "periodLabel": "Donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "axncdoj",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "armu8jy",
             "period": {
               "from": 2025,
               "to": 2025,

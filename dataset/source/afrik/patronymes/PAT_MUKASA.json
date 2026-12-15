@@ -119,6 +119,7 @@
         "periodLabel": "Écrit dès 1885 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao52xkc",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "a2pn0s7",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -163,6 +165,7 @@
             ]
           },
           {
+            "accountId": "aw1mcp5",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -185,6 +188,7 @@
             ]
           },
           {
+            "accountId": "ajemw62",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -222,6 +226,7 @@
             "collector": "John Roscoe, missionnaire anglais qui a recueilli les croyances des Ganda"
           },
           {
+            "accountId": "av4or3j",
             "period": {
               "from": 1885,
               "to": 1885,
@@ -251,6 +256,7 @@
             ]
           },
           {
+            "accountId": "acsmq24",
             "period": {
               "from": null,
               "to": null,

@@ -93,6 +93,7 @@
         "periodLabel": "Écrit Kumalos dès 1905 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aov6mqq",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a1r0a2o",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "a13dmz3",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "aci1h7d",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -181,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aq9l5u8",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -207,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a4hqhl8",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -229,6 +235,7 @@
             ]
           },
           {
+            "accountId": "av1y3pz",
             "period": {
               "from": null,
               "to": null,
@@ -251,6 +258,7 @@
             ]
           },
           {
+            "accountId": "ainp00a",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -280,6 +288,7 @@
             ]
           },
           {
+            "accountId": "a3k5zmw",
             "period": {
               "from": null,
               "to": null,
@@ -311,6 +320,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a91cyz0",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -333,6 +343,7 @@
             ]
           },
           {
+            "accountId": "ahozuif",
             "period": {
               "from": 1905,
               "to": 1905,

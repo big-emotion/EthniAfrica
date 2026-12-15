@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1860 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa8emv8",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "aj9bsap",
             "period": {
               "from": null,
               "to": null,
@@ -136,6 +138,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "aqkm3o7",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -157,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a8l6or3",
             "period": {
               "from": 1873,
               "to": 1877,
@@ -179,6 +183,7 @@
             ]
           },
           {
+            "accountId": "ar4kfs8",
             "period": {
               "from": 1857,
               "to": 1860,

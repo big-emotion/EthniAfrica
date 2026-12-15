@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1961 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aulobkb",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "ab7h8dy",
             "period": {
               "from": 1961,
               "to": 1961,

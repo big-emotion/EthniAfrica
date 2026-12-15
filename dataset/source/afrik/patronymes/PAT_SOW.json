@@ -176,6 +176,7 @@
         "periodLabel": "Écrit dès 1907 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3226rq",
             "period": {
               "from": null,
               "to": null,
@@ -207,6 +208,7 @@
             ]
           },
           {
+            "accountId": "ans06k0",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -228,6 +230,7 @@
             ]
           },
           {
+            "accountId": "addkni6",
             "period": {
               "from": null,
               "to": null,
@@ -258,6 +261,7 @@
             ]
           },
           {
+            "accountId": "at1ulzn",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -287,6 +291,7 @@
             ]
           },
           {
+            "accountId": "afpca8r",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -308,6 +313,7 @@
             ]
           },
           {
+            "accountId": "aa6e8bc",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -340,6 +346,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ans55oh",
             "period": {
               "from": null,
               "to": null,

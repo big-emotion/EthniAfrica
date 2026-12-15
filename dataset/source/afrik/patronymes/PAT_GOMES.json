@@ -110,6 +110,7 @@
         "periodLabel": "Écrit au Portugal dès le XIIIe-XIVe siècle ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adag5eb",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a4ou304",
             "period": {
               "from": 2019,
               "to": 2020,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "aqia71m",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "a7pr13g",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +210,7 @@
             ]
           },
           {
+            "accountId": "acfry6q",
             "period": {
               "from": 1200,
               "to": 1399,
@@ -228,6 +233,7 @@
             ]
           },
           {
+            "accountId": "a8qbx26",
             "period": {
               "from": null,
               "to": null,
@@ -259,6 +265,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ai2zlgw",
             "period": {
               "from": null,
               "to": null,

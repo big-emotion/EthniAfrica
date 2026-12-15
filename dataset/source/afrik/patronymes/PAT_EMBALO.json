@@ -93,6 +93,7 @@
         "periodLabel": "Écrit depuis 1916 sous une forme proche",
         "accounts": [
           {
+            "accountId": "aldzfat",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a7ndm2c",
             "period": {
               "from": 1914,
               "to": 1916,
@@ -144,6 +146,7 @@
             ]
           },
           {
+            "accountId": "ahml6hv",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +179,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "asy0vps",
             "period": {
               "from": 1933,
               "to": 1933,
@@ -204,6 +208,7 @@
             ]
           },
           {
+            "accountId": "avmgpmt",
             "period": {
               "from": 2019,
               "to": 2019,

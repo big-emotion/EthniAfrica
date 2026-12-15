@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1964",
         "accounts": [
           {
+            "accountId": "aop0970",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "af8dy0i",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -158,6 +160,7 @@
             ]
           },
           {
+            "accountId": "avkymvl",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -180,6 +183,7 @@
             ]
           },
           {
+            "accountId": "a9saufo",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -202,6 +206,7 @@
             ]
           },
           {
+            "accountId": "attoi1d",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -224,6 +229,7 @@
             ]
           },
           {
+            "accountId": "a1uuwbe",
             "period": {
               "from": null,
               "to": null,

@@ -100,6 +100,19 @@ All three are applied by a human, never auto-applied. Their current state per pr
 
 ---
 
+## Account identifiers: never change or reuse one
+
+Every `nameHistory.names[].accounts[]` entry carries an `accountId` (`a` + 6 lowercase base36
+characters, REQ-220). Readers' discussions are keyed on it, so it is what keeps a thread attached
+to its account. **Never change an `accountId`, and never give a deleted account's id to another
+account**: rewrite the statement, fix the period or move the account freely — the id stays. A new
+account gets its id from `npx tsx scripts/afrik/backfillAccountIds.ts --apply`, which fills only
+the accounts without one and leaves every other byte of the fiche as it was. Copying an existing
+account to start a new one means deleting the copied `accountId` first: `validateAfrikData.ts`
+refuses a fiche where two accounts share an id, or where one has none.
+
+---
+
 ## Before running
 
 1. Get explicit approval for a write to the chosen environment.

@@ -87,6 +87,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "albyhrc",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -108,6 +109,7 @@
             ]
           },
           {
+            "accountId": "agy0due",
             "period": {
               "from": 2003,
               "to": 2003,

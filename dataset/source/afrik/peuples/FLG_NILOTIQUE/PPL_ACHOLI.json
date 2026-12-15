@@ -152,6 +152,7 @@
         "periodLabel": "Écrit depuis 1902 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aseepk2",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "a7yr3cp",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -203,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a9api0p",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -225,6 +228,7 @@
             ]
           },
           {
+            "accountId": "adprcgu",
             "period": {
               "from": 1999,
               "to": 2017,
@@ -258,6 +262,7 @@
         "periodLabel": "Écrit dès 1874",
         "accounts": [
           {
+            "accountId": "an2k6hs",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -287,6 +292,7 @@
             ]
           },
           {
+            "accountId": "adw7xph",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -319,6 +325,7 @@
         "periodLabel": "Noté dès 1911",
         "accounts": [
           {
+            "accountId": "axnb31a",
             "period": {
               "from": 1911,
               "to": 1912,

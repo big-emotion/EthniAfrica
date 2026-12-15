@@ -157,6 +157,7 @@
         "periodLabel": "Écrit depuis 1932 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4g73ta",
             "period": {
               "from": null,
               "to": null,
@@ -179,6 +180,7 @@
             ]
           },
           {
+            "accountId": "aip68ej",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -202,6 +204,7 @@
             ]
           },
           {
+            "accountId": "azd0ia3",
             "period": {
               "from": 1680,
               "to": 1750,
@@ -235,6 +238,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "aw3z7i3",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -258,6 +262,7 @@
             ]
           },
           {
+            "accountId": "atv5k5g",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -290,6 +295,7 @@
         "periodLabel": "Avant 1932",
         "accounts": [
           {
+            "accountId": "aefuzcf",
             "period": {
               "from": null,
               "to": 1932,

@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1929 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ar3rboa",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -116,6 +117,7 @@
             "birth": true
           },
           {
+            "accountId": "a8e0460",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -138,6 +140,7 @@
             "aspect": "meaning"
           },
           {
+            "accountId": "abdo6bf",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -159,6 +162,7 @@
             "era": "modern"
           },
           {
+            "accountId": "a0nkgyc",
             "period": {
               "from": 1700,
               "to": 1700,
@@ -180,6 +184,7 @@
             "era": "polity"
           },
           {
+            "accountId": "ahe7gzl",
             "period": {
               "from": 1824,
               "to": 1824,
@@ -201,6 +206,7 @@
             "era": "polity"
           },
           {
+            "accountId": "avhteno",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -222,6 +228,7 @@
             "era": "modern"
           },
           {
+            "accountId": "aq5gzux",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -243,6 +250,7 @@
             "era": "modern"
           },
           {
+            "accountId": "akncdvk",
             "period": {
               "from": 1986,
               "to": 1986,

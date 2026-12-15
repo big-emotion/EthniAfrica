@@ -106,6 +106,7 @@
         "periodLabel": "Écrit Wassandaui en 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adl6cro",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "alunhm2",
             "period": {
               "from": 1892,
               "to": 1894,
@@ -163,6 +165,7 @@
         "periodLabel": "Écrit Ussandaui en 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "at5imcw",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -185,6 +188,7 @@
             ]
           },
           {
+            "accountId": "a6jf7tb",
             "period": {
               "from": 1892,
               "to": 1894,

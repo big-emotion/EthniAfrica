@@ -127,6 +127,7 @@
         "periodLabel": "Écrit depuis 1910 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aky7ujl",
             "period": {
               "from": null,
               "to": null,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "aywy79h",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -182,6 +184,7 @@
         "periodLabel": "Écrit depuis 1854",
         "accounts": [
           {
+            "accountId": "az8jl3i",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -204,6 +207,7 @@
             ]
           },
           {
+            "accountId": "af9vm7l",
             "period": {
               "from": null,
               "to": 1854,
@@ -226,6 +230,7 @@
             ]
           },
           {
+            "accountId": "ayzsbod",
             "period": {
               "from": 1897,
               "to": 1903,
@@ -248,6 +253,7 @@
             ]
           },
           {
+            "accountId": "az3i4z8",
             "period": {
               "from": null,
               "to": 1854,
@@ -281,6 +287,7 @@
         "periodLabel": "Écrit depuis 1486 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atpsw3k",
             "period": {
               "from": 1486,
               "to": 1486,

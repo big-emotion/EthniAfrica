@@ -16,6 +16,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8zrcfc",
             "period": {
               "from": null,
               "to": null,
@@ -56,6 +57,7 @@
         "periodLabel": "Écrit Karamoyo en 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1kpade",
             "period": {
               "from": null,
               "to": null,
@@ -77,6 +79,7 @@
             ]
           },
           {
+            "accountId": "ahyqgg1",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -116,6 +119,7 @@
             ]
           },
           {
+            "accountId": "aamcgs8",
             "period": {
               "from": 1888,
               "to": 1894,
@@ -137,6 +141,7 @@
             ]
           },
           {
+            "accountId": "as5uxqv",
             "period": {
               "from": 1680,
               "to": 1750,
@@ -159,6 +164,7 @@
             ]
           },
           {
+            "accountId": "a487h90",
             "period": {
               "from": 1999,
               "to": 1999,

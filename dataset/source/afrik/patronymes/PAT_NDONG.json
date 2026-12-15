@@ -104,6 +104,7 @@
         "periodLabel": "Écrit dès 1913 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "acv6quh",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "a2a306s",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "a59f1bg",
             "period": {
               "from": null,
               "to": null,
@@ -170,6 +173,7 @@
             ]
           },
           {
+            "accountId": "ahl4fgt",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -196,6 +200,7 @@
             "collector": "Fabrice Agyune Ndone"
           },
           {
+            "accountId": "ak7p7nu",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -218,6 +223,7 @@
             ]
           },
           {
+            "accountId": "aijrf5p",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -240,6 +246,7 @@
             ]
           },
           {
+            "accountId": "alm29ln",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -263,6 +270,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "apgzqq0",
             "period": {
               "from": 1904,
               "to": 1913,
@@ -296,6 +304,7 @@
             ]
           },
           {
+            "accountId": "anyq8fj",
             "period": {
               "from": 1904,
               "to": 1913,
@@ -329,6 +338,7 @@
             ]
           },
           {
+            "accountId": "apc0ucd",
             "period": {
               "from": null,
               "to": null,
@@ -350,6 +360,7 @@
             ]
           },
           {
+            "accountId": "a0d5lom",
             "period": {
               "from": null,
               "to": null,

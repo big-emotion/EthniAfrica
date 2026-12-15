@@ -140,6 +140,7 @@
         "periodLabel": "XIXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amojfzn",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -161,6 +162,7 @@
             ]
           },
           {
+            "accountId": "amfybhm",
             "period": {
               "from": null,
               "to": null,
@@ -193,6 +195,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "axcg9oi",
             "period": {
               "from": null,
               "to": null,
@@ -226,6 +229,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a2xltaw",
             "period": {
               "from": null,
               "to": null,
@@ -259,6 +263,7 @@
         "periodLabel": "Écrit dès 1906",
         "accounts": [
           {
+            "accountId": "ahd4mst",
             "period": {
               "from": 1906,
               "to": 1906,

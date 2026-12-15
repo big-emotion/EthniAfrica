@@ -16,6 +16,7 @@
         "periodLabel": "Écrit dès 1850 ; pour ces langues depuis le début du XXe siècle",
         "accounts": [
           {
+            "accountId": "ar53c7n",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "aupneeh",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -60,6 +62,7 @@
             ]
           },
           {
+            "accountId": "amqn0nt",
             "period": {
               "from": 1963,
               "to": 1980,
@@ -81,6 +84,7 @@
             ]
           },
           {
+            "accountId": "a22z2a5",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -103,6 +107,7 @@
             ]
           },
           {
+            "accountId": "ayglopn",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +129,7 @@
             ]
           },
           {
+            "accountId": "akffpb9",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -145,6 +151,7 @@
             ]
           },
           {
+            "accountId": "aggn0w0",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -195,6 +202,7 @@
         "periodLabel": "De 1912 au milieu du XXe siècle",
         "accounts": [
           {
+            "accountId": "arj4lmp",
             "period": {
               "from": null,
               "to": null,
@@ -215,6 +223,7 @@
             ]
           },
           {
+            "accountId": "a4ytg16",
             "period": {
               "from": null,
               "to": null,
@@ -236,6 +245,7 @@
             ]
           },
           {
+            "accountId": "aii9599",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +266,7 @@
             ]
           },
           {
+            "accountId": "ac2ojso",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -277,6 +288,7 @@
             ]
           },
           {
+            "accountId": "ajq7kxy",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -327,6 +339,7 @@
         "periodLabel": "Milieu du XXe siècle",
         "accounts": [
           {
+            "accountId": "a7c0k3t",
             "period": {
               "from": null,
               "to": null,

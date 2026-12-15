@@ -112,6 +112,7 @@
         "periodLabel": "Noté dès 1841 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arlzl6y",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -134,6 +135,7 @@
             ]
           },
           {
+            "accountId": "av6nea4",
             "period": {
               "from": 1959,
               "to": 1980,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "agut5dd",
             "period": {
               "from": 1935,
               "to": 1936,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "a5p5rjs",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -196,6 +200,7 @@
             ]
           },
           {
+            "accountId": "a869c5e",
             "period": {
               "from": 1843,
               "to": 1843,
@@ -217,6 +222,7 @@
             ]
           },
           {
+            "accountId": "a7jezmo",
             "period": {
               "from": 1841,
               "to": 1841,
@@ -252,6 +258,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ak6fnfr",
             "period": {
               "from": null,
               "to": null,

@@ -18,6 +18,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ar2kz9j",
             "period": {
               "from": null,
               "to": null,
@@ -59,6 +60,7 @@
             ]
           },
           {
+            "accountId": "ajel2h4",
             "period": {
               "from": 1810,
               "to": 1820,
@@ -81,6 +83,7 @@
             ]
           },
           {
+            "accountId": "ag18enk",
             "period": {
               "from": 1851,
               "to": 1857,
@@ -110,6 +113,7 @@
             ]
           },
           {
+            "accountId": "abfxo97",
             "period": {
               "from": 1862,
               "to": 1862,
@@ -149,6 +153,7 @@
         "periodLabel": "Attesté depuis le XIIIe siècle sous une forme proche",
         "accounts": [
           {
+            "accountId": "apsrmlu",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -171,6 +176,7 @@
             ]
           },
           {
+            "accountId": "aymxvnx",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -193,6 +199,7 @@
             ]
           },
           {
+            "accountId": "a18rts4",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -214,6 +221,7 @@
             ]
           },
           {
+            "accountId": "arwd3wo",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -236,6 +244,7 @@
             ]
           },
           {
+            "accountId": "atdfzz4",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -258,6 +267,7 @@
             ]
           },
           {
+            "accountId": "aaxq93k",
             "period": {
               "from": 1201,
               "to": 1300,
@@ -280,6 +290,7 @@
             ]
           },
           {
+            "accountId": "apvd652",
             "period": {
               "from": 1445,
               "to": 1505,
@@ -302,6 +313,7 @@
             ]
           },
           {
+            "accountId": "af03jva",
             "period": {
               "from": 1500,
               "to": 1530,
@@ -334,6 +346,7 @@
             ]
           },
           {
+            "accountId": "at4xvj8",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -356,6 +369,7 @@
             ]
           },
           {
+            "accountId": "af9vqlr",
             "period": {
               "from": 1820,
               "to": 1820,
@@ -384,6 +398,7 @@
             ]
           },
           {
+            "accountId": "awqggu3",
             "period": {
               "from": 1843,
               "to": 1843,
@@ -412,6 +427,7 @@
             ]
           },
           {
+            "accountId": "aclwyqj",
             "period": {
               "from": 1851,
               "to": 1857,
@@ -451,6 +467,7 @@
         "shortLine": "La graphie française du nom Hausa.",
         "accounts": [
           {
+            "accountId": "a59yfsx",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -484,6 +501,7 @@
         "shortLine": "Une graphie du nom Hausa employée au Niger.",
         "accounts": [
           {
+            "accountId": "ahxcgco",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -525,6 +543,7 @@
         "shortLine": "Le nom que les Kanuri, voisins de l'est, donnent aux Hausa.",
         "accounts": [
           {
+            "accountId": "a9c0pmd",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -547,6 +566,7 @@
             ]
           },
           {
+            "accountId": "abs9ldw",
             "period": {
               "from": 1387,
               "to": 1390,
@@ -586,6 +606,7 @@
         "periodLabel": "Noté au milieu du XIXe siècle",
         "accounts": [
           {
+            "accountId": "a80a1ik",
             "period": {
               "from": 1851,
               "to": 1857,
@@ -614,6 +635,7 @@
             ]
           },
           {
+            "accountId": "a30053a",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -647,6 +669,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aci4wou",
             "period": {
               "from": 2026,
               "to": 2026,

@@ -101,6 +101,7 @@
         "periodLabel": "Écrit depuis 1907",
         "accounts": [
           {
+            "accountId": "aq1wspk",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "ah2rjgj",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "amsu3y2",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -166,6 +169,7 @@
             ]
           },
           {
+            "accountId": "a17yxvx",
             "period": {
               "from": 1933,
               "to": 1933,
@@ -194,6 +198,7 @@
             ]
           },
           {
+            "accountId": "aoq52e5",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -215,6 +220,7 @@
             ]
           },
           {
+            "accountId": "acse4vn",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -238,6 +244,7 @@
             ]
           },
           {
+            "accountId": "aflvtbf",
             "period": {
               "from": null,
               "to": null,
@@ -270,6 +277,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "adbiy62",
             "period": {
               "from": 1933,
               "to": 1933,

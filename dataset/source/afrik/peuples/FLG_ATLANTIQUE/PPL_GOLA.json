@@ -124,6 +124,7 @@
         "periodLabel": "Écrit depuis le XVIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "an4ztu8",
             "period": {
               "from": 1914,
               "to": 1921,
@@ -146,6 +147,7 @@
             ]
           },
           {
+            "accountId": "at67ywx",
             "period": {
               "from": 1914,
               "to": 1921,
@@ -167,6 +169,7 @@
             ]
           },
           {
+            "accountId": "alt8cso",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -186,6 +189,7 @@
             ]
           },
           {
+            "accountId": "apiq9wg",
             "period": {
               "from": 1600,
               "to": 1668,
@@ -209,6 +213,7 @@
             ]
           },
           {
+            "accountId": "ail1n00",
             "period": {
               "from": 1600,
               "to": 1668,
@@ -241,6 +246,7 @@
         "periodLabel": "Relevé en 1854",
         "accounts": [
           {
+            "accountId": "ailsl0g",
             "period": {
               "from": 1854,
               "to": 1854,

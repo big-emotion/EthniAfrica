@@ -226,6 +226,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj3gj46",
             "period": {
               "from": null,
               "to": null,
@@ -258,6 +259,7 @@
             ]
           },
           {
+            "accountId": "awf1uds",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -279,6 +281,7 @@
             ]
           },
           {
+            "accountId": "almmu0y",
             "period": {
               "from": null,
               "to": null,
@@ -299,6 +302,7 @@
             ]
           },
           {
+            "accountId": "au5ljs1",
             "period": {
               "from": null,
               "to": null,
@@ -319,6 +323,7 @@
             ]
           },
           {
+            "accountId": "a3tteri",
             "period": {
               "from": null,
               "to": null,
@@ -350,6 +355,7 @@
         "periodLabel": "Écrit dès 1876",
         "accounts": [
           {
+            "accountId": "awjwsag",
             "period": {
               "from": 1876,
               "to": 1876,
@@ -379,6 +385,7 @@
             ]
           },
           {
+            "accountId": "abngm0k",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -430,6 +437,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ahb56pa",
             "period": {
               "from": null,
               "to": null,
@@ -460,6 +468,7 @@
             ]
           },
           {
+            "accountId": "a6ktygq",
             "period": {
               "from": 2017,
               "to": 2017,

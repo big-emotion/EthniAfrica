@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1498 ; nom de l'État depuis 1975",
         "accounts": [
           {
+            "accountId": "a2f9lmw",
             "period": {
               "from": 1975,
               "to": null,
@@ -70,6 +71,7 @@
             ]
           },
           {
+            "accountId": "azd2bcx",
             "period": {
               "from": null,
               "to": null,
@@ -91,6 +93,7 @@
             ]
           },
           {
+            "accountId": "afobnjl",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -113,6 +116,7 @@
             ]
           },
           {
+            "accountId": "aztkyv1",
             "period": {
               "from": 1752,
               "to": 1752,
@@ -135,6 +139,7 @@
             ]
           },
           {
+            "accountId": "ax7a58q",
             "period": {
               "from": 1508,
               "to": 1530,
@@ -156,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a2k4pdn",
             "period": {
               "from": 1498,
               "to": 1498,
@@ -189,6 +195,7 @@
             ]
           },
           {
+            "accountId": "a525lk3",
             "period": {
               "from": null,
               "to": null,
@@ -209,6 +216,7 @@
             ]
           },
           {
+            "accountId": "ahn6jpg",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +247,7 @@
         "periodLabel": "Du 25 juin 1975 au 30 novembre 1990",
         "accounts": [
           {
+            "accountId": "acq2v09",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -260,6 +269,7 @@
             ]
           },
           {
+            "accountId": "aocuxte",
             "period": {
               "from": 1975,
               "to": 1990,

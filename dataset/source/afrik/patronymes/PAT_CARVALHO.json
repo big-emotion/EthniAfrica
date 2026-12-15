@@ -124,6 +124,7 @@
         "periodLabel": "Écrit dès 1220 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aeu81iu",
             "period": {
               "from": null,
               "to": null,
@@ -145,6 +146,7 @@
             ]
           },
           {
+            "accountId": "aapuee4",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -166,6 +168,7 @@
             ]
           },
           {
+            "accountId": "anb4uju",
             "period": {
               "from": 1220,
               "to": 1220,

@@ -180,6 +180,7 @@
         "periodLabel": "Écrit dès 1861",
         "accounts": [
           {
+            "accountId": "ai5b2gv",
             "period": {
               "from": null,
               "to": null,
@@ -201,6 +202,7 @@
             ]
           },
           {
+            "accountId": "a803zhg",
             "period": {
               "from": 1800,
               "to": 1830,
@@ -232,6 +234,7 @@
             ]
           },
           {
+            "accountId": "aiax84m",
             "period": {
               "from": 1861,
               "to": 1861,
@@ -255,6 +258,7 @@
             ]
           },
           {
+            "accountId": "axmmsgy",
             "period": {
               "from": null,
               "to": null,
@@ -276,6 +280,7 @@
             ]
           },
           {
+            "accountId": "a78wknc",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -298,6 +303,7 @@
             ]
           },
           {
+            "accountId": "ag9etx6",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -331,6 +337,7 @@
         "periodLabel": "Écrit dès 1861",
         "accounts": [
           {
+            "accountId": "a6yjff4",
             "period": {
               "from": null,
               "to": 1930,
@@ -352,6 +359,7 @@
             ]
           },
           {
+            "accountId": "avcq441",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -385,6 +393,7 @@
         "periodLabel": "Écrit dès 1905",
         "accounts": [
           {
+            "accountId": "atjum13",
             "period": {
               "from": 1905,
               "to": 1905,

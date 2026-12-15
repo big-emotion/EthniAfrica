@@ -167,6 +167,7 @@
         "periodLabel": "Forme proche écrite en 1953 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab8d99d",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +189,7 @@
             ]
           },
           {
+            "accountId": "aul6f7w",
             "period": {
               "from": 1953,
               "to": 1953,
@@ -220,6 +222,7 @@
         "periodLabel": "Écrit depuis 1863 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aphbdep",
             "period": {
               "from": null,
               "to": null,
@@ -241,6 +244,7 @@
             ]
           },
           {
+            "accountId": "acp0cbd",
             "period": {
               "from": 1861,
               "to": 1862,
@@ -264,6 +268,7 @@
             ]
           },
           {
+            "accountId": "adk2sge",
             "period": {
               "from": 1863,
               "to": 1863,

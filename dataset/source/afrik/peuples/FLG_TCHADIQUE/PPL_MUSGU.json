@@ -283,6 +283,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aftb01a",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -305,6 +306,7 @@
             ]
           },
           {
+            "accountId": "ap98r1r",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -327,6 +329,7 @@
             ]
           },
           {
+            "accountId": "a19m8ff",
             "period": {
               "from": 1981,
               "to": 2022,
@@ -359,6 +362,7 @@
             ]
           },
           {
+            "accountId": "a1uk2ok",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -392,6 +396,7 @@
         "periodLabel": "Écrit depuis 1826 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axjxga5",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -414,6 +419,7 @@
             ]
           },
           {
+            "accountId": "ay2ra66",
             "period": {
               "from": 1851,
               "to": 1857,
@@ -445,6 +451,7 @@
             ]
           },
           {
+            "accountId": "a6alom1",
             "period": {
               "from": 1826,
               "to": 1826,
@@ -468,6 +475,7 @@
             ]
           },
           {
+            "accountId": "aa0zz2b",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -490,6 +498,7 @@
             ]
           },
           {
+            "accountId": "ae4usm1",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -528,6 +537,7 @@
             ]
           },
           {
+            "accountId": "ass0ozt",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -571,6 +581,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "avyls12",
             "period": {
               "from": 1983,
               "to": 1983,
@@ -593,6 +604,7 @@
             ]
           },
           {
+            "accountId": "afpin5x",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -615,6 +627,7 @@
             ]
           },
           {
+            "accountId": "a4y2eui",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -647,6 +660,7 @@
         "periodLabel": "Écrit depuis 1978 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ap8dads",
             "period": {
               "from": 1978,
               "to": 1983,
@@ -669,6 +683,7 @@
             ]
           },
           {
+            "accountId": "afnaoqc",
             "period": {
               "from": 2022,
               "to": 2022,

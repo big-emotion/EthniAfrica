@@ -32,6 +32,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "asc3hl1",
             "period": {
               "from": null,
               "to": null,
@@ -75,6 +76,7 @@
         "periodLabel": "Écrit dès 1623 ; nom de langue dès 1901",
         "accounts": [
           {
+            "accountId": "aq4gsnm",
             "period": {
               "from": null,
               "to": null,
@@ -106,6 +108,7 @@
             ]
           },
           {
+            "accountId": "a60kro5",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -128,6 +131,7 @@
             ]
           },
           {
+            "accountId": "abjh54z",
             "period": {
               "from": 1620,
               "to": 1623,
@@ -162,6 +166,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a1labv4",
             "period": {
               "from": null,
               "to": null,

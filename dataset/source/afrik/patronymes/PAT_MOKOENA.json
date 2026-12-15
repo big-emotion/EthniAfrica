@@ -106,6 +106,7 @@
         "periodLabel": "Écrit dès 1859 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "anlcw84",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -129,6 +130,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a35mv8k",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -151,6 +153,7 @@
             ]
           },
           {
+            "accountId": "au5p9xf",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -173,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a2xtl9o",
             "period": {
               "from": 1859,
               "to": 1859,

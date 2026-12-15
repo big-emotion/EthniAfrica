@@ -151,6 +151,7 @@
         "periodLabel": "Un seul mot depuis l'indépendance de la Tunisie",
         "accounts": [
           {
+            "accountId": "atz4rrv",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -173,6 +174,7 @@
             ]
           },
           {
+            "accountId": "atcye5p",
             "period": {
               "from": 1956,
               "to": null,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "ax9yo09",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -218,6 +221,7 @@
             ]
           },
           {
+            "accountId": "asuwvqu",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +243,7 @@
             ]
           },
           {
+            "accountId": "aoj4692",
             "period": {
               "from": null,
               "to": null,
@@ -271,6 +276,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a70sw23",
             "period": {
               "from": 1956,
               "to": null,

@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "at4m0uv",
             "period": {
               "from": 2023,
               "to": 2024,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "a1gkytn",
             "period": {
               "from": null,
               "to": null,
@@ -71,6 +73,7 @@
         "periodLabel": "Écrit dès 1853 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "algk26c",
             "period": {
               "from": null,
               "to": null,
@@ -102,6 +105,7 @@
             ]
           },
           {
+            "accountId": "arkp4dl",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -123,6 +127,7 @@
             ]
           },
           {
+            "accountId": "avlppwy",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -144,6 +149,7 @@
             ]
           },
           {
+            "accountId": "acjbhyo",
             "period": {
               "from": 1851,
               "to": 1853,
@@ -165,6 +171,7 @@
             ]
           },
           {
+            "accountId": "anj6zr1",
             "period": {
               "from": 1851,
               "to": 1853,
@@ -188,6 +195,7 @@
             ]
           },
           {
+            "accountId": "ai9t4qx",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -210,6 +218,7 @@
             ]
           },
           {
+            "accountId": "ajfjm4r",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -232,6 +241,7 @@
             ]
           },
           {
+            "accountId": "az8a2je",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -254,6 +264,7 @@
             ]
           },
           {
+            "accountId": "aercz2q",
             "period": {
               "from": 1894,
               "to": 1894,

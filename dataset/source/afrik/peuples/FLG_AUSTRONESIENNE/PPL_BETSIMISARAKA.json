@@ -168,6 +168,7 @@
         "periodLabel": "Écrit dès 1806 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akj6dss",
             "period": {
               "from": null,
               "to": null,
@@ -189,6 +190,7 @@
             ]
           },
           {
+            "accountId": "akg3f0a",
             "period": {
               "from": 1806,
               "to": 1806,
@@ -211,6 +213,7 @@
             ]
           },
           {
+            "accountId": "apy4kpu",
             "period": {
               "from": null,
               "to": 1712,
@@ -233,6 +236,7 @@
             ]
           },
           {
+            "accountId": "alwtpdd",
             "period": {
               "from": 1999,
               "to": 1999,

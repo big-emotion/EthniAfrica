@@ -145,6 +145,7 @@
         "periodLabel": "Écrit depuis 1984 au moins ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a34am3p",
             "period": {
               "from": null,
               "to": null,
@@ -167,6 +168,7 @@
             ]
           },
           {
+            "accountId": "af8slrm",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "azmis9p",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -222,6 +225,7 @@
         "periodLabel": "Écrit depuis 1915 ; employé surtout au XXe siècle",
         "accounts": [
           {
+            "accountId": "alp62me",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -243,6 +247,7 @@
             ]
           },
           {
+            "accountId": "amaua78",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -265,6 +270,7 @@
             ]
           },
           {
+            "accountId": "acu99km",
             "period": {
               "from": 1915,
               "to": 1915,
@@ -299,6 +305,7 @@
         "periodLabel": "Écrit de 1900 à 1920 environ",
         "accounts": [
           {
+            "accountId": "abbccfs",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -321,6 +328,7 @@
             ]
           },
           {
+            "accountId": "ahpswy6",
             "period": {
               "from": 1905,
               "to": 1907,
@@ -343,6 +351,7 @@
             ]
           },
           {
+            "accountId": "aryl3f4",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -376,6 +385,7 @@
         "periodLabel": "Employé au XXe siècle",
         "accounts": [
           {
+            "accountId": "a17vvx6",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -408,6 +418,7 @@
         "periodLabel": "Écrit depuis 1920",
         "accounts": [
           {
+            "accountId": "a1dtb47",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -428,6 +439,7 @@
             ]
           },
           {
+            "accountId": "ah9026x",
             "period": {
               "from": 1920,
               "to": 1920,

@@ -85,6 +85,7 @@
         "periodLabel": "Écrit dès 1886 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a37or8a",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -107,6 +108,7 @@
             ]
           },
           {
+            "accountId": "axutasi",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -129,6 +131,7 @@
             ]
           },
           {
+            "accountId": "a2aqtvx",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -151,6 +154,7 @@
             ]
           },
           {
+            "accountId": "ambbgbw",
             "period": {
               "from": 1886,
               "to": 1887,
@@ -180,6 +184,7 @@
             ]
           },
           {
+            "accountId": "a4dmplc",
             "period": {
               "from": null,
               "to": null,

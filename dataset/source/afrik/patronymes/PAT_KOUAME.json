@@ -227,6 +227,7 @@
         "periodLabel": "Écrit dès 1881 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "aizff4r",
             "period": {
               "from": null,
               "to": null,
@@ -260,6 +261,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a4i0dt6",
             "period": {
               "from": null,
               "to": null,
@@ -332,6 +334,7 @@
             ]
           },
           {
+            "accountId": "a6kasas",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -355,6 +358,7 @@
             ]
           },
           {
+            "accountId": "a1aipu5",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -387,6 +391,7 @@
             ]
           },
           {
+            "accountId": "a5gsgev",
             "period": {
               "from": 1964,
               "to": 1964,
@@ -419,6 +424,7 @@
             ]
           },
           {
+            "accountId": "a034k2p",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -441,6 +447,7 @@
             ]
           },
           {
+            "accountId": "ahw9lk9",
             "period": {
               "from": 1881,
               "to": 1881,

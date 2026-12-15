@@ -16,6 +16,7 @@
         "periodLabel": "Écrit dès 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akhiebe",
             "period": {
               "from": null,
               "to": null,
@@ -47,6 +48,7 @@
             ]
           },
           {
+            "accountId": "apnumjc",
             "period": {
               "from": null,
               "to": 1854,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "aanidp1",
             "period": {
               "from": 1800,
               "to": 1880,
@@ -91,6 +94,7 @@
             ]
           },
           {
+            "accountId": "aaeyp87",
             "period": {
               "from": 1490,
               "to": 1510,
@@ -113,6 +117,7 @@
             ]
           },
           {
+            "accountId": "a81sjbs",
             "period": {
               "from": null,
               "to": 1460,
@@ -135,6 +140,7 @@
             ]
           },
           {
+            "accountId": "aze1x1n",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -157,6 +163,7 @@
             ]
           },
           {
+            "accountId": "as76by0",
             "period": {
               "from": 1990,
               "to": 1990,

@@ -102,6 +102,7 @@
         "periodLabel": "Écrit dès 2008 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1vlf33",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "afxpo0o",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -147,6 +149,7 @@
             ]
           },
           {
+            "accountId": "ag9wvyr",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -179,6 +182,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a5pozmf",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -201,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a74h3wr",
             "period": {
               "from": null,
               "to": null,

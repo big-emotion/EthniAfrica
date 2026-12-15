@@ -144,6 +144,7 @@
         "periodLabel": "Écrit dès l'époque d'Axoum ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj5jaim",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "avwgung",
             "period": {
               "from": 1101,
               "to": 1200,
@@ -195,6 +197,7 @@
             ]
           },
           {
+            "accountId": "atv8ikj",
             "period": {
               "from": 501,
               "to": 600,
@@ -237,6 +240,7 @@
             ]
           },
           {
+            "accountId": "a49wcms",
             "period": {
               "from": null,
               "to": 300,
@@ -258,6 +262,7 @@
             ]
           },
           {
+            "accountId": "a4b53vn",
             "period": {
               "from": 1,
               "to": 400,

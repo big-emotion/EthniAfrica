@@ -133,6 +133,7 @@
         "periodLabel": "Écrit depuis 1764 sous une forme proche ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ai4ujij",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -153,6 +154,7 @@
             ]
           },
           {
+            "accountId": "ar5zflh",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -174,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a8b7dl5",
             "period": {
               "from": 1764,
               "to": 1764,
@@ -196,6 +199,7 @@
             ]
           },
           {
+            "accountId": "aoggirq",
             "period": {
               "from": 1740,
               "to": 1740,
@@ -218,6 +222,7 @@
             ]
           },
           {
+            "accountId": "aq9gmjv",
             "period": {
               "from": null,
               "to": 1695,
@@ -249,6 +254,7 @@
             ]
           },
           {
+            "accountId": "ay9v7zs",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -270,6 +276,7 @@
             ]
           },
           {
+            "accountId": "abele1t",
             "period": {
               "from": 1500,
               "to": 1600,
@@ -303,6 +310,7 @@
         "periodLabel": "Depuis 1988",
         "accounts": [
           {
+            "accountId": "a69nmj6",
             "period": {
               "from": 1988,
               "to": 1988,

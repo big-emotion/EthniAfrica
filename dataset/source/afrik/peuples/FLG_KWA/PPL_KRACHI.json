@@ -130,6 +130,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ascq1us",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a8al8zj",
             "period": {
               "from": null,
               "to": null,
@@ -191,6 +193,7 @@
         "periodLabel": "Écrit depuis 1877",
         "accounts": [
           {
+            "accountId": "a4lxcen",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -219,6 +222,7 @@
             ]
           },
           {
+            "accountId": "ao5cu59",
             "period": {
               "from": 1895,
               "to": 1895,

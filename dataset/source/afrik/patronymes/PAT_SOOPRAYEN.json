@@ -107,6 +107,7 @@
         "periodLabel": "Écrit dès 2014 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao7d1iy",
             "period": {
               "from": null,
               "to": null,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "agf49fy",
             "period": {
               "from": 2010,
               "to": 2014,

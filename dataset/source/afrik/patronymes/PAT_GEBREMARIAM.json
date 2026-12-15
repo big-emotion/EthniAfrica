@@ -114,6 +114,7 @@
         "periodLabel": "Écrit dès 1790 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6rl7no",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -145,6 +146,7 @@
             ]
           },
           {
+            "accountId": "ahmyn7q",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "aobfs6m",
             "period": {
               "from": 1790,
               "to": 1790,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "aftrbvg",
             "period": {
               "from": null,
               "to": null,
@@ -229,6 +233,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ama198c",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -250,6 +255,7 @@
             ]
           },
           {
+            "accountId": "ad6blp4",
             "period": {
               "from": 1996,
               "to": 1996,

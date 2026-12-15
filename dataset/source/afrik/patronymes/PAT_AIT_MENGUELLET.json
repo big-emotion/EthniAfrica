@@ -106,6 +106,7 @@
         "periodLabel": "Noté dès 1855 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "an2skal",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "axi5910",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -150,6 +152,7 @@
             ]
           },
           {
+            "accountId": "abm011t",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -173,6 +176,7 @@
             ]
           },
           {
+            "accountId": "a7lkinh",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +210,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "alra8a0",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -240,6 +245,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ara3wxx",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -274,6 +280,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "air09uy",
             "period": {
               "from": 1872,
               "to": 1872,

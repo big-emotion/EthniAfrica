@@ -118,6 +118,7 @@
         "periodLabel": "Écrit dès 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aso40vd",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "a9g00ot",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -162,6 +164,7 @@
             ]
           },
           {
+            "accountId": "azdvj5x",
             "period": {
               "from": 1881,
               "to": 1881,

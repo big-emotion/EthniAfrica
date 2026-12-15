@@ -93,6 +93,7 @@
         "periodLabel": "Porté de 1908 à 1932 par un roi ; ancien selon les sources",
         "accounts": [
           {
+            "accountId": "a0h0vzf",
             "period": {
               "from": 1938,
               "to": 1938,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "ap6gbx2",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "aw1ypx7",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -159,6 +162,7 @@
             ]
           },
           {
+            "accountId": "aunp9bv",
             "period": {
               "from": 1908,
               "to": 1932,
@@ -181,6 +185,7 @@
             ]
           },
           {
+            "accountId": "a6thzzl",
             "period": {
               "from": null,
               "to": null,

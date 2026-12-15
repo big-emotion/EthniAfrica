@@ -121,6 +121,7 @@
         "periodLabel": "Écrit dès 1956 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "abca8a1",
             "period": {
               "from": 1997,
               "to": 1997,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "aul0uys",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -165,6 +167,7 @@
             ]
           },
           {
+            "accountId": "arlcxls",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -187,6 +190,7 @@
             ]
           },
           {
+            "accountId": "aa6yisa",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -210,6 +214,7 @@
             ]
           },
           {
+            "accountId": "a2syumt",
             "period": {
               "from": null,
               "to": null,

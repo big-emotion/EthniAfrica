@@ -130,6 +130,7 @@
         "periodLabel": "Écrit depuis 1439 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8l2ihh",
             "period": {
               "from": null,
               "to": null,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "at3gb21",
             "period": {
               "from": null,
               "to": null,
@@ -172,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a5yghk0",
             "period": {
               "from": 1439,
               "to": 1439,
@@ -201,6 +204,7 @@
             ]
           },
           {
+            "accountId": "a62n671",
             "period": {
               "from": null,
               "to": null,
@@ -222,6 +226,7 @@
             ]
           },
           {
+            "accountId": "asip5dp",
             "period": {
               "from": null,
               "to": null,
@@ -254,6 +259,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "as2qzlh",
             "period": {
               "from": null,
               "to": null,
@@ -286,6 +292,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "az9glzv",
             "period": {
               "from": 1439,
               "to": 1439,

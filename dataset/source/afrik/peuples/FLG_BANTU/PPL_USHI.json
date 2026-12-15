@@ -125,6 +125,7 @@
         "periodLabel": "Écrit depuis 1885 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4c2m2l",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "a5ghc36",
             "period": {
               "from": 1883,
               "to": 1885,
@@ -170,6 +172,7 @@
             ]
           },
           {
+            "accountId": "ay4kshb",
             "period": {
               "from": 1943,
               "to": 1949,
@@ -204,6 +207,7 @@
         "periodLabel": "Écrit depuis 1908",
         "accounts": [
           {
+            "accountId": "a5mlsm2",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -238,6 +242,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "apksusw",
             "period": {
               "from": 2022,
               "to": 2022,

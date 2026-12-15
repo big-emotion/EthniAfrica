@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1904 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "axoeo9a",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "as9m4qa",
             "period": {
               "from": 2003,
               "to": 2006,
@@ -144,6 +146,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a6vuh4j",
             "period": {
               "from": 1904,
               "to": 1904,

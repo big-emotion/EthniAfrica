@@ -122,6 +122,7 @@
         "periodLabel": "Écrit depuis 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7wpnpq",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -156,6 +157,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa0oik8",
             "period": {
               "from": null,
               "to": null,

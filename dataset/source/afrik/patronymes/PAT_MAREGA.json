@@ -135,6 +135,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ataswna",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "abg6jx0",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -186,6 +188,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "a4evob4",
             "period": {
               "from": null,
               "to": null,
@@ -216,6 +219,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ansnk2x",
             "period": {
               "from": null,
               "to": null,

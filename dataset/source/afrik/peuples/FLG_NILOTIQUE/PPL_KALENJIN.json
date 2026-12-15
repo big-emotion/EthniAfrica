@@ -171,6 +171,7 @@
         "periodLabel": "Depuis les années 1940",
         "accounts": [
           {
+            "accountId": "aj8g4se",
             "period": {
               "from": null,
               "to": null,
@@ -192,6 +193,7 @@
             ]
           },
           {
+            "accountId": "aix1xb6",
             "period": {
               "from": 1940,
               "to": 1949,
@@ -219,6 +221,7 @@
             ]
           },
           {
+            "accountId": "a2gvjy2",
             "period": {
               "from": 1939,
               "to": 1945,
@@ -251,6 +254,7 @@
         "periodLabel": "Avant les années 1940",
         "accounts": [
           {
+            "accountId": "aljifwr",
             "period": {
               "from": null,
               "to": 1940,
@@ -282,6 +286,7 @@
         "periodLabel": "Avant les années 1940",
         "accounts": [
           {
+            "accountId": "aqiuioz",
             "period": {
               "from": null,
               "to": 1940,

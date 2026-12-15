@@ -118,6 +118,7 @@
         "periodLabel": "Surnom de Saadia, né en 892 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6iexl3",
             "period": {
               "from": 1905,
               "to": 1985,
@@ -150,6 +151,7 @@
             ]
           },
           {
+            "accountId": "a9lcump",
             "period": {
               "from": 892,
               "to": 942,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "amqpi04",
             "period": {
               "from": 1724,
               "to": 1725,
@@ -208,6 +211,7 @@
             ]
           },
           {
+            "accountId": "aj2ybwo",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +243,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "adfpgaw",
             "period": {
               "from": 1985,
               "to": 1985,

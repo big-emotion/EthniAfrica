@@ -60,6 +60,7 @@
         "periodLabel": "Écrit dès 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "agjihsk",
             "period": {
               "from": null,
               "to": null,
@@ -81,6 +82,7 @@
             ]
           },
           {
+            "accountId": "a5p295g",
             "period": {
               "from": 1852,
               "to": 1857,
@@ -104,6 +106,7 @@
             ]
           },
           {
+            "accountId": "axsdt46",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -132,6 +135,7 @@
             ]
           },
           {
+            "accountId": "ahvz6hm",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -160,6 +164,7 @@
             ]
           },
           {
+            "accountId": "a3mr6us",
             "period": {
               "from": 1881,
               "to": 1908,
@@ -192,6 +197,7 @@
             ]
           },
           {
+            "accountId": "a24z9e0",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -226,6 +232,7 @@
         "periodLabel": "Écrit dès 1857",
         "accounts": [
           {
+            "accountId": "a2tw1gx",
             "period": {
               "from": 1852,
               "to": 1857,
@@ -249,6 +256,7 @@
             ]
           },
           {
+            "accountId": "a3i4td0",
             "period": {
               "from": 1881,
               "to": 1908,
@@ -290,6 +298,7 @@
             ]
           },
           {
+            "accountId": "am89q6i",
             "period": {
               "from": null,
               "to": 1500,
@@ -322,6 +331,7 @@
             ]
           },
           {
+            "accountId": "as3r7ws",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -350,6 +360,7 @@
             ]
           },
           {
+            "accountId": "amr6rti",
             "period": {
               "from": 2016,
               "to": 2016,

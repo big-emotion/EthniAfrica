@@ -105,6 +105,7 @@
         "periodLabel": "Forme proche écrite dès 1881",
         "accounts": [
           {
+            "accountId": "a3d1dxy",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -128,6 +129,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "afygmmo",
             "period": {
               "from": 1881,
               "to": 1881,

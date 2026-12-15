@@ -133,6 +133,7 @@
         "periodLabel": "Écrit dès 1905 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atc5lyq",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "a3a7blp",
             "period": {
               "from": 1905,
               "to": 1935,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "abv3623",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -208,6 +211,7 @@
             ]
           },
           {
+            "accountId": "alnubrn",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -242,6 +246,7 @@
         "periodLabel": "Écrit dès 1905",
         "accounts": [
           {
+            "accountId": "ak2czxv",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -264,6 +269,7 @@
             ]
           },
           {
+            "accountId": "azavw65",
             "period": {
               "from": 1905,
               "to": 1905,

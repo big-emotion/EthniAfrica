@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 2024 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9am4s0",
             "period": {
               "from": null,
               "to": null,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "asm3zea",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "a7hkyqf",
             "period": {
               "from": null,
               "to": null,

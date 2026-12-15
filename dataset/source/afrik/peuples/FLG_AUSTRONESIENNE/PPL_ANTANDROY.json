@@ -125,6 +125,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a775asi",
             "period": {
               "from": null,
               "to": null,
@@ -145,6 +146,7 @@
             ]
           },
           {
+            "accountId": "apbsfb9",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +179,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ark9bn9",
             "period": {
               "from": null,
               "to": null,
@@ -209,6 +212,7 @@
         "periodLabel": "XVIIe siècle",
         "accounts": [
           {
+            "accountId": "ajnu63p",
             "period": {
               "from": 1658,
               "to": 1658,

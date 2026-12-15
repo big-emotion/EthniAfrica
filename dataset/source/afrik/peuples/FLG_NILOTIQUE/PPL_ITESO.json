@@ -140,6 +140,7 @@
         "periodLabel": "Écrit depuis 1912 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "audv8es",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "agnlt3p",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a12t2k5",
             "period": {
               "from": 1915,
               "to": 1915,
@@ -207,6 +210,7 @@
             ]
           },
           {
+            "accountId": "aa0sgxf",
             "period": {
               "from": null,
               "to": 1830,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "abp3vyw",
             "period": {
               "from": 1706,
               "to": 1733,
@@ -260,6 +265,7 @@
         "periodLabel": "Écrit dès 1863",
         "accounts": [
           {
+            "accountId": "af4abg5",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -293,6 +299,7 @@
             ]
           },
           {
+            "accountId": "avzcdsq",
             "period": {
               "from": 1902,
               "to": 1915,
@@ -335,6 +342,7 @@
             ]
           },
           {
+            "accountId": "ajr3qj5",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -367,6 +375,7 @@
             ]
           },
           {
+            "accountId": "aan3otg",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -389,6 +398,7 @@
             ]
           },
           {
+            "accountId": "ampkuza",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -422,6 +432,7 @@
         "periodLabel": "Écrit dès 1902",
         "accounts": [
           {
+            "accountId": "a8e3fy1",
             "period": {
               "from": 1500,
               "to": 1800,
@@ -444,6 +455,7 @@
             ]
           },
           {
+            "accountId": "a1v45bh",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -477,6 +489,7 @@
         "periodLabel": "Écrit en 1902",
         "accounts": [
           {
+            "accountId": "a3ajb5v",
             "period": {
               "from": 1902,
               "to": 1902,

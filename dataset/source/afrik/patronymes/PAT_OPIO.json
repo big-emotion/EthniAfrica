@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1902 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1sko66",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "afap2v9",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "adv2irn",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -157,6 +160,7 @@
             ]
           },
           {
+            "accountId": "amlp7jq",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -185,6 +189,7 @@
             ]
           },
           {
+            "accountId": "afks49b",
             "period": {
               "from": null,
               "to": null,

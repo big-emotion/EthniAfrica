@@ -143,6 +143,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa8zzj1",
             "period": {
               "from": null,
               "to": null,
@@ -175,6 +176,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "akh4qtj",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -198,6 +200,7 @@
             ]
           },
           {
+            "accountId": "a8vcvog",
             "period": {
               "from": 1919,
               "to": 1919,

@@ -99,6 +99,7 @@
         "shortLine": "Un autre nom de ce peuple ; nous n'avons pas encore trouvé de source sur son histoire.",
         "accounts": [
           {
+            "accountId": "azjaa1n",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -131,6 +132,7 @@
         "periodLabel": "Écrit depuis le XVIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0khnia",
             "period": {
               "from": null,
               "to": null,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "a8i7nnf",
             "period": {
               "from": 1824,
               "to": 1824,
@@ -174,6 +177,7 @@
             ]
           },
           {
+            "accountId": "adjnz4o",
             "period": {
               "from": 1790,
               "to": 1790,
@@ -196,6 +200,7 @@
             ]
           },
           {
+            "accountId": "afbienu",
             "period": {
               "from": 1752,
               "to": null,
@@ -228,6 +233,7 @@
             ]
           },
           {
+            "accountId": "acycneu",
             "period": {
               "from": 1438,
               "to": 1452,

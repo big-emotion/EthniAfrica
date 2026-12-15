@@ -16,6 +16,7 @@
         "periodLabel": "Depuis Westermann, avant 1949",
         "accounts": [
           {
+            "accountId": "aa2cz8e",
             "period": {
               "from": null,
               "to": null,
@@ -65,6 +66,7 @@
             ]
           },
           {
+            "accountId": "arqd1l8",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -87,6 +89,7 @@
             ]
           },
           {
+            "accountId": "anpvnf2",
             "period": {
               "from": 1980,
               "to": 1990,
@@ -118,6 +121,7 @@
             ]
           },
           {
+            "accountId": "axenjs9",
             "period": {
               "from": 1963,
               "to": 1972,
@@ -139,6 +143,7 @@
             ]
           },
           {
+            "accountId": "az3m28k",
             "period": {
               "from": 1962,
               "to": 1962,
@@ -160,6 +165,7 @@
             ]
           },
           {
+            "accountId": "awxnhwm",
             "period": {
               "from": null,
               "to": 1949,
@@ -199,6 +205,7 @@
         "periodLabel": "Début du XXe siècle",
         "accounts": [
           {
+            "accountId": "a0ub0jv",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -221,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a5unzg6",
             "period": {
               "from": 1919,
               "to": 1919,

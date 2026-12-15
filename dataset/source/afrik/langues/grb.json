@@ -32,6 +32,7 @@
         "periodLabel": "Écrit dès 1850",
         "accounts": [
           {
+            "accountId": "akmd3o3",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -54,6 +55,7 @@
             ]
           },
           {
+            "accountId": "arn8qgq",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -76,6 +78,7 @@
             ]
           },
           {
+            "accountId": "amyxpcp",
             "period": {
               "from": 1858,
               "to": 1860,
@@ -108,6 +111,7 @@
             ]
           },
           {
+            "accountId": "a4txvhr",
             "period": {
               "from": 1947,
               "to": 1947,
@@ -130,6 +134,7 @@
             ]
           },
           {
+            "accountId": "aj92et4",
             "period": {
               "from": 1966,
               "to": 1966,
@@ -152,6 +157,7 @@
             ]
           },
           {
+            "accountId": "a9vqive",
             "period": {
               "from": null,
               "to": null,
@@ -193,6 +199,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "apf6zr9",
             "period": {
               "from": null,
               "to": null,
@@ -236,6 +243,7 @@
         "periodLabel": "Avant le nom Grebo",
         "accounts": [
           {
+            "accountId": "a4d71ri",
             "period": {
               "from": null,
               "to": null,

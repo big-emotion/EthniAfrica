@@ -183,6 +183,7 @@
         "periodLabel": "Une forme proche est notée dès 1801",
         "accounts": [
           {
+            "accountId": "aabkcwk",
             "period": {
               "from": null,
               "to": null,
@@ -204,6 +205,7 @@
             ]
           },
           {
+            "accountId": "a97kfeu",
             "period": {
               "from": 1801,
               "to": 1979,
@@ -227,6 +229,7 @@
             ]
           },
           {
+            "accountId": "a9cse2y",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -249,6 +252,7 @@
             ]
           },
           {
+            "accountId": "avrlb2k",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -271,6 +275,7 @@
             ]
           },
           {
+            "accountId": "alc0awf",
             "period": {
               "from": null,
               "to": null,
@@ -302,6 +307,7 @@
         "periodLabel": "Écrit dès 1827",
         "accounts": [
           {
+            "accountId": "afaizv3",
             "period": {
               "from": 1800,
               "to": 1899,
@@ -322,6 +328,7 @@
             ]
           },
           {
+            "accountId": "acfxjmb",
             "period": {
               "from": 1823,
               "to": 1827,
@@ -356,6 +363,7 @@
         "periodLabel": "Noté en 1801",
         "accounts": [
           {
+            "accountId": "aipxazx",
             "period": {
               "from": 1801,
               "to": 1979,

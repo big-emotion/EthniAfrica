@@ -157,6 +157,7 @@
         "periodLabel": "Écrit depuis 1924 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aavt1q2",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -179,6 +180,7 @@
             ]
           },
           {
+            "accountId": "a4ru7vc",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -201,6 +203,7 @@
             ]
           },
           {
+            "accountId": "a0nqmev",
             "period": {
               "from": null,
               "to": null,
@@ -223,6 +226,7 @@
             ]
           },
           {
+            "accountId": "atf348b",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -246,6 +250,7 @@
             ]
           },
           {
+            "accountId": "a7uwzaw",
             "period": {
               "from": null,
               "to": 1908,
@@ -267,6 +272,7 @@
             ]
           },
           {
+            "accountId": "a194jfp",
             "period": {
               "from": null,
               "to": 1830,
@@ -299,6 +305,7 @@
         "periodLabel": "Écrit dès 1957",
         "accounts": [
           {
+            "accountId": "azqf3tj",
             "period": {
               "from": 1957,
               "to": 1957,

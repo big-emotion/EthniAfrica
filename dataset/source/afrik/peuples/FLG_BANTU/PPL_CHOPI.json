@@ -209,6 +209,7 @@
         "periodLabel": "Écrit dès 1912",
         "accounts": [
           {
+            "accountId": "a2jqjeb",
             "period": {
               "from": null,
               "to": null,
@@ -230,6 +231,7 @@
             ]
           },
           {
+            "accountId": "a5t5z35",
             "period": {
               "from": 1919,
               "to": 1935,
@@ -252,6 +254,7 @@
             ]
           },
           {
+            "accountId": "a9mnnhp",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -275,6 +278,7 @@
             ]
           },
           {
+            "accountId": "aubcyb0",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -296,6 +300,7 @@
             ]
           },
           {
+            "accountId": "at7odot",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -329,6 +334,7 @@
         "periodLabel": "Écrit en 1914",
         "accounts": [
           {
+            "accountId": "ard0gep",
             "period": {
               "from": 1914,
               "to": 1914,

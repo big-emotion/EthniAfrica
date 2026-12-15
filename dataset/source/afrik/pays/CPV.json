@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le XVe siècle ; nom de l'État depuis 1975, non traduit depuis 2013",
         "accounts": [
           {
+            "accountId": "a1c81vw",
             "period": {
               "from": 2013,
               "to": null,
@@ -49,6 +50,7 @@
             ]
           },
           {
+            "accountId": "a1f2bsl",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "amib784",
             "period": {
               "from": null,
               "to": null,
@@ -92,6 +95,7 @@
             ]
           },
           {
+            "accountId": "ahnfhgf",
             "period": {
               "from": 1483,
               "to": 1483,
@@ -113,6 +117,7 @@
             ]
           },
           {
+            "accountId": "as7n98v",
             "period": {
               "from": 1462,
               "to": 1462,
@@ -134,6 +139,7 @@
             ]
           },
           {
+            "accountId": "aj5csn3",
             "period": {
               "from": 1444,
               "to": 1445,
@@ -172,6 +178,7 @@
             ]
           },
           {
+            "accountId": "ah0na4e",
             "period": {
               "from": 1899,
               "to": 1899,
@@ -205,6 +212,7 @@
         "periodLabel": "Écrit dès 1678 ; forme française du nom de l'État jusqu'en 2013",
         "accounts": [
           {
+            "accountId": "a85dxsw",
             "period": {
               "from": 1975,
               "to": 2013,
@@ -236,6 +244,7 @@
             ]
           },
           {
+            "accountId": "at2mcrb",
             "period": {
               "from": 1678,
               "to": 1678,

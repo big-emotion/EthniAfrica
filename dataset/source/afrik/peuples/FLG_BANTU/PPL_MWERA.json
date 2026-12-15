@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1908 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahjziow",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "agym2y8",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -156,6 +158,7 @@
             ]
           },
           {
+            "accountId": "a8iog50",
             "period": {
               "from": 1906,
               "to": 1908,
@@ -190,6 +193,7 @@
         "periodLabel": "Écrit dès 1909 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ayn5si1",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -224,6 +228,7 @@
         "periodLabel": "Écrit dès 1909",
         "accounts": [
           {
+            "accountId": "a848myu",
             "period": {
               "from": 1909,
               "to": 1909,

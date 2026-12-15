@@ -150,6 +150,7 @@
         "periodLabel": "Écrit au XIXe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8t2sdi",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -172,6 +173,7 @@
             ]
           },
           {
+            "accountId": "axfqq3s",
             "period": {
               "from": 1890,
               "to": 1890,

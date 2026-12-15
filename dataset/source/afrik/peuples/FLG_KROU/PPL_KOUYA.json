@@ -126,6 +126,7 @@
         "periodLabel": "Écrit Sôkouya en 2012 ; Sokya en 2024",
         "accounts": [
           {
+            "accountId": "akv2y25",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -148,6 +149,7 @@
             ]
           },
           {
+            "accountId": "ajuik2r",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -182,6 +184,7 @@
         "periodLabel": "Écrit depuis 2006 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ageiqjk",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -204,6 +207,7 @@
             ]
           },
           {
+            "accountId": "acxseio",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -238,6 +242,7 @@
         "periodLabel": "Transmis oralement depuis le XVIIe siècle ; rapporté en 2024",
         "accounts": [
           {
+            "accountId": "aoue1m6",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "airo8e6",
             "period": {
               "from": 1600,
               "to": 1699,

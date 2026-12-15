@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1505-1508 ; nom de l'État depuis 1961",
         "accounts": [
           {
+            "accountId": "a4wq14z",
             "period": {
               "from": 1961,
               "to": null,
@@ -60,6 +61,7 @@
             ]
           },
           {
+            "accountId": "am9scxq",
             "period": {
               "from": null,
               "to": null,
@@ -92,6 +94,7 @@
             ]
           },
           {
+            "accountId": "aj8adb6",
             "period": {
               "from": 1507,
               "to": 1507,
@@ -120,6 +123,7 @@
             ]
           },
           {
+            "accountId": "akyo691",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -153,6 +157,7 @@
             ]
           },
           {
+            "accountId": "al8tv0d",
             "period": {
               "from": null,
               "to": 1460,
@@ -185,6 +190,7 @@
             ]
           },
           {
+            "accountId": "ap79voe",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -207,6 +213,7 @@
             ]
           },
           {
+            "accountId": "aette3m",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -229,6 +236,7 @@
             ]
           },
           {
+            "accountId": "apcift1",
             "period": {
               "from": 1550,
               "to": 1550,
@@ -271,6 +279,7 @@
             "era": "polity"
           },
           {
+            "accountId": "afobzcb",
             "period": {
               "from": 1668,
               "to": 1668,
@@ -323,6 +332,7 @@
         "periodLabel": "De 1808 à 1961",
         "accounts": [
           {
+            "accountId": "a3l0x04",
             "period": {
               "from": 1808,
               "to": 1961,
@@ -356,6 +366,7 @@
             ]
           },
           {
+            "accountId": "avcmyy5",
             "period": {
               "from": 1787,
               "to": 1808,

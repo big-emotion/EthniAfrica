@@ -18,6 +18,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aa1givt",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -40,6 +41,7 @@
             ]
           },
           {
+            "accountId": "azhqnpm",
             "period": {
               "from": 1974,
               "to": 1975,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "a3ewz10",
             "period": {
               "from": 1863,
               "to": 1867,
@@ -93,6 +96,7 @@
         "periodLabel": "Usage décrit en 1979",
         "accounts": [
           {
+            "accountId": "acug6kt",
             "period": {
               "from": 1979,
               "to": 1979,

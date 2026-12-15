@@ -96,6 +96,7 @@
         "periodLabel": "Écrit dès 1910",
         "accounts": [
           {
+            "accountId": "a2ib2e0",
             "period": {
               "from": null,
               "to": null,
@@ -118,6 +119,7 @@
             ]
           },
           {
+            "accountId": "a4c1kos",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "awbew59",
             "period": {
               "from": 1910,
               "to": 1910,

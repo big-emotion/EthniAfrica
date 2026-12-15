@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1914 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "as4ks4v",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "atr88w0",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "agl5423",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -171,6 +174,7 @@
             "collector": "Théorine Emmanuelle Onana, par des entretiens de terrain dont les personnes sont citées en note, sans dire laquelle a donné quel élément"
           },
           {
+            "accountId": "a7u2e1v",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -192,6 +196,7 @@
             ]
           },
           {
+            "accountId": "a3ei0sw",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -214,6 +219,7 @@
             ]
           },
           {
+            "accountId": "a6tzhku",
             "period": {
               "from": 2015,
               "to": 2015,

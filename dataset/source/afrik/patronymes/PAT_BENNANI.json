@@ -119,6 +119,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1890 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aid2uwx",
             "period": {
               "from": 2005,
               "to": 2005,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "acw5l7w",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -163,6 +165,7 @@
             ]
           },
           {
+            "accountId": "alde3we",
             "period": {
               "from": 1890,
               "to": 1902,

@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1554 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "adztau2",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "aiqtiek",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "a2zvhm3",
             "period": {
               "from": 1554,
               "to": 1554,
@@ -174,6 +177,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a55q7ht",
             "period": {
               "from": 1554,
               "to": 1554,

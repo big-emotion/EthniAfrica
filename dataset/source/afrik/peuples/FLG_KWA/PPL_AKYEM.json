@@ -206,6 +206,7 @@
         "periodLabel": "Écrit sous cette forme depuis 1881 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4uqnt4",
             "period": {
               "from": null,
               "to": null,
@@ -228,6 +229,7 @@
             ]
           },
           {
+            "accountId": "avxvivq",
             "period": {
               "from": 1731,
               "to": 1731,
@@ -249,6 +251,7 @@
             ]
           },
           {
+            "accountId": "adogumw",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -283,6 +286,7 @@
         "periodLabel": "Écrit depuis 1705",
         "accounts": [
           {
+            "accountId": "a8qve0z",
             "period": {
               "from": 1948,
               "to": 1948,
@@ -304,6 +308,7 @@
             ]
           },
           {
+            "accountId": "ao7lzxl",
             "period": {
               "from": 1705,
               "to": 1705,
@@ -327,6 +332,7 @@
             ]
           },
           {
+            "accountId": "a7tvrx0",
             "period": {
               "from": null,
               "to": null,
@@ -348,6 +354,7 @@
             ]
           },
           {
+            "accountId": "avxfwnf",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -369,6 +376,7 @@
             ]
           },
           {
+            "accountId": "a9svwdw",
             "period": {
               "from": 1895,
               "to": 1895,

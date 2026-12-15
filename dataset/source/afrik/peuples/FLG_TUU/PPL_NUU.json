@@ -140,6 +140,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aswtid9",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -161,6 +162,7 @@
             ]
           },
           {
+            "accountId": "ax9w481",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -181,6 +183,7 @@
             ]
           },
           {
+            "accountId": "a1gwpyw",
             "period": {
               "from": 2018,
               "to": 2019,
@@ -213,6 +216,7 @@
         "periodLabel": "Écrit dès 1936 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aayq8cs",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -234,6 +238,7 @@
             ]
           },
           {
+            "accountId": "aqbpcee",
             "period": {
               "from": 1956,
               "to": 1956,
@@ -256,6 +261,7 @@
             ]
           },
           {
+            "accountId": "avdogpd",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -291,6 +297,7 @@
         "periodLabel": "Écrit dès 1930",
         "accounts": [
           {
+            "accountId": "a0jovuu",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -313,6 +320,7 @@
             ]
           },
           {
+            "accountId": "a1dt5tr",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -347,6 +355,7 @@
         "periodLabel": "Écrit dès 1861",
         "accounts": [
           {
+            "accountId": "alnf464",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -369,6 +378,7 @@
             ]
           },
           {
+            "accountId": "a0fqkdx",
             "period": {
               "from": 1861,
               "to": 1861,

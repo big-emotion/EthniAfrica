@@ -118,6 +118,7 @@
         "periodLabel": "Écrit dès 1912 sous la forme Basafwa ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8xbmn1",
             "period": {
               "from": null,
               "to": null,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "ax2ouln",
             "period": {
               "from": 1912,
               "to": 1912,

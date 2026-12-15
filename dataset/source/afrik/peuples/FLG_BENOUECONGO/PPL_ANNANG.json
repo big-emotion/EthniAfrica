@@ -137,6 +137,7 @@
         "periodLabel": "Écrit dès 1854",
         "accounts": [
           {
+            "accountId": "a4m2ov6",
             "period": {
               "from": null,
               "to": null,
@@ -167,6 +168,7 @@
             ]
           },
           {
+            "accountId": "as1p6w1",
             "period": {
               "from": null,
               "to": 1854,
@@ -201,6 +203,7 @@
         "periodLabel": "Milieu du XIXe siècle",
         "accounts": [
           {
+            "accountId": "a3fvcvl",
             "period": {
               "from": null,
               "to": 1854,

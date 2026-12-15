@@ -240,6 +240,7 @@
         "periodLabel": "Écrit depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adz34rb",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -262,6 +263,7 @@
             ]
           },
           {
+            "accountId": "aea3bxc",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -285,6 +287,7 @@
             ]
           },
           {
+            "accountId": "aumyofx",
             "period": {
               "from": 1964,
               "to": 1970,
@@ -318,6 +321,7 @@
             ]
           },
           {
+            "accountId": "adcola9",
             "period": {
               "from": 1964,
               "to": 1970,
@@ -351,6 +355,7 @@
             ]
           },
           {
+            "accountId": "aqb4pfr",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -385,6 +390,7 @@
         "periodLabel": "Attesté depuis 1889",
         "accounts": [
           {
+            "accountId": "a5kydsf",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -407,6 +413,7 @@
             ]
           },
           {
+            "accountId": "aeu29w7",
             "period": {
               "from": 1889,
               "to": 1889,
@@ -435,6 +442,7 @@
             ]
           },
           {
+            "accountId": "anik8i8",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -456,6 +464,7 @@
             ]
           },
           {
+            "accountId": "a7pl2kb",
             "period": {
               "from": 1908,
               "to": 1913,
@@ -478,6 +487,7 @@
             ]
           },
           {
+            "accountId": "abn1e03",
             "period": {
               "from": 1970,
               "to": 1970,
@@ -511,6 +521,7 @@
         "periodLabel": "Attesté en 1904",
         "accounts": [
           {
+            "accountId": "af42746",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -546,6 +557,7 @@
         "periodLabel": "Écrit ainsi en 1966",
         "accounts": [
           {
+            "accountId": "aprcxgy",
             "period": {
               "from": 1966,
               "to": 1966,

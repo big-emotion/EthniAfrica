@@ -105,6 +105,7 @@
         "periodLabel": "Écrit Moulou-guiéta dès 1932 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aiy6ddi",
             "period": {
               "from": 1996,
               "to": 2022,
@@ -136,6 +137,7 @@
             ]
           },
           {
+            "accountId": "ayycjgf",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -166,6 +168,7 @@
             ]
           },
           {
+            "accountId": "avzs2ht",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -189,6 +192,7 @@
             ]
           },
           {
+            "accountId": "az573lj",
             "period": {
               "from": null,
               "to": null,

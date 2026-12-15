@@ -114,6 +114,7 @@
         "periodLabel": "Écrit au Liberia dès 1854 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ago1ak3",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -134,6 +135,7 @@
             ]
           },
           {
+            "accountId": "ar4e1wo",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -163,6 +165,7 @@
             ]
           },
           {
+            "accountId": "arce6tv",
             "period": {
               "from": null,
               "to": null,

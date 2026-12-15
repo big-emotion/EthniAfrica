@@ -154,6 +154,7 @@
         "periodLabel": "Écrit depuis le début du XVIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8dzz5s",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +177,7 @@
             ]
           },
           {
+            "accountId": "a26x9nx",
             "period": {
               "from": 1966,
               "to": 1967,
@@ -197,6 +199,7 @@
             ]
           },
           {
+            "accountId": "ao2xm20",
             "period": {
               "from": 1916,
               "to": 1916,
@@ -219,6 +222,7 @@
             ]
           },
           {
+            "accountId": "aharbjp",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -241,6 +245,7 @@
             ]
           },
           {
+            "accountId": "aej7hl4",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -285,6 +290,7 @@
         "periodLabel": "XVIe et XVIIe siècles",
         "accounts": [
           {
+            "accountId": "aiyjp3h",
             "period": {
               "from": null,
               "to": null,
@@ -307,6 +313,7 @@
             ]
           },
           {
+            "accountId": "ai6ffk6",
             "period": {
               "from": null,
               "to": null,
@@ -328,6 +335,7 @@
             ]
           },
           {
+            "accountId": "awmy2e1",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -350,6 +358,7 @@
             ]
           },
           {
+            "accountId": "azq3rof",
             "period": {
               "from": 1505,
               "to": 1508,

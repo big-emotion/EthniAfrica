@@ -153,6 +153,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axxjrea",
             "period": {
               "from": null,
               "to": null,
@@ -185,6 +186,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axp43yu",
             "period": {
               "from": null,
               "to": null,
@@ -217,6 +219,7 @@
         "periodLabel": "Connu dès le VIIe siècle",
         "accounts": [
           {
+            "accountId": "amaqrot",
             "period": {
               "from": 1301,
               "to": 1400,
@@ -240,6 +243,7 @@
             ]
           },
           {
+            "accountId": "a6gk97y",
             "period": {
               "from": 643,
               "to": 644,

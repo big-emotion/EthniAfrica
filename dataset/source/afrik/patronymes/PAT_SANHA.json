@@ -96,6 +96,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aslh5i2",
             "period": {
               "from": 2009,
               "to": 2009,

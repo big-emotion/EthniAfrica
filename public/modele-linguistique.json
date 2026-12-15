@@ -35,6 +35,7 @@
         "periodLabel": "<Quand le nom est ou était en usage — ex: usage contemporain>",
         "accounts": [
           {
+            "accountId": "aubfwx0",
             "period": {
               "from": 1500,
               "to": 1599,
@@ -74,6 +75,7 @@
             ]
           },
           {
+            "accountId": "azs1rvy",
             "period": {
               "from": null,
               "to": 1500,
@@ -94,6 +96,7 @@
             ]
           },
           {
+            "accountId": "anhmf7z",
             "period": {
               "from": null,
               "to": null,
@@ -113,6 +116,7 @@
             ]
           },
           {
+            "accountId": "azzqr3k",
             "period": {
               "from": null,
               "to": null,

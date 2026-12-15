@@ -16,6 +16,7 @@
         "periodLabel": "Écrit Ba-lala en 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "apidt1h",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "abl7gto",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "adnly2u",
             "period": {
               "from": 1875,
               "to": 1885,
@@ -94,6 +97,7 @@
         "periodLabel": "Écrit en 1874 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7wc0tk",
             "period": {
               "from": null,
               "to": null,
@@ -116,6 +120,7 @@
             ]
           },
           {
+            "accountId": "aj5z3s8",
             "period": {
               "from": 1873,
               "to": 1874,

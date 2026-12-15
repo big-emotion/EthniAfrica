@@ -137,6 +137,7 @@
         "periodLabel": "Écrit depuis 1969 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ala4i9r",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -159,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a9gs5fz",
             "period": {
               "from": 1969,
               "to": 1969,

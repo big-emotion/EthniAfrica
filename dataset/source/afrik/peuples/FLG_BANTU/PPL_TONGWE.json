@@ -125,6 +125,7 @@
         "periodLabel": "Écrit Tongwé en 1869 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "an994qa",
             "period": {
               "from": null,
               "to": null,
@@ -146,6 +147,7 @@
             ]
           },
           {
+            "accountId": "abjucae",
             "period": {
               "from": null,
               "to": null,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "ao3pmya",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -198,6 +201,7 @@
             ]
           },
           {
+            "accountId": "aiudl1o",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -221,6 +225,7 @@
             ]
           },
           {
+            "accountId": "az8oc50",
             "period": {
               "from": 1874,
               "to": 1874,
@@ -244,6 +249,7 @@
             ]
           },
           {
+            "accountId": "amw9yhk",
             "period": {
               "from": 1869,
               "to": 1869,

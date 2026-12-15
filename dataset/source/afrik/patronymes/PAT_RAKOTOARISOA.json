@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1953 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "agsrtka",
             "period": {
               "from": null,
               "to": null,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "ase2vc7",
             "period": {
               "from": 1953,
               "to": 1953,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "aw9hjtt",
             "period": {
               "from": 1888,
               "to": 1888,

@@ -137,6 +137,7 @@
         "periodLabel": "Écrit depuis 2003 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a54utaq",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -160,6 +161,7 @@
             ]
           },
           {
+            "accountId": "atpd7lw",
             "period": {
               "from": null,
               "to": null,
@@ -192,6 +194,7 @@
         "periodLabel": "Écrit depuis 1871 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a9g4yne",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -215,6 +218,7 @@
             ]
           },
           {
+            "accountId": "ae3zl47",
             "period": {
               "from": null,
               "to": null,

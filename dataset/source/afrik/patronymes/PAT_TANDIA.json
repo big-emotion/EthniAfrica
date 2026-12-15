@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1917 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ashgrxq",
             "period": {
               "from": null,
               "to": null,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "a0gb9iu",
             "period": {
               "from": 1917,
               "to": 1917,

@@ -36,6 +36,7 @@
         "periodLabel": "Écrit dès 1908 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aou9nwi",
             "period": {
               "from": null,
               "to": null,
@@ -57,6 +58,7 @@
             ]
           },
           {
+            "accountId": "aw1k64m",
             "period": {
               "from": null,
               "to": null,
@@ -88,6 +90,7 @@
             ]
           },
           {
+            "accountId": "aczu4e7",
             "period": {
               "from": null,
               "to": 1913,
@@ -109,6 +112,7 @@
             ]
           },
           {
+            "accountId": "a05anrl",
             "period": {
               "from": 1801,
               "to": 1993,
@@ -130,6 +134,7 @@
             ]
           },
           {
+            "accountId": "avlh6fj",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -151,6 +156,7 @@
             ]
           },
           {
+            "accountId": "at2r3xr",
             "period": {
               "from": 1908,
               "to": 1908,
@@ -184,6 +190,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aoh7ywd",
             "period": {
               "from": null,
               "to": null,
@@ -226,6 +233,7 @@
         "periodLabel": "Écrit dès 1987",
         "accounts": [
           {
+            "accountId": "a7neqt4",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -247,6 +255,7 @@
             ]
           },
           {
+            "accountId": "a48edcb",
             "period": {
               "from": 1987,
               "to": 1987,
@@ -268,6 +277,7 @@
             ]
           },
           {
+            "accountId": "ayftqf1",
             "period": {
               "from": 1993,
               "to": 1993,

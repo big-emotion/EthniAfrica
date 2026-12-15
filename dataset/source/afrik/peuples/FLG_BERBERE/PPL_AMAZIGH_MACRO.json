@@ -334,6 +334,7 @@
         "periodLabel": "Formes proches dès 500 avant notre ère ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "apjzm8q",
             "period": {
               "from": 2011,
               "to": 2016,
@@ -375,6 +376,7 @@
             ]
           },
           {
+            "accountId": "as3emif",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -397,6 +399,7 @@
             ]
           },
           {
+            "accountId": "al5f2qd",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -419,6 +422,7 @@
             ]
           },
           {
+            "accountId": "ant6wo4",
             "period": {
               "from": 1945,
               "to": 1950,
@@ -441,6 +445,7 @@
             ]
           },
           {
+            "accountId": "ag4i9kb",
             "period": {
               "from": null,
               "to": null,
@@ -462,6 +467,7 @@
             ]
           },
           {
+            "accountId": "axwb0ae",
             "period": {
               "from": null,
               "to": null,
@@ -483,6 +489,7 @@
             ]
           },
           {
+            "accountId": "asyid70",
             "period": {
               "from": 1950,
               "to": 1951,
@@ -505,6 +512,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "abyfzk6",
             "period": {
               "from": 1957,
               "to": 1957,
@@ -526,6 +534,7 @@
             ]
           },
           {
+            "accountId": "awf83j9",
             "period": {
               "from": 1950,
               "to": 1972,
@@ -548,6 +557,7 @@
             "era": "colonial"
           },
           {
+            "accountId": "alldyns",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -590,6 +600,7 @@
             ]
           },
           {
+            "accountId": "ahd1yxh",
             "period": {
               "from": 39,
               "to": 550,
@@ -612,6 +623,7 @@
             "era": "polity"
           },
           {
+            "accountId": "ad4oqjv",
             "period": {
               "from": -500,
               "to": -401,
@@ -666,6 +678,7 @@
         "periodLabel": "Depuis le VIIIe siècle",
         "accounts": [
           {
+            "accountId": "aq3uukb",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -688,6 +701,7 @@
             ]
           },
           {
+            "accountId": "aizn0sa",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -710,6 +724,7 @@
             ]
           },
           {
+            "accountId": "avauit0",
             "period": {
               "from": null,
               "to": null,
@@ -731,6 +746,7 @@
             ]
           },
           {
+            "accountId": "abl05c2",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -753,6 +769,7 @@
             ]
           },
           {
+            "accountId": "a6e9rps",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -775,6 +792,7 @@
             ]
           },
           {
+            "accountId": "annjz0c",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -796,6 +814,7 @@
             ]
           },
           {
+            "accountId": "a9kk30i",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -834,6 +853,7 @@
             ]
           },
           {
+            "accountId": "aicbess",
             "period": {
               "from": 750,
               "to": 800,
@@ -857,6 +877,7 @@
             "era": "polity"
           },
           {
+            "accountId": "aspqt92",
             "period": {
               "from": 301,
               "to": 600,
@@ -890,6 +911,7 @@
         "periodLabel": "Dès le temps de Ramsès II ; dans l'Antiquité",
         "accounts": [
           {
+            "accountId": "ab82eeh",
             "period": {
               "from": -500,
               "to": -401,
@@ -912,6 +934,7 @@
             "era": "polity"
           },
           {
+            "accountId": "ahxgbsr",
             "period": {
               "from": -1317,
               "to": -1227,

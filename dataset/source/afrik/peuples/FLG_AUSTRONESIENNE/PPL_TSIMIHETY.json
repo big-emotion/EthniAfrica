@@ -145,6 +145,7 @@
         "periodLabel": "Écrit dès 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ap53w27",
             "period": {
               "from": null,
               "to": null,
@@ -186,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a3qjjjv",
             "period": {
               "from": 1500,
               "to": 1800,
@@ -207,6 +209,7 @@
             ]
           },
           {
+            "accountId": "a1s7hjo",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -230,6 +233,7 @@
             ]
           },
           {
+            "accountId": "al44c70",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -252,6 +256,7 @@
             ]
           },
           {
+            "accountId": "adxcgi3",
             "period": {
               "from": 2004,
               "to": 2004,

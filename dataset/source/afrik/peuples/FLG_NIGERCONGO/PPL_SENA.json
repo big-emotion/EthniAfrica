@@ -301,6 +301,7 @@
         "periodLabel": "Écrit pour la langue dès 1856 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axzz1xh",
             "period": {
               "from": null,
               "to": null,
@@ -322,6 +323,7 @@
             ]
           },
           {
+            "accountId": "ac2legx",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -353,6 +355,7 @@
             ]
           },
           {
+            "accountId": "abiuubn",
             "period": {
               "from": 1901,
               "to": 1917,
@@ -374,6 +377,7 @@
             ]
           },
           {
+            "accountId": "a42dldf",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -395,6 +399,7 @@
             ]
           },
           {
+            "accountId": "a8ajn94",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -416,6 +421,7 @@
             ]
           },
           {
+            "accountId": "apsoos0",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -443,6 +449,7 @@
             ]
           },
           {
+            "accountId": "a7i325c",
             "period": {
               "from": 1842,
               "to": 1856,
@@ -475,6 +482,7 @@
             ]
           },
           {
+            "accountId": "a6prf1n",
             "period": {
               "from": 1531,
               "to": 1531,
@@ -508,6 +516,7 @@
         "periodLabel": "Écrit dès 1856",
         "accounts": [
           {
+            "accountId": "a6ale8m",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -530,6 +539,7 @@
             ]
           },
           {
+            "accountId": "a8u6fj4",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -558,6 +568,7 @@
             ]
           },
           {
+            "accountId": "amejre3",
             "period": {
               "from": null,
               "to": 1856,
@@ -597,6 +608,7 @@
         "periodLabel": "Écrit en 1850 et en 1856",
         "accounts": [
           {
+            "accountId": "aapr8yg",
             "period": {
               "from": null,
               "to": 1850,
@@ -629,6 +641,7 @@
             ]
           },
           {
+            "accountId": "afo1sfa",
             "period": {
               "from": 1856,
               "to": 1856,

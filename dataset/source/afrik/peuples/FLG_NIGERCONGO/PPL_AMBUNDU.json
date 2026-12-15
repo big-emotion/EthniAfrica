@@ -183,6 +183,7 @@
         "periodLabel": "Écrit dès 1514 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atmtmpi",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -204,6 +205,7 @@
             ]
           },
           {
+            "accountId": "ad2e38j",
             "period": {
               "from": 1575,
               "to": 1576,
@@ -235,6 +237,7 @@
             ]
           },
           {
+            "accountId": "a8ko56t",
             "period": {
               "from": 1514,
               "to": 1514,
@@ -264,6 +267,7 @@
             ]
           },
           {
+            "accountId": "a7hl1pq",
             "period": {
               "from": 1490,
               "to": 1510,

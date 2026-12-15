@@ -141,6 +141,7 @@
         "periodLabel": "Écrit depuis 1932 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3pf8ed",
             "period": {
               "from": null,
               "to": null,
@@ -162,6 +163,7 @@
             ]
           },
           {
+            "accountId": "a36e4qy",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -196,6 +198,7 @@
         "periodLabel": "Écrit depuis 1874 ; abandonné pour les Maban",
         "accounts": [
           {
+            "accountId": "a1gkv9e",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -217,6 +220,7 @@
             ]
           },
           {
+            "accountId": "ajsh92f",
             "period": {
               "from": 1869,
               "to": 1874,
@@ -250,6 +254,7 @@
         "periodLabel": "Écrit en 1932",
         "accounts": [
           {
+            "accountId": "a3mbokb",
             "period": {
               "from": 1932,
               "to": 1932,

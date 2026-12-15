@@ -215,6 +215,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "au7fz5x",
             "period": {
               "from": null,
               "to": null,
@@ -237,6 +238,7 @@
             ]
           },
           {
+            "accountId": "aryjq11",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -270,6 +272,7 @@
         "periodLabel": "Depuis la conquête, après 1911",
         "accounts": [
           {
+            "accountId": "a6eeuaf",
             "period": {
               "from": null,
               "to": null,
@@ -301,6 +304,7 @@
             ]
           },
           {
+            "accountId": "ayuyd8y",
             "period": {
               "from": 1911,
               "to": null,
@@ -329,6 +333,7 @@
             ]
           },
           {
+            "accountId": "a9an8in",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -351,6 +356,7 @@
             ]
           },
           {
+            "accountId": "anr33qy",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -399,6 +405,7 @@
         "periodLabel": "Depuis la conquête coloniale",
         "accounts": [
           {
+            "accountId": "aibxwei",
             "period": {
               "from": null,
               "to": null,
@@ -430,6 +437,7 @@
             ]
           },
           {
+            "accountId": "a1z5r26",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -452,6 +460,7 @@
             ]
           },
           {
+            "accountId": "a3yh9zc",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -500,6 +509,7 @@
         "periodLabel": "En usage aujourd'hui au Liberia",
         "accounts": [
           {
+            "accountId": "a9ip018",
             "period": {
               "from": null,
               "to": null,
@@ -531,6 +541,7 @@
             ]
           },
           {
+            "accountId": "awwdjzq",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -553,6 +564,7 @@
             ]
           },
           {
+            "accountId": "atzu1iq",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -575,6 +587,7 @@
             ]
           },
           {
+            "accountId": "aiwr5b7",
             "period": {
               "from": 1974,
               "to": 1974,

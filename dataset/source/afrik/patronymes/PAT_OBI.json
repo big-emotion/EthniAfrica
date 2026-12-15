@@ -108,6 +108,7 @@
         "periodLabel": "Écrit dès 1832 sous une forme proche, Obie ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "abmpppf",
             "period": {
               "from": null,
               "to": null,
@@ -129,6 +130,7 @@
             ]
           },
           {
+            "accountId": "avbaosb",
             "period": {
               "from": 2003,
               "to": 2006,
@@ -160,6 +162,7 @@
             ]
           },
           {
+            "accountId": "awt7ori",
             "period": {
               "from": 2003,
               "to": 2006,
@@ -191,6 +194,7 @@
             ]
           },
           {
+            "accountId": "ar3j8up",
             "period": {
               "from": 1832,
               "to": 1837,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "aql92kw",
             "period": {
               "from": null,
               "to": null,

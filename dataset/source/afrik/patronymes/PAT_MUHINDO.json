@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1999 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a256sx3",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -112,6 +113,7 @@
             ]
           },
           {
+            "accountId": "a5j3ira",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -133,6 +135,7 @@
             ]
           },
           {
+            "accountId": "ajdpbp8",
             "period": {
               "from": 2022,
               "to": 2022,

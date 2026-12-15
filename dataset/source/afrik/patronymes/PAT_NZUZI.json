@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1910 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqndrad",
             "period": {
               "from": 1977,
               "to": 1977,
@@ -124,6 +125,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "auraf3o",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "ab7x6we",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -169,6 +172,7 @@
             ]
           },
           {
+            "accountId": "a0lz4wy",
             "period": {
               "from": 1977,
               "to": 1977,

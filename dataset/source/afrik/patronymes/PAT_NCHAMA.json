@@ -101,6 +101,7 @@
         "periodLabel": "Écrit Ntsama dès 1913 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "apdudyv",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "a4x7gfh",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "ad6pd8j",
             "period": {
               "from": 1904,
               "to": 1913,
@@ -177,6 +180,7 @@
             ]
           },
           {
+            "accountId": "ag938ho",
             "period": {
               "from": null,
               "to": null,

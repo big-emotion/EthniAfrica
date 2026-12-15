@@ -102,6 +102,7 @@
         "periodLabel": "Écrit dès 1925",
         "accounts": [
           {
+            "accountId": "aar9py4",
             "period": {
               "from": null,
               "to": null,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "a85e0h9",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -157,6 +159,7 @@
         "periodLabel": "Écrit dès 1912",
         "accounts": [
           {
+            "accountId": "a3kfc9w",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -180,6 +183,7 @@
             ]
           },
           {
+            "accountId": "a90azgd",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -212,6 +216,7 @@
         "periodLabel": "Écrit dès 1919",
         "accounts": [
           {
+            "accountId": "asaqnkc",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -247,6 +252,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a6jhuqf",
             "period": {
               "from": 1880,
               "to": 1935,

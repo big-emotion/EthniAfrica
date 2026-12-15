@@ -116,6 +116,7 @@
         "periodLabel": "Écrit Kerewe dès 1860 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab1pml7",
             "period": {
               "from": null,
               "to": null,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "a8i7utm",
             "period": {
               "from": 1860,
               "to": 1860,
@@ -171,6 +173,7 @@
         "periodLabel": "Écrit dès 1878 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "am6kvmd",
             "period": {
               "from": 1875,
               "to": 1875,
@@ -193,6 +196,7 @@
             ]
           },
           {
+            "accountId": "atlh5o9",
             "period": {
               "from": 1878,
               "to": 1878,

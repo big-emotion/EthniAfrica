@@ -104,6 +104,7 @@
         "periodLabel": "Écrit Anfari dès 1883 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a43vx5v",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "azbqop9",
             "period": {
               "from": 1883,
               "to": 1883,
@@ -149,6 +151,7 @@
             ]
           },
           {
+            "accountId": "ablmwhc",
             "period": {
               "from": null,
               "to": null,

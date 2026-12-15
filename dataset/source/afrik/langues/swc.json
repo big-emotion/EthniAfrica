@@ -27,6 +27,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "as2gcwg",
             "period": {
               "from": 2006,
               "to": null,
@@ -49,6 +50,7 @@
             ]
           },
           {
+            "accountId": "a90akue",
             "period": {
               "from": null,
               "to": null,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "afz8sjk",
             "period": {
               "from": 1800,
               "to": 1899,
@@ -101,6 +104,7 @@
         "periodLabel": "Écrit dès 1928",
         "accounts": [
           {
+            "accountId": "ayq3kqf",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -121,6 +125,7 @@
             ]
           },
           {
+            "accountId": "ak48d1s",
             "period": {
               "from": 1949,
               "to": 1949,
@@ -150,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ae2av7n",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -182,6 +188,7 @@
         "periodLabel": "Écrit dès 1949",
         "accounts": [
           {
+            "accountId": "anmxrdy",
             "period": {
               "from": 1954,
               "to": 1954,

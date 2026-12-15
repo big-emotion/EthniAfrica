@@ -133,6 +133,7 @@
         "periodLabel": "Écrit dès 1857, sous une forme proche",
         "accounts": [
           {
+            "accountId": "ak5v3fo",
             "period": {
               "from": null,
               "to": null,
@@ -154,6 +155,7 @@
             ]
           },
           {
+            "accountId": "aakkkr7",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -176,6 +178,7 @@
             ]
           },
           {
+            "accountId": "au9xxsu",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "acygrl5",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -221,6 +225,7 @@
             ]
           },
           {
+            "accountId": "a6vp1ms",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -264,6 +269,7 @@
         "periodLabel": "Écrit dès 1857",
         "accounts": [
           {
+            "accountId": "a5e8gw3",
             "period": {
               "from": 1853,
               "to": 1856,
@@ -286,6 +292,7 @@
             ]
           },
           {
+            "accountId": "a1s8smp",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -309,6 +316,7 @@
             ]
           },
           {
+            "accountId": "ai8bdpq",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -341,6 +349,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ayebpzp",
             "period": {
               "from": 1986,
               "to": 1986,

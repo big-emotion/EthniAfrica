@@ -120,6 +120,7 @@
         "periodLabel": "Écrit depuis 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "advvmn9",
             "period": {
               "from": null,
               "to": null,
@@ -141,6 +142,7 @@
             ]
           },
           {
+            "accountId": "antue78",
             "period": {
               "from": 1857,
               "to": 1860,
@@ -176,6 +178,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aiah01t",
             "period": {
               "from": 1879,
               "to": 1881,
@@ -210,6 +213,7 @@
         "periodLabel": "Écrit depuis 1857",
         "accounts": [
           {
+            "accountId": "a8nft0v",
             "period": {
               "from": 1857,
               "to": 1860,

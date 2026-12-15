@@ -40,6 +40,7 @@
         "periodLabel": "Écrit dès 1931",
         "accounts": [
           {
+            "accountId": "abpjtwq",
             "period": {
               "from": 1985,
               "to": 2016,
@@ -62,6 +63,7 @@
             ]
           },
           {
+            "accountId": "abf36z5",
             "period": {
               "from": 1931,
               "to": 1931,
@@ -96,6 +98,7 @@
         "periodLabel": "Écrit dès 2002",
         "accounts": [
           {
+            "accountId": "acdlbck",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -119,6 +122,7 @@
             ]
           },
           {
+            "accountId": "aniommy",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -161,6 +165,7 @@
         "periodLabel": "Écrit dès 1898",
         "accounts": [
           {
+            "accountId": "ahj081e",
             "period": {
               "from": 1896,
               "to": 1898,
@@ -184,6 +189,7 @@
             ]
           },
           {
+            "accountId": "awdbzy1",
             "period": {
               "from": 1931,
               "to": 1931,

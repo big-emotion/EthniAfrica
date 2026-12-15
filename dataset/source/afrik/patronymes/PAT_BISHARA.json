@@ -113,6 +113,7 @@
         "periodLabel": "Écrit Bichara dès 1810 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0s2wb8",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -134,6 +135,7 @@
             ]
           },
           {
+            "accountId": "a9d50ja",
             "period": {
               "from": 1810,
               "to": 1810,

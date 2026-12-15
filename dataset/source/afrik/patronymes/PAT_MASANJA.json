@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 2022 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a83c8lq",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a7atacm",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -138,6 +140,7 @@
             ]
           },
           {
+            "accountId": "a0ls2qg",
             "period": {
               "from": null,
               "to": null,

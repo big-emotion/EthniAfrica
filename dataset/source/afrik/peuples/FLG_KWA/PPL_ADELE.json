@@ -114,6 +114,7 @@
         "periodLabel": "Écrit dès 1952",
         "accounts": [
           {
+            "accountId": "avbbz7a",
             "period": {
               "from": 1952,
               "to": 1952,
@@ -146,6 +147,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azvkobe",
             "period": {
               "from": null,
               "to": null,
@@ -177,6 +179,7 @@
         "periodLabel": "Écrit dès 1932",
         "accounts": [
           {
+            "accountId": "ayzeepf",
             "period": {
               "from": null,
               "to": null,
@@ -197,6 +200,7 @@
             ]
           },
           {
+            "accountId": "argoaft",
             "period": {
               "from": 1932,
               "to": 1933,

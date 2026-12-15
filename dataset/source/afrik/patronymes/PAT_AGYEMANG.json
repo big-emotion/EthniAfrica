@@ -97,6 +97,7 @@
         "periodLabel": "Forme proche Agyemaṅ dès 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5myr59",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "a74tpud",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -153,6 +155,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a0tdfim",
             "period": {
               "from": 1860,
               "to": 1872,

@@ -143,6 +143,7 @@
         "periodLabel": "Usage contemporain et traditionnel",
         "accounts": [
           {
+            "accountId": "ayn0sot",
             "period": {
               "from": null,
               "to": null,
@@ -181,6 +182,7 @@
             ]
           },
           {
+            "accountId": "ai670hg",
             "period": {
               "from": null,
               "to": null,
@@ -230,6 +232,7 @@
         "periodLabel": "XIXe siècle à aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7snn6f",
             "period": {
               "from": null,
               "to": null,
@@ -259,6 +262,7 @@
             ]
           },
           {
+            "accountId": "an994wx",
             "period": {
               "from": null,
               "to": null,

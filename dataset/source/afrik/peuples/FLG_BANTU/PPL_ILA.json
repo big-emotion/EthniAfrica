@@ -118,6 +118,7 @@
         "periodLabel": "Écrit Ba-ila en 1920 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acwkikc",
             "period": {
               "from": null,
               "to": null,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "am2e0aj",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "al9diim",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -183,6 +186,7 @@
             ]
           },
           {
+            "accountId": "a96eyqa",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -206,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a2c681s",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -250,6 +255,7 @@
         "periodLabel": "Écrit Bashukulompo en 1857 ; en usage en 1920",
         "accounts": [
           {
+            "accountId": "a3lcf34",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -272,6 +278,7 @@
             ]
           },
           {
+            "accountId": "aj4glhz",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -306,6 +313,7 @@
         "periodLabel": "En usage en 1920",
         "accounts": [
           {
+            "accountId": "ajjfor4",
             "period": {
               "from": 1920,
               "to": 1920,

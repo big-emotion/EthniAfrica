@@ -116,6 +116,7 @@
         "usedIn": ["eng"],
         "accounts": [
           {
+            "accountId": "arxa0ry",
             "period": {
               "from": null,
               "to": null,
@@ -137,6 +138,7 @@
             ]
           },
           {
+            "accountId": "ahkt2oy",
             "period": {
               "from": 1897,
               "to": 1897,

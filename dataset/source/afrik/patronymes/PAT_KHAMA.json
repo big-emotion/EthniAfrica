@@ -93,6 +93,7 @@
         "periodLabel": "Écrit Khame dès 1871",
         "accounts": [
           {
+            "accountId": "ab4nsun",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -125,6 +126,7 @@
             ]
           },
           {
+            "accountId": "ana3u8i",
             "period": {
               "from": 1842,
               "to": 1842,
@@ -146,6 +148,7 @@
             ]
           },
           {
+            "accountId": "af0khtp",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -173,6 +176,7 @@
             ]
           },
           {
+            "accountId": "avojgk2",
             "period": {
               "from": 1871,
               "to": 1871,
@@ -196,6 +200,7 @@
             ]
           },
           {
+            "accountId": "aqznj37",
             "period": {
               "from": null,
               "to": null,

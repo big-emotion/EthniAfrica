@@ -120,6 +120,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aadr1q8",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -142,6 +143,7 @@
             ]
           },
           {
+            "accountId": "a85nhbu",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -176,6 +178,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aejop3f",
             "period": {
               "from": 1925,
               "to": 1925,
@@ -210,6 +213,7 @@
         "periodLabel": "Écrit Wafiomi dès 1894",
         "accounts": [
           {
+            "accountId": "a328hqs",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -232,6 +236,7 @@
             ]
           },
           {
+            "accountId": "apuog5l",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -266,6 +271,7 @@
         "periodLabel": "Écrit Wambulu dès 1894 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a617aqz",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -288,6 +294,7 @@
             ]
           },
           {
+            "accountId": "ar2fiqw",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -322,6 +329,7 @@
         "periodLabel": "Rapporté en 1952 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amjm16z",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -344,6 +352,7 @@
             ]
           },
           {
+            "accountId": "ay0ly45",
             "period": {
               "from": 1952,
               "to": 1952,

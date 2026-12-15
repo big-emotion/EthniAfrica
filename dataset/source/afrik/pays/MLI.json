@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le XIe siècle ; nom de l'État depuis 1960",
         "accounts": [
           {
+            "accountId": "arl8drh",
             "period": {
               "from": 1960,
               "to": null,
@@ -40,6 +41,7 @@
             ]
           },
           {
+            "accountId": "al1a08w",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "awtohlo",
             "period": {
               "from": 1959,
               "to": 1960,
@@ -90,6 +93,7 @@
             ]
           },
           {
+            "accountId": "a88j1jb",
             "period": {
               "from": 1375,
               "to": 1375,
@@ -110,6 +114,7 @@
             ]
           },
           {
+            "accountId": "ao30zwx",
             "period": {
               "from": 1352,
               "to": 1352,
@@ -130,6 +135,7 @@
             ]
           },
           {
+            "accountId": "ak5onsg",
             "period": {
               "from": 1339,
               "to": 1339,
@@ -152,6 +158,7 @@
             ]
           },
           {
+            "accountId": "akqyc5k",
             "period": {
               "from": 1100,
               "to": 1199,
@@ -174,6 +181,7 @@
             ]
           },
           {
+            "accountId": "ay4f5fo",
             "period": {
               "from": 1000,
               "to": 1099,
@@ -197,6 +205,7 @@
             ]
           },
           {
+            "accountId": "an04plo",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -225,6 +234,7 @@
             ]
           },
           {
+            "accountId": "auwtun6",
             "period": {
               "from": null,
               "to": null,
@@ -255,6 +265,7 @@
             ]
           },
           {
+            "accountId": "avenyv0",
             "period": {
               "from": null,
               "to": null,
@@ -294,6 +305,7 @@
             ]
           },
           {
+            "accountId": "axey45p",
             "period": {
               "from": null,
               "to": null,
@@ -325,6 +337,7 @@
         "periodLabel": "Jusqu'au 22 septembre 1960",
         "accounts": [
           {
+            "accountId": "ahhbtso",
             "period": {
               "from": null,
               "to": 1960,
@@ -354,6 +367,7 @@
         "periodLabel": "Nom de la colonie en 1912",
         "accounts": [
           {
+            "accountId": "a078ecr",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -392,6 +406,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "ao1kmtx",
             "period": {
               "from": null,
               "to": 1960,

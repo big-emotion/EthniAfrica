@@ -143,6 +143,7 @@
         "periodLabel": "Nommé dès le XIVe siècle ; écrit ainsi dès 2019",
         "accounts": [
           {
+            "accountId": "ahxofue",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -165,6 +166,7 @@
             ]
           },
           {
+            "accountId": "at0pgvb",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -187,6 +189,7 @@
             ]
           },
           {
+            "accountId": "ahsz5q3",
             "period": {
               "from": 955,
               "to": 955,
@@ -208,6 +211,7 @@
             ]
           },
           {
+            "accountId": "ad2s32f",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -230,6 +234,7 @@
             ]
           },
           {
+            "accountId": "a81weii",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -252,6 +257,7 @@
             ]
           },
           {
+            "accountId": "a0q3p9e",
             "period": {
               "from": 1300,
               "to": 1399,
@@ -274,6 +280,7 @@
             ]
           },
           {
+            "accountId": "a2rxerc",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -303,6 +310,7 @@
             ]
           },
           {
+            "accountId": "aqeg2rv",
             "period": {
               "from": null,
               "to": null,
@@ -324,6 +332,7 @@
             ]
           },
           {
+            "accountId": "aim642q",
             "period": {
               "from": null,
               "to": null,
@@ -345,6 +354,7 @@
             ]
           },
           {
+            "accountId": "aebxxi8",
             "period": {
               "from": null,
               "to": null,
@@ -386,6 +396,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a7dhgaz",
             "period": {
               "from": 2001,
               "to": 2001,
@@ -407,6 +418,7 @@
             ]
           },
           {
+            "accountId": "an2kr1i",
             "period": {
               "from": 1300,
               "to": 1399,

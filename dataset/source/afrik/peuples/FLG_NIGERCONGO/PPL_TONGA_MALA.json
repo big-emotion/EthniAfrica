@@ -17,6 +17,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "agkob6a",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "a9ivlc1",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "aq708vg",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -82,6 +85,7 @@
             ]
           },
           {
+            "accountId": "a8y67hs",
             "period": {
               "from": null,
               "to": null,

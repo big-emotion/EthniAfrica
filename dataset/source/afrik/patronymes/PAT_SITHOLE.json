@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1929 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag428f4",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +125,7 @@
             ]
           },
           {
+            "accountId": "adlrax9",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "axcqhez",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -166,6 +169,7 @@
             ]
           },
           {
+            "accountId": "a4p9l1w",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -195,6 +199,7 @@
             ]
           },
           {
+            "accountId": "ap40ge5",
             "period": {
               "from": null,
               "to": null,
@@ -216,6 +221,7 @@
             ]
           },
           {
+            "accountId": "awsl8wk",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -238,6 +244,7 @@
             ]
           },
           {
+            "accountId": "ai9qm84",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -272,6 +279,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "afbkw7l",
             "period": {
               "from": 1929,
               "to": 1929,

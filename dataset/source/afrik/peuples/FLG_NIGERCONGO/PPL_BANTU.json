@@ -332,6 +332,7 @@
         "periodLabel": "Écrit depuis 1858",
         "accounts": [
           {
+            "accountId": "akxsm71",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -354,6 +355,7 @@
             ]
           },
           {
+            "accountId": "aj3kvcy",
             "period": {
               "from": 1960,
               "to": 1977,
@@ -375,6 +377,7 @@
             ]
           },
           {
+            "accountId": "akkkwf7",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -398,6 +401,7 @@
             ]
           },
           {
+            "accountId": "as73z1b",
             "period": {
               "from": 1940,
               "to": 1949,
@@ -419,6 +423,7 @@
             ]
           },
           {
+            "accountId": "a0opfbz",
             "period": {
               "from": 1935,
               "to": 1935,
@@ -442,6 +447,7 @@
             ]
           },
           {
+            "accountId": "ag9zjof",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -465,6 +471,7 @@
             ]
           },
           {
+            "accountId": "a4mpdux",
             "period": {
               "from": null,
               "to": null,

@@ -140,6 +140,7 @@
         "periodLabel": "Écrit Dṣā́rāwa en 1854 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azghb6a",
             "period": {
               "from": null,
               "to": null,
@@ -161,6 +162,7 @@
             ]
           },
           {
+            "accountId": "a5s0it8",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -183,6 +185,7 @@
             ]
           },
           {
+            "accountId": "aa8zfhh",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -205,6 +208,7 @@
             ]
           },
           {
+            "accountId": "a1mvc12",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -227,6 +231,7 @@
             ]
           },
           {
+            "accountId": "a1svkju",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -271,6 +276,7 @@
         "periodLabel": "Relevé en 1854",
         "accounts": [
           {
+            "accountId": "a6lhykl",
             "period": {
               "from": 1854,
               "to": 1854,

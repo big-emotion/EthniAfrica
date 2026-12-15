@@ -16,6 +16,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ahj69h8",
             "period": {
               "from": null,
               "to": null,
@@ -48,6 +49,7 @@
         "periodLabel": "Écrit dès 1799 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amp3c2a",
             "period": {
               "from": null,
               "to": null,
@@ -69,6 +71,7 @@
             ]
           },
           {
+            "accountId": "a9mi789",
             "period": {
               "from": 1874,
               "to": 1884,
@@ -100,6 +103,7 @@
             ]
           },
           {
+            "accountId": "af2uhhi",
             "period": {
               "from": null,
               "to": 1874,
@@ -121,6 +125,7 @@
             ]
           },
           {
+            "accountId": "azrr1ky",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -154,6 +159,7 @@
             ]
           },
           {
+            "accountId": "ayr2yjd",
             "period": {
               "from": 1799,
               "to": 1799,

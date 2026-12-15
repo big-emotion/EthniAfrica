@@ -153,6 +153,7 @@
         "periodLabel": "Noté dès 1862 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azhhu9d",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -175,6 +176,7 @@
             ]
           },
           {
+            "accountId": "av1qyw6",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -197,6 +199,7 @@
             ]
           },
           {
+            "accountId": "azy7nap",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -229,6 +232,7 @@
             ]
           },
           {
+            "accountId": "a4zdxvk",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -261,6 +265,7 @@
             ]
           },
           {
+            "accountId": "akhcy40",
             "period": {
               "from": 1862,
               "to": 1862,
@@ -284,6 +289,7 @@
             ]
           },
           {
+            "accountId": "aah99ne",
             "period": {
               "from": null,
               "to": null,
@@ -317,6 +323,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a85wogr",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -351,6 +358,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "alzgs54",
             "period": {
               "from": 1872,
               "to": 1872,
@@ -385,6 +393,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "awpijsg",
             "period": {
               "from": 1864,
               "to": 1864,

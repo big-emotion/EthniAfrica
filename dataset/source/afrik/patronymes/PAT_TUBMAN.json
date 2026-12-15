@@ -105,6 +105,7 @@
         "periodLabel": "Écrit au Liberia dès 1843 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a5i2jp1",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "a7eq1f5",
             "period": {
               "from": null,
               "to": null,
@@ -150,6 +152,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "aisrtu5",
             "period": {
               "from": 1844,
               "to": 1844,
@@ -172,6 +175,7 @@
             ]
           },
           {
+            "accountId": "aqr3eqy",
             "period": {
               "from": 1843,
               "to": 1843,
@@ -195,6 +199,7 @@
             ]
           },
           {
+            "accountId": "akz7qja",
             "period": {
               "from": 1837,
               "to": 1837,

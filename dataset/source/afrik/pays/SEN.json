@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès le XVe siècle, peut-être dès le XIe ; nom de l'État depuis 1960",
         "accounts": [
           {
+            "accountId": "a02fzus",
             "period": {
               "from": 1960,
               "to": null,
@@ -49,6 +50,7 @@
             ]
           },
           {
+            "accountId": "acrcfzs",
             "period": {
               "from": null,
               "to": null,
@@ -88,6 +90,7 @@
             ]
           },
           {
+            "accountId": "abea7m2",
             "period": {
               "from": 1453,
               "to": 1453,
@@ -111,6 +114,7 @@
             ]
           },
           {
+            "accountId": "awtqcxu",
             "period": {
               "from": 1446,
               "to": 1446,
@@ -133,6 +137,7 @@
             ]
           },
           {
+            "accountId": "a9k2xab",
             "period": {
               "from": 1351,
               "to": 1351,
@@ -155,6 +160,7 @@
             ]
           },
           {
+            "accountId": "at30b8s",
             "period": {
               "from": 1000,
               "to": 1099,
@@ -177,6 +183,7 @@
             ]
           },
           {
+            "accountId": "aoti27l",
             "period": {
               "from": null,
               "to": null,
@@ -199,6 +206,7 @@
             ]
           },
           {
+            "accountId": "ap49b0v",
             "period": {
               "from": null,
               "to": null,
@@ -220,6 +228,7 @@
             ]
           },
           {
+            "accountId": "a299303",
             "period": {
               "from": null,
               "to": null,
@@ -249,6 +258,7 @@
             ]
           },
           {
+            "accountId": "a5f6zyg",
             "period": {
               "from": null,
               "to": null,
@@ -269,6 +279,7 @@
             ]
           },
           {
+            "accountId": "arcut7m",
             "period": {
               "from": null,
               "to": null,
@@ -289,6 +300,7 @@
             ]
           },
           {
+            "accountId": "ar3tjke",
             "period": {
               "from": 1853,
               "to": 1853,

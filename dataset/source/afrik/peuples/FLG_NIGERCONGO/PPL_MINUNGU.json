@@ -114,6 +114,7 @@
         "periodLabel": "Écrit Minungo depuis 1875 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amp17lt",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -136,6 +137,7 @@
             ]
           },
           {
+            "accountId": "aawgwua",
             "period": {
               "from": 1875,
               "to": 1875,
@@ -176,6 +178,7 @@
         "periodLabel": "Écrit en 2008",
         "accounts": [
           {
+            "accountId": "azm1zkt",
             "period": {
               "from": 2008,
               "to": 2008,

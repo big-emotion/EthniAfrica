@@ -182,6 +182,7 @@
         "periodLabel": "Écrit depuis 1912 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atkjdqr",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -205,6 +206,7 @@
             "formAsWritten": "Nankanni"
           },
           {
+            "accountId": "aaxcmjn",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -244,6 +246,7 @@
             ]
           },
           {
+            "accountId": "abshgh7",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -266,6 +269,7 @@
             ]
           },
           {
+            "accountId": "awo0ryi",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -307,6 +311,7 @@
         "periodLabel": "Écrit depuis 1920 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anq8oiz",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -330,6 +335,7 @@
             ]
           },
           {
+            "accountId": "a0v4xwd",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -363,6 +369,7 @@
         "periodLabel": "Écrit depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aun9ip2",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -385,6 +392,7 @@
             ]
           },
           {
+            "accountId": "anfnr0n",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -408,6 +416,7 @@
             ]
           },
           {
+            "accountId": "azyrk3c",
             "period": {
               "from": 1912,
               "to": 1912,

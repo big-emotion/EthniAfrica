@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1985 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "alydvmw",
             "period": {
               "from": 1990,
               "to": 1990,
@@ -130,6 +131,7 @@
             ]
           },
           {
+            "accountId": "a89oej1",
             "period": {
               "from": 1985,
               "to": 1985,

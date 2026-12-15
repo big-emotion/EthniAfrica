@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1955",
         "accounts": [
           {
+            "accountId": "a78enas",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "aw9bygg",
             "period": {
               "from": 1955,
               "to": 1955,

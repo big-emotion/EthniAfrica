@@ -150,6 +150,7 @@
         "periodLabel": "Écrit depuis 1858 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aiv79xx",
             "period": {
               "from": 1845,
               "to": 1858,
@@ -173,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a5a6e3k",
             "period": {
               "from": 1833,
               "to": 1833,
@@ -205,6 +207,7 @@
         "periodLabel": "Écrit depuis 1833 ; abandonné",
         "accounts": [
           {
+            "accountId": "aqbr0b9",
             "period": {
               "from": 1845,
               "to": 1858,
@@ -227,6 +230,7 @@
             ]
           },
           {
+            "accountId": "a278qbk",
             "period": {
               "from": 1833,
               "to": 1833,
@@ -250,6 +254,7 @@
             ]
           },
           {
+            "accountId": "ay06cl5",
             "period": {
               "from": 1882,
               "to": 1882,

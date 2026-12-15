@@ -109,6 +109,7 @@
         "periodLabel": "Cité au temps des derniers califes fatimides par Djabarti ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ab884nz",
             "period": {
               "from": null,
               "to": null,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "ab2aef8",
             "period": {
               "from": 1860,
               "to": 2022,
@@ -169,6 +171,7 @@
             ]
           },
           {
+            "accountId": "a37g7fm",
             "period": {
               "from": 1696,
               "to": 1696,
@@ -191,6 +194,7 @@
             ]
           },
           {
+            "accountId": "apo94pz",
             "period": {
               "from": null,
               "to": null,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "ax8xgp8",
             "period": {
               "from": null,
               "to": null,

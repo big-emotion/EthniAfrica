@@ -91,6 +91,7 @@
         "periodLabel": "Écrit vers 400 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aoymmxg",
             "period": {
               "from": null,
               "to": null,
@@ -121,6 +122,7 @@
             ]
           },
           {
+            "accountId": "apg31b7",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -152,6 +154,7 @@
             ]
           },
           {
+            "accountId": "a1hobuk",
             "period": {
               "from": 400,
               "to": 403,
@@ -181,6 +184,7 @@
             "era": "polity"
           },
           {
+            "accountId": "api6dhh",
             "period": {
               "from": 550,
               "to": 799,
@@ -203,6 +207,7 @@
             "era": "polity"
           },
           {
+            "accountId": "ajtfxks",
             "period": {
               "from": null,
               "to": null,
@@ -224,6 +229,7 @@
             "era": "polity"
           },
           {
+            "accountId": "avtap7j",
             "period": {
               "from": 2020,
               "to": 2020,

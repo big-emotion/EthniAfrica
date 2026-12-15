@@ -50,6 +50,7 @@
         "periodLabel": "Écrit dès 1959 ; graphie fixée au début des années 1990",
         "accounts": [
           {
+            "accountId": "abx0whd",
             "period": {
               "from": 2010,
               "to": 2010,
@@ -72,6 +73,7 @@
             ]
           },
           {
+            "accountId": "aqhg5gx",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +126,7 @@
             ]
           },
           {
+            "accountId": "axrhmbg",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -163,6 +166,7 @@
             ]
           },
           {
+            "accountId": "aku2gp0",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -185,6 +189,7 @@
             ]
           },
           {
+            "accountId": "aza3lso",
             "period": {
               "from": 1990,
               "to": 1993,
@@ -237,6 +242,7 @@
             ]
           },
           {
+            "accountId": "a1iz5pa",
             "period": {
               "from": null,
               "to": null,
@@ -279,6 +285,7 @@
         "periodLabel": "Écrit dès 1906",
         "accounts": [
           {
+            "accountId": "akphixl",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -299,6 +306,7 @@
             ]
           },
           {
+            "accountId": "a0durgv",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -320,6 +328,7 @@
             ]
           },
           {
+            "accountId": "ajyvoz9",
             "period": {
               "from": 1906,
               "to": 1906,
@@ -342,6 +351,7 @@
             ]
           },
           {
+            "accountId": "ag04w88",
             "period": {
               "from": 1930,
               "to": 1930,
@@ -364,6 +374,7 @@
             ]
           },
           {
+            "accountId": "asrc02i",
             "period": {
               "from": null,
               "to": 2007,
@@ -385,6 +396,7 @@
             ]
           },
           {
+            "accountId": "aqd8esy",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -407,6 +419,7 @@
             ]
           },
           {
+            "accountId": "a8zivu8",
             "period": {
               "from": null,
               "to": 2023,

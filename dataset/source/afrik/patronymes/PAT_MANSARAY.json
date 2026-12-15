@@ -87,6 +87,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "abwaaa0",
             "period": {
               "from": null,
               "to": null,
@@ -108,6 +109,7 @@
             ]
           },
           {
+            "accountId": "agrzd97",
             "period": {
               "from": 2022,
               "to": 2022,

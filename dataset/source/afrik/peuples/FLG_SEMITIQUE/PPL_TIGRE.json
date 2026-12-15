@@ -158,6 +158,7 @@
         "periodLabel": "Écrit dès 1865 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "af2w3sx",
             "period": {
               "from": null,
               "to": null,
@@ -179,6 +180,7 @@
             ]
           },
           {
+            "accountId": "a8dbcye",
             "period": {
               "from": null,
               "to": null,
@@ -211,6 +213,7 @@
             ]
           },
           {
+            "accountId": "awaof3r",
             "period": {
               "from": 1945,
               "to": 1945,
@@ -232,6 +235,7 @@
             ]
           },
           {
+            "accountId": "avztkxm",
             "period": {
               "from": 1905,
               "to": 1910,
@@ -253,6 +257,7 @@
             ]
           },
           {
+            "accountId": "apke35n",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -273,6 +278,7 @@
             ]
           },
           {
+            "accountId": "ajf7wje",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -301,6 +307,7 @@
             ]
           },
           {
+            "accountId": "aiu2xmq",
             "period": {
               "from": 1865,
               "to": 1865,
@@ -333,6 +340,7 @@
         "periodLabel": "Écrit dès 1865",
         "accounts": [
           {
+            "accountId": "azn1fa6",
             "period": {
               "from": 1945,
               "to": 1945,
@@ -354,6 +362,7 @@
             ]
           },
           {
+            "accountId": "ay47uvn",
             "period": {
               "from": 1865,
               "to": 1865,

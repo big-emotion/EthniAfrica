@@ -109,6 +109,7 @@
         "periodLabel": "Écrit Kyama depuis 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8g5jfa",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "aevrrl0",
             "period": {
               "from": 1700,
               "to": 1799,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "acpms9n",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -187,6 +190,7 @@
         "periodLabel": "Écrit depuis 1892 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ajo0dgu",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -209,6 +213,7 @@
             ]
           },
           {
+            "accountId": "alg666q",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -231,6 +236,7 @@
             ]
           },
           {
+            "accountId": "a41hiuo",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -253,6 +259,7 @@
             ]
           },
           {
+            "accountId": "a2to6oz",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -286,6 +293,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "axawrve",
             "period": {
               "from": null,
               "to": null,

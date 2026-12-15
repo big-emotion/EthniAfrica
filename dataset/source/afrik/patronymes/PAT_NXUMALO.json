@@ -134,6 +134,7 @@
         "periodLabel": "Écrit dès 1905 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa8if0m",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +157,7 @@
             ]
           },
           {
+            "accountId": "atcoopl",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -177,6 +179,7 @@
             ]
           },
           {
+            "accountId": "adcxu2a",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -200,6 +203,7 @@
             "claimStatus": "contested"
           },
           {
+            "accountId": "afnra04",
             "period": {
               "from": 1905,
               "to": 1905,
@@ -229,6 +233,7 @@
             ]
           },
           {
+            "accountId": "a6bbx19",
             "period": {
               "from": null,
               "to": null,
@@ -250,6 +255,7 @@
             ]
           },
           {
+            "accountId": "a47z2mv",
             "period": {
               "from": null,
               "to": null,
@@ -270,6 +276,7 @@
             ]
           },
           {
+            "accountId": "a39nup0",
             "period": {
               "from": null,
               "to": null,

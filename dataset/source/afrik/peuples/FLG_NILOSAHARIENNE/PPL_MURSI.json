@@ -111,6 +111,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1899 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az88po3",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "aaghkza",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -155,6 +157,7 @@
             ]
           },
           {
+            "accountId": "auy7qrd",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -194,6 +197,7 @@
             ]
           },
           {
+            "accountId": "a2d8hy7",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +243,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1899 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ax2iobs",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +266,7 @@
             ]
           },
           {
+            "accountId": "afvr7et",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -283,6 +289,7 @@
             ]
           },
           {
+            "accountId": "a43218l",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -333,6 +340,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1899 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a2t4czj",
             "period": {
               "from": null,
               "to": null,
@@ -355,6 +363,7 @@
             ]
           },
           {
+            "accountId": "a7hry3n",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -377,6 +386,7 @@
             ]
           },
           {
+            "accountId": "asw2yn3",
             "period": {
               "from": 1973,
               "to": 1976,
@@ -409,6 +419,7 @@
             ]
           },
           {
+            "accountId": "azo3lwt",
             "period": {
               "from": 1896,
               "to": 1899,
@@ -438,6 +449,7 @@
             ]
           },
           {
+            "accountId": "ahgtx27",
             "period": {
               "from": 1897,
               "to": 1898,
@@ -471,6 +483,7 @@
         "periodLabel": "Écrit sous une forme proche depuis 1973",
         "accounts": [
           {
+            "accountId": "au85o7e",
             "period": {
               "from": null,
               "to": null,
@@ -493,6 +506,7 @@
             ]
           },
           {
+            "accountId": "auhiz5j",
             "period": {
               "from": 1973,
               "to": 1973,

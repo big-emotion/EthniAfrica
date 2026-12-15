@@ -323,6 +323,7 @@
         "periodLabel": "Écrit depuis 1526",
         "accounts": [
           {
+            "accountId": "a7s8jmh",
             "period": {
               "from": null,
               "to": null,
@@ -354,6 +355,7 @@
             ]
           },
           {
+            "accountId": "auhz0hp",
             "period": {
               "from": 2009,
               "to": 2022,
@@ -386,6 +388,7 @@
             ]
           },
           {
+            "accountId": "a16avgh",
             "period": {
               "from": 1853,
               "to": 1858,
@@ -414,6 +417,7 @@
             ]
           },
           {
+            "accountId": "ac1bbqa",
             "period": {
               "from": 1600,
               "to": 1699,
@@ -451,6 +455,7 @@
             ]
           },
           {
+            "accountId": "ahgnle6",
             "period": {
               "from": 1526,
               "to": 1550,
@@ -500,6 +505,7 @@
             ]
           },
           {
+            "accountId": "avadin7",
             "period": {
               "from": 1000,
               "to": 1099,
@@ -534,6 +540,7 @@
         "periodLabel": "Fin du XIXe et XXe siècle",
         "accounts": [
           {
+            "accountId": "azv42av",
             "period": {
               "from": 1943,
               "to": 1943,
@@ -562,6 +569,7 @@
             ]
           },
           {
+            "accountId": "amd4kvg",
             "period": {
               "from": 1897,
               "to": 1897,
@@ -602,6 +610,7 @@
         "periodLabel": "1854",
         "accounts": [
           {
+            "accountId": "a0977v9",
             "period": {
               "from": 1854,
               "to": 1854,

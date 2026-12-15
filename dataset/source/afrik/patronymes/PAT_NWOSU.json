@@ -112,6 +112,7 @@
         "periodLabel": "Écrit dès 2019 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1gxtsc",
             "period": {
               "from": null,
               "to": null,
@@ -133,6 +134,7 @@
             ]
           },
           {
+            "accountId": "ax4zru2",
             "period": {
               "from": 2003,
               "to": 2006,
@@ -154,6 +156,7 @@
             ]
           },
           {
+            "accountId": "ajgqkph",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -177,6 +180,7 @@
             ]
           },
           {
+            "accountId": "ar9u11p",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -199,6 +203,7 @@
             ]
           },
           {
+            "accountId": "amn3df2",
             "period": {
               "from": null,
               "to": null,

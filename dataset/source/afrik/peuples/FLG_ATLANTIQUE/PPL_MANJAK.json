@@ -131,6 +131,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aco281p",
             "period": {
               "from": null,
               "to": null,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "a8x2wsk",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -185,6 +187,7 @@
         "periodLabel": "Écrit dès 1855 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "azr21hv",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -225,6 +228,7 @@
         "periodLabel": "Écrit dès 1854",
         "accounts": [
           {
+            "accountId": "a3q8nad",
             "period": {
               "from": 1854,
               "to": 1854,

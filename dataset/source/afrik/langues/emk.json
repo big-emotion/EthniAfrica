@@ -42,6 +42,7 @@
         "periodLabel": "Écrit dès 1901 sous une forme proche",
         "accounts": [
           {
+            "accountId": "axnga2m",
             "period": {
               "from": null,
               "to": null,
@@ -63,6 +64,7 @@
             ]
           },
           {
+            "accountId": "ab3p2bg",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -96,6 +98,7 @@
         "periodLabel": "Nom de langue dès 1896",
         "accounts": [
           {
+            "accountId": "adf8jkz",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -117,6 +120,7 @@
             ]
           },
           {
+            "accountId": "au6tzho",
             "period": {
               "from": 1901,
               "to": 1901,

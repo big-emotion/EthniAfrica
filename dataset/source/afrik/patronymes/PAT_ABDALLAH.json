@@ -163,6 +163,7 @@
         "periodLabel": "Employé aujourd'hui",
         "accounts": [
           {
+            "accountId": "asl0rwn",
             "period": {
               "from": null,
               "to": null,
@@ -183,6 +184,7 @@
             ]
           },
           {
+            "accountId": "a34l5yo",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -205,6 +207,7 @@
             ]
           },
           {
+            "accountId": "alerg46",
             "period": {
               "from": null,
               "to": null,
@@ -226,6 +229,7 @@
             ]
           },
           {
+            "accountId": "a20660n",
             "period": {
               "from": null,
               "to": null,
@@ -246,6 +250,7 @@
             ]
           },
           {
+            "accountId": "ap3eex4",
             "period": {
               "from": null,
               "to": null,

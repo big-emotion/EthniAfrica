@@ -184,6 +184,7 @@
         "periodLabel": "Depuis les années 1930",
         "accounts": [
           {
+            "accountId": "akg3srv",
             "period": {
               "from": null,
               "to": null,
@@ -206,6 +207,7 @@
             ]
           },
           {
+            "accountId": "aqixprh",
             "period": {
               "from": 1940,
               "to": null,
@@ -227,6 +229,7 @@
             ]
           },
           {
+            "accountId": "aj9krld",
             "period": {
               "from": 1930,
               "to": 1935,
@@ -249,6 +252,7 @@
             ]
           },
           {
+            "accountId": "anbwn7q",
             "period": {
               "from": 1920,
               "to": 1939,
@@ -270,6 +274,7 @@
             ]
           },
           {
+            "accountId": "azng55h",
             "period": {
               "from": 1850,
               "to": 1850,
@@ -292,6 +297,7 @@
             ]
           },
           {
+            "accountId": "ak6kv3a",
             "period": {
               "from": null,
               "to": null,
@@ -313,6 +319,7 @@
             ]
           },
           {
+            "accountId": "a12grk9",
             "period": {
               "from": null,
               "to": null,
@@ -334,6 +341,7 @@
             ]
           },
           {
+            "accountId": "aphv38o",
             "period": {
               "from": 1940,
               "to": 1949,
@@ -368,6 +376,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a3kewqd",
             "period": {
               "from": null,
               "to": null,
@@ -401,6 +410,7 @@
         "periodLabel": "De 1885 à la fin de la colonisation",
         "accounts": [
           {
+            "accountId": "azjk3jd",
             "period": {
               "from": null,
               "to": null,
@@ -423,6 +433,7 @@
             ]
           },
           {
+            "accountId": "at551lb",
             "period": {
               "from": 1921,
               "to": 1931,
@@ -444,6 +455,7 @@
             ]
           },
           {
+            "accountId": "a4b0pz3",
             "period": {
               "from": 1885,
               "to": 1885,

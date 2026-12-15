@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1979 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azyalts",
             "period": {
               "from": null,
               "to": null,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "a0rfp77",
             "period": {
               "from": 1991,
               "to": 1991,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "af193hl",
             "period": {
               "from": 1977,
               "to": 1979,

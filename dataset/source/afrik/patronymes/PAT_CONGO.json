@@ -114,6 +114,7 @@
         "periodLabel": "Écrit dès 2008 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atthzhi",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -135,6 +136,7 @@
             ]
           },
           {
+            "accountId": "acu8hif",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "a0pn3tv",
             "period": {
               "from": 1973,
               "to": 1973,
@@ -189,6 +192,7 @@
             ]
           },
           {
+            "accountId": "ahqvjsn",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -218,6 +222,7 @@
             ]
           },
           {
+            "accountId": "aedzvnx",
             "period": {
               "from": null,
               "to": null,
@@ -239,6 +244,7 @@
             ]
           },
           {
+            "accountId": "aj6vyls",
             "period": {
               "from": null,
               "to": null,
@@ -272,6 +278,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a5i6lm9",
             "period": {
               "from": 2025,
               "to": 2025,

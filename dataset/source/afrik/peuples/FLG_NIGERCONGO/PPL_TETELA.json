@@ -121,6 +121,7 @@
         "periodLabel": "Écrit depuis 1890 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av5e5kk",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "aavmifn",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -165,6 +167,7 @@
             ]
           },
           {
+            "accountId": "ar0sd7y",
             "period": {
               "from": 1886,
               "to": 1887,
@@ -194,6 +197,7 @@
             ]
           },
           {
+            "accountId": "alid0h4",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -216,6 +220,7 @@
             ]
           },
           {
+            "accountId": "a0lzs3j",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -249,6 +254,7 @@
         "periodLabel": "Noté en 1922",
         "accounts": [
           {
+            "accountId": "agnqrxt",
             "period": {
               "from": 1922,
               "to": 1922,

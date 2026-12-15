@@ -123,6 +123,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aun58in",
             "period": {
               "from": null,
               "to": null,
@@ -156,6 +157,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahopu0f",
             "period": {
               "from": null,
               "to": null,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "apjcf8w",
             "period": {
               "from": 1984,
               "to": 1984,
@@ -199,6 +202,7 @@
             ]
           },
           {
+            "accountId": "aoaxbfs",
             "period": {
               "from": 1967,
               "to": 2012,
@@ -221,6 +225,7 @@
             ]
           },
           {
+            "accountId": "ax4r6v5",
             "period": {
               "from": 1500,
               "to": 1800,
@@ -253,6 +258,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ammoccc",
             "period": {
               "from": 1992,
               "to": null,
@@ -274,6 +280,7 @@
             ]
           },
           {
+            "accountId": "a44ogpt",
             "period": {
               "from": 1500,
               "to": 1800,
@@ -306,6 +313,7 @@
         "periodLabel": "Écrit depuis 1913 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a87uuao",
             "period": {
               "from": null,
               "to": null,
@@ -328,6 +336,7 @@
             ]
           },
           {
+            "accountId": "azbgmgm",
             "period": {
               "from": 1967,
               "to": 2012,
@@ -350,6 +359,7 @@
             ]
           },
           {
+            "accountId": "awqt2bk",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -384,6 +394,7 @@
         "periodLabel": "Employé au XXe siècle",
         "accounts": [
           {
+            "accountId": "a5m819a",
             "period": {
               "from": 1984,
               "to": 1984,

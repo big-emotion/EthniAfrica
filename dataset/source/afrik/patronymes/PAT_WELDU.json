@@ -106,6 +106,7 @@
         "periodLabel": "Écrit Uoldù dès 1894 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ahmryyt",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "a7mnmr1",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -159,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a3l91w4",
             "period": {
               "from": 1894,
               "to": 1894,
@@ -192,6 +195,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "ahpeawe",
             "period": {
               "from": 2022,
               "to": 2022,

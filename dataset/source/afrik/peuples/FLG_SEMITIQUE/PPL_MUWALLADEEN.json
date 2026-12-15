@@ -124,6 +124,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "adwqkt0",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -144,6 +145,7 @@
             ]
           },
           {
+            "accountId": "adu6anu",
             "period": {
               "from": 2014,
               "to": 2014,

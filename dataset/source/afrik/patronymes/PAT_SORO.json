@@ -136,6 +136,7 @@
         "periodLabel": "Écrit dès 1921 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azzmeb2",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "ai01clm",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "a08aqhq",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -212,6 +215,7 @@
             ]
           },
           {
+            "accountId": "ax75xee",
             "period": {
               "from": null,
               "to": null,
@@ -234,6 +238,7 @@
             ]
           },
           {
+            "accountId": "av4fsbi",
             "period": {
               "from": 1921,
               "to": 1922,
@@ -262,6 +267,7 @@
             ]
           },
           {
+            "accountId": "a4gi9ii",
             "period": {
               "from": 1908,
               "to": 1909,
@@ -284,6 +290,7 @@
             ]
           },
           {
+            "accountId": "awjf2k4",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -306,6 +313,7 @@
             ]
           },
           {
+            "accountId": "ajjpa51",
             "period": {
               "from": 1921,
               "to": 1922,
@@ -335,6 +343,7 @@
             ]
           },
           {
+            "accountId": "aerbqr1",
             "period": {
               "from": null,
               "to": null,
@@ -356,6 +365,7 @@
             ]
           },
           {
+            "accountId": "akk7laz",
             "period": {
               "from": null,
               "to": null,
@@ -398,6 +408,7 @@
         "periodLabel": "Écrit dès 2019 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ac3vh4o",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -420,6 +431,7 @@
             ]
           },
           {
+            "accountId": "ah8vsev",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -455,6 +467,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aedlwe2",
             "period": {
               "from": 1921,
               "to": 1922,

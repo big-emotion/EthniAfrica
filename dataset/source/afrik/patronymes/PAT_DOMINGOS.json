@@ -91,6 +91,7 @@
         "periodLabel": "Écrit dès 1057 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "awpahte",
             "period": {
               "from": null,
               "to": null,
@@ -122,6 +123,7 @@
             ]
           },
           {
+            "accountId": "accr9ee",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -143,6 +145,7 @@
             ]
           },
           {
+            "accountId": "a1lzvos",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -164,6 +167,7 @@
             ]
           },
           {
+            "accountId": "aywg2mk",
             "period": {
               "from": 1302,
               "to": 1302,
@@ -184,6 +188,7 @@
             ]
           },
           {
+            "accountId": "a5sgy2n",
             "period": {
               "from": 1057,
               "to": 1057,

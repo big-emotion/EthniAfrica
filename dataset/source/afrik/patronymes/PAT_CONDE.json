@@ -152,6 +152,7 @@
         "periodLabel": "Écrit sous une forme proche dès 1907 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "as4zpoh",
             "period": {
               "from": null,
               "to": null,
@@ -173,6 +174,7 @@
             ]
           },
           {
+            "accountId": "aqtr91j",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -194,6 +196,7 @@
             ]
           },
           {
+            "accountId": "abho84f",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -216,6 +219,7 @@
             ]
           },
           {
+            "accountId": "aowxh35",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -245,6 +249,7 @@
             ]
           },
           {
+            "accountId": "ar69e0p",
             "period": {
               "from": null,
               "to": null,
@@ -275,6 +280,7 @@
             "carrier": "Babou Condé, belentigui de Fadama (Guinée), mort vers 1964"
           },
           {
+            "accountId": "apyxeqv",
             "period": {
               "from": null,
               "to": null,
@@ -295,6 +301,7 @@
             ]
           },
           {
+            "accountId": "afeo8bg",
             "period": {
               "from": null,
               "to": null,
@@ -315,6 +322,7 @@
             ]
           },
           {
+            "accountId": "a89svrw",
             "period": {
               "from": null,
               "to": null,
@@ -335,6 +343,7 @@
             ]
           },
           {
+            "accountId": "admts6b",
             "period": {
               "from": null,
               "to": null,
@@ -374,6 +383,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "am0x545",
             "period": {
               "from": null,
               "to": null,
@@ -405,6 +415,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a8zffvc",
             "period": {
               "from": 1907,
               "to": 1907,

@@ -118,6 +118,7 @@
         "periodLabel": "Écrit el Mansouri dès 1735 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "abffpc6",
             "period": {
               "from": 1985,
               "to": 2022,
@@ -149,6 +150,7 @@
             ]
           },
           {
+            "accountId": "afh5wvr",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -171,6 +173,7 @@
             ]
           },
           {
+            "accountId": "a179s7z",
             "period": {
               "from": 1735,
               "to": 1736,
@@ -211,6 +214,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "angrkpv",
             "period": {
               "from": 2022,
               "to": 2022,

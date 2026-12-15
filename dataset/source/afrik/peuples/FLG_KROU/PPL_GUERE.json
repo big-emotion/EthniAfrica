@@ -17,6 +17,7 @@
         "periodLabel": "Écrit en 1969 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "av0ee3q",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "adsq4u7",
             "period": {
               "from": 1969,
               "to": 1975,
@@ -61,6 +63,7 @@
             ]
           },
           {
+            "accountId": "auwm44e",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -83,6 +86,7 @@
             ]
           },
           {
+            "accountId": "av3tlh9",
             "period": {
               "from": 1997,
               "to": 1997,
@@ -104,6 +108,7 @@
             ]
           },
           {
+            "accountId": "ain3ylf",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -125,6 +130,7 @@
             ]
           },
           {
+            "accountId": "a7u7qev",
             "period": {
               "from": 2002,
               "to": 2011,
@@ -158,6 +164,7 @@
         "periodLabel": "Écrit dès 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aqlqhxr",
             "period": {
               "from": null,
               "to": null,
@@ -180,6 +187,7 @@
             ]
           },
           {
+            "accountId": "alh1xfr",
             "period": {
               "from": null,
               "to": null,
@@ -207,6 +215,7 @@
             ]
           },
           {
+            "accountId": "ahma54p",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -230,6 +239,7 @@
             ]
           },
           {
+            "accountId": "avj8icy",
             "period": {
               "from": 1900,
               "to": 1910,
@@ -252,6 +262,7 @@
             ]
           },
           {
+            "accountId": "ae4vktm",
             "period": {
               "from": 1500,
               "to": 1799,
@@ -284,6 +295,7 @@
             ]
           },
           {
+            "accountId": "aia3qps",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -312,6 +324,7 @@
             ]
           },
           {
+            "accountId": "a0rigkn",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -339,6 +352,7 @@
             ]
           },
           {
+            "accountId": "an9bfx8",
             "period": {
               "from": 2013,
               "to": 2018,
@@ -369,6 +383,7 @@
             ]
           },
           {
+            "accountId": "azb9xy6",
             "period": {
               "from": 1953,
               "to": 1976,
@@ -408,6 +423,7 @@
         "periodLabel": "Rapporté en 2013",
         "accounts": [
           {
+            "accountId": "au5klbk",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -440,6 +456,7 @@
         "periodLabel": "En usage au Liberia",
         "accounts": [
           {
+            "accountId": "aea4qdt",
             "period": {
               "from": null,
               "to": null,
@@ -461,6 +478,7 @@
             ]
           },
           {
+            "accountId": "apjsed4",
             "period": {
               "from": 1500,
               "to": 1599,
@@ -492,6 +510,7 @@
             ]
           },
           {
+            "accountId": "alg3uzo",
             "period": {
               "from": 2003,
               "to": 2003,

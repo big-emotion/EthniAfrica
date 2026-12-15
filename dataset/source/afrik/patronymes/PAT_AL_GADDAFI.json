@@ -160,6 +160,7 @@
         "periodLabel": "Porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a7ad3xa",
             "period": {
               "from": 2024,
               "to": 2024,
@@ -180,6 +181,7 @@
             ]
           },
           {
+            "accountId": "aepcjji",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -201,6 +203,7 @@
             ]
           },
           {
+            "accountId": "awgbdzi",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +235,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a8nyr3w",
             "period": {
               "from": null,
               "to": null,
@@ -264,6 +268,7 @@
         "periodLabel": "Cité dès les années 1790 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ami334x",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -286,6 +291,7 @@
             ]
           },
           {
+            "accountId": "app1j3p",
             "period": {
               "from": 1792,
               "to": null,

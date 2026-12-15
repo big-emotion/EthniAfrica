@@ -118,6 +118,7 @@
         "periodLabel": "Une forme proche est écrite en 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0ycbzm",
             "period": {
               "from": null,
               "to": null,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "aeidk23",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -161,6 +163,7 @@
             ]
           },
           {
+            "accountId": "avkbpmf",
             "period": {
               "from": 1897,
               "to": 1897,

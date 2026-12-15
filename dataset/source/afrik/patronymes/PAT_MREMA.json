@@ -97,6 +97,7 @@
         "periodLabel": "Écrit dès 2020 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "azpwuna",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "a321axj",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -142,6 +144,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "alysun1",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -164,6 +167,7 @@
             ]
           },
           {
+            "accountId": "a6rdg53",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -199,6 +203,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a57sfva",
             "period": {
               "from": 2020,
               "to": 2020,

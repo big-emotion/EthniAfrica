@@ -249,6 +249,7 @@
         "periodLabel": "Écrit depuis 1594 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "acdk1ho",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -271,6 +272,7 @@
             ]
           },
           {
+            "accountId": "apqlt0w",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -293,6 +295,7 @@
             ]
           },
           {
+            "accountId": "aavia80",
             "period": {
               "from": 2009,
               "to": 2009,
@@ -315,6 +318,7 @@
             ]
           },
           {
+            "accountId": "au9uygc",
             "period": {
               "from": 1971,
               "to": 1971,
@@ -343,6 +347,7 @@
             ]
           },
           {
+            "accountId": "azauait",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -371,6 +376,7 @@
             ]
           },
           {
+            "accountId": "abz6wzb",
             "period": {
               "from": 1986,
               "to": 2016,
@@ -403,6 +409,7 @@
             ]
           },
           {
+            "accountId": "a8g9mac",
             "period": {
               "from": null,
               "to": 1500,
@@ -425,6 +432,7 @@
             ]
           },
           {
+            "accountId": "anbf64i",
             "period": {
               "from": 1594,
               "to": 1594,
@@ -465,6 +473,7 @@
         "periodLabel": "Écrit en 1986 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "afgm2e1",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -487,6 +496,7 @@
             ]
           },
           {
+            "accountId": "ahkxl6x",
             "period": {
               "from": 1986,
               "to": 2016,
@@ -509,6 +519,7 @@
             ]
           },
           {
+            "accountId": "alpws95",
             "period": {
               "from": 1986,
               "to": 2016,
@@ -530,6 +541,7 @@
             ]
           },
           {
+            "accountId": "aeczegg",
             "period": {
               "from": 1986,
               "to": 1986,
@@ -569,6 +581,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "az68118",
             "period": {
               "from": null,
               "to": null,
@@ -590,6 +603,7 @@
             ]
           },
           {
+            "accountId": "ar30gpq",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -612,6 +626,7 @@
             ]
           },
           {
+            "accountId": "aeibhfa",
             "period": {
               "from": 2016,
               "to": 2016,

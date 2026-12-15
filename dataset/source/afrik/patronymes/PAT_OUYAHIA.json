@@ -105,6 +105,7 @@
         "periodLabel": "Écrit dès 2013 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3pt7uv",
             "period": {
               "from": null,
               "to": null,
@@ -126,6 +127,7 @@
             ]
           },
           {
+            "accountId": "a8ryma9",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -148,6 +150,7 @@
             ]
           },
           {
+            "accountId": "agl9a4w",
             "period": {
               "from": 1882,
               "to": 1882,
@@ -170,6 +173,7 @@
             ]
           },
           {
+            "accountId": "a2snvgt",
             "period": {
               "from": 1996,
               "to": 1996,
@@ -192,6 +196,7 @@
             ]
           },
           {
+            "accountId": "a3gphyf",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -215,6 +220,7 @@
             ]
           },
           {
+            "accountId": "acknk7s",
             "period": {
               "from": null,
               "to": null,

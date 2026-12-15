@@ -263,6 +263,7 @@
         "periodLabel": "Écrit depuis 1850 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aw39cnq",
             "period": {
               "from": null,
               "to": null,
@@ -284,6 +285,7 @@
             ]
           },
           {
+            "accountId": "altpnag",
             "period": {
               "from": null,
               "to": 1850,
@@ -307,6 +309,7 @@
             ]
           },
           {
+            "accountId": "a72mi1z",
             "period": {
               "from": 1331,
               "to": 1332,
@@ -329,6 +332,7 @@
             ]
           },
           {
+            "accountId": "aouiyiq",
             "period": {
               "from": null,
               "to": 1850,
@@ -351,6 +355,7 @@
             ]
           },
           {
+            "accountId": "aw5jtpb",
             "period": {
               "from": null,
               "to": 1850,
@@ -373,6 +378,7 @@
             ]
           },
           {
+            "accountId": "arucdjw",
             "period": {
               "from": null,
               "to": 1850,

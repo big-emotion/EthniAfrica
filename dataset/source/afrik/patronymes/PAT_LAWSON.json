@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1841 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atsecky",
             "period": {
               "from": 1821,
               "to": null,
@@ -121,6 +122,7 @@
             ]
           },
           {
+            "accountId": "am8wp3r",
             "period": {
               "from": 1841,
               "to": 1877,
@@ -142,6 +144,7 @@
             ]
           },
           {
+            "accountId": "aj8athu",
             "period": {
               "from": null,
               "to": null,
@@ -172,6 +175,7 @@
             ]
           },
           {
+            "accountId": "a7fjtlr",
             "period": {
               "from": null,
               "to": 1799,

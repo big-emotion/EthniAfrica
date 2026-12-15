@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1956 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8i382e",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "axe3g34",
             "period": {
               "from": 1956,
               "to": 1958,
@@ -137,6 +139,7 @@
             ]
           },
           {
+            "accountId": "aoba76q",
             "period": {
               "from": 1956,
               "to": 1956,

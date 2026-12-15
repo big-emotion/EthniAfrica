@@ -121,6 +121,7 @@
         "periodLabel": "Écrit dès 1934 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aup1grd",
             "period": {
               "from": null,
               "to": null,
@@ -152,6 +153,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aqlehus",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -172,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a96ntj0",
             "period": {
               "from": 1510,
               "to": 1515,
@@ -193,6 +196,7 @@
             ]
           },
           {
+            "accountId": "aooh0dt",
             "period": {
               "from": 1934,
               "to": 1934,
@@ -222,6 +226,7 @@
             ]
           },
           {
+            "accountId": "akzfb64",
             "period": {
               "from": 2014,
               "to": 2014,

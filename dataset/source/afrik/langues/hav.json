@@ -32,6 +32,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "aqh2r4c",
             "period": {
               "from": null,
               "to": null,
@@ -63,6 +64,7 @@
             ]
           },
           {
+            "accountId": "amsbdpe",
             "period": {
               "from": 2019,
               "to": 2019,

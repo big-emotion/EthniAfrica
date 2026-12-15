@@ -122,6 +122,7 @@
         "periodLabel": "Écrit Gaiy dès 1858 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a72my13",
             "period": {
               "from": null,
               "to": null,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "aw6wx0e",
             "period": {
               "from": 1994,
               "to": 1994,
@@ -165,6 +167,7 @@
             ]
           },
           {
+            "accountId": "axd0il2",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -187,6 +190,7 @@
             ]
           },
           {
+            "accountId": "al7ph66",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -215,6 +219,7 @@
             ]
           },
           {
+            "accountId": "apsw1pj",
             "period": {
               "from": null,
               "to": null,
@@ -256,6 +261,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2pev9j",
             "period": {
               "from": null,
               "to": null,

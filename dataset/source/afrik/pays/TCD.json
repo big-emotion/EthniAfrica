@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1799 ; nom d'un territoire depuis 1900 et de l'État depuis 1960",
         "accounts": [
           {
+            "accountId": "aho0qc3",
             "period": {
               "from": 1960,
               "to": null,
@@ -50,6 +51,7 @@
             ]
           },
           {
+            "accountId": "ap0ogl6",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -70,6 +72,7 @@
             ]
           },
           {
+            "accountId": "a3ckky5",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -90,6 +93,7 @@
             ]
           },
           {
+            "accountId": "a9soi4k",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -110,6 +114,7 @@
             ]
           },
           {
+            "accountId": "a86rx20",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -132,6 +137,7 @@
             ]
           },
           {
+            "accountId": "at1s3uf",
             "period": {
               "from": 1823,
               "to": 1826,
@@ -154,6 +160,7 @@
             ]
           },
           {
+            "accountId": "alf2zx8",
             "period": {
               "from": 1818,
               "to": 1821,
@@ -176,6 +183,7 @@
             ]
           },
           {
+            "accountId": "a8834l7",
             "period": {
               "from": null,
               "to": 1817,
@@ -198,6 +206,7 @@
             ]
           },
           {
+            "accountId": "aug9lq1",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -221,6 +230,7 @@
             ]
           },
           {
+            "accountId": "a1djzcz",
             "period": {
               "from": 1200,
               "to": 1250,
@@ -243,6 +253,7 @@
             ]
           },
           {
+            "accountId": "aqvb7bg",
             "period": {
               "from": null,
               "to": null,
@@ -283,6 +294,7 @@
             ]
           },
           {
+            "accountId": "a2qzp80",
             "period": {
               "from": 1799,
               "to": 1799,
@@ -305,6 +317,7 @@
             ]
           },
           {
+            "accountId": "amcofb7",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -346,6 +359,7 @@
         "periodLabel": "De 1900 à 1903",
         "accounts": [
           {
+            "accountId": "aa5o8q3",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -366,6 +380,7 @@
             ]
           },
           {
+            "accountId": "ajalrw4",
             "period": {
               "from": 1900,
               "to": 1900,
@@ -397,6 +412,7 @@
         "periodLabel": "De 1915 à 1920, puis de 1946 à 1958",
         "accounts": [
           {
+            "accountId": "acmk679",
             "period": {
               "from": 1946,
               "to": 1958,
@@ -426,6 +442,7 @@
             ]
           },
           {
+            "accountId": "a12ldei",
             "period": {
               "from": 1915,
               "to": 1915,

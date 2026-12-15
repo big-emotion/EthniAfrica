@@ -169,6 +169,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "amujbwi",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -191,6 +192,7 @@
             ]
           },
           {
+            "accountId": "a6d7x47",
             "period": {
               "from": 1972,
               "to": 1972,
@@ -213,6 +215,7 @@
             ]
           },
           {
+            "accountId": "aa481jw",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -234,6 +237,7 @@
             ]
           },
           {
+            "accountId": "a972fjb",
             "period": {
               "from": 1700,
               "to": 1799,

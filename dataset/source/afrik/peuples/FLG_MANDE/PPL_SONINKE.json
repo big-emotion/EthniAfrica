@@ -29,6 +29,7 @@
         "periodLabel": "Écrit dès le début du XVIIe siècle",
         "accounts": [
           {
+            "accountId": "axs5etj",
             "period": {
               "from": null,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "aqa8trl",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -73,6 +75,7 @@
             ]
           },
           {
+            "accountId": "afufkem",
             "period": {
               "from": 1684,
               "to": 1684,
@@ -95,6 +98,7 @@
             ]
           },
           {
+            "accountId": "am50wqz",
             "period": {
               "from": 1615,
               "to": 1615,
@@ -130,6 +134,7 @@
         "periodLabel": "Depuis le XVIIIe siècle au moins",
         "accounts": [
           {
+            "accountId": "atyb4a8",
             "period": {
               "from": null,
               "to": null,
@@ -152,6 +157,7 @@
             ]
           },
           {
+            "accountId": "anray4m",
             "period": {
               "from": 1830,
               "to": 1830,
@@ -174,6 +180,7 @@
             ]
           },
           {
+            "accountId": "acfb0fx",
             "period": {
               "from": 1795,
               "to": 1799,
@@ -208,6 +215,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "avxyfq4",
             "period": {
               "from": null,
               "to": null,
@@ -241,6 +249,7 @@
         "periodLabel": "Usage décrit au XXe siècle",
         "accounts": [
           {
+            "accountId": "ad95y3o",
             "period": {
               "from": null,
               "to": null,

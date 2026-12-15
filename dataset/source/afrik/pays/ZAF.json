@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1812 ; nom de l'État depuis 1910",
         "accounts": [
           {
+            "accountId": "adu2ffd",
             "period": {
               "from": 1996,
               "to": null,
@@ -41,6 +42,7 @@
             ]
           },
           {
+            "accountId": "ai1pn3o",
             "period": {
               "from": 1961,
               "to": 1961,
@@ -72,6 +74,7 @@
             ]
           },
           {
+            "accountId": "arinu8a",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -103,6 +106,7 @@
             ]
           },
           {
+            "accountId": "a7yfqrv",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +128,7 @@
             ]
           },
           {
+            "accountId": "abzqhs6",
             "period": {
               "from": 1818,
               "to": 1818,
@@ -145,6 +150,7 @@
             ]
           },
           {
+            "accountId": "an24yj0",
             "period": {
               "from": 1815,
               "to": 1815,
@@ -167,6 +173,7 @@
             ]
           },
           {
+            "accountId": "a5aq8gv",
             "period": {
               "from": 1812,
               "to": 1812,
@@ -190,6 +197,7 @@
             ]
           },
           {
+            "accountId": "au3egni",
             "period": {
               "from": 1652,
               "to": 1795,
@@ -222,6 +230,7 @@
         "periodLabel": "Du 31 mai 1910 au 31 mai 1961",
         "accounts": [
           {
+            "accountId": "a65upld",
             "period": {
               "from": 1910,
               "to": 1961,
@@ -244,6 +253,7 @@
             ]
           },
           {
+            "accountId": "a10ixst",
             "period": {
               "from": 1909,
               "to": 1909,
@@ -278,6 +288,7 @@
         "periodLabel": "Écrit dès le Ier siècle ; proposé pour l'Afrique du Sud en 1959",
         "accounts": [
           {
+            "accountId": "aeqp1yc",
             "period": {
               "from": null,
               "to": null,
@@ -299,6 +310,7 @@
             ]
           },
           {
+            "accountId": "azx8l90",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -320,6 +332,7 @@
             ]
           },
           {
+            "accountId": "aork9cq",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -340,6 +353,7 @@
             ]
           },
           {
+            "accountId": "ahrw5xc",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -360,6 +374,7 @@
             ]
           },
           {
+            "accountId": "atb24dy",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -379,6 +394,7 @@
             ]
           },
           {
+            "accountId": "az22hqg",
             "period": {
               "from": -100,
               "to": 100,
@@ -410,6 +426,7 @@
             ]
           },
           {
+            "accountId": "arb1d9c",
             "period": {
               "from": null,
               "to": null,
@@ -430,6 +447,7 @@
             ]
           },
           {
+            "accountId": "a8jjun4",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -451,6 +469,7 @@
             ]
           },
           {
+            "accountId": "ad707f5",
             "period": {
               "from": 2016,
               "to": 2016,

@@ -149,6 +149,7 @@
         "periodLabel": "Connu depuis le XVIIIe siècle ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj0uy3k",
             "period": {
               "from": null,
               "to": null,
@@ -170,6 +171,7 @@
             ]
           },
           {
+            "accountId": "auylfks",
             "period": {
               "from": null,
               "to": null,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "a6ls6gp",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +213,7 @@
             ]
           },
           {
+            "accountId": "a3ragog",
             "period": {
               "from": 1700,
               "to": 1750,
@@ -244,6 +248,7 @@
         "periodLabel": "XIXe siècle",
         "accounts": [
           {
+            "accountId": "a8jhwvm",
             "period": {
               "from": 1801,
               "to": 1900,
@@ -264,6 +269,7 @@
             ]
           },
           {
+            "accountId": "a22w89d",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -298,6 +304,7 @@
         "periodLabel": "Depuis le XIVe siècle selon les traditions",
         "accounts": [
           {
+            "accountId": "amvbrkd",
             "period": {
               "from": 1933,
               "to": 1933,
@@ -318,6 +325,7 @@
             ]
           },
           {
+            "accountId": "aktros9",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -340,6 +348,7 @@
             ]
           },
           {
+            "accountId": "a1m8s78",
             "period": {
               "from": 1436,
               "to": 1463,
@@ -361,6 +370,7 @@
             ]
           },
           {
+            "accountId": "a89s70p",
             "period": {
               "from": 1344,
               "to": 1371,

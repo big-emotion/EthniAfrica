@@ -131,6 +131,7 @@
         "periodLabel": "Écrit depuis 1969 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aiysbew",
             "period": {
               "from": null,
               "to": null,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "a08dxvi",
             "period": {
               "from": 1969,
               "to": 1969,
@@ -184,6 +186,7 @@
         "periodLabel": "Écrit en 1869",
         "accounts": [
           {
+            "accountId": "auyh6f5",
             "period": {
               "from": 1869,
               "to": 1869,
@@ -219,6 +222,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "axm7bl4",
             "period": {
               "from": null,
               "to": null,

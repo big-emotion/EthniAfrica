@@ -118,6 +118,7 @@
         "periodLabel": "Une forme proche écrite pour l'an 1099",
         "accounts": [
           {
+            "accountId": "agfku78",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -139,6 +140,7 @@
             ]
           },
           {
+            "accountId": "athqr08",
             "period": {
               "from": 788,
               "to": 988,
@@ -167,6 +169,7 @@
             ]
           },
           {
+            "accountId": "agv6w4f",
             "period": {
               "from": 1099,
               "to": 1154,
@@ -195,6 +198,7 @@
             ]
           },
           {
+            "accountId": "a9m2mev",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -227,6 +231,7 @@
             ]
           },
           {
+            "accountId": "a2p46ji",
             "period": {
               "from": 2016,
               "to": 2018,
@@ -258,6 +263,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a1vznc6",
             "period": {
               "from": 1911,
               "to": 1911,

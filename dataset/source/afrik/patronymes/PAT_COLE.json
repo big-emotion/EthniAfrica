@@ -93,6 +93,7 @@
         "periodLabel": "Écrit en Sierra Leone dès 1854 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ap307wt",
             "period": {
               "from": 2022,
               "to": 2022,
@@ -113,6 +114,7 @@
             ]
           },
           {
+            "accountId": "avex2kg",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -135,6 +137,7 @@
             ]
           },
           {
+            "accountId": "a9tirq5",
             "period": {
               "from": 2023,
               "to": 2023,
@@ -157,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a5vq0qr",
             "period": {
               "from": 1854,
               "to": 1854,
@@ -186,6 +190,7 @@
             ]
           },
           {
+            "accountId": "aynh1qu",
             "period": {
               "from": null,
               "to": null,

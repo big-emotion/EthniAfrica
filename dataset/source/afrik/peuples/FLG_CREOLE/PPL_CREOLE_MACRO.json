@@ -162,6 +162,7 @@
         "periodLabel": "Écrit dès 1590 ; pour l'Afrique dès 1773 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aa2xn5n",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +195,7 @@
             ]
           },
           {
+            "accountId": "a84pbps",
             "period": {
               "from": 1999,
               "to": 1999,
@@ -216,6 +218,7 @@
             ]
           },
           {
+            "accountId": "a0m023f",
             "period": {
               "from": 1998,
               "to": 1998,
@@ -237,6 +240,7 @@
             ]
           },
           {
+            "accountId": "a67ggzz",
             "period": {
               "from": 1945,
               "to": 1960,
@@ -259,6 +263,7 @@
             ]
           },
           {
+            "accountId": "aezj9ld",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -281,6 +286,7 @@
             ]
           },
           {
+            "accountId": "a0n17c7",
             "period": {
               "from": 1773,
               "to": 1773,
@@ -303,6 +309,7 @@
             ]
           },
           {
+            "accountId": "a7th1hr",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -324,6 +331,7 @@
             ]
           },
           {
+            "accountId": "a0eelbr",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -355,6 +363,7 @@
             ]
           },
           {
+            "accountId": "a2143w2",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -376,6 +385,7 @@
             ]
           },
           {
+            "accountId": "aph0nta",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -397,6 +407,7 @@
             ]
           },
           {
+            "accountId": "aes5vtz",
             "period": {
               "from": 1873,
               "to": 1873,
@@ -418,6 +429,7 @@
             ]
           },
           {
+            "accountId": "adaekwa",
             "period": {
               "from": 1590,
               "to": 1590,

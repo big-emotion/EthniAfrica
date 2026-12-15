@@ -130,6 +130,7 @@
         "periodLabel": "Écrit depuis 1933 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "absmfok",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -152,6 +153,7 @@
             ]
           },
           {
+            "accountId": "abkkspb",
             "period": {
               "from": 1933,
               "to": 1934,
@@ -174,6 +176,7 @@
             ]
           },
           {
+            "accountId": "auusy0z",
             "period": {
               "from": 1933,
               "to": 1934,
@@ -203,6 +206,7 @@
             ]
           },
           {
+            "accountId": "awnr8qi",
             "period": {
               "from": 1819,
               "to": 1819,
@@ -235,6 +239,7 @@
             ]
           },
           {
+            "accountId": "awdzygj",
             "period": {
               "from": 1933,
               "to": 1975,

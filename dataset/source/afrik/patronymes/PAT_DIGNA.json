@@ -109,6 +109,7 @@
         "periodLabel": "Écrit dès 1891",
         "accounts": [
           {
+            "accountId": "a6xwsy0",
             "period": {
               "from": 1926,
               "to": 1926,
@@ -131,6 +132,7 @@
             ]
           },
           {
+            "accountId": "afd6ac3",
             "period": {
               "from": 1926,
               "to": 1926,
@@ -153,6 +155,7 @@
             ]
           },
           {
+            "accountId": "ae5sssl",
             "period": {
               "from": 1926,
               "to": 1926,
@@ -175,6 +178,7 @@
             ]
           },
           {
+            "accountId": "a74tzyb",
             "period": {
               "from": 1926,
               "to": 1926,
@@ -197,6 +201,7 @@
             ]
           },
           {
+            "accountId": "ay09uw8",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -218,6 +223,7 @@
             ]
           },
           {
+            "accountId": "agnh1u9",
             "period": {
               "from": 1891,
               "to": 1891,
@@ -250,6 +256,7 @@
             ]
           },
           {
+            "accountId": "a0ruq3t",
             "period": {
               "from": null,
               "to": null,
@@ -271,6 +278,7 @@
             ]
           },
           {
+            "accountId": "aljz2hw",
             "period": {
               "from": null,
               "to": null,
@@ -292,6 +300,7 @@
             ]
           },
           {
+            "accountId": "aq2d8mm",
             "period": {
               "from": null,
               "to": null,
@@ -325,6 +334,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a0fguke",
             "period": {
               "from": 1926,
               "to": 1926,
@@ -346,6 +356,7 @@
             ]
           },
           {
+            "accountId": "aliwbbe",
             "period": {
               "from": 1926,
               "to": 1926,

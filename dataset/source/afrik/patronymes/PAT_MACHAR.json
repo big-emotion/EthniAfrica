@@ -133,6 +133,7 @@
         "periodLabel": "Écrit macar dès 1932 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a3demrz",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -155,6 +156,7 @@
             ]
           },
           {
+            "accountId": "aomncg5",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -178,6 +180,7 @@
             ]
           },
           {
+            "accountId": "asxbf73",
             "period": {
               "from": null,
               "to": null,

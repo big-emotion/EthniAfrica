@@ -122,6 +122,7 @@
         "periodLabel": "Forme proche écrite dès 1935 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aey9ady",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -144,6 +145,7 @@
             ]
           },
           {
+            "accountId": "aet3z5r",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -166,6 +168,7 @@
             ]
           },
           {
+            "accountId": "amwy7j5",
             "period": {
               "from": 1976,
               "to": 2002,
@@ -187,6 +190,7 @@
             ]
           },
           {
+            "accountId": "a0se57l",
             "period": {
               "from": 1935,
               "to": 1935,

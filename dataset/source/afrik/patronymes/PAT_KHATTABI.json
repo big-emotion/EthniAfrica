@@ -125,6 +125,7 @@
         "periodLabel": "Une forme proche écrite en 1911 ; décrit en 1965",
         "accounts": [
           {
+            "accountId": "a8jpa4q",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -147,6 +148,7 @@
             ]
           },
           {
+            "accountId": "ajhcv3p",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -175,6 +177,7 @@
             ]
           },
           {
+            "accountId": "agpzw0l",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -198,6 +201,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "avj7xt2",
             "period": {
               "from": 1965,
               "to": 1965,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "a31dc4c",
             "period": {
               "from": null,
               "to": null,
@@ -251,6 +256,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a2fi19w",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -282,6 +288,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "anrz0nl",
             "period": {
               "from": 1965,
               "to": 1965,

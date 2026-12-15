@@ -219,6 +219,7 @@
         "periodLabel": "Écrit dès 1623",
         "accounts": [
           {
+            "accountId": "azp6txb",
             "period": {
               "from": null,
               "to": null,
@@ -261,6 +262,7 @@
             ]
           },
           {
+            "accountId": "aayls26",
             "period": {
               "from": 1620,
               "to": 1623,
@@ -304,6 +306,7 @@
             ]
           },
           {
+            "accountId": "arnvg55",
             "period": {
               "from": 1200,
               "to": 1299,
@@ -325,6 +328,7 @@
             ]
           },
           {
+            "accountId": "asocj11",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -347,6 +351,7 @@
             ]
           },
           {
+            "accountId": "akd7gmk",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -379,6 +384,7 @@
             ]
           },
           {
+            "accountId": "a4bq6tz",
             "period": {
               "from": 1929,
               "to": 1929,
@@ -414,6 +420,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aev3ar1",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -436,6 +443,7 @@
             ]
           },
           {
+            "accountId": "ag2ewcp",
             "period": {
               "from": 1901,
               "to": 1901,
@@ -475,6 +483,7 @@
         "periodLabel": "Écrit dès le XIe siècle",
         "accounts": [
           {
+            "accountId": "a9tszp7",
             "period": {
               "from": null,
               "to": null,
@@ -517,6 +526,7 @@
             ]
           },
           {
+            "accountId": "awenu0v",
             "period": {
               "from": null,
               "to": null,
@@ -537,6 +547,7 @@
             ]
           },
           {
+            "accountId": "a52vv91",
             "period": {
               "from": 1353,
               "to": 1354,
@@ -558,6 +569,7 @@
             ]
           },
           {
+            "accountId": "agttzw4",
             "period": {
               "from": 1154,
               "to": 1154,
@@ -579,6 +591,7 @@
             ]
           },
           {
+            "accountId": "adm1h8f",
             "period": {
               "from": 1000,
               "to": 1099,
@@ -602,6 +615,7 @@
             ]
           },
           {
+            "accountId": "ajyaf6k",
             "period": {
               "from": 900,
               "to": 999,
@@ -623,6 +637,7 @@
             ]
           },
           {
+            "accountId": "af3481n",
             "period": {
               "from": null,
               "to": 2025,
@@ -645,6 +660,7 @@
             ]
           },
           {
+            "accountId": "aep724e",
             "period": {
               "from": null,
               "to": 2025,
@@ -667,6 +683,7 @@
             ]
           },
           {
+            "accountId": "ajgt3ss",
             "period": {
               "from": null,
               "to": 2025,
@@ -689,6 +706,7 @@
             ]
           },
           {
+            "accountId": "ahokqd3",
             "period": {
               "from": 1984,
               "to": 1984,

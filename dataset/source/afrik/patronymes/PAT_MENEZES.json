@@ -87,6 +87,7 @@
         "periodLabel": "Écrit dès 1434 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a45d6o8",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -108,6 +109,7 @@
             ]
           },
           {
+            "accountId": "akpdlcd",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -129,6 +131,7 @@
             ]
           },
           {
+            "accountId": "aozee1u",
             "period": {
               "from": 1928,
               "to": 1928,
@@ -160,6 +163,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "apzjeat",
             "period": {
               "from": 1434,
               "to": 1434,

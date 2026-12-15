@@ -16,6 +16,7 @@
         "periodLabel": "Depuis 1858",
         "accounts": [
           {
+            "accountId": "an9ihnk",
             "period": {
               "from": null,
               "to": null,
@@ -57,6 +58,7 @@
             ]
           },
           {
+            "accountId": "a9lb7wk",
             "period": {
               "from": 1980,
               "to": 1990,
@@ -89,6 +91,7 @@
             ]
           },
           {
+            "accountId": "ajwaag6",
             "period": {
               "from": 1959,
               "to": 1994,
@@ -120,6 +123,7 @@
             ]
           },
           {
+            "accountId": "ayls57g",
             "period": {
               "from": 1862,
               "to": 1862,
@@ -142,6 +146,7 @@
             ]
           },
           {
+            "accountId": "a6apkm6",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -165,6 +170,7 @@
             ]
           },
           {
+            "accountId": "af2ogpp",
             "period": {
               "from": null,
               "to": 1858,

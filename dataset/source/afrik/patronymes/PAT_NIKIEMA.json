@@ -129,6 +129,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ajwrh51",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "axibej9",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -173,6 +175,7 @@
             ]
           },
           {
+            "accountId": "ala0emc",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -195,6 +198,7 @@
             ]
           },
           {
+            "accountId": "a7pq2ue",
             "period": {
               "from": null,
               "to": null,
@@ -216,6 +220,7 @@
             ]
           },
           {
+            "accountId": "agryi1q",
             "period": {
               "from": null,
               "to": null,
@@ -248,6 +253,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a0cqvu3",
             "period": {
               "from": 2025,
               "to": 2025,

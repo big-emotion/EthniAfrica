@@ -136,6 +136,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ao5kwll",
             "period": {
               "from": null,
               "to": null,
@@ -157,6 +158,7 @@
             ]
           },
           {
+            "accountId": "aa9wmmf",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -179,6 +181,7 @@
             ]
           },
           {
+            "accountId": "a9c1p2i",
             "period": {
               "from": 1993,
               "to": 1993,
@@ -212,6 +215,7 @@
         "periodLabel": "Usage décrit en 1993",
         "accounts": [
           {
+            "accountId": "ax2g382",
             "period": {
               "from": null,
               "to": null,
@@ -243,6 +247,7 @@
         "periodLabel": "Depuis l'époque coloniale",
         "accounts": [
           {
+            "accountId": "ae44uwj",
             "period": {
               "from": null,
               "to": 1968,
@@ -265,6 +270,7 @@
             ]
           },
           {
+            "accountId": "a3odmss",
             "period": {
               "from": 1993,
               "to": 1993,

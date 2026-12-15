@@ -167,6 +167,7 @@
         "periodLabel": "Pour des peuples depuis 2011 au moins",
         "accounts": [
           {
+            "accountId": "amfdare",
             "period": {
               "from": 2011,
               "to": 2011,
@@ -190,6 +191,7 @@
             ]
           },
           {
+            "accountId": "av83w0u",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -212,6 +214,7 @@
             ]
           },
           {
+            "accountId": "a02eo1x",
             "period": {
               "from": 1971,
               "to": 1973,

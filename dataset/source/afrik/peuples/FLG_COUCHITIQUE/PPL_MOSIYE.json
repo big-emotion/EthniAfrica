@@ -132,6 +132,7 @@
         "periodLabel": "Écrit en 2016",
         "accounts": [
           {
+            "accountId": "a9jwzgk",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -155,6 +156,7 @@
             ]
           },
           {
+            "accountId": "a86op8z",
             "period": {
               "from": null,
               "to": null,
@@ -187,6 +189,7 @@
         "periodLabel": "Écrit en 2016",
         "accounts": [
           {
+            "accountId": "aoqjhkj",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -220,6 +223,7 @@
         "periodLabel": "En usage en 2016",
         "accounts": [
           {
+            "accountId": "a5bf4xt",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -242,6 +246,7 @@
             ]
           },
           {
+            "accountId": "agy12p0",
             "period": {
               "from": 2016,
               "to": 2016,

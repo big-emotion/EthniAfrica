@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1958 ; nom de l'État depuis 1960, sauf de 1976 à 1979",
         "accounts": [
           {
+            "accountId": "ajs602n",
             "period": {
               "from": 2023,
               "to": null,
@@ -61,6 +62,7 @@
             ]
           },
           {
+            "accountId": "as24vqh",
             "period": {
               "from": null,
               "to": null,
@@ -93,6 +95,7 @@
             ]
           },
           {
+            "accountId": "a1u2ryd",
             "period": {
               "from": 1979,
               "to": 1979,
@@ -114,6 +117,7 @@
             ]
           },
           {
+            "accountId": "ag0m90o",
             "period": {
               "from": 1960,
               "to": 1960,
@@ -135,6 +139,7 @@
             ]
           },
           {
+            "accountId": "ao26m4n",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -158,6 +163,7 @@
             ]
           },
           {
+            "accountId": "awxdlit",
             "period": {
               "from": null,
               "to": 1960,
@@ -195,6 +201,7 @@
         "periodLabel": "Nom sängö du pays",
         "accounts": [
           {
+            "accountId": "auk0yyz",
             "period": {
               "from": null,
               "to": null,
@@ -227,6 +234,7 @@
             ]
           },
           {
+            "accountId": "aoyxg9k",
             "period": {
               "from": null,
               "to": null,
@@ -257,6 +265,7 @@
             ]
           },
           {
+            "accountId": "aa1ljj8",
             "period": {
               "from": 2016,
               "to": 2016,
@@ -300,6 +309,7 @@
         "periodLabel": "De 1976 à 1979",
         "accounts": [
           {
+            "accountId": "av1i0xy",
             "period": {
               "from": 1976,
               "to": 1979,
@@ -332,6 +342,7 @@
             ]
           },
           {
+            "accountId": "atqsgqb",
             "period": {
               "from": 1976,
               "to": 1976,
@@ -371,6 +382,7 @@
         "periodLabel": "De 1903 à 1958",
         "accounts": [
           {
+            "accountId": "ain0s4b",
             "period": {
               "from": 1903,
               "to": 1958,
@@ -402,6 +414,7 @@
             ]
           },
           {
+            "accountId": "a937xb9",
             "period": {
               "from": null,
               "to": null,
@@ -432,6 +445,7 @@
             ]
           },
           {
+            "accountId": "a1xbhq5",
             "period": {
               "from": null,
               "to": null,
@@ -453,6 +467,7 @@
             ]
           },
           {
+            "accountId": "ae20tdr",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -474,6 +489,7 @@
             ]
           },
           {
+            "accountId": "aud73ra",
             "period": {
               "from": 1903,
               "to": 1903,
@@ -495,6 +511,7 @@
             ]
           },
           {
+            "accountId": "av2u8ya",
             "period": {
               "from": 1894,
               "to": 1894,

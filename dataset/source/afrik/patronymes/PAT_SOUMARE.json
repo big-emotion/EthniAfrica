@@ -106,6 +106,7 @@
         "periodLabel": "Écrit dès 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "an11bxb",
             "period": {
               "from": null,
               "to": null,
@@ -127,6 +128,7 @@
             ]
           },
           {
+            "accountId": "a55hdkh",
             "period": {
               "from": null,
               "to": null,
@@ -158,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a3kj438",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -181,6 +184,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aq2du7a",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -203,6 +207,7 @@
             ]
           },
           {
+            "accountId": "a8im5rj",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -231,6 +236,7 @@
             ]
           },
           {
+            "accountId": "akfpy7c",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -252,6 +258,7 @@
             ]
           },
           {
+            "accountId": "a9gfi9p",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -273,6 +280,7 @@
             ]
           },
           {
+            "accountId": "adj739x",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -294,6 +302,7 @@
             ]
           },
           {
+            "accountId": "agu2eor",
             "period": {
               "from": 1917,
               "to": 1917,
@@ -315,6 +324,7 @@
             ]
           },
           {
+            "accountId": "ahqozzc",
             "period": {
               "from": 1985,
               "to": 1985,

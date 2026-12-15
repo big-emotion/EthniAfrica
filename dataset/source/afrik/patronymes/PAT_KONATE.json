@@ -253,6 +253,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "a5t8tzh",
             "period": {
               "from": null,
               "to": null,
@@ -285,6 +286,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "as6ouse",
             "period": {
               "from": 1652,
               "to": 1655,
@@ -324,6 +326,7 @@
             ]
           },
           {
+            "accountId": "acb43wh",
             "period": {
               "from": 1887,
               "to": 1892,
@@ -346,6 +349,7 @@
             ]
           },
           {
+            "accountId": "apsf9wn",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -367,6 +371,7 @@
             ]
           },
           {
+            "accountId": "aa05ge7",
             "period": {
               "from": null,
               "to": null,
@@ -398,6 +403,7 @@
             "collector": "Djibril Tamsir Niane, qui l'a traduit en français"
           },
           {
+            "accountId": "atbg51h",
             "period": {
               "from": null,
               "to": null,
@@ -421,6 +427,7 @@
             "collection": "not-stated"
           },
           {
+            "accountId": "ap2gdbc",
             "period": {
               "from": null,
               "to": null,
@@ -448,6 +455,7 @@
             ]
           },
           {
+            "accountId": "ak2pauo",
             "period": {
               "from": null,
               "to": null,
@@ -476,6 +484,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "aeidffj",
             "period": {
               "from": null,
               "to": null,
@@ -499,6 +508,7 @@
             "collector": "V. Vydrin et A. Davydov, dont les notes ne disent pas qui l'a raconté ; reproduit par E. A. Bogacheva en 2017"
           },
           {
+            "accountId": "a7ft3z8",
             "period": {
               "from": null,
               "to": null,
@@ -522,6 +532,7 @@
             "collector": "Jan Jansen, Esger Duintjer et Boubacar Tamboura"
           },
           {
+            "accountId": "auz2mzu",
             "period": {
               "from": null,
               "to": null,
@@ -544,6 +555,7 @@
             "collector": "Djibril Tamsir Niane, d'après les écoles de tradition orale du Manding"
           },
           {
+            "accountId": "afqhq18",
             "period": {
               "from": null,
               "to": null,
@@ -567,6 +579,7 @@
             "collector": "Charles Monteil, administrateur colonial, dans un ouvrage de 1924 cité de seconde main"
           },
           {
+            "accountId": "ayvrvz0",
             "period": {
               "from": null,
               "to": null,
@@ -587,6 +600,7 @@
             ]
           },
           {
+            "accountId": "awpj3uu",
             "period": {
               "from": null,
               "to": null,
@@ -607,6 +621,7 @@
             ]
           },
           {
+            "accountId": "a9e31tn",
             "period": {
               "from": null,
               "to": null,
@@ -628,6 +643,7 @@
             ]
           },
           {
+            "accountId": "ams5vj8",
             "period": {
               "from": null,
               "to": null,
@@ -648,6 +664,7 @@
             ]
           },
           {
+            "accountId": "axqer0i",
             "period": {
               "from": null,
               "to": null,
@@ -690,6 +707,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a8p5a2z",
             "period": {
               "from": 1912,
               "to": 1912,

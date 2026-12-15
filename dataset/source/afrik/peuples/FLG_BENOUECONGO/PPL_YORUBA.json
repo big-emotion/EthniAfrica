@@ -191,6 +191,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "afvkzv5",
             "period": {
               "from": null,
               "to": null,
@@ -223,6 +224,7 @@
         "periodLabel": "Période coloniale française, encore en usage au Bénin et au Togo",
         "accounts": [
           {
+            "accountId": "axdcm05",
             "period": {
               "from": null,
               "to": null,

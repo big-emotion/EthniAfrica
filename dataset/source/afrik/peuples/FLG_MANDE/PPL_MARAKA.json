@@ -156,6 +156,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aovayt9",
             "period": {
               "from": null,
               "to": null,
@@ -178,6 +179,7 @@
             ]
           },
           {
+            "accountId": "ajuycw9",
             "period": {
               "from": null,
               "to": null,
@@ -200,6 +202,7 @@
             ]
           },
           {
+            "accountId": "aebktjd",
             "period": {
               "from": null,
               "to": null,
@@ -232,6 +235,7 @@
         "periodLabel": "En usage aujourd'hui au Burkina Faso",
         "accounts": [
           {
+            "accountId": "aeyt2mn",
             "period": {
               "from": null,
               "to": null,
@@ -254,6 +258,7 @@
             ]
           },
           {
+            "accountId": "a33d1x5",
             "period": {
               "from": null,
               "to": null,
@@ -276,6 +281,7 @@
             ]
           },
           {
+            "accountId": "a6cyg82",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -298,6 +304,7 @@
             ]
           },
           {
+            "accountId": "alw5g21",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -320,6 +327,7 @@
             ]
           },
           {
+            "accountId": "a8t7ri7",
             "period": {
               "from": null,
               "to": null,

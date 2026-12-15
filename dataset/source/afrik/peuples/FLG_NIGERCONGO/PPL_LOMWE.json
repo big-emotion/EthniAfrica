@@ -192,6 +192,7 @@
         "periodLabel": "Écrit dès 1892",
         "accounts": [
           {
+            "accountId": "a3p01kb",
             "period": {
               "from": null,
               "to": null,
@@ -223,6 +224,7 @@
             ]
           },
           {
+            "accountId": "ahalmgw",
             "period": {
               "from": null,
               "to": null,
@@ -244,6 +246,7 @@
             ]
           },
           {
+            "accountId": "axkxyg2",
             "period": {
               "from": 1500,
               "to": 1530,
@@ -265,6 +268,7 @@
             ]
           },
           {
+            "accountId": "aagb3ta",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -294,6 +298,7 @@
             ]
           },
           {
+            "accountId": "avykb1y",
             "period": {
               "from": null,
               "to": null,
@@ -321,6 +326,7 @@
             ]
           },
           {
+            "accountId": "alay3ac",
             "period": {
               "from": 1943,
               "to": 1943,
@@ -349,6 +355,7 @@
             ]
           },
           {
+            "accountId": "au5oa3v",
             "period": {
               "from": 1966,
               "to": 1966,
@@ -381,6 +388,7 @@
         "periodLabel": "De la fin du XIXe siècle à 1943",
         "accounts": [
           {
+            "accountId": "al9tvaq",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -410,6 +418,7 @@
             ]
           },
           {
+            "accountId": "a6hnsix",
             "period": {
               "from": 1895,
               "to": 1942,
@@ -431,6 +440,7 @@
             ]
           },
           {
+            "accountId": "ateh673",
             "period": {
               "from": 1895,
               "to": 1943,
@@ -453,6 +463,7 @@
             ]
           },
           {
+            "accountId": "a2f15o0",
             "period": {
               "from": 1915,
               "to": 1942,
@@ -475,6 +486,7 @@
             ]
           },
           {
+            "accountId": "arntuc8",
             "period": {
               "from": 1943,
               "to": 1943,

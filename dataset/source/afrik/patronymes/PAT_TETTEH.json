@@ -114,6 +114,7 @@
         "periodLabel": "Forme proche écrite dès 1858 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "aib99qc",
             "period": {
               "from": null,
               "to": null,
@@ -136,6 +137,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "aem3c8d",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -158,6 +160,7 @@
             ]
           },
           {
+            "accountId": "a3vh7f2",
             "period": {
               "from": 1858,
               "to": 1858,

@@ -101,6 +101,7 @@
         "periodLabel": "Forme proche Amoa dès 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a24626m",
             "period": {
               "from": 1921,
               "to": 1921,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "av3rikc",
             "period": {
               "from": 1868,
               "to": 1868,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "a8fhxd8",
             "period": {
               "from": 1881,
               "to": 1881,

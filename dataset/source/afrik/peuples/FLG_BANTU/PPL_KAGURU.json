@@ -115,6 +115,7 @@
         "periodLabel": "Écrit depuis 1859 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "atpx4k6",
             "period": {
               "from": 1857,
               "to": 1859,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "atp5hn2",
             "period": {
               "from": 1859,
               "to": 1859,
@@ -171,6 +173,7 @@
         "periodLabel": "Écrit en 1859",
         "accounts": [
           {
+            "accountId": "aoov23t",
             "period": {
               "from": 1857,
               "to": 1859,

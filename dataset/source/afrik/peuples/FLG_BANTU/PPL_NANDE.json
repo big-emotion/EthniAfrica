@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès 1936 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aegc5c8",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -39,6 +40,7 @@
             ]
           },
           {
+            "accountId": "ax3jdd9",
             "period": {
               "from": 1800,
               "to": 1830,
@@ -58,6 +60,7 @@
             ]
           },
           {
+            "accountId": "a6rxvfq",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -81,6 +84,7 @@
             ]
           },
           {
+            "accountId": "a11r8fa",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -114,6 +118,7 @@
         "periodLabel": "Écrit dès 1902",
         "accounts": [
           {
+            "accountId": "a967rkl",
             "period": {
               "from": null,
               "to": null,
@@ -135,6 +140,7 @@
             ]
           },
           {
+            "accountId": "agtfysx",
             "period": {
               "from": 1928,
               "to": 1935,
@@ -164,6 +170,7 @@
             ]
           },
           {
+            "accountId": "arsn84q",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -186,6 +193,7 @@
             ]
           },
           {
+            "accountId": "asirmz2",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -209,6 +217,7 @@
             ]
           },
           {
+            "accountId": "addipov",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -241,6 +250,7 @@
             ]
           },
           {
+            "accountId": "aocqjgs",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -263,6 +273,7 @@
             ]
           },
           {
+            "accountId": "abjuiyk",
             "period": {
               "from": 1902,
               "to": 1902,
@@ -297,6 +308,7 @@
         "periodLabel": "Écrit dès 1890",
         "accounts": [
           {
+            "accountId": "aapn0eq",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -319,6 +331,7 @@
             ]
           },
           {
+            "accountId": "aftdwvx",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -341,6 +354,7 @@
             ]
           },
           {
+            "accountId": "aolrvaz",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -363,6 +377,7 @@
             ]
           },
           {
+            "accountId": "a6glij7",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -384,6 +399,7 @@
             ]
           },
           {
+            "accountId": "azhw58o",
             "period": {
               "from": 1890,
               "to": 1890,

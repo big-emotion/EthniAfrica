@@ -117,6 +117,7 @@
         "periodLabel": "Écrit depuis 1858 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "andiqxx",
             "period": {
               "from": null,
               "to": null,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "ab0kvco",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -167,6 +169,7 @@
             ]
           },
           {
+            "accountId": "az0j3v6",
             "period": {
               "from": 1861,
               "to": 1861,

@@ -154,6 +154,7 @@
         "periodLabel": "Rapporté au XIVe siècle",
         "accounts": [
           {
+            "accountId": "an4aewh",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -187,6 +188,7 @@
         "periodLabel": "Écrit dès le Xe siècle",
         "accounts": [
           {
+            "accountId": "auomlqo",
             "period": {
               "from": null,
               "to": null,
@@ -208,6 +210,7 @@
             ]
           },
           {
+            "accountId": "ak5fvo5",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -230,6 +233,7 @@
             ]
           },
           {
+            "accountId": "awrw6dk",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -251,6 +255,7 @@
             ]
           },
           {
+            "accountId": "akhxc0e",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -272,6 +277,7 @@
             ]
           },
           {
+            "accountId": "a4iw4ba",
             "period": {
               "from": 900,
               "to": 999,
@@ -294,6 +300,7 @@
             ]
           },
           {
+            "accountId": "a38k5k5",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -316,6 +323,7 @@
             ]
           },
           {
+            "accountId": "azz8g6s",
             "period": {
               "from": 1332,
               "to": 1406,
@@ -351,6 +359,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a4c4ka3",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -373,6 +382,7 @@
             ]
           },
           {
+            "accountId": "ahnl611",
             "period": {
               "from": 1886,
               "to": 1886,

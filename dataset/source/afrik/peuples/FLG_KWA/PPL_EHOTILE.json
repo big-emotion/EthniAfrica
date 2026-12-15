@@ -110,6 +110,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aes9lum",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -132,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a70r3sx",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -166,6 +168,7 @@
         "periodLabel": "Forme proche écrite dès 1904 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aht7y72",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -198,6 +201,7 @@
             ]
           },
           {
+            "accountId": "a0vsp7y",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -220,6 +224,7 @@
             ]
           },
           {
+            "accountId": "ae5dgw5",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -255,6 +260,7 @@
         "periodLabel": "Écrit dès 1904",
         "accounts": [
           {
+            "accountId": "ax6ox8g",
             "period": {
               "from": 2025,
               "to": 2025,
@@ -277,6 +283,7 @@
             ]
           },
           {
+            "accountId": "akoquyz",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -312,6 +319,7 @@
         "periodLabel": "Écrit dès 1714",
         "accounts": [
           {
+            "accountId": "a2e6cas",
             "period": {
               "from": 1904,
               "to": 1904,
@@ -333,6 +341,7 @@
             ]
           },
           {
+            "accountId": "advlzn1",
             "period": {
               "from": 1714,
               "to": 1714,
@@ -355,6 +364,7 @@
             ]
           },
           {
+            "accountId": "axwuo6b",
             "period": {
               "from": 1714,
               "to": 1714,

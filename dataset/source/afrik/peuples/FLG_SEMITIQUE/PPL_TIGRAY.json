@@ -152,6 +152,7 @@
         "periodLabel": "Usage ancien et contemporain",
         "accounts": [
           {
+            "accountId": "abmfc55",
             "period": {
               "from": null,
               "to": null,
@@ -174,6 +175,7 @@
             ]
           },
           {
+            "accountId": "a05m7ef",
             "period": {
               "from": null,
               "to": null,
@@ -194,6 +196,7 @@
             ]
           },
           {
+            "accountId": "awmp4xw",
             "period": {
               "from": null,
               "to": 1949,
@@ -214,6 +217,7 @@
             ]
           },
           {
+            "accountId": "aefjupm",
             "period": {
               "from": 800,
               "to": 999,
@@ -246,6 +250,7 @@
         "periodLabel": "Écrit dès le XIIIe siècle",
         "accounts": [
           {
+            "accountId": "ath5z64",
             "period": {
               "from": null,
               "to": 1949,
@@ -267,6 +272,7 @@
             ]
           },
           {
+            "accountId": "aku0v0g",
             "period": {
               "from": 1200,
               "to": 1299,

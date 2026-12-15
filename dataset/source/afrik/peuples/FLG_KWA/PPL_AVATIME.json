@@ -118,6 +118,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a209eua",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -140,6 +141,7 @@
             ]
           },
           {
+            "accountId": "aw9kprj",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -172,6 +174,7 @@
             ]
           },
           {
+            "accountId": "azlch4s",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -206,6 +209,7 @@
         "periodLabel": "Écrit dès 1895 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag0vvbj",
             "period": {
               "from": 2015,
               "to": 2015,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "aqzdzf6",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -266,6 +271,7 @@
             ]
           },
           {
+            "accountId": "atjhqva",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -288,6 +294,7 @@
             ]
           },
           {
+            "accountId": "awuqjjl",
             "period": {
               "from": 2012,
               "to": 2012,
@@ -310,6 +317,7 @@
             ]
           },
           {
+            "accountId": "a6wa321",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -332,6 +340,7 @@
             ]
           },
           {
+            "accountId": "afi8pum",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -354,6 +363,7 @@
             ]
           },
           {
+            "accountId": "ae6onxr",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -376,6 +386,7 @@
             ]
           },
           {
+            "accountId": "azj6ekc",
             "period": {
               "from": null,
               "to": null,

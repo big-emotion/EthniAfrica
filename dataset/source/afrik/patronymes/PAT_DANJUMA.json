@@ -117,6 +117,7 @@
         "periodLabel": "Écrit dès 1914 sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ap4f0rm",
             "period": {
               "from": null,
               "to": null,
@@ -138,6 +139,7 @@
             ]
           },
           {
+            "accountId": "abcui5p",
             "period": {
               "from": null,
               "to": null,
@@ -160,6 +162,7 @@
             ]
           },
           {
+            "accountId": "a5h80jk",
             "period": {
               "from": 1914,
               "to": 1914,
@@ -193,6 +196,7 @@
             ]
           },
           {
+            "accountId": "ad9ixui",
             "period": {
               "from": null,
               "to": null,
@@ -223,6 +227,7 @@
             ]
           },
           {
+            "accountId": "a82h8zb",
             "period": {
               "from": null,
               "to": null,

@@ -195,6 +195,7 @@
         "periodLabel": "Forme proche écrite dès 1819",
         "accounts": [
           {
+            "accountId": "a4m6sop",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -227,6 +228,7 @@
             "claimStatus": "established"
           },
           {
+            "accountId": "a3cdo7n",
             "period": {
               "from": null,
               "to": null,
@@ -299,6 +301,7 @@
             ]
           },
           {
+            "accountId": "ac0aard",
             "period": {
               "from": 1975,
               "to": 1975,
@@ -322,6 +325,7 @@
             ]
           },
           {
+            "accountId": "avvu8xf",
             "period": {
               "from": null,
               "to": null,
@@ -344,6 +348,7 @@
             ]
           },
           {
+            "accountId": "a0zoo13",
             "period": {
               "from": 1968,
               "to": 1968,
@@ -376,6 +381,7 @@
             ]
           },
           {
+            "accountId": "ak2jjxg",
             "period": {
               "from": 1819,
               "to": 1819,

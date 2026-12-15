@@ -166,6 +166,7 @@
         "periodLabel": "Écrit depuis 1858 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6ujih1",
             "period": {
               "from": null,
               "to": null,
@@ -188,6 +189,7 @@
             ]
           },
           {
+            "accountId": "arv9yft",
             "period": {
               "from": 1890,
               "to": 1890,
@@ -209,6 +211,7 @@
             ]
           },
           {
+            "accountId": "amll1qx",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -232,6 +235,7 @@
             ]
           },
           {
+            "accountId": "a09ceil",
             "period": {
               "from": null,
               "to": 1600,
@@ -265,6 +269,7 @@
         "periodLabel": "Écrit dès 1705",
         "accounts": [
           {
+            "accountId": "a08ehx3",
             "period": {
               "from": null,
               "to": null,
@@ -287,6 +292,7 @@
             ]
           },
           {
+            "accountId": "as5au0i",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -308,6 +314,7 @@
             ]
           },
           {
+            "accountId": "ai1la94",
             "period": {
               "from": 1705,
               "to": 1705,
@@ -331,6 +338,7 @@
             ]
           },
           {
+            "accountId": "a8k9psz",
             "period": {
               "from": 1863,
               "to": 1863,
@@ -363,6 +371,7 @@
             ]
           },
           {
+            "accountId": "adm2d6x",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -396,6 +405,7 @@
         "periodLabel": "XVIIIe siècle",
         "accounts": [
           {
+            "accountId": "agz2ali",
             "period": {
               "from": 1700,
               "to": 1799,

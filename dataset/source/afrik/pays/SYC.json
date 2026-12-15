@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1756 ; nom de l'État depuis 1976",
         "accounts": [
           {
+            "accountId": "ab9eoy4",
             "period": {
               "from": 1976,
               "to": null,
@@ -60,6 +61,7 @@
             ]
           },
           {
+            "accountId": "awtjv7p",
             "period": {
               "from": null,
               "to": null,
@@ -81,6 +83,7 @@
             ]
           },
           {
+            "accountId": "acl8v82",
             "period": {
               "from": 1836,
               "to": 1836,
@@ -103,6 +106,7 @@
             ]
           },
           {
+            "accountId": "akhowiv",
             "period": {
               "from": 1814,
               "to": 1814,
@@ -125,6 +129,7 @@
             ]
           },
           {
+            "accountId": "ahcvahl",
             "period": {
               "from": 1756,
               "to": 1756,
@@ -161,6 +166,7 @@
             ]
           },
           {
+            "accountId": "ax5ubnd",
             "period": {
               "from": 1756,
               "to": 1756,
@@ -188,6 +194,7 @@
             ]
           },
           {
+            "accountId": "ag1nz8t",
             "period": {
               "from": 1742,
               "to": 1742,
@@ -214,6 +221,7 @@
             ]
           },
           {
+            "accountId": "a57ulbb",
             "period": {
               "from": 1609,
               "to": 1609,
@@ -245,6 +253,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "ak8hlcc",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -276,6 +285,7 @@
         "periodLabel": "Employé au XIXe siècle à côté de Seychelles",
         "accounts": [
           {
+            "accountId": "aoaftz9",
             "period": {
               "from": 1836,
               "to": 1836,
@@ -298,6 +308,7 @@
             ]
           },
           {
+            "accountId": "agkuxi7",
             "period": {
               "from": 1742,
               "to": 1742,
@@ -338,6 +349,7 @@
         "periodLabel": "Jusqu'au 29 juin 1976",
         "accounts": [
           {
+            "accountId": "a8zz8bl",
             "period": {
               "from": null,
               "to": 1976,

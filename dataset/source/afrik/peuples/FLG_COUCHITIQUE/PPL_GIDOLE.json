@@ -130,6 +130,7 @@
         "periodLabel": "Écrit Diraaŝ dès 1981 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akrb1sa",
             "period": {
               "from": null,
               "to": null,
@@ -151,6 +152,7 @@
             ]
           },
           {
+            "accountId": "a2sp0g6",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -185,6 +187,7 @@
         "periodLabel": "Écrit dès 1981 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "akhz4q1",
             "period": {
               "from": 1981,
               "to": 1981,
@@ -219,6 +222,7 @@
         "periodLabel": "Écrit dès 1920",
         "accounts": [
           {
+            "accountId": "ah3kgn9",
             "period": {
               "from": 1920,
               "to": 1920,

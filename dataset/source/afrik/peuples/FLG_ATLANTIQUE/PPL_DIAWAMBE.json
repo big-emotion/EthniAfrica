@@ -143,6 +143,7 @@
         "periodLabel": "Écrit dès 1846 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "afx5itx",
             "period": {
               "from": null,
               "to": null,
@@ -164,6 +165,7 @@
             ]
           },
           {
+            "accountId": "acf94ty",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "a1lw6h6",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -207,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a1df6hm",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -238,6 +242,7 @@
             ]
           },
           {
+            "accountId": "auo8u1v",
             "period": {
               "from": null,
               "to": 1856,
@@ -260,6 +265,7 @@
             ]
           },
           {
+            "accountId": "adcfni9",
             "period": {
               "from": 1843,
               "to": 1846,
@@ -283,6 +289,7 @@
             ]
           },
           {
+            "accountId": "au2aztc",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -305,6 +312,7 @@
             ]
           },
           {
+            "accountId": "audydqg",
             "period": {
               "from": 1856,
               "to": 1856,
@@ -338,6 +346,7 @@
         "periodLabel": "Écrit dès 1932 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amvwk14",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -359,6 +368,7 @@
             ]
           },
           {
+            "accountId": "anhzxeh",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -381,6 +391,7 @@
             ]
           },
           {
+            "accountId": "a15lk8c",
             "period": {
               "from": 1936,
               "to": 1936,
@@ -402,6 +413,7 @@
             ]
           },
           {
+            "accountId": "aa4fbxn",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -425,6 +437,7 @@
             ]
           },
           {
+            "accountId": "axe5hu4",
             "period": {
               "from": null,
               "to": null,
@@ -445,6 +458,7 @@
             ]
           },
           {
+            "accountId": "awh2sim",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -467,6 +481,7 @@
             ]
           },
           {
+            "accountId": "ashun9a",
             "period": {
               "from": 1932,
               "to": 1932,
@@ -489,6 +504,7 @@
             ]
           },
           {
+            "accountId": "ac6tcfq",
             "period": {
               "from": 1940,
               "to": 1940,

@@ -101,6 +101,7 @@
         "periodLabel": "Écrit dès 1988 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "annorn0",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "aw6oue1",
             "period": {
               "from": 1988,
               "to": 1988,

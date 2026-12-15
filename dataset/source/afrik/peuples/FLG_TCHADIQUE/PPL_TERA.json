@@ -146,6 +146,7 @@
         "periodLabel": "Forme proche écrite en 1919 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "arb0glh",
             "period": {
               "from": null,
               "to": null,
@@ -168,6 +169,7 @@
             ]
           },
           {
+            "accountId": "ayv6ouz",
             "period": {
               "from": 2004,
               "to": 2004,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "arcrk7h",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -224,6 +227,7 @@
         "periodLabel": "Écrit depuis 1919 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8c1v20",
             "period": {
               "from": null,
               "to": null,
@@ -246,6 +250,7 @@
             ]
           },
           {
+            "accountId": "atngnvn",
             "period": {
               "from": 1919,
               "to": 1919,
@@ -279,6 +284,7 @@
         "periodLabel": "Écrit en 1919",
         "accounts": [
           {
+            "accountId": "a755196",
             "period": {
               "from": 1919,
               "to": 1919,

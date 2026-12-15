@@ -148,6 +148,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "adp7k5f",
             "period": {
               "from": null,
               "to": null,
@@ -169,6 +170,7 @@
             ]
           },
           {
+            "accountId": "a9al1ya",
             "period": {
               "from": null,
               "to": null,
@@ -190,6 +192,7 @@
             ]
           },
           {
+            "accountId": "a35wo21",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +213,7 @@
             ]
           },
           {
+            "accountId": "ahtk64o",
             "period": {
               "from": 1938,
               "to": 1938,
@@ -237,6 +241,7 @@
             ]
           },
           {
+            "accountId": "aipbp9d",
             "period": {
               "from": 1907,
               "to": 1930,
@@ -269,6 +274,7 @@
         "periodLabel": "Chez les Peuls ; chez les Européens jusqu'aux années 1930",
         "accounts": [
           {
+            "accountId": "ae98a43",
             "period": {
               "from": null,
               "to": null,
@@ -300,6 +306,7 @@
             ]
           },
           {
+            "accountId": "arut4nd",
             "period": {
               "from": null,
               "to": 1930,
@@ -321,6 +328,7 @@
             ]
           },
           {
+            "accountId": "a5yexni",
             "period": {
               "from": 1910,
               "to": 1910,
@@ -341,6 +349,7 @@
             ]
           },
           {
+            "accountId": "a6adqtf",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -370,6 +379,7 @@
             ]
           },
           {
+            "accountId": "a92uenp",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -392,6 +402,7 @@
             ]
           },
           {
+            "accountId": "aeg8fpk",
             "period": {
               "from": null,
               "to": null,

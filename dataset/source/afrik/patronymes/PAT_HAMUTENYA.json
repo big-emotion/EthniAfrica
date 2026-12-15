@@ -101,6 +101,7 @@
         "periodLabel": "Noté dès 1976 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a0oyxls",
             "period": {
               "from": 1995,
               "to": 1995,
@@ -123,6 +124,7 @@
             ]
           },
           {
+            "accountId": "a7z9oy1",
             "period": {
               "from": 2003,
               "to": 2003,
@@ -145,6 +147,7 @@
             ]
           },
           {
+            "accountId": "amqzrlp",
             "period": {
               "from": 1976,
               "to": 1976,

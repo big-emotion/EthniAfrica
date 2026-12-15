@@ -113,6 +113,7 @@
         "periodLabel": "Écrit dès 1741",
         "accounts": [
           {
+            "accountId": "aoy9olz",
             "period": {
               "from": null,
               "to": null,
@@ -134,6 +135,7 @@
             ]
           },
           {
+            "accountId": "allhv7i",
             "period": {
               "from": 1741,
               "to": 1741,
@@ -157,6 +159,7 @@
             ]
           },
           {
+            "accountId": "aqlczie",
             "period": {
               "from": null,
               "to": null,

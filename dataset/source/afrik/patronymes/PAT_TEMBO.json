@@ -89,6 +89,7 @@
         "periodLabel": "Écrit dès 1899 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a6es3r2",
             "period": {
               "from": null,
               "to": null,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "ac5dkzb",
             "period": {
               "from": 1899,
               "to": 1899,

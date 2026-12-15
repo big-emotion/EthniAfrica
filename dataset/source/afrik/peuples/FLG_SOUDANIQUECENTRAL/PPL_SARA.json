@@ -17,6 +17,7 @@
         "periodLabel": "Écrit dès 1857 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "amw9w72",
             "period": {
               "from": null,
               "to": null,
@@ -38,6 +39,7 @@
             ]
           },
           {
+            "accountId": "ad5dzmd",
             "period": {
               "from": 1960,
               "to": null,
@@ -60,6 +62,7 @@
             ]
           },
           {
+            "accountId": "au9qetg",
             "period": {
               "from": 1960,
               "to": null,
@@ -82,6 +85,7 @@
             ]
           },
           {
+            "accountId": "ahk525i",
             "period": {
               "from": null,
               "to": null,
@@ -103,6 +107,7 @@
             ]
           },
           {
+            "accountId": "aq5f86h",
             "period": {
               "from": null,
               "to": null,
@@ -124,6 +129,7 @@
             ]
           },
           {
+            "accountId": "aaxkmjq",
             "period": {
               "from": 1881,
               "to": 1881,
@@ -146,6 +152,7 @@
             ]
           },
           {
+            "accountId": "an9jxuw",
             "period": {
               "from": 1857,
               "to": 1857,
@@ -180,6 +187,7 @@
         "periodLabel": "Époque coloniale et après",
         "accounts": [
           {
+            "accountId": "avx8rzl",
             "period": {
               "from": 1914,
               "to": null,
@@ -201,6 +209,7 @@
             ]
           },
           {
+            "accountId": "aqg4lxb",
             "period": {
               "from": null,
               "to": null,

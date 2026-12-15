@@ -90,6 +90,7 @@
         "periodLabel": "Écrit dès 1950 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aoxvxyl",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -111,6 +112,7 @@
             ]
           },
           {
+            "accountId": "a4rpqzv",
             "period": {
               "from": 1950,
               "to": 1950,

@@ -87,6 +87,7 @@
         "periodLabel": "Écrit dès 2020 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ar7o8tm",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -109,6 +110,7 @@
             ]
           },
           {
+            "accountId": "a45yof3",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -131,6 +133,7 @@
             ]
           },
           {
+            "accountId": "a4dprjw",
             "period": {
               "from": 2018,
               "to": 2018,
@@ -153,6 +156,7 @@
             ]
           },
           {
+            "accountId": "a4jy25m",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -175,6 +179,7 @@
             ]
           },
           {
+            "accountId": "ag6ufp0",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -210,6 +215,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "aecv3eg",
             "period": {
               "from": 2018,
               "to": 2018,

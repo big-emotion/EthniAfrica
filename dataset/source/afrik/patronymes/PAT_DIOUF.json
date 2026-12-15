@@ -98,6 +98,7 @@
         "periodLabel": "Écrit Dhiouf dès 1853 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "atcgfst",
             "period": {
               "from": null,
               "to": null,
@@ -119,6 +120,7 @@
             ]
           },
           {
+            "accountId": "ac8wusp",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -141,6 +143,7 @@
             ]
           },
           {
+            "accountId": "aw9do3j",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -162,6 +165,7 @@
             ]
           },
           {
+            "accountId": "au71n18",
             "period": {
               "from": 1853,
               "to": 1853,

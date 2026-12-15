@@ -27,6 +27,7 @@
         "periodLabel": "Depuis les années 1950",
         "accounts": [
           {
+            "accountId": "a81yd4s",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -49,6 +50,7 @@
             ]
           },
           {
+            "accountId": "aj8av5i",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -71,6 +73,7 @@
             ]
           },
           {
+            "accountId": "aysx8uq",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -93,6 +96,7 @@
             ]
           },
           {
+            "accountId": "arl1za6",
             "period": {
               "from": 1955,
               "to": 1955,
@@ -131,6 +135,7 @@
         "periodLabel": "Années 1980",
         "accounts": [
           {
+            "accountId": "av688d3",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -163,6 +168,7 @@
         "periodLabel": "De la fin du XIXe siècle aux années 1970",
         "accounts": [
           {
+            "accountId": "anczeq1",
             "period": {
               "from": 1988,
               "to": 1988,
@@ -184,6 +190,7 @@
             ]
           },
           {
+            "accountId": "aqscet6",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -206,6 +213,7 @@
             ]
           },
           {
+            "accountId": "arqawch",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -226,6 +234,7 @@
             ]
           },
           {
+            "accountId": "av3j7fe",
             "period": {
               "from": null,
               "to": null,
@@ -247,6 +256,7 @@
             ]
           },
           {
+            "accountId": "ape1mri",
             "period": {
               "from": 1877,
               "to": 1877,
@@ -280,6 +290,7 @@
         "periodLabel": "De 1855 au milieu du XXe siècle",
         "accounts": [
           {
+            "accountId": "ay1ep9y",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -302,6 +313,7 @@
             ]
           },
           {
+            "accountId": "ax6yomy",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -324,6 +336,7 @@
             ]
           },
           {
+            "accountId": "ao5858l",
             "period": {
               "from": 1924,
               "to": 1924,
@@ -345,6 +358,7 @@
             ]
           },
           {
+            "accountId": "apjun6q",
             "period": {
               "from": 1880,
               "to": 1880,
@@ -366,6 +380,7 @@
             ]
           },
           {
+            "accountId": "arb4bk2",
             "period": {
               "from": 1855,
               "to": 1855,
@@ -404,6 +419,7 @@
             ]
           },
           {
+            "accountId": "ag2qz1u",
             "period": {
               "from": null,
               "to": 1855,

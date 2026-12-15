@@ -180,6 +180,7 @@
         "periodLabel": "Pour des peuples depuis 1980 au moins ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "al0zpep",
             "period": {
               "from": 2021,
               "to": 2021,
@@ -201,6 +202,7 @@
             ]
           },
           {
+            "accountId": "atdkq38",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -223,6 +225,7 @@
             ]
           },
           {
+            "accountId": "aas8izp",
             "period": {
               "from": 1980,
               "to": 1980,
@@ -245,6 +248,7 @@
             ]
           },
           {
+            "accountId": "agweb2e",
             "period": {
               "from": 1927,
               "to": 1927,
@@ -267,6 +271,7 @@
             ]
           },
           {
+            "accountId": "a2u5zvs",
             "period": {
               "from": null,
               "to": null,
@@ -297,6 +302,7 @@
         "periodLabel": "Depuis 1912",
         "accounts": [
           {
+            "accountId": "a50jeip",
             "period": {
               "from": 1985,
               "to": 1985,
@@ -319,6 +325,7 @@
             ]
           },
           {
+            "accountId": "ankqr75",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -341,6 +348,7 @@
             ]
           },
           {
+            "accountId": "aeiusjx",
             "period": {
               "from": 1912,
               "to": 1912,
@@ -381,6 +389,7 @@
         "periodLabel": "Écrit dès 2017",
         "accounts": [
           {
+            "accountId": "aibfolu",
             "period": {
               "from": 2020,
               "to": 2020,
@@ -403,6 +412,7 @@
             ]
           },
           {
+            "accountId": "algrqsx",
             "period": {
               "from": null,
               "to": null,
@@ -423,6 +433,7 @@
             ]
           },
           {
+            "accountId": "am0psey",
             "period": {
               "from": 2017,
               "to": 2017,

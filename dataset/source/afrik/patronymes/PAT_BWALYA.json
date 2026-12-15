@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1911, sous une forme proche ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a65j1cb",
             "period": {
               "from": null,
               "to": null,
@@ -114,6 +115,7 @@
             ]
           },
           {
+            "accountId": "aamwsl0",
             "period": {
               "from": 1977,
               "to": 1977,
@@ -135,6 +137,7 @@
             ]
           },
           {
+            "accountId": "av7mt7b",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -158,6 +161,7 @@
             ]
           },
           {
+            "accountId": "ap68csy",
             "period": {
               "from": null,
               "to": null,

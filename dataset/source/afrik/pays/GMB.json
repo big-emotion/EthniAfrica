@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1455 ; nom de l'État depuis 1965",
         "accounts": [
           {
+            "accountId": "aubohjv",
             "period": {
               "from": 1970,
               "to": null,
@@ -51,6 +52,7 @@
             ]
           },
           {
+            "accountId": "ajut7ik",
             "period": {
               "from": 1965,
               "to": null,
@@ -102,6 +104,7 @@
             ]
           },
           {
+            "accountId": "arwfdeo",
             "period": {
               "from": null,
               "to": null,
@@ -133,6 +136,7 @@
             ]
           },
           {
+            "accountId": "amv5lc1",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -163,6 +167,7 @@
             ]
           },
           {
+            "accountId": "alijihi",
             "period": {
               "from": 1505,
               "to": 1508,
@@ -185,6 +190,7 @@
             ]
           },
           {
+            "accountId": "agwwfxr",
             "period": {
               "from": 1455,
               "to": 1455,
@@ -218,6 +224,7 @@
         "periodLabel": "De décembre 2015 à janvier 2017",
         "accounts": [
           {
+            "accountId": "aj8omvj",
             "period": {
               "from": 2017,
               "to": 2017,
@@ -249,6 +256,7 @@
             ]
           },
           {
+            "accountId": "a0i3lwr",
             "period": {
               "from": 2015,
               "to": 2015,

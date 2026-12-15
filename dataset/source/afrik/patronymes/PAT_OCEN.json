@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1923 ; donné aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8r3mtz",
             "period": {
               "from": 2026,
               "to": 2026,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "a25jp2i",
             "period": {
               "from": 2014,
               "to": 2014,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "au1ctmm",
             "period": {
               "from": 1923,
               "to": 1923,
@@ -165,6 +168,7 @@
             ]
           },
           {
+            "accountId": "am8mebd",
             "period": {
               "from": null,
               "to": null,

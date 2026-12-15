@@ -153,6 +153,7 @@
         "periodLabel": "Usage contemporain",
         "accounts": [
           {
+            "accountId": "asdbpm1",
             "period": {
               "from": 1965,
               "to": 1992,
@@ -196,6 +197,7 @@
         "periodLabel": "Époque coloniale allemande",
         "accounts": [
           {
+            "accountId": "avifpma",
             "period": {
               "from": 1913,
               "to": 1913,
@@ -228,6 +230,7 @@
         "periodLabel": "Époque coloniale",
         "accounts": [
           {
+            "accountId": "aly4yi7",
             "period": {
               "from": 1913,
               "to": 1913,

@@ -123,6 +123,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "anyetlg",
             "period": {
               "from": 2007,
               "to": 2007,
@@ -155,6 +156,7 @@
         "periodLabel": "Écrit Moccia dès 1886",
         "accounts": [
           {
+            "accountId": "ap6zgpa",
             "period": {
               "from": 1959,
               "to": 1959,
@@ -185,6 +187,7 @@
             ]
           },
           {
+            "accountId": "aamg7k2",
             "period": {
               "from": 1920,
               "to": 1920,
@@ -207,6 +210,7 @@
             ]
           },
           {
+            "accountId": "a13q6tg",
             "period": {
               "from": null,
               "to": null,
@@ -228,6 +232,7 @@
             ]
           },
           {
+            "accountId": "awqxfxy",
             "period": {
               "from": 1886,
               "to": 1886,

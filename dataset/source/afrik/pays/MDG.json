@@ -19,6 +19,7 @@
         "periodLabel": "Écrit dès 1298 ; nom de l'État depuis 1958",
         "accounts": [
           {
+            "accountId": "auilk56",
             "period": {
               "from": 1992,
               "to": null,
@@ -61,6 +62,7 @@
             ]
           },
           {
+            "accountId": "a95oki2",
             "period": {
               "from": null,
               "to": null,
@@ -83,6 +85,7 @@
             ]
           },
           {
+            "accountId": "av10o84",
             "period": {
               "from": 1896,
               "to": 1896,
@@ -103,6 +106,7 @@
             ]
           },
           {
+            "accountId": "a6rozk0",
             "period": {
               "from": 1298,
               "to": 1298,
@@ -126,6 +130,7 @@
             ]
           },
           {
+            "accountId": "aaqyq7v",
             "period": {
               "from": 670,
               "to": 730,
@@ -158,6 +163,7 @@
             ]
           },
           {
+            "accountId": "awpzvle",
             "period": {
               "from": null,
               "to": null,
@@ -189,6 +195,7 @@
             ]
           },
           {
+            "accountId": "asf569z",
             "period": {
               "from": null,
               "to": null,
@@ -210,6 +217,7 @@
             ]
           },
           {
+            "accountId": "am8y2vj",
             "period": {
               "from": null,
               "to": null,
@@ -231,6 +239,7 @@
             ]
           },
           {
+            "accountId": "ajd9ao9",
             "period": {
               "from": 1613,
               "to": 1613,
@@ -259,6 +268,7 @@
             ]
           },
           {
+            "accountId": "a8gy2ly",
             "period": {
               "from": 1492,
               "to": 1500,
@@ -295,6 +305,7 @@
         "namedBy": null,
         "accounts": [
           {
+            "accountId": "atl9yys",
             "period": {
               "from": null,
               "to": null,
@@ -318,6 +329,7 @@
             ]
           },
           {
+            "accountId": "arl2z0g",
             "period": {
               "from": 1892,
               "to": 1892,
@@ -340,6 +352,7 @@
             ]
           },
           {
+            "accountId": "a7vtbn0",
             "period": {
               "from": 1800,
               "to": 1828,
@@ -378,6 +391,7 @@
         "periodLabel": "De 1958 à 1975",
         "accounts": [
           {
+            "accountId": "ae69cyb",
             "period": {
               "from": 1958,
               "to": 1958,
@@ -401,6 +415,7 @@
             ]
           },
           {
+            "accountId": "arul71p",
             "period": {
               "from": 1960,
               "to": 1975,
@@ -451,6 +466,7 @@
         "periodLabel": "De 1975 à 1992",
         "accounts": [
           {
+            "accountId": "a7hl32q",
             "period": {
               "from": 1975,
               "to": 1992,
@@ -495,6 +511,7 @@
         "periodLabel": "De 1500 au XVIIe siècle",
         "accounts": [
           {
+            "accountId": "au03yfp",
             "period": {
               "from": 1500,
               "to": 1500,
@@ -523,6 +540,7 @@
             ]
           },
           {
+            "accountId": "ampsg11",
             "period": {
               "from": 1576,
               "to": 1576,
@@ -545,6 +563,7 @@
             ]
           },
           {
+            "accountId": "a92uvwh",
             "period": {
               "from": 1515,
               "to": 1627,
@@ -578,6 +597,7 @@
         "periodLabel": "1665",
         "accounts": [
           {
+            "accountId": "apom1pd",
             "period": {
               "from": 1665,
               "to": 1665,
@@ -620,6 +640,7 @@
         "periodLabel": "Début du XVIIe siècle",
         "accounts": [
           {
+            "accountId": "ayd2trd",
             "period": {
               "from": 1603,
               "to": 1613,
@@ -653,6 +674,7 @@
             ]
           },
           {
+            "accountId": "av9tdn8",
             "period": {
               "from": 1613,
               "to": 1613,

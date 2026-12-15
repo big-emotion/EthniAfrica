@@ -122,6 +122,7 @@
         "periodLabel": "Écrit dès 1907 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj9ymfz",
             "period": {
               "from": null,
               "to": null,
@@ -143,6 +144,7 @@
             ]
           },
           {
+            "accountId": "ax7e8y2",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -172,6 +174,7 @@
             ]
           },
           {
+            "accountId": "a2semak",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -193,6 +196,7 @@
             ]
           },
           {
+            "accountId": "ajo861v",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -214,6 +218,7 @@
             ]
           },
           {
+            "accountId": "akf8io4",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -235,6 +240,7 @@
             ]
           },
           {
+            "accountId": "ay84sgq",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -258,6 +264,7 @@
             "claimStatus": "claimed"
           },
           {
+            "accountId": "alhjys0",
             "period": {
               "from": 1907,
               "to": 1907,
@@ -291,6 +298,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a0njgef",
             "period": {
               "from": null,
               "to": null,

@@ -93,6 +93,7 @@
         "periodLabel": "Écrit dès 1911 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4cff27",
             "period": {
               "from": 2019,
               "to": 2020,
@@ -115,6 +116,7 @@
             ]
           },
           {
+            "accountId": "ar7yat6",
             "period": {
               "from": null,
               "to": null,
@@ -136,6 +138,7 @@
             ]
           },
           {
+            "accountId": "asabjt6",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -158,6 +161,7 @@
             ]
           },
           {
+            "accountId": "a18ixhc",
             "period": {
               "from": 1911,
               "to": 1948,
@@ -189,6 +193,7 @@
             ]
           },
           {
+            "accountId": "ahqsysc",
             "period": {
               "from": 1911,
               "to": 1911,
@@ -212,6 +217,7 @@
             ]
           },
           {
+            "accountId": "a3ukohy",
             "period": {
               "from": null,
               "to": null,

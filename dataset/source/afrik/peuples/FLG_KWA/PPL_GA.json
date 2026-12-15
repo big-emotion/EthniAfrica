@@ -133,6 +133,7 @@
         "periodLabel": "Écrit dès 1858",
         "accounts": [
           {
+            "accountId": "agaf2i0",
             "period": {
               "from": null,
               "to": null,
@@ -164,6 +165,7 @@
             ]
           },
           {
+            "accountId": "aa3egoc",
             "period": {
               "from": 1475,
               "to": 1499,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "a7n4n45",
             "period": {
               "from": 1858,
               "to": 1858,
@@ -209,6 +212,7 @@
             ]
           },
           {
+            "accountId": "a8kdhqz",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -230,6 +234,7 @@
             ]
           },
           {
+            "accountId": "ayjijz8",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -263,6 +268,7 @@
         "periodLabel": "Écrit dès 1705",
         "accounts": [
           {
+            "accountId": "aj6a04h",
             "period": {
               "from": 1705,
               "to": 1705,
@@ -286,6 +292,7 @@
             ]
           },
           {
+            "accountId": "aba0jok",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -308,6 +315,7 @@
             ]
           },
           {
+            "accountId": "aoo0t0l",
             "period": {
               "from": 1895,
               "to": 1895,
@@ -341,6 +349,7 @@
         "periodLabel": "Attesté dès le XVIe siècle",
         "accounts": [
           {
+            "accountId": "aov4vrj",
             "period": {
               "from": 1500,
               "to": 1599,
@@ -362,6 +371,7 @@
             ]
           },
           {
+            "accountId": "a7zij26",
             "period": {
               "from": null,
               "to": null,

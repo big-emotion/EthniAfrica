@@ -106,6 +106,7 @@
         "periodLabel": "Écrit depuis 1944 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a4hqquj",
             "period": {
               "from": 2001,
               "to": 2002,
@@ -128,6 +129,7 @@
             ]
           },
           {
+            "accountId": "ahjrzju",
             "period": {
               "from": 2002,
               "to": 2002,
@@ -150,6 +152,7 @@
             ]
           },
           {
+            "accountId": "am3xecs",
             "period": {
               "from": 1944,
               "to": 1944,
@@ -184,6 +187,7 @@
         "periodLabel": "Écrit depuis 1962 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aj8wmpa",
             "period": {
               "from": 2001,
               "to": 2002,
@@ -206,6 +210,7 @@
             ]
           },
           {
+            "accountId": "avst94f",
             "period": {
               "from": 1960,
               "to": 1962,
@@ -240,6 +245,7 @@
         "periodLabel": "Écrit depuis 2000",
         "accounts": [
           {
+            "accountId": "a41llmt",
             "period": {
               "from": 2000,
               "to": 2000,

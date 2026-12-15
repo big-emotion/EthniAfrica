@@ -89,6 +89,7 @@
         "periodLabel": "Forme proche écrite dès 1881 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "axkmpwn",
             "period": {
               "from": null,
               "to": null,
@@ -110,6 +111,7 @@
             ]
           },
           {
+            "accountId": "asjlkdf",
             "period": {
               "from": 2006,
               "to": 2006,
@@ -132,6 +134,7 @@
             ]
           },
           {
+            "accountId": "au2iyit",
             "period": {
               "from": 1881,
               "to": 1881,

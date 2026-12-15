@@ -104,6 +104,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8uf1vp",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -138,6 +139,7 @@
         "periodLabel": "Écrit dès 1898 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8ozde5",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -160,6 +162,7 @@
             ]
           },
           {
+            "accountId": "aag7820",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -182,6 +185,7 @@
             ]
           },
           {
+            "accountId": "a8z17dn",
             "period": {
               "from": 2008,
               "to": 2008,
@@ -204,6 +208,7 @@
             ]
           },
           {
+            "accountId": "a1ygfja",
             "period": {
               "from": 1898,
               "to": 1898,
@@ -227,6 +232,7 @@
             ]
           },
           {
+            "accountId": "adpm6cu",
             "period": {
               "from": null,
               "to": 1750,

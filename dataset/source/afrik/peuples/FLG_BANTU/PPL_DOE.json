@@ -133,6 +133,7 @@
         "periodLabel": "Écrit Wadoe dès 1852 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "antjan1",
             "period": {
               "from": null,
               "to": null,
@@ -164,6 +165,7 @@
             ]
           },
           {
+            "accountId": "agenq2c",
             "period": {
               "from": 1857,
               "to": 1860,
@@ -186,6 +188,7 @@
             ]
           },
           {
+            "accountId": "aspvcj1",
             "period": {
               "from": 1852,
               "to": 1860,

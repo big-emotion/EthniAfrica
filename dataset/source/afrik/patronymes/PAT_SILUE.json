@@ -134,6 +134,7 @@
         "periodLabel": "Écrit dès 1921 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "ag8pe96",
             "period": {
               "from": null,
               "to": null,
@@ -166,6 +167,7 @@
             ]
           },
           {
+            "accountId": "aimf9kf",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -188,6 +190,7 @@
             ]
           },
           {
+            "accountId": "aduoc6l",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -210,6 +213,7 @@
             ]
           },
           {
+            "accountId": "a5z0pqx",
             "period": {
               "from": 1921,
               "to": 1922,
@@ -232,6 +236,7 @@
             ]
           },
           {
+            "accountId": "ayy9tcz",
             "period": {
               "from": 1921,
               "to": 1922,
@@ -264,6 +269,7 @@
             ]
           },
           {
+            "accountId": "ah8n58g",
             "period": {
               "from": 1921,
               "to": 1922,
@@ -286,6 +292,7 @@
             ]
           },
           {
+            "accountId": "a8llpm3",
             "period": {
               "from": 1921,
               "to": 1922,
@@ -308,6 +315,7 @@
             ]
           },
           {
+            "accountId": "as2t8x9",
             "period": {
               "from": 1922,
               "to": 1922,
@@ -331,6 +339,7 @@
             ]
           },
           {
+            "accountId": "aj1wgaz",
             "period": {
               "from": null,
               "to": null,
@@ -352,6 +361,7 @@
             ]
           },
           {
+            "accountId": "apck5qa",
             "period": {
               "from": null,
               "to": null,
@@ -394,6 +404,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a11ec3r",
             "period": {
               "from": null,
               "to": null,
@@ -426,6 +437,7 @@
         "periodLabel": "Écrit dès 2019 ; porté aujourd'hui",
         "accounts": [
           {
+            "accountId": "a8jcco4",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -448,6 +460,7 @@
             ]
           },
           {
+            "accountId": "a7bt6l5",
             "period": {
               "from": 2019,
               "to": 2019,
@@ -483,6 +496,7 @@
         "variantSpelling": true,
         "accounts": [
           {
+            "accountId": "a8bqati",
             "period": {
               "from": 1921,
               "to": 1922,

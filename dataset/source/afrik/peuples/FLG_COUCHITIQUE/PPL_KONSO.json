@@ -140,6 +140,7 @@
         "periodLabel": "En usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "a1oghyj",
             "period": {
               "from": 2013,
               "to": 2013,
@@ -173,6 +174,7 @@
         "periodLabel": "Écrit depuis 1897 ; en usage aujourd'hui",
         "accounts": [
           {
+            "accountId": "aohyl21",
             "period": {
               "from": 1895,
               "to": 1897,
@@ -196,6 +198,7 @@
             ]
           },
           {
+            "accountId": "a2rl5da",
             "period": {
               "from": null,
               "to": null,
