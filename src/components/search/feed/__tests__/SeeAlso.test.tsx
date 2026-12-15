@@ -7,8 +7,6 @@ import type { FeedLens } from "@/lib/search/searchLenses";
 const lenses: FeedLens[] = [
   { id: "timeline", label: "Histoire du nom" },
   { id: "all", label: "Tout" },
-  { id: "stories", label: "Récits", count: 4 },
-  { id: "quiz", label: "Jeux", count: 1 },
   { id: "fiches", label: "Fiches", count: 21 },
 ];
 
@@ -42,7 +40,7 @@ describe("SeeAlso", () => {
     );
 
     const summary = screen.getByRole("button", {
-      name: "Voir aussi : Récits 4 · Jeux 1 · Fiches 21",
+      name: "Voir aussi : Fiches 21",
     });
     expect(summary).toHaveAttribute("aria-expanded", "false");
     expect(screen.queryByRole("navigation")).not.toBeInTheDocument();

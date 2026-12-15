@@ -90,13 +90,3 @@ export function XGlyph({ className }: SocialGlyphProps) {
     </svg>
   );
 }
-
-// @req REQ-160
-export function WhatsAppGlyph({ className }: SocialGlyphProps) {
-  return (
-    <svg {...GLYPH_PROPS} className={className}>
-      <path d="M20.2 11.5a8.3 8.3 0 0 1-12.1 7.3L3 20l1.4-4.9a8.3 8.3 0 1 1 15.8-3.6z" />
-      <path d="M8.1 7.8c-.4.3-.8 1-.8 1.5 0 2.6 3.4 6 5.9 6 .7 0 1.4-.4 1.7-.9l.5-.9-2.2-1.1-.9 1c-1.1-.4-2.2-1.5-2.7-2.6l1-1-1.1-2.3z" />
-    </svg>
-  );
-}

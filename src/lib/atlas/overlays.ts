@@ -11,7 +11,6 @@
  */
 import type { CountryDistribution, CountryId } from "@/types/afrik";
 import { AFRICA_ADMIN0 } from "@/lib/atlas/assets/africaAdmin0";
-import { WORLD_COMPARE } from "@/lib/atlas/assets/worldCompare";
 import type { TranslationLocale } from "@/lib/i18n/translationLocale";
 import {
   BASEMAP_VIEWBOX,
@@ -125,44 +124,6 @@ export function getAdmin0Name(
 export function getAdmin0NameFr(countryId: CountryId): string | undefined {
   return getAdmin0Name(countryId, "fr");
 }
-
-/**
- * The six non-African silhouettes, reachable again.
- *
- * `WORLD_COMPARE` was generated for « Vraie taille » and orphaned when that
- * game was retired as a category — committed, versioned and read by nothing.
- * The Jouer hub's scene needs exactly one of them to state what Mercator does
- * to Greenland, so the asset is either consumed here or it should be deleted;
- * a generated asset with no consumer is a maintenance cost that pays nothing.
- *
- * Keys are the asset's own, not ISO: `EUW` is an aggregate of Western Europe
- * and has no country code, which is why this takes a plain string where
- * `getAdmin0Rings` takes a `CountryId`.
- */
-// @req REQ-116
-export function getWorldCompareRings(shapeId: string): Ring[] | undefined {
-  const shape = WORLD_COMPARE[shapeId];
-  return shape ? toRings(shape.rings) : undefined;
-}
-
-/**
- * The outlines of the countries outside Africa a round may name.
- *
- * Separate from `getWorldCompareRings` because the two assets answer different
- * questions. `WORLD_COMPARE` holds the shapes Africa is *measured against* —
- * six of them, one a dissolved region with no country code. `WORLD_ADMIN0`
- * holds countries a round can put on a button and the globe can outline, keyed
- * by ISO 3166-1 alpha-3 like the African asset. They are disjoint by
- * construction so no country can be measured twice, which `territory.test.ts`
- * holds.
- *
- * **It lives in its own module, and that is a payload decision.** This one is
- * imported by `ContinentGlobeStage`, which the home mounts, so an import here
- * would put twenty-four kilobytes of Norwegian and Argentinian coastline in
- * the shared client chunk — measured at 17 kB gzipped, on the page whose
- * Lighthouse budget the site actually cares about, for outlines that page
- * never draws. See `lib/atlas/worldOutlines`.
- */
 
 // ─── Country: closed outline, stroked as it draws, 22% fill ────────────────
 

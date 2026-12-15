@@ -53,7 +53,7 @@ describe("Sentry runtime configurations", () => {
   // @req REQ-057
   it("loads the client runtime through Next's instrumentation-client file", async () => {
     const hooks = await import("../../../instrumentation-client");
-    const destination = getLocalizedRoute("fr", "quiz");
+    const destination = getLocalizedRoute("fr", "peoples");
 
     expect(Sentry.init).toHaveBeenCalledTimes(1);
     hooks.onRouterTransitionStart(destination, "push");

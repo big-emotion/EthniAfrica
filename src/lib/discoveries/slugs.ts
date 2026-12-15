@@ -1,6 +1,6 @@
 import type { Language } from "@/types/shared";
 
-// @req REQ-158
+// @req REQ-180
 export const DISCOVERY_SLUGS = {
   "burkina-faso": {
     fr: "burkina-faso-trois-langues",

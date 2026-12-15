@@ -59,11 +59,6 @@ export interface NameTimelineProps {
    * timeline »).
    */
   ficheLink?: ReactNode;
-  /**
-   * The one video made on the subject (brief 11 §2), drawn after the end
-   * line and the hand-off, whichever name is open: it belongs to the subject.
-   */
-  video?: ReactNode;
   /** The brief 15 lens shortcut, immediately after the summary tile. */
   seeAlso?: ReactNode;
   /**
@@ -153,7 +148,6 @@ export function NameTimeline({
   headingLevel = "h1",
   countryIds,
   ficheLink,
-  video,
   seeAlso,
   openName,
   onOpenNameChange,
@@ -583,7 +577,6 @@ export function NameTimeline({
             ) : null}
           </div>
         ) : null}
-        {video}
       </section>
       {ficheLink}
       {/* Block 3 follows the name the chips have open (brief 1). */}

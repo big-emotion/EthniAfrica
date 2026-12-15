@@ -53,7 +53,3 @@ export const REVISIONS_FEED_CACHE_CONTROL =
 /** A pinned version of a fiche never changes, so a shared cache keeps it for a year. */
 // @req REQ-084
 export const PINNED_VERSION_CACHE_CONTROL = "s-maxage=31536000, immutable";
-
-/** Open Graph cards: a browser or unfurler may keep one for a day. */
-// @req REQ-084
-export const OG_IMAGE_CACHE_CONTROL = "public, max-age=86400";

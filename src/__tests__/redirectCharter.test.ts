@@ -11,6 +11,7 @@ import {
   resolveRenamedModulePath,
 } from "@/proxy";
 import { LOCALES } from "@/lib/locale";
+import { resolveRetiredSectionPath } from "@/lib/retiredSectionPaths";
 import { routePageFile } from "@/test/routePageFile";
 import {
   PAGE_TYPES,
@@ -58,6 +59,15 @@ const under = (language: Language, segment: string) =>
 const routeFile = (destination: string) =>
   routePageFile(destination) ??
   resolve(__dirname, "../app/[lang]", destination, "page.tsx");
+
+/**
+ * Whether anything answers at the end of a table entry: a page the app
+ * serves, or a section ETNI-2205 removed, which the proxy resolves in the
+ * same 308 (`retiredSections.test.ts` drives that composition end to end).
+ */
+const lands = (language: Language, destination: string) =>
+  existsSync(routeFile(destination)) ||
+  resolveRetiredSectionPath(under(language, destination)) !== null;
 
 describe("the relocation table lands in one hop", () => {
   // @req REQ-091
@@ -114,11 +124,13 @@ describe("the relocation table lands in one hop", () => {
   it("carries every depth of the retired axis prefix to its successor", () => {
     for (const language of LOCALES) {
       const atlas = getLocalizedRoute(language, "atlasHub");
-      const games = getLocalizedRoute(language, "jeuxHub");
+      // The two other axes were removed (ETNI-2205): the table still names
+      // their prefix, and the proxy carries it on to the home in the same hop.
+      const games = under(language, "jeux");
 
       expect(path(under(language, "explorer"))!.path).toBe(atlas);
       expect(path(under(language, "comprendre"))!.path).toBe(
-        getLocalizedRoute(language, "dossiersHub")
+        under(language, "dossiers")
       );
       expect(path(under(language, "jouer"))!.path).toBe(games);
       expect(path(under(language, "explorer/peuples"))!.path).toBe(
@@ -161,7 +173,7 @@ describe("the module-rename table lands in one hop (ETNI-1458)", () => {
     for (const language of LOCALES) {
       expect(
         resolveRenamedModulePath(under(language, "dossiers/noms/PPL_YORUBA"))
-      ).toBe(`${getLocalizedRoute(language, "names")}/PPL_YORUBA`);
+      ).toBe(`${under(language, "atlas/appellations")}/PPL_YORUBA`);
     }
   });
 
@@ -169,7 +181,7 @@ describe("the module-rename table lands in one hop (ETNI-1458)", () => {
   it("treats a trailing slash as no tail at all", () => {
     for (const language of LOCALES) {
       expect(resolveRenamedModulePath(under(language, "dossiers/noms/"))).toBe(
-        getLocalizedRoute(language, "names")
+        under(language, "atlas/appellations")
       );
     }
   });
@@ -181,7 +193,7 @@ describe("the module-rename table lands in one hop (ETNI-1458)", () => {
   // @req REQ-114
   it("sends both published appellations addresses to Atlas in one hop", () => {
     for (const language of LOCALES) {
-      const names = getLocalizedRoute(language, "names");
+      const names = under(language, "atlas/appellations");
       expect(
         resolveRenamedModulePath(under(language, "dossiers/appellations"))
       ).toBe(names);
@@ -215,7 +227,7 @@ describe("the module-rename table lands in one hop (ETNI-1458)", () => {
     for (const language of LOCALES) {
       for (const destination of Object.values(RENAMED_MODULE_PATHS[language])) {
         expect(
-          existsSync(routeFile(destination)),
+          lands(language, destination),
           `${language}/${destination} has no page.tsx`
         ).toBe(true);
       }
@@ -324,51 +336,17 @@ describe("every target is a route the app actually serves", () => {
    * `/fr/explorer/familles`. Every suite stayed green, because a redirect test
    * proves where a request is sent, never that the destination exists.
    */
-  /**
-   * `regards` is a container, not a page: it holds one article and has never
-   * answered anything itself, before the move or after. It is in the table so
-   * that `/fr/regards/colonisation-et-resistances` keeps resolving — the tail
-   * is the whole point of the entry, and the bare root 404s either way.
-   *
-   * The three bare axis roots were listed here alongside it, for the reason
-   * ETNI-1555 gave them: an access mode had no `page.tsx`, so the bare root
-   * 404'd with or without the rename. That stopped being true on 7 September
-   * 2026 — each axis serves a hub again (brand charter §8.6) — so they are out
-   * of the exemption and back under the assertion, where a relocated
-   * `explorer`/`comprendre`/`jouer` root now has to land on something.
-   */
-  const containerOnly = (language: Language) =>
-    new Set([RELOCATED_SEGMENTS[language].regards].filter(Boolean));
-
   // @req REQ-091
   it("has a page file behind every relocation target", () => {
     for (const language of LOCALES) {
-      const containers = containerOnly(language);
       for (const destination of new Set(
         Object.values(RELOCATED_SEGMENTS[language])
       )) {
-        if (containers.has(destination)) continue;
-
         expect(
-          existsSync(routeFile(destination)),
+          lands(language, destination),
           `${language}/${destination} has no page.tsx`
         ).toBe(true);
       }
-    }
-  });
-
-  // @req REQ-091
-  it("still lands the article below the one container segment", () => {
-    for (const language of LOCALES) {
-      expect(
-        existsSync(
-          routeFile(
-            getLocalizedRoute(language, "colonization").slice(
-              `/${language}/`.length
-            )
-          )
-        )
-      ).toBe(true);
     }
   });
 });

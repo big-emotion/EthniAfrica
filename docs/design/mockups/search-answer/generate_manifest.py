@@ -18,7 +18,6 @@ from pathlib import Path
 HERE = Path(__file__).parent
 SCREENS = [
     ("peul", "Peul.dc.html", "peul", "all"),
-    ("peul-shorts", "Peul-Shorts.dc.html", "peul", "shorts"),
     ("lingala", "Lingala.dc.html", "lingala", "all"),
     ("bantou", "Bantou.dc.html", "bantou", "all"),
     ("congo", "Congo.dc.html", "congo", "all"),
@@ -48,8 +47,6 @@ def classify(tag: str, markup: str, lens: str):
     if re.search(r"Voir la fiche|\bFiche\b", text) and tag in ("a", "div"):
         return "fiche-link"
     if tag == "section":
-        if lens == "shorts":
-            return "shorts"
         if "<h1" in markup:
             return "answer-what"
         h2 = re.search(r"<h2[^>]*>([^<]+)", markup)
@@ -75,7 +72,7 @@ def annotate(path: Path, lens: str):
         if block is None:
             continue
         if block in blocks:
-            continue  # the shorts view has two shelves, one block
+            continue
         blocks.append(block)
         if 'data-feed-block="' not in markup.split(">", 1)[0]:
             out.append(body[last:start])

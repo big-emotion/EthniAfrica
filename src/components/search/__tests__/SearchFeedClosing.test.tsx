@@ -1,7 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 
-import type { SearchCompanionsData } from "@/api/v2/schemas/searchCompanions";
 import { SearchFeed } from "@/components/search/SearchFeed";
 import { nameClosingCopy } from "@/lib/i18n/copy/nameClosing";
 import { getLocalizedRoute } from "@/lib/routing";
@@ -15,14 +14,6 @@ vi.mock("next/navigation", () => ({
   usePathname: () => getLocalizedRoute("fr", "search"),
   useRouter: () => ({ push: vi.fn() }),
 }));
-
-const companions: SearchCompanionsData = {
-  subjects: [],
-  shorts: { count: 0, items: [] },
-  anecdotes: { count: 0, items: [] },
-  proverbs: { count: 0, items: [] },
-  quiz: { count: 0, item: null },
-};
 
 const lingala: SearchResult = {
   type: "language",
@@ -81,7 +72,6 @@ describe("SearchFeed — the end of a one-subject timeline", () => {
         results={[peul]}
         subjects={[peul]}
         leads={[]}
-        companions={companions}
         nameHistories={[{ subject: peul, nameHistory: PEUL_HISTORY }]}
         nextSteps={peulNextSteps}
         onResultNavigate={onResultNavigate}
@@ -134,7 +124,6 @@ describe("SearchFeed — the page no longer ends on the timeline", () => {
         results={[lingala]}
         subjects={[lingala]}
         leads={[]}
-        companions={companions}
         nameHistories={[{ subject: lingala, nameHistory: LINGALA_HISTORY }]}
         nextSteps={nextSteps}
       />
@@ -174,7 +163,6 @@ describe("SearchFeed — the page no longer ends on the timeline", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={companions}
         nextSteps={nextSteps}
       />
     );

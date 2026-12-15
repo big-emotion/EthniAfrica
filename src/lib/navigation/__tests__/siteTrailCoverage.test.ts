@@ -11,7 +11,7 @@ import { deriveTrail } from "@/lib/navigation/deriveTrail";
  * This is the assertion the previous arrangement could not make. The trail was
  * mounted by four fiche components, so it existed exactly where someone had
  * remembered to put it — the three fiches and one module — and was absent from
- * the other thirty-two routes, the three hubs and every game included. Nothing
+ * the other thirty-two routes, the hubs included. Nothing
  * failed, because nothing was watching the routes as a set.
  *
  * So this test reads the route tree off the filesystem rather than a list.
@@ -35,22 +35,6 @@ const TRAIL_MOUNTS = [
   "components/layout/SiteTrail",
   "components/layout/AfrikBreadcrumbs",
 ];
-
-/**
- * Routes that draw no chrome at all, each with the module that carries its way
- * out in place of a trail. The one list this test keeps, and it is not the
- * list the header above warns against: an entry is a charter decision with its
- * own replacement to reach, not a mount somebody forgot.
- *
- * Découvertes is a full-screen reading (brand charter §5.1); a trail would be
- * a strip of parchment over the stage.
- */
-const IMMERSIVE_ROUTES = new Map([
-  [
-    path.join("decouvertes", "[[...publication]]", "page.tsx"),
-    "components/discoveries/DiscoveryDestinations",
-  ],
-]);
 
 function walk(dir: string): string[] {
   return readdirSync(dir).flatMap((entry) => {
@@ -187,28 +171,11 @@ describe("every route of the site carries a trail", () => {
   it("mounts a trail on every route, through the shell or directly", () => {
     const unmounted = routeFiles.filter(
       (file) =>
-        !IMMERSIVE_ROUTES.has(path.relative(APP_ROOT, file)) &&
         !reachesTrailMount(file) &&
         !layoutsAbove(file).some((layout) => reachesTrailMount(layout))
     );
 
     expect(unmounted.map((file) => path.relative(APP_ROOT, file))).toEqual([]);
-  });
-
-  /**
-   * The exemption above is not a hole: an immersive route must still reach the
-   * destinations it carries in place of the trail, or a reader who arrived
-   * from a shared link is shut in the reading.
-   */
-  // @req REQ-115
-  it("gives every immersive route its own way out instead of a trail", () => {
-    for (const [route, wayOut] of IMMERSIVE_ROUTES) {
-      const file = path.join(APP_ROOT, route);
-
-      expect(routeFiles).toContain(file);
-      expect(reachesModule(file, [wayOut])).toBe(true);
-      expect(reachesTrailMount(file)).toBe(false);
-    }
   });
 
   /**

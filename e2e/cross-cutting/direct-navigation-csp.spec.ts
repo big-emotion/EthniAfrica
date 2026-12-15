@@ -286,22 +286,6 @@ test.describe("@direct-navigation @cross-viewport nonce CSP", () => {
     );
   });
 
-  // @req REQ-043
-  test("hydrates the names feature after direct navigation", async ({
-    page,
-  }) => {
-    await expectDirectNavigation(
-      page,
-      getLocalizedRoute(LOCALE, "names"),
-      async () => {
-        await expect(
-          page.getByRole("heading", { level: 1, name: "Appellations" })
-        ).toBeVisible();
-        await expect(page.getByRole("searchbox")).toBeVisible();
-      }
-    );
-  });
-
   // @req REQ-014
   test("hydrates public reports after direct navigation", async ({ page }) => {
     await expectDirectNavigation(

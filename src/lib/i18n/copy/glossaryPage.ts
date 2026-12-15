@@ -12,7 +12,6 @@ const fr = {
     { id: "objet", step: "Famille 02", heading: "Ce qui est nommé" },
     { id: "effet", step: "Famille 03", heading: "Ce que nommer produit" },
   ] satisfies Array<{ id: GlossaryFamily; step: string; heading: string }>,
-  seenIn: "Vu dans",
   fallback: "",
 };
 

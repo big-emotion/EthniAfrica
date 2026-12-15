@@ -62,7 +62,7 @@ describe("EmptyState", () => {
       <EmptyState
         message="Le chargement a échoué."
         variant="failure"
-        retryHref={getLocalizedRoute("fr", "migrations")}
+        retryHref={getLocalizedRoute("fr", "peoples")}
         retryLabel="Réessayer"
       />
     );
@@ -71,9 +71,7 @@ describe("EmptyState", () => {
     );
     const retry = screen.getByTestId("retry");
     expect(retry).toBeTruthy();
-    expect(retry.getAttribute("href")).toBe(
-      getLocalizedRoute("fr", "migrations")
-    );
+    expect(retry.getAttribute("href")).toBe(getLocalizedRoute("fr", "peoples"));
   });
 
   // @req REQ-107

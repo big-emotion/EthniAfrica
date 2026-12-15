@@ -112,8 +112,10 @@ describe("single autocomplete surface", () => {
   // @req REQ-002
   it("still sees the search bars it is meant to be holding", () => {
     // Guards the guard: a predicate that matched nothing would pass forever.
+    // One field is left since the compare picker went with /comparer
+    // (ETNI-2205).
     expect(suggestFieldsUnder(COMPONENTS_ROOT).length).toBeGreaterThanOrEqual(
-      2
+      1
     );
   });
 });

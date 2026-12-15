@@ -3,8 +3,8 @@ import { getNavModules, type AccessMode } from "@/lib/hubs/moduleRegistry";
 /**
  * How a test recognises that a sentence names the modules sitting under an axis.
  *
- * The three axis descriptions are read by someone who has not chosen yet, and
- * the only thing they owe that reader is what is behind the entry. Pinning the
+ * An axis description is read by someone who has not chosen yet, and
+ * the only thing it owes that reader is what is behind the entry. Pinning the
  * prose would freeze the wording; pinning nothing let « Quand on sait ce qu'on
  * cherche » stand for a year without naming a single module. So the contract is
  * derived from the registry instead: whatever modules an axis holds today, its

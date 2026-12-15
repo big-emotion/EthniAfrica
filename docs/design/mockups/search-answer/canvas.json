@@ -50,13 +50,6 @@
       "w": 430,
       "x": 510,
       "y": 0
-    },
-    "Peul-Shorts.dc.html": {
-      "x": 510,
-      "y": 2290,
-      "w": 430,
-      "h": 1300,
-      "title": "« peul » — filtre Shorts actif"
     }
   },
   "createdOnFiles": {
@@ -84,8 +77,7 @@
     "Congo.dc.html",
     "Lingala.dc.html",
     "Camara.dc.html",
-    "Pharaon.dc.html",
-    "Peul-Shorts.dc.html"
+    "Pharaon.dc.html"
   ],
   "pages": [],
   "title": "Page de réponse EthniAfrica — refonte"

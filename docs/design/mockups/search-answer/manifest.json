@@ -19,16 +19,6 @@
       ]
     },
     {
-      "case": "peul-shorts",
-      "file": "Peul-Shorts.dc.html",
-      "query": "peul",
-      "lens": "shorts",
-      "blocks": [
-        "lenses",
-        "shorts"
-      ]
-    },
-    {
       "case": "lingala",
       "file": "Lingala.dc.html",
       "query": "lingala",

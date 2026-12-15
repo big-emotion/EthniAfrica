@@ -2,21 +2,11 @@ import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, onTestFinished, vi } from "vitest";
 
-import type { SearchCompanionsData } from "@/api/v2/schemas/searchCompanions";
 import { SearchFeed } from "@/components/search/SearchFeed";
-import { FEED_CASES } from "@/lib/search/__fixtures__/feedCases";
 import { searchFeedCopy } from "@/lib/i18n/copy/searchFeed";
 import type { SearchLead, SearchResult } from "@/types/afrik-frontend";
 
 const copy = searchFeedCopy.fr;
-
-const noCompanions: SearchCompanionsData = {
-  subjects: [],
-  shorts: { count: 0, items: [] },
-  anecdotes: { count: 0, items: [] },
-  proverbs: { count: 0, items: [] },
-  quiz: { count: 0, item: null },
-};
 
 // Testing Library compares an element's text with its spaces folded, the
 // no-break ones included; the copy keeps them, so it is folded the same way.
@@ -129,7 +119,6 @@ function renderRecorded(query = "sanoh") {
       results={sanohResults}
       subjects={sanohResults}
       leads={[]}
-      companions={noCompanions}
       resultCount={sanohResults.length}
     />
   );
@@ -140,13 +129,11 @@ function renderMisspelling({
   results = [tchicayaFiche],
   leads = [tchicayaLead],
   nameSuggestions,
-  companions = noCompanions,
 }: {
   query?: string;
   results?: SearchResult[];
   leads?: SearchLead[];
   nameSuggestions?: string[];
-  companions?: SearchCompanionsData;
 } = {}) {
   return render(
     <SearchFeed
@@ -157,7 +144,6 @@ function renderMisspelling({
       subjects={[]}
       leads={leads}
       nameSuggestions={nameSuggestions}
-      companions={companions}
       resultCount={results.length}
     />
   );
@@ -166,7 +152,6 @@ function renderMisspelling({
 function renderKonana(
   overrides: {
     results?: SearchResult[];
-    companions?: SearchCompanionsData;
   } = {}
 ) {
   return renderMisspelling({
@@ -452,24 +437,6 @@ describe("a misspelling that also finds other fiches", () => {
     expect(filterNames()).toEqual([
       copy.filters.all,
       `${copy.filters.fiches} 1`,
-    ]);
-  });
-
-  // The companions come from the first lead when nothing answers. Until the
-  // reader chooses it, a « Jeux » lens titled « konana » over a game about
-  // Konan would treat the two names as one.
-  // @req REQ-180
-  it("offers no filter built from a lead the reader has not chosen", () => {
-    const loaded = FEED_CASES.find(({ id }) => id === "mande")!.production
-      .companions;
-    expect(loaded.quiz.item).not.toBeNull();
-    expect(loaded.shorts.items.length).toBeGreaterThan(0);
-
-    renderKonana({ companions: loaded });
-
-    expect(filterNames().map((name) => name.replace(/ \d+$/, ""))).toEqual([
-      copy.filters.all,
-      copy.filters.fiches,
     ]);
   });
 

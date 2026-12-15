@@ -5,7 +5,6 @@ import { fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, onTestFinished, vi } from "vitest";
 
-import type { SearchCompanionsData } from "@/api/v2/schemas/searchCompanions";
 import { SearchFeed } from "@/components/search/SearchFeed";
 import { getFamilyRoute } from "@/lib/routing";
 import { ANSWER_FIXTURES } from "@/lib/search/__fixtures__/answerFixtures";
@@ -25,14 +24,6 @@ function blockIds(container: HTMLElement): string[] {
     (element) => element.dataset.feedBlock ?? ""
   );
 }
-
-const emptyCompanions: SearchCompanionsData = {
-  subjects: [],
-  shorts: { count: 0, items: [] },
-  anecdotes: { count: 0, items: [] },
-  proverbs: { count: 0, items: [] },
-  quiz: { count: 0, item: null },
-};
 
 function namedResult(overrides: Partial<SearchResult> = {}): SearchResult {
   return {
@@ -57,11 +48,11 @@ function namedResult(overrides: Partial<SearchResult> = {}): SearchResult {
 
 // @req REQ-180
 describe("SearchFeed", () => {
-  // The fixture's companions carry three recent shorts that are not about the
-  // name: they are no reason to draw a shelf under the confession (brief 12,
-  // part A).
+  // Brief 12, part A: nothing is drawn under the confession but what the
+  // reader is owed and a way out. With no fiche, « Tout » would be the only
+  // filter, and a lone filter is not drawn.
   // @req REQ-180
-  it("renders the deterministic unknown-name movement without substitute shelves", () => {
+  it("renders the deterministic unknown-name movement", () => {
     const value = fixture("inconnu");
     const { container } = render(
       <SearchFeed
@@ -71,16 +62,10 @@ describe("SearchFeed", () => {
         results={value.production.search.results}
         subjects={value.production.search.results}
         leads={value.production.search.leads}
-        companions={value.production.companions}
       />
     );
 
-    expect(blockIds(container)).toEqual([
-      "verdict",
-      "lenses",
-      "owed",
-      "further",
-    ]);
+    expect(blockIds(container)).toEqual(["verdict", "owed", "further"]);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "kossiwa"
     );
@@ -102,7 +87,6 @@ describe("SearchFeed", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
         nameAnswers={[
           {
             term: "Pygmée",
@@ -123,10 +107,9 @@ describe("SearchFeed", () => {
   });
 
   // Brief 12, part A (approved 2026-10-17): a reader who came with a name we
-  // do not hold is asked for it once, under the confession, and nothing empty
-  // is drawn after it.
+  // do not hold is asked for it once, under the confession.
   // @req REQ-180
-  it("asks for an unknown name once, in the verdict, with no empty shelf or owed card", () => {
+  it("asks for an unknown name once, in the verdict, with no owed card", () => {
     const { container } = render(
       <SearchFeed
         query="voundou"
@@ -135,12 +118,9 @@ describe("SearchFeed", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
-    expect(screen.queryByText("Pas encore de short")).toBeNull();
-    expect(screen.queryByText("Tout voir")).toBeNull();
     expect(screen.queryByText("Plusieurs noms peuvent coexister.")).toBeNull();
     expect(screen.queryByText("Nous nous sommes trompés ?")).toBeNull();
     expect(container.querySelector('[data-feed-part="invitation"]')).toBeNull();
@@ -163,7 +143,6 @@ describe("SearchFeed", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -202,7 +181,6 @@ describe("SearchFeed", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -229,7 +207,6 @@ describe("SearchFeed", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -254,7 +231,6 @@ describe("SearchFeed", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -267,8 +243,7 @@ describe("SearchFeed", () => {
   });
 
   // « pigmée » does not confess: its verdict answers, so it carries no button,
-  // and its closing card stays the page's one invitation. The empty shelf goes
-  // with the state, as for any unknown name.
+  // and its closing card stays the page's one invitation.
   // @req REQ-180
   it("keeps the closing card as the one invitation of a reviewed answer with no fiche", () => {
     render(
@@ -279,7 +254,6 @@ describe("SearchFeed", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
         nameAnswers={[
           {
             term: "Pygmée",
@@ -293,181 +267,11 @@ describe("SearchFeed", () => {
       />
     );
 
-    expect(screen.queryByText("Pas encore de short")).toBeNull();
     const actions = screen.getAllByRole("button", {
       name: "Proposer une source",
     });
     expect(actions).toHaveLength(1);
     expect(actions[0].closest('[data-feed-block="verdict"]')).toBeNull();
-  });
-
-  // No entity answers to « zombie », but we made a piece on the word. The page
-  // cannot admit it does not know the name while showing that piece: it says
-  // what it has, keeps the closing it always owes, and leaves out the empty
-  // slot that exists for names nobody has told yet.
-  // @req REQ-180
-  it("answers a word we have a piece on with what we hold, not with the confession", () => {
-    const inconnu = fixture("inconnu");
-    const [recent] = inconnu.production.companions.shorts.items;
-    const companions: SearchCompanionsData = {
-      ...inconnu.production.companions,
-      shorts: {
-        count: 1,
-        items: [
-          {
-            ...recent,
-            name: "zombie",
-            match: { relation: "word", word: "zombie" },
-          },
-        ],
-      },
-    };
-    const { container } = render(
-      <SearchFeed
-        query="zombie"
-        language="fr"
-        state="unknown"
-        results={[]}
-        subjects={[]}
-        leads={[]}
-        companions={companions}
-      />
-    );
-
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "zombie"
-    );
-    expect(screen.queryByText("Nous ne connaissons pas ce nom.")).toBeNull();
-    expect(
-      screen.getByText(
-        "Nous n’avons pas de fiche pour ce nom, mais nous avons une vidéo sur son origine."
-      )
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText("D’où vient le nom « zombie » ?")
-    ).toBeInTheDocument();
-    expect(screen.queryByText("Pas encore de short")).toBeNull();
-    expect(
-      container.querySelector('[data-companion-relation="word"]')
-    ).toBeNull();
-    expect(
-      container.querySelector("[data-feed-part='conviction']")
-    ).not.toBeNull();
-    expect(
-      container.querySelector("[data-feed-part='invitation']")
-    ).not.toBeNull();
-  });
-
-  // The live search returns related fiches for most words (« mami wata » finds
-  // ten), so a word piece usually meets the widened state, not the unknown one.
-  // The widened state blanks every shelf so no unrelated content sits under a
-  // related-only answer; a piece found by the reader's word is not unrelated.
-  // @req REQ-180
-  it("keeps a word piece on a related-only page and says what we hold", () => {
-    const inconnu = fixture("inconnu");
-    const [recent] = inconnu.production.companions.shorts.items;
-    const companions: SearchCompanionsData = {
-      ...inconnu.production.companions,
-      shorts: {
-        count: 1,
-        items: [
-          {
-            ...recent,
-            name: "Mami Wata",
-            match: { relation: "word", word: "mami wata" },
-          },
-        ],
-      },
-    };
-    render(
-      <SearchFeed
-        query="mami wata"
-        language="fr"
-        state="widened"
-        results={[namedResult()]}
-        subjects={[]}
-        leads={[]}
-        companions={companions}
-      />
-    );
-
-    expect(
-      screen.getByText("D’où vient le nom « Mami Wata » ?")
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText(
-        "Nous n’avons pas de fiche pour ce nom, mais nous avons une vidéo sur son origine."
-      )
-    ).toBeInTheDocument();
-    expect(screen.queryByText("Pas encore de short")).toBeNull();
-    expect(screen.queryByText(/fiches liées sans établir/)).toBeNull();
-  });
-
-  // @req REQ-180
-  it("still blanks the shelves of a related-only page when no piece answers the word", () => {
-    const recent = fixture("inconnu").production.companions;
-    render(
-      <SearchFeed
-        query="sahel"
-        language="fr"
-        state="widened"
-        results={[namedResult()]}
-        subjects={[]}
-        leads={[]}
-        companions={recent}
-      />
-    );
-
-    expect(screen.queryByText(recent.shorts.items[0].name)).toBeNull();
-  });
-
-  // @req REQ-180
-  it("keeps the confession for a name no piece answers", () => {
-    const inconnu = fixture("inconnu");
-    render(
-      <SearchFeed
-        query="kossiwa"
-        language="fr"
-        state="unknown"
-        results={[]}
-        subjects={[]}
-        leads={[]}
-        companions={inconnu.production.companions}
-      />
-    );
-
-    expect(
-      screen.getByText("Nous ne connaissons pas ce nom.")
-    ).toBeInTheDocument();
-    expect(
-      screen.queryByText(/nous avons une vidéo sur son origine/)
-    ).toBeNull();
-  });
-
-  // A filter replaces the page by what the reader asked to see; the name stays
-  // the heading, and « Tout » is one click away.
-  // @req REQ-178
-  it("shows only the shorts under their filter, under a heading about the name", async () => {
-    const value = fixture("mande");
-    const { container } = render(
-      <SearchFeed
-        query={value.query}
-        language="fr"
-        state="exact"
-        results={value.production.search.results}
-        subjects={value.production.search.results}
-        leads={value.production.search.leads}
-        companions={value.production.companions}
-      />
-    );
-
-    expect(blockIds(container)).toContain("fiches");
-    await userEvent.click(screen.getByRole("button", { name: /Shorts 6/ }));
-
-    expect(blockIds(container)).toEqual(["lenses", "shorts"]);
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "Vidéos sur Mandé"
-    );
   });
 
   // @req REQ-180
@@ -482,7 +286,6 @@ describe("SearchFeed", () => {
         results={[visibleResult]}
         subjects={[visibleResult]}
         leads={[]}
-        companions={value.production.companions}
         resultCount={34}
         presentation={{
           answer: {
@@ -535,7 +338,6 @@ describe("SearchFeed", () => {
         results={[result]}
         subjects={[result]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -545,7 +347,6 @@ describe("SearchFeed", () => {
   // @req REQ-178
   it("keeps related-only results non-confessional and does not invent a silence", () => {
     const result = namedResult();
-    const recentCompanions = fixture("inconnu").production.companions;
     const { container } = render(
       <SearchFeed
         query="sahel"
@@ -554,7 +355,6 @@ describe("SearchFeed", () => {
         results={[result]}
         subjects={[]}
         leads={[]}
-        companions={recentCompanions}
       />
     );
 
@@ -569,9 +369,6 @@ describe("SearchFeed", () => {
     expect(screen.queryByText("Nous ne connaissons pas ce nom.")).toBeNull();
     expect(container.querySelector('[data-feed-block="owed"]')).toBeNull();
     expect(container.querySelector('[data-feed-part="silences"]')).toBeNull();
-    expect(
-      screen.queryByText(recentCompanions.shorts.items[0].name)
-    ).toBeNull();
     expect(screen.queryByText("D’où vient ce nom")).toBeNull();
   });
 
@@ -591,7 +388,6 @@ describe("SearchFeed", () => {
           results={results}
           subjects={[]}
           leads={[]}
-          companions={emptyCompanions}
         />
       );
 
@@ -609,7 +405,6 @@ describe("SearchFeed", () => {
       languageFamilyName: "Krou",
       languageFamilyNameEn: "Kru",
     });
-    const recentCompanions = fixture("inconnu").production.companions;
     render(
       <SearchFeed
         query=""
@@ -618,7 +413,6 @@ describe("SearchFeed", () => {
         results={[result]}
         subjects={[]}
         leads={[]}
-        companions={recentCompanions}
         relation={{ kind: "family", id: "FLG_KROU" }}
       />
     );
@@ -644,7 +438,6 @@ describe("SearchFeed", () => {
       id: "PPL_WOLOF",
       name: "Wolof",
     });
-    const recentCompanions = fixture("inconnu").production.companions;
     render(
       <SearchFeed
         query=""
@@ -653,7 +446,6 @@ describe("SearchFeed", () => {
         results={[result]}
         subjects={[]}
         leads={[]}
-        companions={recentCompanions}
         relation={{ kind: "country", id: "SEN" }}
       />
     );
@@ -707,7 +499,6 @@ describe("SearchFeed", () => {
         results={[result]}
         subjects={[result]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -746,7 +537,6 @@ describe("SearchFeed", () => {
           results={[result]}
           subjects={[result]}
           leads={[]}
-          companions={emptyCompanions}
         />
       );
     };
@@ -798,7 +588,6 @@ describe("SearchFeed", () => {
         results={[result]}
         subjects={[result]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -846,7 +635,6 @@ describe("SearchFeed", () => {
         results={[dated, undated]}
         subjects={[dated, undated]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -872,7 +660,6 @@ describe("SearchFeed", () => {
         results={subjects}
         subjects={subjects}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -937,7 +724,6 @@ describe("SearchFeed", () => {
           results={[subject]}
           subjects={[subject]}
           leads={[]}
-          companions={emptyCompanions}
         />
       );
 
@@ -975,7 +761,6 @@ describe("SearchFeed", () => {
         results={members}
         subjects={[members[0]]}
         leads={[]}
-        companions={emptyCompanions}
         onResultNavigate={onResultNavigate}
       />
     );
@@ -1067,7 +852,6 @@ describe("SearchFeed « Fiches » lens", () => {
         results={[peul, massina, bello, abdi]}
         subjects={[{ ...peul }, { ...massina }]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
     await openFichesLens();
@@ -1131,7 +915,6 @@ describe("SearchFeed « Fiches » lens", () => {
         results={[kroumen]}
         subjects={[kroumen]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
     await openFichesLens();
@@ -1171,7 +954,6 @@ describe("SearchFeed « Fiches » lens", () => {
         ]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
     await openFichesLens();
@@ -1221,7 +1003,6 @@ describe("SearchFeed « Fiches » lens", () => {
         results={peoples}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
         relation={{ kind: "family", id: "FLG_KROU" }}
       />
     );
@@ -1255,7 +1036,6 @@ describe("SearchFeed « Fiches » lens", () => {
         results={[ficheWithLine("patronyme", "PAT_DIAKITE", "Diakité", "x")]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -1277,7 +1057,6 @@ describe("SearchFeed « Fiches » lens", () => {
         ]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 
@@ -1296,7 +1075,6 @@ describe("SearchFeed « Fiches » lens", () => {
         results={[ficheWithLine("patronyme", "PAT_DIAKITE", "Diakité", "x")]}
         subjects={[]}
         leads={[]}
-        companions={emptyCompanions}
       />
     );
 

@@ -19,7 +19,6 @@ import type {
   CultureSection,
   HistoricalFactsSection,
   DemographicsSection,
-  ClassificationStatus,
 } from "./afrik";
 
 // ==========================================
@@ -109,47 +108,3 @@ export const COMPARABLE_ROWS: Record<CompareEntityType, readonly string[]> = {
     "distribution",
   ],
 } as const;
-
-// ==========================================
-// OUTPUT SHAPE
-// ==========================================
-
-export interface ComparisonColumn {
-  id: string;
-  label: string;
-  type: CompareEntityType;
-  classificationStatus?: ClassificationStatus | null;
-}
-
-/**
- * One comparable field. `values` is keyed by entity id; a missing section
- * on a given entity is an explicit `null` (the key is always present).
- */
-export interface ComparisonRow {
-  key: string;
-  values: Record<string, unknown | null>;
-}
-
-export interface ComparisonPageData {
-  type: CompareEntityType;
-  columns: ComparisonColumn[];
-  rows: ComparisonRow[];
-}
-
-// ==========================================
-// ERRORS
-// ==========================================
-
-export type ComparisonInputErrorReason =
-  "MIXED_TYPES" | "INVALID_COUNT" | "DUPLICATE_IDS";
-
-// @req REQ-097
-export class ComparisonInputError extends Error {
-  readonly reason: ComparisonInputErrorReason;
-
-  constructor(reason: ComparisonInputErrorReason, message: string) {
-    super(message);
-    this.name = "ComparisonInputError";
-    this.reason = reason;
-  }
-}

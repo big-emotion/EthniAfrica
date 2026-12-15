@@ -72,10 +72,10 @@ describe("deriveTrail — the trail comes from the route", () => {
    * legal pages would be inventing a claim about the site's shape.
    */
   // @req REQ-091
-  it("gives a page outside the three axes the home and itself, nothing more", () => {
-    expect(deriveTrail(getLocalizedRoute("fr", "compare"))).toEqual([
+  it("gives a page outside the atlas the home and itself, nothing more", () => {
+    expect(deriveTrail(getLocalizedRoute("fr", "about"))).toEqual([
       { label: "Accueil", href: "/fr" },
-      { label: "Comparer" },
+      { label: "À propos" },
     ]);
   });
 
@@ -227,7 +227,7 @@ describe("deriveTrail — the trail comes from the route", () => {
   /**
    * `entityLabel` is spent on the first segment the table cannot name,
    * wherever in the path it falls — the rule that lets one argument serve a
-   * fiche identifier, a game slug and a report reference alike.
+   * fiche identifier and a report reference alike.
    */
   // @req REQ-091
   it("spends the entity label on the identifier, not on a fixed position", () => {
@@ -238,36 +238,19 @@ describe("deriveTrail — the trail comes from the route", () => {
       { label: "Signalements", href: "/fr/signalements" },
       { label: "Signalement RPT_12" },
     ]);
-    expect(
-      deriveTrail(
-        `${getLocalizedRoute("fr", "jeuxHub")}/mercator`,
-        "La taille qu'on vous a cachée"
-      )
-    ).toEqual([
-      { label: "Accueil", href: "/fr" },
-      {
-        label: ACCESS_MODE_LABELS.jeux,
-        href: getLocalizedRoute("fr", "jeuxHub"),
-      },
-      { label: "La taille qu'on vous a cachée" },
-    ]);
   });
 
   /**
-   * A sub-route the table already names must not eat the entity label: the
-   * quiz score is `Score`, and the label — if one is passed at all — is still
-   * available for an identifier further along.
+   * A segment the table already names must not eat the entity label: the
+   * label is kept for an identifier further along, and a path with none
+   * leaves it unspent.
    */
   // @req REQ-091
   it("names a known sub-route from the table rather than the entity label", () => {
-    expect(deriveTrail(`${getLocalizedRoute("fr", "quiz")}/score`)).toEqual([
+    expect(deriveTrail("/fr/admin/connexion", "Signalement RPT_12")).toEqual([
       { label: "Accueil", href: "/fr" },
-      {
-        label: ACCESS_MODE_LABELS.jeux,
-        href: getLocalizedRoute("fr", "jeuxHub"),
-      },
-      { label: "Quiz", href: getLocalizedRoute("fr", "quiz") },
-      { label: "Score" },
+      { label: "Administration", href: "/fr/admin" },
+      { label: "Connexion" },
     ]);
   });
 

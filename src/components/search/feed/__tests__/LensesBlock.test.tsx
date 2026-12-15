@@ -13,9 +13,8 @@ describe("LensesBlock", () => {
         active="fiches"
         onChange={onChange}
         lenses={[
+          { id: "timeline", label: "Histoire du nom" },
           { id: "all", label: "Tout" },
-          { id: "shorts", label: "Shorts", count: 4 },
-          { id: "quiz", label: "Jeux" },
           { id: "fiches", label: "Fiches", count: 5 },
         ]}
       />
@@ -51,8 +50,8 @@ describe("LensesBlock", () => {
       );
     }
 
-    fireEvent.click(screen.getByRole("button", { name: "Shorts 4" }));
-    expect(onChange).toHaveBeenCalledWith("shorts");
+    fireEvent.click(screen.getByRole("button", { name: "Tout" }));
+    expect(onChange).toHaveBeenCalledWith("all");
     expect(container.innerHTML).not.toMatch(/(?:md:|lg:|xl:)/);
   });
 
@@ -66,14 +65,14 @@ describe("LensesBlock", () => {
       <LensesBlock
         language="fr"
         reviewed
-        active="shorts"
+        active="fiches"
         onChange={() => {}}
-        lenses={[{ id: "shorts", label: "Shorts", count: 4 }]}
+        lenses={[{ id: "fiches", label: "Fiches", count: 4 }]}
       />
     );
 
-    const button = screen.getByRole("button", { name: "Shorts 4" });
-    expect(button).toHaveAccessibleName("Shorts 4");
+    const button = screen.getByRole("button", { name: "Fiches 4" });
+    expect(button).toHaveAccessibleName("Fiches 4");
     expect(button.textContent).not.toContain(" ");
   });
 });

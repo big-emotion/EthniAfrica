@@ -1,4 +1,3 @@
-import { DossierLinks } from "@/components/dossiers/DossierLinks";
 import type { ReactNode } from "react";
 
 import { FicheTileChapter } from "@/components/fiche/FicheTileChapter";
@@ -312,12 +311,6 @@ export function CountryParchment({
         ) : (
           <FieldProvenanceMarker state="missing" language={language} />
         )}
-        <DossierLinks
-          language={language}
-          kind="country"
-          id={country.id}
-          section="etymology"
-        />
       </Section>
 
       {children}

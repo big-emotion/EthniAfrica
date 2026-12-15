@@ -56,30 +56,6 @@ const fr = {
       "Les pages de familles linguistiques, langues, peuples, pays et noms, plus la recherche.",
     hubEntryName: "Le hub d'exploration",
   },
-  dossiers: {
-    title: ACCESS_MODE_LABELS.dossiers,
-    pageTitle: "Comprendre les peuples d'Afrique",
-    blurb:
-      "D'où vient un nom, par où sont passés les peuples, et sur quelles sources nous nous appuyons.",
-    menuBlurb:
-      "Les sujets de nos vidéos et de nos carrousels, à lire en entier.",
-    hubEntryName: "Le hub de lecture",
-    pager: {
-      label: "Pages de dossiers",
-      previous: "Précédent",
-      next: "Suivant",
-      position: (page: number, count: number) => `Page ${page} sur ${count}`,
-    },
-  },
-  jeux: {
-    title: ACCESS_MODE_LABELS.jeux,
-    pageTitle: "Jouer avec les peuples d'Afrique",
-    blurb:
-      "Des jeux et des quiz tirés des pages, dont chaque réponse renvoie à la sienne.",
-    menuBlurb:
-      "Un quiz tiré des pages, et la projection de Mercator remise à sa juste taille.",
-    hubEntryName: "Le hub des jeux",
-  },
   unavailableLabel: "Bientôt",
   plateLicenceLabel: "Licence",
   // « Trois chemins » until 2026-10-17: a figure of style, and the operator
@@ -95,34 +71,9 @@ const fr = {
     peuples: "Les peuples d'Afrique",
     familles: "Les familles linguistiques",
     langues: "Les langues d'Afrique",
-    // Kept although the header no longer renders it: the entry is unlisted,
-    // not retired, and a label deleted here would fall back to the registry's
-    // — which is the same string, but by accident rather than by decision.
-    noms: "Appellations",
     patronymes: "Les noms d'Afrique",
     recherche: "Recherche libre",
-    articles: "Tous les articles",
-    nommer: "Qui a donné ce nom ?",
-    anecdotes: "Anecdotes",
-    proverbes: "Proverbes",
-    frise: "Premiers repères de migrations",
-    "regards-colonisation": "Regards : colonisation et résistances",
-    quiz: "Le quiz",
-    mercator: "La projection de Mercator",
   },
-  moduleGroupNames: {
-    "dossiers-noms": "Noms",
-    "dossiers-organisation": "Organisation",
-    "dossiers-religions": "Religions",
-    "dossiers-territoires": "Territoires",
-    "dossiers-populations": "Populations",
-    "dossiers-economie": "Économie",
-    "jeux-pays": "Les pays",
-    "jeux-quiz": "Le quiz",
-  },
-  moreInRubric: (count: number) =>
-    count === 1 ? "+ 1 autre" : `+ ${count} autres`,
-  seeMoreInRubric: "Voir plus",
 };
 
 type HubsCopy = typeof fr;

@@ -21,6 +21,7 @@ import {
 } from "@/lib/routing";
 import { FALLBACK_LOCALE, LOCALES, isLocale } from "@/lib/locale";
 import { frenchPathForLegacyEnglish } from "@/lib/legacyEnglishPaths";
+import { resolveRetiredSectionPath } from "@/lib/retiredSectionPaths";
 import type { Language } from "@/types/shared";
 
 // Public localized pages still contain data-driven React style attributes.
@@ -605,6 +606,16 @@ export async function proxy(request: NextRequest) {
   const renamedModule = resolveRenamedModulePath(canonicalPath);
   if (renamedModule) {
     canonicalPath = renamedModule;
+    moved = true;
+  }
+
+  // The sections ETNI-2205 removed. After the tables above, because several
+  // of their targets (`jeux/quiz`, `atlas/appellations`, `dossiers/...`) now
+  // sit inside a removed section: composing here keeps every older address
+  // at one 308 instead of a 308 into a second one.
+  const retiredSection = resolveRetiredSectionPath(canonicalPath);
+  if (retiredSection) {
+    canonicalPath = retiredSection;
     moved = true;
   }
 

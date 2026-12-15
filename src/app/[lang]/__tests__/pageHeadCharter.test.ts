@@ -93,21 +93,6 @@ vi.mock("@/api/v2/services/nameAddresses", () => ({
     segment === "lingala" ? { spelling: "Lingala", isAddress: true } : null,
 }));
 
-vi.mock("@/api/v2/handlers/compare", () => ({
-  assembleComparison: async () => ({ ok: true, entities: [] }),
-}));
-
-vi.mock("@/lib/comparisonDataTransformer", () => ({
-  transformComparisonData: () => ({
-    columns: [{ label: "Yoruba" }, { label: "Zulu" }],
-  }),
-}));
-
-vi.mock("@/api/v2/handlers/quiz", async (importOriginal) => ({
-  ...(await importOriginal<object>()),
-  describeScope: async () => ({ labelFr: "Tout le corpus" }),
-}));
-
 // The doctrine article renders MDX through a server-only package with no
 // runtime outside the Next build; its head never touches it.
 vi.mock("next-mdx-remote/rsc", () => ({ MDXRemote: () => null }));
@@ -118,39 +103,12 @@ const ROUTES_ROOT = resolve(__dirname, "..");
 /** Routes outside the contract: authenticated, or a one-shot token page. */
 const OUTSIDE = [/^admin(\/|$)/, /^compte(\/|$)/, /^signalements\/verifier$/];
 
-/**
- * Routes withdrawn with the dossiers freeze.
- *
- * They are outside the *indexing* contract because they are outside indexing
- * altogether: each answers 404 while its module is `draft`, and a canonical
- * on a page that does not resolve is an instruction to index a 404.
- *
- * Listed rather than pattern-matched, and asserted rather than merely skipped
- * — `withdrawn routes declare no head` below holds each one to emptiness. A
- * skip list nothing checks is how a route slips out of a contract for good.
- */
-const WITHDRAWN = [
-  "dossiers/[dossier]",
-  "dossiers/migrations",
-  "dossiers/nommer",
-  "dossiers/nommer/la-chose",
-  "dossiers/nommer/la-langue",
-  "dossiers/nommer/la-personne",
-  "dossiers/nommer/le-pays",
-  "dossiers/nommer/le-peuple",
-  "dossiers/regards/colonisation-et-resistances",
-  "dossiers/themes/[theme]",
-];
-
 // The surface a route belongs to, or "unindexed" for a page indexed
 // nowhere: canonical only, and `noindex`.
 type Expectation = { surface: string };
 
 interface RouteFixture {
   params?: Record<string, string | string[]>;
-  paramsByLanguage?: Partial<
-    Record<Language, Record<string, string | string[]>>
-  >;
   searchParams?: Record<string, string>;
   expectation: Expectation;
 }
@@ -164,7 +122,6 @@ const FIXTURES: Record<string, RouteFixture> = {
   "notre-demarche": { expectation: { surface: "approach" } },
   accessibilite: { expectation: { surface: "accessibility" } },
   assistant: { expectation: { surface: "assistant" } },
-  "atlas/appellations": { expectation: { surface: "names" } },
   "atlas/familles": { expectation: { surface: "families" } },
   "atlas/familles/[slug]": {
     params: { slug: "FLG_BANTU" },
@@ -204,17 +161,6 @@ const FIXTURES: Record<string, RouteFixture> = {
     expectation: { surface: "nameAddress" },
   },
   "atlas/(hub)": { expectation: { surface: "atlasHub" } },
-  comparer: { expectation: { surface: "compare" } },
-  "comparer/[entityType]/[...ids]": {
-    params: { entityType: "peuples", ids: ["PPL_YORUBA", "PPL_ZULU"] },
-    expectation: { surface: "unindexed" },
-  },
-  "decouvertes/[[...publication]]": {
-    paramsByLanguage: {
-      fr: { publication: ["burkina-faso-trois-langues"] },
-    },
-    expectation: { surface: "fr-only" },
-  },
   contact: { expectation: { surface: "contact" } },
   contribute: { expectation: { surface: "contribute" } },
   doctrine: { expectation: { surface: "doctrine" } },
@@ -222,39 +168,7 @@ const FIXTURES: Record<string, RouteFixture> = {
     params: { slug: "classifications-contestees" },
     expectation: { surface: "doctrine" },
   },
-  dossiers: { expectation: { surface: "dossiersHub" } },
-  "dossiers/[dossier]": {
-    params: { dossier: "royaume-kongo" },
-    expectation: { surface: "dossierKongo" },
-  },
-  "dossiers/anecdotes": { expectation: { surface: "anecdotes" } },
-  "dossiers/proverbes": { expectation: { surface: "proverbs" } },
-  "dossiers/migrations": { expectation: { surface: "migrations" } },
-  "dossiers/nommer": { expectation: { surface: "nommer" } },
-  "dossiers/nommer/la-chose": { expectation: { surface: "nommer" } },
-  "dossiers/nommer/la-langue": { expectation: { surface: "nommer" } },
-  "dossiers/nommer/la-personne": { expectation: { surface: "nommer" } },
-  "dossiers/nommer/le-pays": { expectation: { surface: "nommer" } },
-  "dossiers/nommer/le-peuple": { expectation: { surface: "nommer" } },
-  "dossiers/regards/colonisation-et-resistances": {
-    expectation: { surface: "colonization" },
-  },
-  "dossiers/themes/[theme]": {
-    params: { theme: "pouvoirs" },
-    expectation: { surface: "dossierThemes" },
-  },
-  "fonds-decran": { expectation: { surface: "wallpapers" } },
   glossaire: { expectation: { surface: "glossary" } },
-  jeux: { expectation: { surface: "jeuxHub" } },
-  "jeux/[jeu]": {
-    params: { jeu: "mercator" },
-    expectation: { surface: "games" },
-  },
-  "jeux/quiz": { expectation: { surface: "quiz" } },
-  "jeux/quiz/score": {
-    searchParams: { mode: "aleatoire", correct: "5", total: "8" },
-    expectation: { surface: "unindexed" },
-  },
   "mentions-legales": { expectation: { surface: "legalNotice" } },
   "plan-du-site": { expectation: { surface: "sitemap" } },
   "politique-de-donnees": { expectation: { surface: "dataPolicy" } },
@@ -283,11 +197,9 @@ function pageRoutes(directory = ROUTES_ROOT, found: string[] = []): string[] {
   return found.sort();
 }
 
-const ALL_ROUTES = pageRoutes().filter(
+const ROUTES = pageRoutes().filter(
   (route) => !OUTSIDE.some((pattern) => pattern.test(route))
 );
-
-const ROUTES = ALL_ROUTES.filter((route) => !WITHDRAWN.includes(route));
 
 const BASE = `https://${CANONICAL_DOMAIN}`;
 
@@ -324,7 +236,6 @@ async function headOf(route: string, lang: Language) {
     params: Promise.resolve({
       lang,
       ...fixture.params,
-      ...fixture.paramsByLanguage?.[lang],
     }),
     searchParams: Promise.resolve(fixture.searchParams ?? {}),
   });
@@ -334,41 +245,10 @@ const isIndexed = (expectation: Expectation) =>
   expectation.surface !== "unindexed";
 
 describe("page head — every public page", () => {
-  // Measured over every route, withdrawn ones included: their fixtures stay
-  // in the map on purpose, recording the head each one owes on the day it is
-  // restored. Dropping them would make the restore a rediscovery.
   // @req REQ-141
   it("knows every page under [lang], so a new route cannot ship without a head", () => {
-    expect(ALL_ROUTES).toEqual(Object.keys(FIXTURES).sort());
+    expect(ROUTES).toEqual(Object.keys(FIXTURES).sort());
   });
-
-  // The withdrawal list is a list of real routes, not of typos. A stale entry
-  // would quietly excuse a route that no longer exists while some other one
-  // ships headless.
-  // @req REQ-141
-  it("withdraws only routes that exist", () => {
-    for (const route of WITHDRAWN) {
-      expect(ALL_ROUTES, route).toContain(route);
-    }
-  });
-
-  /**
-   * A withdrawn route declares nothing: no canonical, no cluster, no title.
-   *
-   * Its `generateMetadata` either returns an empty head or calls `notFound()`
-   * — which throws — and both are accepted here, because both mean the same
-   * thing to a crawler. What is not accepted is a canonical, which would ask
-   * the index to record a URL that answers 404.
-   */
-  // @req REQ-141
-  it("gives a withdrawn route no head at all", async () => {
-    for (const route of WITHDRAWN) {
-      const head = await headOf(route, "fr").catch(() => null);
-      if (head === null) continue;
-      expect(head.alternates?.canonical, route).toBeUndefined();
-      expect(head.alternates?.languages, route).toBeUndefined();
-    }
-  }, 15_000);
 
   // A one-language site has no other version to point at.
   // @req REQ-141

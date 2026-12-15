@@ -1,7 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 
-import type { SearchCompanionsData } from "@/api/v2/schemas/searchCompanions";
 import { SearchFeed } from "@/components/search/SearchFeed";
 import { getLanguageRoute, getLocalizedRoute } from "@/lib/routing";
 import { LINGALA_HISTORY } from "@/lib/search/__fixtures__/nameTimelineFixtures";
@@ -11,14 +10,6 @@ vi.mock("next/navigation", () => ({
   usePathname: () => getLocalizedRoute("fr", "search"),
   useRouter: () => ({ push: vi.fn() }),
 }));
-
-const companions: SearchCompanionsData = {
-  subjects: [],
-  shorts: { count: 0, items: [] },
-  anecdotes: { count: 0, items: [] },
-  proverbs: { count: 0, items: [] },
-  quiz: { count: 0, item: null },
-};
 
 const lingala: SearchResult = {
   type: "language",
@@ -45,7 +36,6 @@ function renderFeed(
       results={[lingala]}
       subjects={[lingala]}
       leads={[]}
-      companions={companions}
       nameHistories={nameHistories}
       onResultNavigate={onResultNavigate}
     />
@@ -150,7 +140,6 @@ describe("SearchFeed — the name-history timeline lens", () => {
           results={[yorubaPeople, yorubaLanguage]}
           subjects={[yorubaPeople, yorubaLanguage]}
           leads={[]}
-          companions={companions}
           nameHistories={[
             { subject: yorubaPeople, nameHistory: LINGALA_HISTORY },
           ]}

@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 
 import { NOMMER_BIBLIOGRAPHY } from "@/lib/dossiers/nommer/bibliography";
-import { NOMMER_CHAPTERS } from "@/lib/dossiers/nommer/chapters";
 import { GLOSSARY_ENTRIES } from "@/lib/glossaire/entries";
 
 const ids = new Set(GLOSSARY_ENTRIES.map((entry) => entry.id));
@@ -86,12 +85,6 @@ describe("the glossary", () => {
       }
       for (const key of entry.sourceRefs ?? []) {
         if (!NOMMER_BIBLIOGRAPHY[key]) dangling.push(`${entry.id} → ${key}`);
-      }
-      if (entry.chapterRef) {
-        const chapter = NOMMER_CHAPTERS.find(
-          (candidate) => candidate.key === entry.chapterRef
-        );
-        if (!chapter) dangling.push(`${entry.id} → ${entry.chapterRef}`);
       }
     }
 

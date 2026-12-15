@@ -13,7 +13,7 @@ import { PageHero } from "@/components/layout/PageHero";
  * plain function of its props and lets this file assert the order for real
  * instead of against a mock.
  */
-const trail = <nav aria-label="Fil d'ariane">Accueil › Jouer › Quiz</nav>;
+const trail = <nav aria-label="Fil d'ariane">Accueil › Parcourir › Pays</nav>;
 
 describe("the page hero — the plate, and what it carries (REQ-115)", () => {
   // @req REQ-115
@@ -58,7 +58,9 @@ describe("the page hero — the plate, and what it carries (REQ-115)", () => {
    */
   // @req REQ-115
   it("puts the trail below the title and the subtitle, inside the plate", () => {
-    render(<PageHero title="Quiz" subtitle="Huit questions." trail={trail} />);
+    render(
+      <PageHero title="Pays" subtitle="Les pays d'Afrique." trail={trail} />
+    );
 
     const plate = screen.getByTestId("page-hero-plate");
     const heading = within(plate).getByRole("heading", { level: 1 });

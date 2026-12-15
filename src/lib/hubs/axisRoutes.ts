@@ -12,15 +12,12 @@ import type { Language } from "@/types/shared";
 // @req REQ-114
 export const AXIS_HUB_PAGE: Record<AccessMode, PageType> = {
   atlas: "atlasHub",
-  dossiers: "dossiersHub",
-  jeux: "jeuxHub",
 };
 
 /**
  * Where an axis lives, for callers composing a route below it.
  *
- * A game is `<jeux hub>/<slug>` and a facet will be `<atlas hub>/<facet>`;
- * both used to spell the segment out. Spelled out, the segment stays behind
+ * A facet is `<atlas hub>/<facet>`, and used to spell the segment out. Spelled out, the segment stays behind
  * when the axis moves — which is the whole failure mode the slug table exists
  * to prevent.
  */

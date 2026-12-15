@@ -1,15 +1,8 @@
 import type { MetadataRoute } from "next";
 
-import {
-  publishedArticleSummaries,
-  readArticleCorpus,
-} from "@/lib/articles/corpus";
-import { articleHref } from "@/components/articles/articlePaths";
 import { getNameAddressSpellings } from "@/api/v2/services/nameAddresses";
 import { logger } from "@/lib/api/logger";
 import { CANONICAL_DOMAIN } from "@/lib/brand";
-import { discoveryPath, eligiblePublications } from "@/lib/discoveries/catalog";
-import { getDiscoveryPublications } from "@/lib/discoveries/entries";
 import {
   getCountryRoute,
   getFamilyRoute,
@@ -106,21 +99,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const spelling of nameSpellings) {
     entries.push(
       entry(getNameAnswerRoute("fr", spelling), FICHE_CHANGE_FREQUENCY, 0.6)
-    );
-  }
-  // The same publication predicate as the listing and the menu.
-  for (const summary of publishedArticleSummaries(
-    readArticleCorpus().articles
-  )) {
-    entries.push(
-      entry(articleHref("fr", summary.slug), FICHE_CHANGE_FREQUENCY, 0.7)
-    );
-  }
-  // The same eligibility as the feed: an entry the reader would 404 on is
-  // never offered to a crawler.
-  for (const publication of eligiblePublications(getDiscoveryPublications())) {
-    entries.push(
-      entry(discoveryPath("fr", publication), FICHE_CHANGE_FREQUENCY, 0.5)
     );
   }
   return entries;

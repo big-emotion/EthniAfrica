@@ -405,11 +405,12 @@ test.describe("search answer page", () => {
   }
 
   // Brief 12 (approved 2026-10-17), Main board: « À l'arrivée, la barre
-  // défile jusqu'à la lentille pressée ». At 430 px the bar is wider than the
-  // screen, and pressing a lens replaces the page: the lens the reader just
-  // pressed must still show without a swipe, and the page must not move.
+  // défile jusqu'à la lentille pressée ». Pressing a lens replaces the page:
+  // the lens the reader just pressed must still show without a swipe, and the
+  // page must not move. The bar no longer overflows 430 px since the Shorts,
+  // Récits and Jeux lenses left (ETNI-2205); the check still holds.
   // @req REQ-180
-  test("brings the pressed lens into view in a bar wider than the screen", async ({
+  test("keeps the pressed lens in view and the page where it was", async ({
     page,
   }) => {
     const mande = FEED_CASES.find(({ id }) => id === "mande")!;
@@ -424,15 +425,6 @@ test.describe("search answer page", () => {
       name: new RegExp(`^${searchFeedCopy.fr.filters.fiches}`),
     });
     await expect(fiches).toBeAttached();
-    // The pieces arrive after the fiches: wait for them to fill the bar.
-    await expect(
-      lenses().getByRole("button", {
-        name: new RegExp(`^${searchFeedCopy.fr.filters.shorts}`),
-      })
-    ).toBeAttached();
-    expect(
-      await lenses().evaluate((bar) => bar.scrollWidth > bar.clientWidth)
-    ).toBe(true);
     const scrollY = await page.evaluate(() => window.scrollY);
 
     await fiches.click();

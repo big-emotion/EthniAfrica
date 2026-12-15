@@ -10,7 +10,7 @@ import { getSearchCompanionsHandler } from "@/api/v2/handlers/searchCompanions";
 import { DID_YOU_KNOW_FACTS } from "@/lib/home/didYouKnowFacts";
 import { illustrationFor } from "@/lib/home/didYouKnowIllustrations";
 import { PROVERBS } from "@/lib/proverbs/proverbs";
-import { getLocalizedRoute } from "@/lib/routing";
+import { getNameAnswerRoute } from "@/lib/routing";
 
 const match = {
   relation: "linked-country" as const,
@@ -159,8 +159,6 @@ describe("search companions handler", () => {
     expect(payload).not.toContain('"subjects":[{"kind"');
   });
 
-  // A word has no entity to point at: the match carries the word itself, and
-  // the piece still leads to its own Découvertes entry.
   // @req REQ-194
   it("carries each anecdote and proverb source's type onto the wire", async () => {
     const fact = DID_YOU_KNOW_FACTS.find(({ id }) => id === "cameroun")!;
@@ -209,6 +207,9 @@ describe("search companions handler", () => {
     );
   });
 
+  // A word has no entity to point at: the match carries the word itself. The
+  // Découvertes left the site (ETNI-2205), so the piece leads to the result
+  // page of the name it explained.
   // @req REQ-180
   it("projects a production found by a word, with the word as its match", async () => {
     const wordMatch = { relation: "word" as const, word: "zombie" };
@@ -226,7 +227,7 @@ describe("search companions handler", () => {
               video: {
                 id: "video:zombie",
                 status: "published",
-                slug: { fr: "zombie", en: "zombie" },
+                slug: { fr: "zombie-mot-bantou", en: "zombie-mot-bantou" },
                 name: { fr: "zombie", en: "zombie" },
                 description: { fr: "Une question.", en: "A question." },
                 publishedAt: "2026-09-12",
@@ -262,7 +263,7 @@ describe("search companions handler", () => {
       match: wordMatch,
     });
     expect(envelope.data.shorts.items[0].href).toBe(
-      `${getLocalizedRoute("fr", "discoveries")}/zombie`
+      getNameAnswerRoute("fr", "zombie")
     );
   });
 

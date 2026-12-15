@@ -1,4 +1,3 @@
-import { DossierLinks } from "@/components/dossiers/DossierLinks";
 import type { ReactNode } from "react";
 
 import {
@@ -384,12 +383,6 @@ export function FamilyParchment({
       {decolonialHeader.originOfHistoricalTerm && (
         <Section title={copy.nameOrigin}>
           <p>{decolonialHeader.originOfHistoricalTerm}</p>
-          <DossierLinks
-            language={language}
-            kind="family"
-            id={hero.id}
-            section="terminology"
-          />
         </Section>
       )}
 

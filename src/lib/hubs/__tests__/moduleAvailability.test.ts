@@ -16,10 +16,7 @@ vi.mock("@/lib/supabase/server", () => ({
   createServerClient: createServerClientMock,
 }));
 
-import {
-  getHubModules,
-  getModuleAvailabilityMap,
-} from "@/lib/hubs/moduleAvailability";
+import { getHubModules } from "@/lib/hubs/moduleAvailability";
 import {
   MODULE_DEFINITIONS,
   getNavModules,
@@ -163,18 +160,13 @@ describe("moduleAvailability — REQ-106/REQ-114 data-backed hub availability", 
 
   // @req REQ-106 @req REQ-114
   it("marks a data module available when the view reports rows behind it", async () => {
-    // Drawn from Explorer and Jouer rather than Comprendre: every Comprendre
-    // module that reads a table is now declared `draft`, so none of them can
-    // stand in for "the corpus is what decides".
     createServerClientMock.mockReturnValue(
       buildSupabaseMock({ [PRESENCE_VIEW]: presenceView() })
     );
 
     const explorer = await getHubModules("atlas");
-    const jouer = await getHubModules("jeux");
 
     expect(explorer.find((m) => m.id === "pays")?.available).toBe(true);
-    expect(jouer.find((m) => m.id === "quiz")?.available).toBe(true);
   });
 
   /**
@@ -271,71 +263,6 @@ describe("moduleAvailability — REQ-106/REQ-114 data-backed hub availability", 
     expect(modules.find((m) => m.id === "familles")?.available).toBe(true);
   });
 
-  /**
-   * Fail-open is scoped to the measured half. A module its editor called
-   * unready must not be talked back into the menu by a database outage —
-   * that is the one thing the declared half exists to hold.
-   */
-  // @req REQ-106 @req REQ-114
-  it("leaves a module in preparation unavailable even when nothing answers", async () => {
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({ [PRESENCE_VIEW]: STATEMENT_TIMEOUT })
-    );
-
-    // The draft modules are withdrawn from the Articles menu, so the hub grid
-    // no longer carries them; the whole-registry map still answers for them.
-    const availability = await getModuleAvailabilityMap();
-
-    expect(availability.frise).toBe(false);
-  });
-
-  // @req REQ-196
-  it("probes the people names view, where every row is a people's name, without a filter", async () => {
-    const supabase = buildSupabaseMock({
-      [PRESENCE_VIEW]: VIEW_MISSING,
-      afrik_people_names: ONE_ROW,
-    });
-    createServerClientMock.mockReturnValue(supabase);
-
-    await getHubModules("atlas");
-
-    const nameQuery = supabase.queries.find(
-      (query) => query.table === "afrik_people_names"
-    );
-    expect(nameQuery?.filters).toEqual([]);
-  });
-
-  // A wrong table name here would read as "still coming soon" rather than as
-  // a broken probe.
-  // @req REQ-120
-  it("reads the countries source for the mercator game", async () => {
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({
-        [PRESENCE_VIEW]: presenceView({ afrik_countries: false }),
-      })
-    );
-
-    const modules = await getHubModules("jeux");
-
-    expect(modules.find((m) => m.id === "mercator")?.available).toBe(false);
-  });
-
-  // Each surface stands on its own table, so one empty source darkens one
-  // entry and leaves the other alone.
-  // @req REQ-120
-  it("takes a game off the hub when its own table is empty", async () => {
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({
-        [PRESENCE_VIEW]: presenceView({ afrik_countries: false }),
-      })
-    );
-
-    const modules = await getHubModules("jeux");
-
-    expect(modules.find((m) => m.id === "mercator")?.available).toBe(false);
-    expect(modules.find((m) => m.id === "quiz")?.available).toBe(true);
-  });
-
   // @req REQ-106 @req REQ-114
   it("surfaces a static module as live even when every source is empty", async () => {
     createServerClientMock.mockReturnValue(
@@ -350,16 +277,9 @@ describe("moduleAvailability — REQ-106/REQ-114 data-backed hub availability", 
       })
     );
 
-    const comprendre = await getHubModules("dossiers");
     const explorer = await getHubModules("atlas");
 
-    expect(comprendre.find((m) => m.id === "anecdotes")?.available).toBe(true);
-    // frise is a withdrawn draft: absent from the grid, false in the map.
-    expect(comprendre.find((m) => m.id === "frise")).toBeUndefined();
-    expect((await getModuleAvailabilityMap()).frise).toBe(false);
-    // A data-backed atlas module reads its own emptiness the same way. `noms`
-    // used to stand for that case and no longer can — it is unlisted, so the
-    // grid never receives it — so `patronymes` carries the assertion.
+    expect(explorer.find((m) => m.id === "recherche")?.available).toBe(true);
     expect(explorer.find((m) => m.id === "patronymes")?.available).toBe(false);
   });
 
@@ -388,96 +308,6 @@ describe("moduleAvailability — REQ-106/REQ-114 data-backed hub availability", 
     expect(explorer.map((m) => m.id)).toEqual(
       getNavModules("atlas").map((m) => m.id)
     );
-    expect(explorer.find((m) => m.id === "noms")).toBeUndefined();
-  });
-
-  // The hub used to drop a module behind a dark flag, so the quiz was
-  // missing from a build that had simply not been given a variable. Nothing
-  // is dropped now: what a module waits on is its corpus.
-  // @req REQ-106 @req REQ-114
-  it("lists the quiz whatever the environment says", async () => {
-    const original = process.env.NEXT_PUBLIC_FEATURE_QUIZ;
-    delete process.env.NEXT_PUBLIC_FEATURE_QUIZ;
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({ [PRESENCE_VIEW]: presenceView() })
-    );
-
-    try {
-      const modules = await getHubModules("jeux");
-
-      expect(modules.map((m) => m.id)).toContain("quiz");
-      expect(modules.find((m) => m.id === "quiz")?.available).toBe(true);
-    } finally {
-      if (original !== undefined) {
-        process.env.NEXT_PUBLIC_FEATURE_QUIZ = original;
-      }
-    }
-  });
-
-  // @req REQ-106 @req REQ-114
-  it("keeps the quiz listed, unavailable, when its bank is empty", async () => {
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({
-        [PRESENCE_VIEW]: presenceView({ quiz_questions: false }),
-      })
-    );
-
-    const modules = await getHubModules("jeux");
-    const quiz = modules.find((m) => m.id === "quiz");
-
-    // Listed and honest, rather than gone: a reader can see the module
-    // exists and that it has nothing to serve yet.
-    expect(quiz).toBeDefined();
-    expect(quiz?.available).toBe(false);
-  });
-
-  // A full table says the module has rows, never that the rows are worth
-  // reading. The frise is the case that forced the distinction: six sourced
-  // events pass any row count and still answer nothing (atlas-charter §3).
-  // @req REQ-106 @req REQ-114
-  it("keeps a module in preparation unavailable however full its table is", async () => {
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({ [PRESENCE_VIEW]: presenceView() })
-    );
-
-    const availability = await getModuleAvailabilityMap();
-
-    expect(availability).toHaveProperty("frise");
-    expect(availability.frise).toBe(false);
-  });
-
-  // The state `static` was the trap: with no table to consult, a static
-  // module had no way of being anything but live, which is why the
-  // colonisation page could not be marked in preparation at all.
-  // @req REQ-106 @req REQ-114
-  it("takes a static module off the invitation when it is declared unready", async () => {
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({ [PRESENCE_VIEW]: presenceView() })
-    );
-
-    const availability = await getModuleAvailabilityMap();
-
-    expect(availability["regards-colonisation"]).toBe(false);
-    // Its neighbour on the same axis is static too, and stays live: nothing
-    // about being static decides this either way.
-    expect(availability.anecdotes).toBe(true);
-  });
-
-  // A draft stays registered and measured; on the Articles axis it is also
-  // withdrawn from the menu, so the hub grid promises no Bientôt row there.
-  // @req REQ-106 @req REQ-114
-  it("keeps a withdrawn draft registered but out of the Articles grid", async () => {
-    createServerClientMock.mockReturnValue(
-      buildSupabaseMock({ [PRESENCE_VIEW]: presenceView() })
-    );
-
-    const modules = await getHubModules("dossiers");
-    const availability = await getModuleAvailabilityMap();
-
-    expect(modules.map((m) => m.id)).not.toContain("frise");
-    expect(modules.map((m) => m.id)).not.toContain("regards-colonisation");
-    expect(availability).toHaveProperty("frise");
-    expect(availability).toHaveProperty("regards-colonisation");
   });
 
   /**

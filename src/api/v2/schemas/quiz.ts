@@ -182,8 +182,6 @@ export const quizOptionValueSchema = z.union([
   z.object({ autonym: z.string(), exonym: z.string().optional() }),
 ]);
 
-export type QuizOptionValue = z.infer<typeof quizOptionValueSchema>;
-
 // @req REQ-103
 export const quizSessionQuestionSchema = z.object({
   id: z.string(),

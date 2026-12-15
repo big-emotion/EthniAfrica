@@ -20,9 +20,7 @@ const aboutData = {
   },
   modulesByAxis: {
     atlas: [],
-    dossiers: [],
-    jeux: [],
-  } as Record<AccessMode, HubModule[]>,
+  } satisfies Record<AccessMode, HubModule[]>,
   syntheses: [],
 };
 

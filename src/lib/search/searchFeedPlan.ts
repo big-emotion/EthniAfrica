@@ -23,11 +23,6 @@ export interface SearchFeedAvailability {
   /** The misspelling choices, or the forms of a related-only page. */
   appellations?: boolean;
   fiches?: boolean;
-  /**
-   * A piece found by the reader's own word. Not the companions' shorts: they
-   * carry recent pieces around any query, which say nothing about the name.
-   */
-  shorts?: boolean;
 }
 
 /** The blocks « Tout » draws, by the zone of the page they belong to. */
@@ -46,8 +41,8 @@ export interface SearchFeedPlanOptions {
 
 /**
  * What « Tout » holds. When something can answer the name, the answer is the
- * page and nothing stacks under it: the shelves (shorts, stories, images,
- * games, fiches) are reached through their filters. When nothing can — an
+ * page and nothing stacks under it: the fiches are reached through their
+ * filter. When nothing can — an
  * unknown name, a misspelling, a relation browse — the page opens with a
  * verdict, because those are the pages whose job is to say so.
  */
@@ -82,7 +77,6 @@ export function buildSearchFeedPlan(
   if (options.relatedOnly) {
     const first: FeedBlockId[] = ["lenses", "verdict"];
     if (availability.appellations) first.push("appellations");
-    if (availability.shorts) first.push("shorts");
 
     return {
       first,
@@ -99,13 +93,6 @@ export function buildSearchFeedPlan(
   first.push("verdict");
   if (availability.appellations) first.push("appellations");
   if (state !== "typo") first.push("lenses");
-  // A page that admits it does not know the name draws no empty shelf under
-  // the confession (brief 12, part A, approved 2026-10-17). A page that asks
-  // which name the reader meant draws none either: its pieces are about a
-  // nearest name the reader has not chosen yet (brief 16, proposed).
-  if ((state !== "unknown" && state !== "typo") || availability.shorts) {
-    first.push("shorts");
-  }
 
   const closing: FeedBlockId[] = [];
   if (
@@ -154,9 +141,6 @@ export function classifySearchFeed({
   termSuggestions = [],
   relation,
 }: SearchFeedClassificationInput): SearchFeedAnswerState {
-  const foundByWord = companions.shorts.items.some(
-    ({ match }) => match.relation === "word"
-  );
   // Prose hits come from any fiche whose text uses the word, so they speak
   // only when nothing answers the name (brief 19, « sanoh »). Read first,
   // they replaced the word answers of « tribu », « race » and « ethnie ».
@@ -176,13 +160,11 @@ export function classifySearchFeed({
   // the reader meant before it lists them. A scoped search stays a relation
   // browse: the page titles it with the filter, which no spelling is about.
   if (subjects && subjects.length === 0 && search.results.length > 0) {
-    return search.leads.length > 0 && !foundByWord && !relation
-      ? "typo"
-      : "widened";
+    return search.leads.length > 0 && !relation ? "typo" : "widened";
   }
   if (search.results.length === 0) {
     const hasSuggestion = search.leads.length + termSuggestions.length > 0;
-    return hasSuggestion && !foundByWord ? "typo" : "unknown";
+    return hasSuggestion ? "typo" : "unknown";
   }
 
   const relations = companionRelations(companions);

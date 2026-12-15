@@ -33,7 +33,6 @@ function feedPropsFor(id: FeedCaseId) {
     results,
     subjects: results,
     leads,
-    companions: value.production.companions,
     presentation: value.board.presentation,
   };
 }

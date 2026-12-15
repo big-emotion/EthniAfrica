@@ -2,7 +2,6 @@ import type { TranslationKind } from "@/lib/i18n/translationKind";
 import type { Language } from "@/types/shared";
 
 import type { DidYouKnowFact } from "./didYouKnowFacts";
-import type { DidYouKnowIllustration } from "./didYouKnowIllustrations";
 
 export type LocalizedDidYouKnowFact = DidYouKnowFact & {
   translationKind?: TranslationKind;
@@ -18,14 +17,4 @@ export function localizeDidYouKnowFact(
   language: Language
 ): LocalizedDidYouKnowFact {
   return fact;
-}
-
-// @req REQ-145
-export function localizeDidYouKnowIllustration(
-  id: string,
-  illustration: DidYouKnowIllustration | undefined,
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  language: Language
-): DidYouKnowIllustration | undefined {
-  return illustration;
 }

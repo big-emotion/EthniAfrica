@@ -4,28 +4,15 @@ import { join } from "node:path";
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 
-import type { SearchCompanionsData } from "@/api/v2/schemas/searchCompanions";
 import { SearchFeed } from "@/components/search/SearchFeed";
 import { nameAnswerCopy } from "@/lib/i18n/copy/nameAnswer";
 import { searchFeedCopy } from "@/lib/i18n/copy/searchFeed";
 import { ANSWER_LABELS } from "@/lib/search/__fixtures__/answerLabels";
 import { ANSWER_FIXTURES } from "@/lib/search/__fixtures__/answerFixtures";
-import { FEED_CASES } from "@/lib/search/__fixtures__/feedCases";
 import { readAnswer, type SearchAnswer } from "@/lib/search/answer";
 import { wordNamingData } from "@/lib/supabase/queries/afrik/searchNaming";
 import type { NameAnswer } from "@/lib/search/nameAnswer";
 import type { SearchResult } from "@/types/afrik-frontend";
-
-const noCompanions: SearchCompanionsData = {
-  subjects: [],
-  shorts: { count: 0, items: [] },
-  anecdotes: { count: 0, items: [] },
-  proverbs: { count: 0, items: [] },
-  quiz: { count: 0, item: null },
-};
-
-const richCompanions = FEED_CASES.find(({ id }) => id === "peul")!.production
-  .companions;
 
 const RESULT_TYPE: Record<string, SearchResult["type"]> = {
   people: "people",
@@ -63,7 +50,6 @@ function renderAnswer(
       results={subjects}
       subjects={subjects}
       leads={[]}
-      companions={noCompanions}
       {...props}
     />
   );
@@ -83,7 +69,7 @@ const lingala = ANSWER_FIXTURES.lingala.answers[0];
 describe("the answer page", () => {
   // The answer is the page: the filters, the six blocks in the validated order,
   // the button to the fiche, then what the reader is owed. Nothing stacks
-  // under it, whatever the companions hold.
+  // under it.
   // @req REQ-178
   it("draws « Tout » as the six blocks, the fiche button and the invitation", () => {
     const { container } = renderAnswer("peul", [subjectOf(peul)]);
@@ -106,24 +92,14 @@ describe("the answer page", () => {
     );
   });
 
-  // The shelves left « Tout »: they are reached through their filters, and the
+  // The fiches left « Tout »: they are reached through their filter, and the
   // verdict, the chips and the exits of the pages with no answer do not apply.
   // @req REQ-178
-  it("keeps the shelves out of « Tout », whatever the companions hold", () => {
-    const { container } = renderAnswer("peul", [subjectOf(peul)], {
-      companions: richCompanions,
-    });
+  it("keeps the fiches and the exits of unanswered pages out of « Tout »", () => {
+    const { container } = renderAnswer("peul", [subjectOf(peul)]);
 
     const ids = blockIds(container);
-    for (const left of [
-      "shorts",
-      "plates",
-      "quiz",
-      "fiches",
-      "verdict",
-      "appellations",
-      "further",
-    ]) {
+    for (const left of ["fiches", "verdict", "appellations", "further"]) {
       expect(ids, left).not.toContain(left);
     }
   });
@@ -275,34 +251,17 @@ describe("the filters", () => {
     expect(tabs()[0]).toHaveAttribute("aria-pressed", "true");
   });
 
-  // A filter with nothing behind it is not offered, and one that is offered
-  // says how many things it holds.
   // @req REQ-178
-  it("lists the shelves that have content with their counts, never a zero", () => {
-    renderAnswer("peul", [subjectOf(peul)], { companions: richCompanions });
+  it("replaces the answer by the fiches under their filter, and comes back", () => {
+    const { container } = renderAnswer("peul", [subjectOf(peul)]);
 
-    const labels = tabs().map((tab) => tab.textContent ?? "");
-    expect(labels[0]).toBe("Tout");
-    expect(labels.length).toBeGreaterThan(1);
-    for (const label of labels.slice(1)) {
-      expect(label).toMatch(/[1-9]\d*$/);
-    }
-    expect(labels).toContain(`Shorts${richCompanions.shorts.items.length}`);
-  });
-
-  // @req REQ-178
-  it("replaces the answer by the shorts under their filter, split on the name and around it, and comes back", () => {
-    const { container } = renderAnswer("peul", [subjectOf(peul)], {
-      companions: richCompanions,
-    });
-
-    fireEvent.click(screen.getByRole("button", { name: /^Shorts/ }));
+    fireEvent.click(screen.getByRole("button", { name: /^Fiches/ }));
 
     expect(blockIds(container)).not.toContain("answer-what");
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      searchFeedCopy.fr.lens.title.shorts("Peul")
+      searchFeedCopy.fr.lens.title.fiches("Peul")
     );
-    expect(screen.getByRole("button", { name: /^Shorts/ })).toHaveAttribute(
+    expect(screen.getByRole("button", { name: /^Fiches/ })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
@@ -556,16 +515,8 @@ describe("a country's shares", () => {
 // @req REQ-184
 describe("the page of a published word", () => {
   const pharaon = ANSWER_FIXTURES.pharaon.wordAnswers![0];
-  const wordShort = {
-    ...richCompanions.shorts.items[0],
-    match: { relation: "word" as const, word: "pharaon" },
-  };
-  const withShort: SearchCompanionsData = {
-    ...noCompanions,
-    shorts: { count: 1, items: [wordShort] },
-  };
 
-  function renderWord(companions: SearchCompanionsData) {
+  function renderWord() {
     return render(
       <SearchFeed
         query="pharaon"
@@ -574,24 +525,18 @@ describe("the page of a published word", () => {
         results={[]}
         subjects={[]}
         leads={[]}
-        companions={companions}
         wordAnswers={[pharaon]}
       />
     );
   }
 
-  // The page keeps the filters of every other page when there is a choice,
-  // and still says no more than the record does.
+  // The page says no more than the record does.
   // @req REQ-184
-  it("is answered by its record, under the filters, with no confession", () => {
-    const { container } = renderWord(withShort);
+  it("is answered by its record, with no confession", () => {
+    const { container } = renderWord();
 
-    expect(
-      screen.getByRole("navigation", { name: searchFeedCopy.fr.filters.label })
-    ).toBeVisible();
     expect(screen.queryByText(nameAnswerCopy.fr.unknownName)).toBeNull();
-    expect(blockIds(container).slice(0, 3)).toEqual([
-      "lenses",
+    expect(blockIds(container).slice(0, 2)).toEqual([
       "answer-what",
       "answer-origin",
     ]);
@@ -600,7 +545,7 @@ describe("the page of a published word", () => {
   // A lone « Tout » is a filter with nothing to choose from.
   // @req REQ-178
   it("draws no filters when « Tout » is the only one", () => {
-    const { container } = renderWord(noCompanions);
+    const { container } = renderWord();
 
     expect(blockIds(container)).not.toContain("lenses");
     expect(blockIds(container)[0]).toBe("answer-what");
@@ -610,7 +555,7 @@ describe("the page of a published word", () => {
   // button of at least 44 px per network.
   // @req REQ-184
   it("shows the publication as a card with a button per network", () => {
-    const { container } = renderWord(noCompanions);
+    const { container } = renderWord();
 
     const card = container.querySelector('[data-word-part="publications"]')!;
     expect(
@@ -629,7 +574,7 @@ describe("the page of a published word", () => {
 
   // @req REQ-184
   it("closes on the invitation of a word, and claims nothing about names", () => {
-    renderWord(noCompanions);
+    renderWord();
 
     expect(
       screen.getByText("Vous connaissez une autre source ?")

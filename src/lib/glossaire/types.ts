@@ -1,5 +1,3 @@
-import type { NommerChapterKey } from "@/lib/routing";
-
 import type { SourceKey } from "@/lib/dossiers/nommer/types";
 
 /**
@@ -45,7 +43,5 @@ export interface GlossaryEntry {
   absenceReason?: string;
   /** Ids of related entries, rendered as inline links. */
   seeAlso?: string[];
-  /** The chapter where the term is put to work. */
-  chapterRef?: NommerChapterKey;
   sourceRefs?: SourceKey[];
 }

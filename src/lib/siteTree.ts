@@ -1,15 +1,5 @@
-import { getLocalizedNommerChapters } from "@/lib/dossiers/nommer/localizeChapter";
-import { getDossiers, getPublishedThemes } from "@/lib/dossiers/catalog";
-import { isModulePublished } from "@/lib/hubs/moduleOffer";
-import { getDossierThemeHref } from "@/lib/dossiers/themes";
-import { GAME_DEFINITIONS } from "@/lib/games/gameRegistry";
 import { siteTreeCopy } from "@/lib/i18n/copy/siteTree";
-import {
-  getLocalizedRoute,
-  getNommerChapterRoute,
-  getStaticPageRoute,
-  type NommerChapterKey,
-} from "@/lib/routing";
+import { getLocalizedRoute, getStaticPageRoute } from "@/lib/routing";
 import type { Language } from "@/types/shared";
 
 /**
@@ -51,10 +41,8 @@ export interface SiteTreeSection {
  *
  *   · `admin/**`, `compte/**` — behind authentication (the console, and the
  *     reader account of REQ-213).
- *   · `quiz/score`, `report-error` — the far end of a flow, meaningless when
- *     entered cold from a search result.
- *   · `comparer/[entityType]/[...ids]` — combinatorial. The `/comparer`
- *     entry point is listed; the pairs it can build are not.
+ *   · `report-error` — the far end of a flow, meaningless when entered cold
+ *     from a search result.
  *
  * `confidentialite` and `politique-confidentialite` were here too — two
  * hand-written pages restating `politique-de-donnees`, left unlisted while the
@@ -66,10 +54,7 @@ export interface SiteTreeSection {
 export function getSiteTree(language: Language): SiteTreeSection[] {
   const route = (page: Parameters<typeof getLocalizedRoute>[1]) =>
     getLocalizedRoute(language, page);
-  const nommerChapterRoute = (chapter: NommerChapterKey) =>
-    getNommerChapterRoute(language, chapter);
   const copy = siteTreeCopy[language];
-  const nommerChapters = getLocalizedNommerChapters(language);
 
   return [
     /**
@@ -135,115 +120,6 @@ export function getSiteTree(language: Language): SiteTreeSection[] {
           label: copy.corpus.search[0],
           note: copy.corpus.search[1],
         },
-        {
-          href: route("compare"),
-          label: copy.corpus.compare[0],
-          note: copy.corpus.compare[1],
-        },
-        // Designations sit with the browse entries: its URL is under the
-        // atlas, and it used to be grouped with the dossiers only by habit.
-        {
-          href: route("names"),
-          label: copy.dossiers.names[0],
-          note: copy.dossiers.names[1],
-        },
-      ],
-    },
-    {
-      id: "dossiers",
-      title: copy.dossiers.title,
-      blurb: copy.dossiers.blurb,
-      links: [
-        {
-          href: route("dossiersHub"),
-          label: copy.dossiers.all,
-        },
-        ...getPublishedThemes(undefined, language).map((theme) => ({
-          href: getDossierThemeHref(theme.id, language),
-          label: theme.label,
-        })),
-        // The pillar and its five chapters, listed only while published.
-        //
-        // Chapters are listed at all against this file's own rule that the map
-        // offers doorways rather than every page: a chapter is a whole
-        // reading, not one of 890 fiches, and `getSiteTreePaths` is the sole
-        // feed of the sitemap, so omitting them would publish an editorial
-        // page no crawler is told about. The freeze inverts that reasoning
-        // exactly — listing a withdrawn chapter tells the crawler about a page
-        // that answers 404.
-        ...(isModulePublished("nommer")
-          ? [
-              {
-                href: route("nommer"),
-                label: copy.dossiers.nommerTitle,
-                note: copy.dossiers.nommerNote,
-              },
-              ...nommerChapters.map((chapter) => ({
-                href: nommerChapterRoute(chapter.key),
-                label: `${chapter.ordinal} · ${chapter.title}`,
-              })),
-            ]
-          : []),
-        ...getDossiers({ language })
-          .filter((dossier) => dossier.id !== "nommer")
-          .map((dossier) => ({
-            href: dossier.href,
-            label: dossier.title,
-            note: dossier.summary,
-          })),
-        // The anecdotes, read off the catalog like the dossiers above rather
-        // than written out. Neither the plan nor the sitemap listed them
-        // before the freeze — an omission that only became visible once they
-        // were the sole published reading on the axis.
-        ...[
-          ...getDossiers({ format: "anecdote", language }),
-          ...getDossiers({ format: "proverb", language }),
-        ].map((dossier) => ({
-          href: dossier.href,
-          label: dossier.title,
-          note: dossier.summary,
-        })),
-        ...(isModulePublished("frise")
-          ? [
-              {
-                href: route("migrations"),
-                label: copy.dossiers.migrations[0],
-                note: copy.dossiers.migrations[1],
-              },
-            ]
-          : []),
-        ...(isModulePublished("regards-colonisation")
-          ? [
-              {
-                href: route("colonization"),
-                label: copy.dossiers.colonization,
-              },
-            ]
-          : []),
-      ],
-    },
-    {
-      id: "jeux",
-      title: copy.play.title,
-      blurb: copy.play.blurb,
-      links: [
-        {
-          href: route("jeuxHub"),
-          label: copy.play.hub[0],
-          note: copy.play.hub[1],
-        },
-        {
-          href: route("quiz"),
-          // Read off the registry rather than transcribed: the line below
-          // already derives the games from theirs, and a hand-copied name is
-          // one the registry can rename out from under.
-          label: copy.play.quiz,
-        },
-        ...GAME_DEFINITIONS.map((game) => ({
-          href: `${route("jeuxHub")}/${game.slug}`,
-          label: game.nameFr,
-          note: game.promptFr,
-        })),
       ],
     },
     {
@@ -277,8 +153,8 @@ export function getSiteTree(language: Language): SiteTreeSection[] {
         { href: route("approach"), label: copy.site.approach },
         {
           href: route("doctrine"),
-          label: copy.dossiers.doctrine[0],
-          note: copy.dossiers.doctrine[1],
+          label: copy.site.doctrine[0],
+          note: copy.site.doctrine[1],
         },
         {
           href: route("glossary"),

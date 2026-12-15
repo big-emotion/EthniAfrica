@@ -2,9 +2,6 @@ import { describe, expect, it } from "vitest";
 
 import * as routing from "@/lib/routing";
 import {
-  COMPARE_ENTITY_SEGMENTS,
-  NOMMER_CHAPTER_KEYS,
-  NOMMER_CHAPTER_SLUGS,
   PAGE_TYPES,
   STATIC_PAGE_SLUGS,
   getCountryRoute,
@@ -12,7 +9,6 @@ import {
   getLanguageFromRoute,
   getLocalizedRoute,
   getNameAnswerRoute,
-  getNommerChapterRoute,
   getPageFromRoute,
   getPatronymeRoute,
   getPeopleLinksRoute,
@@ -78,25 +74,6 @@ describe("entity routes (ContextTriad, ETNI-818)", () => {
   });
 });
 
-describe("compare page type (ETNI-481)", () => {
-  // @req REQ-091
-  it("resolves the French slug for the compare page type", () => {
-    expect(getLocalizedRoute("fr", "compare")).toBe("/fr/comparer");
-  });
-
-  // @req REQ-091
-  it("resolves the compare page type from the comparer slug", () => {
-    expect(getPageFromRoute("/fr/comparer")).toBe("compare");
-  });
-
-  // @req REQ-091
-  it("resolves the compare page type from a comparison URL", () => {
-    expect(getPageFromRoute("/fr/comparer/peuples/PPL_YORUBA/PPL_ZULU")).toBe(
-      "compare"
-    );
-  });
-});
-
 describe("Notre démarche page type (ETNI-2133)", () => {
   // @req REQ-132
   it("resolves the approved French slug in both directions", () => {
@@ -105,45 +82,19 @@ describe("Notre démarche page type (ETNI-2133)", () => {
   });
 });
 
-describe("migrations page type (Epic 12, Story 12.8, ETNI-521)", () => {
-  // @req REQ-101 FR81
-  it("resolves the French slug for the migrations page type", () => {
-    expect(getLocalizedRoute("fr", "migrations")).toBe(
-      "/fr/dossiers/migrations"
-    );
-  });
-
-  // @req REQ-101 FR81
-  it("resolves the migrations page type from the migrations slug", () => {
-    expect(getPageFromRoute("/fr/dossiers/migrations")).toBe("migrations");
-  });
-});
-
-describe("quiz page type (Epic 10, Story 10.8, ETNI-497)", () => {
-  // @req REQ-103 FR66
-  it("resolves the French slug for the quiz page type", () => {
-    expect(getLocalizedRoute("fr", "quiz")).toBe("/fr/jeux/quiz");
-  });
-
-  // @req REQ-103 FR66
-  it("resolves the quiz page type from the quiz slug", () => {
-    expect(getPageFromRoute("/fr/jeux/quiz")).toBe("quiz");
-  });
-});
-
 describe("access-mode hub page types (REQ-114)", () => {
   // @req REQ-114
-  it("resolves the French slug for each hub page type", () => {
+  it("round-trips the atlas hub slug", () => {
     expect(getLocalizedRoute("fr", "atlasHub")).toBe("/fr/atlas");
-    expect(getLocalizedRoute("fr", "dossiersHub")).toBe("/fr/dossiers");
-    expect(getLocalizedRoute("fr", "jeuxHub")).toBe("/fr/jeux");
+    expect(getPageFromRoute("/fr/atlas")).toBe("atlasHub");
   });
 
+  // ETNI-2205 removed the dossiers and games hubs; the proxy redirects their
+  // addresses, so no page type may still claim them.
   // @req REQ-114
-  it("round-trips each hub slug back to its page type", () => {
-    expect(getPageFromRoute("/fr/atlas")).toBe("atlasHub");
-    expect(getPageFromRoute("/fr/dossiers")).toBe("dossiersHub");
-    expect(getPageFromRoute("/fr/jeux")).toBe("jeuxHub");
+  it("answers no page type for a retired hub address", () => {
+    expect(getPageFromRoute("/fr/dossiers")).toBeNull();
+    expect(getPageFromRoute("/fr/jeux")).toBeNull();
   });
 
   // The axis slug is a verb and the resource slug a noun, so the two can
@@ -156,82 +107,10 @@ describe("access-mode hub page types (REQ-114)", () => {
   });
 });
 
-describe("colonization page type (Epic 13, Story 13.9, ETNI-533, FR90)", () => {
-  // @req REQ-091 FR90
-  it("resolves the French-only nested slug for the colonization page type", () => {
-    expect(getLocalizedRoute("fr", "colonization")).toBe(
-      "/fr/dossiers/regards/colonisation-et-resistances"
-    );
-  });
-
-  // @req REQ-091 FR90
-  it("resolves the colonization page type from its multi-segment slug", () => {
-    expect(
-      getPageFromRoute("/fr/dossiers/regards/colonisation-et-resistances")
-    ).toBe("colonization");
-  });
-
-  // Before the modules nested, this answered null: no slug owned `regards`
-  // on its own. It now answers the hub, because `comprendre/regards` really
-  // is inside Comprendre — the directory just holds no page of its own. What
-  // the assertion is here to protect is unchanged and is the half that could
-  // mislead a reader: a bare directory is not the article underneath it.
-  // @req REQ-091 FR90
-  it("answers the hub, not the article, for the bare /fr/dossiers/regards directory", () => {
-    expect(getPageFromRoute("/fr/dossiers/regards")).toBe("dossiersHub");
-    expect(getPageFromRoute("/fr/dossiers/regards")).not.toBe("colonization");
-  });
-});
-
-describe("the Nommer dossier and its chapters (REQ-091)", () => {
-  // @req REQ-091
-  it("resolves the nested slug for the dossier's pillar page", () => {
-    expect(getLocalizedRoute("fr", "nommer")).toBe("/fr/dossiers/nommer");
-  });
-
+describe("glossary page type", () => {
   // @req REQ-091
   it("resolves the glossary at the root, on no axis", () => {
     expect(getLocalizedRoute("fr", "glossary")).toBe("/fr/glossaire");
-  });
-
-  // @req REQ-091
-  it("composes a chapter route under the pillar", () => {
-    expect(getNommerChapterRoute("fr", "le-peuple")).toBe(
-      "/fr/dossiers/nommer/le-peuple"
-    );
-    expect(getNommerChapterRoute("fr", "la-chose")).toBe(
-      "/fr/dossiers/nommer/la-chose"
-    );
-  });
-
-  // A chapter is not a page type, so the longest-slug sort has to answer the
-  // pillar for it. That is what keeps the module marked current in the header
-  // while a chapter is being read, and what gives `deriveTrail` an axis crumb
-  // to hang the chapter segment from.
-  // @req REQ-091
-  it("answers the pillar, not the axis, for a chapter URL", () => {
-    expect(getPageFromRoute("/fr/dossiers/nommer/le-peuple")).toBe("nommer");
-    expect(getPageFromRoute("/fr/dossiers/nommer/la-langue")).toBe("nommer");
-  });
-
-  // @req REQ-091
-  it("declares the five chapters in reading order", () => {
-    expect(NOMMER_CHAPTER_KEYS).toEqual([
-      "le-peuple",
-      "le-pays",
-      "la-personne",
-      "la-langue",
-      "la-chose",
-    ]);
-  });
-
-  // Every key has to resolve to a slug, or a chapter would compose a route
-  // ending in `undefined` — which renders a 404 rather than failing loudly.
-  // @req REQ-091
-  it("gives every chapter key a slug", () => {
-    for (const key of NOMMER_CHAPTER_KEYS) {
-      expect(NOMMER_CHAPTER_SLUGS.fr[key]).toBeTruthy();
-    }
   });
 });
 
@@ -436,9 +315,7 @@ describe("the French slugs", () => {
   // @req REQ-141
   it("keeps the French vocabulary byte-identical", () => {
     expect(getLocalizedRoute("fr", "countries")).toBe("/fr/atlas/pays");
-    expect(getLocalizedRoute("fr", "names")).toBe("/fr/atlas/appellations");
     expect(getLocalizedRoute("fr", "patronymes")).toBe("/fr/atlas/noms");
-    expect(getLocalizedRoute("fr", "jeuxHub")).toBe("/fr/jeux");
   });
 
   // @req REQ-141
@@ -494,15 +371,6 @@ describe("static pages outside the page types (REQ-141)", () => {
       "/fr/mentions-legales"
     );
     expect(getStaticPageRoute("fr", "contact")).toBe("/fr/contact");
-  });
-
-  // @req REQ-141
-  it("names the comparer's entity segment", () => {
-    expect(COMPARE_ENTITY_SEGMENTS.fr).toEqual({
-      peoples: "peuples",
-      countries: "pays",
-      families: "familles",
-    });
   });
 });
 

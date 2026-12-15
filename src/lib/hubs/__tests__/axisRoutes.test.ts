@@ -23,13 +23,11 @@ describe("axis hub routes", () => {
   // @req REQ-114
   it("builds each axis hub route from the routing table", () => {
     expect(getAxisHubRoute("fr", "atlas")).toBe("/fr/atlas");
-    expect(getAxisHubRoute("fr", "dossiers")).toBe("/fr/dossiers");
-    expect(getAxisHubRoute("fr", "jeux")).toBe("/fr/jeux");
   });
 
   // The point of the helper: a caller composing a route below an axis — a
-  // game under Jouer, a facet under Explorer — must not spell the segment
-  // out, or the axis moves and the caller stays behind.
+  // facet under the atlas — must not spell the segment out, or the axis
+  // moves and the caller stays behind.
   // @req REQ-114
   it("agrees with the routing table it delegates to", () => {
     for (const mode of ACCESS_MODES) {

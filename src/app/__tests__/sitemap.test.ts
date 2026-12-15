@@ -15,8 +15,6 @@ vi.mock("next/cache", () => ({
 import robots from "../robots";
 import sitemap, { revalidate } from "../sitemap";
 import { CANONICAL_DOMAIN } from "@/lib/brand";
-import { discoveryPath, eligiblePublications } from "@/lib/discoveries/catalog";
-import { getDiscoveryPublications } from "@/lib/discoveries/entries";
 import { getSitemapEntityIds } from "@/lib/supabase/queries/afrik/sitemapEntries";
 import { getAnsweredNameRows } from "@/lib/supabase/queries/afrik/nameAddressEntries";
 import { VALID_NAME_HISTORY } from "@/lib/afrik/parsers/__tests__/fixtures";
@@ -130,8 +128,7 @@ describe("sitemap.xml", () => {
     }
   });
 
-  // Same treatment as the other corpus rubrics and the already-shipped
-  // appellations index (ETNI-1453): the languages and patronymes hub routes
+  // Same treatment as the other corpus rubrics: the languages and patronymes hub routes
   // are reachable pages, so they are crawlable ones too (ETNI-1795).
   // @req REQ-139
   // @req REQ-110
@@ -148,47 +145,56 @@ describe("sitemap.xml", () => {
   });
 
   /**
-   * The three axis hubs are pages again (brand charter §8.6). Asserted on the
-   * exact URL rather than as a fragment, because `/fr/atlas` is a prefix of
-   * the facet routes the sitemap also publishes — a `toContain` on the
-   * fragment would pass on `/fr/atlas/peuples` alone and say nothing about the
-   * hub. The three arrive through `getSiteTreePaths`, which is this file's
-   * only feed.
+   * Asserted on the exact URL rather than as a fragment, because `/fr/atlas`
+   * is a prefix of the facet routes the sitemap also publishes — a
+   * `toContain` on the fragment would pass on `/fr/atlas/peuples` alone and
+   * say nothing about the hub.
    */
   // @req REQ-114
-  it("publishes each axis hub", async () => {
-    const all = await urls();
-    const base = `https://${CANONICAL_DOMAIN}`;
+  it("publishes the atlas hub", async () => {
+    expect(await urls()).toContain(
+      `https://${CANONICAL_DOMAIN}${getLocalizedRoute("fr", "atlasHub")}`
+    );
+  });
 
-    for (const page of ["atlasHub", "dossiersHub", "jeuxHub"] as const) {
-      expect(all, page).toContain(`${base}${getLocalizedRoute("fr", page)}`);
+  // ETNI-2205: these sections answer with a 308 now, and a sitemap that
+  // lists a redirect asks a crawler to index a page that is not there.
+  // @req REQ-110
+  it("lists none of the removed sections' addresses", async () => {
+    const paths = (await urls()).map((url) =>
+      url.replace(`https://${CANONICAL_DOMAIN}`, "")
+    );
+
+    for (const section of [
+      "/fr/decouvertes",
+      "/fr/dossiers",
+      "/fr/jeux",
+      "/fr/comparer",
+      "/fr/atlas/appellations",
+      "/fr/fonds-decran",
+    ]) {
+      expect(
+        paths.filter(
+          (path) => path === section || path.startsWith(`${section}/`)
+        ),
+        section
+      ).toEqual([]);
     }
   });
 
   // @req REQ-110
-  it("omits the authenticated, terminal and combinatorial routes", async () => {
+  it("omits the authenticated and terminal routes", async () => {
     const all = await urls();
     const paths = all.map((url) =>
       url.replace(`https://${CANONICAL_DOMAIN}`, "")
     );
 
-    for (const fragment of [
-      "/fr/admin",
-      "/fr/compte",
-      `${getLocalizedRoute("fr", "quiz")}/score`,
-      "/fr/report-error",
-    ]) {
+    for (const fragment of ["/fr/admin", "/fr/compte", "/fr/report-error"]) {
       expect(
         paths.filter((path) => path.startsWith(fragment)),
         fragment
       ).toEqual([]);
     }
-
-    // /comparer is in; the pairs it can build are not.
-    expect(paths).toContain("/fr/comparer");
-    expect(paths.filter((path) => path.startsWith("/fr/comparer/"))).toEqual(
-      []
-    );
   });
 
   // @req REQ-139
@@ -292,31 +298,6 @@ describe("robots.txt", () => {
     expect(
       (disallow as string[]).filter((path) => /confidentialite/.test(path))
     ).toEqual([]);
-  });
-});
-
-// 41 publication pages were visited over 30 days while the sitemap listed
-// none of them (audience audit 2026-10-13); search is the second source of
-// visits, and a crawler only reaches them through the feed's own swipes.
-describe("sitemap.xml — découvertes", () => {
-  beforeEach(() => {
-    vi.clearAllMocks();
-    mockedEntityIds.mockResolvedValue(CORPUS);
-  });
-
-  // @req REQ-158
-  it("lists every published discovery once, at its own address", async () => {
-    const published = eligiblePublications(getDiscoveryPublications());
-    expect(published.length).toBeGreaterThan(0);
-
-    const listed = await urls();
-    for (const entry of published) {
-      const url = `https://${CANONICAL_DOMAIN}${discoveryPath("fr", entry)}`;
-      expect(
-        listed.filter((u) => u === url),
-        entry.id
-      ).toHaveLength(1);
-    }
   });
 });
 
