@@ -169,6 +169,7 @@ were referenced by nothing at all, two of them written that same week.
 - [Reader demand journal — 2026-12-12](audience/demand/2026-12-12.md)
 - [Reader demand journal — 2026-12-13](audience/demand/2026-12-13.md)
 - [Reader demand journal — 2026-12-14](audience/demand/2026-12-14.md)
+- [Reader demand journal — 2026-12-15](audience/demand/2026-12-15.md)
 - [Page value audit — 2026-12-01](audience/pages-value-audit-2026-12-01.md)
 - [Result page audit — 2026-12-01](audience/result-page-audit-2026-12-01.md)
 
